@@ -1,0 +1,24 @@
+ideas = {
+
+	country = {
+
+		USF_Mormon_resistance = {
+
+			picture = USF_Mormon_Resistance
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+			modifier = {
+				political_power_gain = -0.1
+				stability_factor = -0.02
+			}
+		}
+	}
+}

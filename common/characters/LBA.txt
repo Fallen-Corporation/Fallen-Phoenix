@@ -1,0 +1,14 @@
+characters = {
+	LBA_ahmed_sharif_as_senussi = {
+		name = LBA_ahmed_sharif_as_senussi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_LBA_ahmed_sharif_as_senussi
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1933.3.10.1"
+		}
+	}
+}

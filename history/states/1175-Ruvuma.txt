@@ -1,0 +1,31 @@
+state = {
+	id = 1175
+	name = STATE_1175
+
+	manpower = 1185364
+	state_category = rural
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = EA3
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA3
+		}
+
+		victory_points = {
+			10845 1 # Songea
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		8201 8205 10845 12967 13702 13704
+	}
+
+	local_supplies = 0.0
+}

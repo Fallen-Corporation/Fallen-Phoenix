@@ -1,0 +1,31 @@
+state = {
+	id = 547
+	name = STATE_547
+
+	manpower = 50880 # Was 1085440
+	state_category = rural
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = ORO
+		set_variable = {
+			var = THIS.revolt_country
+			value = ORO
+		}
+
+		victory_points = {
+			2066 1 # Moyale
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2066 
+	}
+
+	local_supplies = 0.0
+}

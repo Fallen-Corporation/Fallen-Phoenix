@@ -1,0 +1,35 @@
+	ideas = {
+	country = {
+		MIT_fathers_favorite = {
+			removal_cost = -1
+
+			cancel = {
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = active_full_afrikan_uprising
+						}
+					}
+					NOT = {
+						is_puppet_of = GER
+					}
+				}
+				else = {
+					always = no
+				}
+			}
+
+			allowed = {
+				original_tag = MIT
+			}
+
+			picture = MIT_fathers_favorite
+
+			modifier = {
+				political_power_gain = 0.15
+				cic_construction_boost = 0.05
+				consumer_goods_expected_value = -0.02
+			}
+		}
+	}
+}

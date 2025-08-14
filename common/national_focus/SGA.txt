@@ -1,0 +1,1520 @@
+#   ___----_______________                  ____
+#   \                     ¯¯------___----¯¯¯    ¯|
+#    \                             .--¯¯¯¯¯---¯¯¯`
+#     \                            |
+#      `\                          |
+#        \                         |
+#         `\                       |
+#           \                   ___|
+#            `|                 |
+#             |                 |
+#             |                 |
+#             |                 |
+#             \                 |
+#              \                |
+#              \                |
+#               \               |
+#                `\  __         |
+#                  ¯¯  \______/¯'
+
+
+
+focus_tree = {
+	id = SGA_national_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = SGA
+		}
+	}
+
+	continuous_focus_position = {
+		x = 140
+		y = 60
+	}
+
+	initial_show_position = {
+		focus = AFRIKA_die_schutztruppe
+	}
+
+	# Historical/Stick with GER path
+	focus = {
+		id = SGA_continue_trajectory
+		icon = GFX_
+		cost = 10
+		mutually_exclusive = {
+			focus = SGA_reformist_man
+		}
+		x = 11
+		y = 0
+		
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = SGA_reformist_man
+				}
+			}
+		}
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		completion_reward = {
+			add_war_support = 0.01
+			add_political_power = 25
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+	focus = {
+		id = SGA_stabilize_the_regime
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_continue_trajectory
+		}
+		relative_position_id = SGA_continue_trajectory
+		x = 0
+		y = 1
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = {
+					localization_key = more_than_poltical_power_trigger_tt
+					NUMBER = "10"
+				}
+				has_political_power > 9
+			}
+			has_equipment = {
+				infantry_equipment > 99
+			}
+		}
+
+		completion_reward = {
+			add_political_power = -10
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -100
+			}
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = SGA_confidence_in_berlin
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_stabilize_the_regime
+		}
+		relative_position_id = SGA_stabilize_the_regime
+		x = 1
+		y = 1
+
+		completion_reward = {
+			add_autonomy_ratio = {
+				value = -0.15
+				localization = SGA_confidence_in_berlin_tt
+			}
+			reverse_add_opinion_modifier = {
+				target = GER
+				modifier = SGA_GER_confidence_modifier
+			}
+		}
+	}
+	focus = {
+		id = SGA_cull_bad_actors
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_stabilize_the_regime
+		}
+		relative_position_id = SGA_stabilize_the_regime
+		x = -1
+		y = 1
+
+		completion_reward = {
+			add_stability = -0.05
+			add_timed_idea = {
+				idea = SGA_cull_bad_actors_idea
+				months = 6
+			}
+		}
+	}
+	focus = {
+		id = SGA_further_centralization
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_cull_bad_actors
+			focus = SGA_confidence_in_berlin
+		}
+		relative_position_id = SGA_cull_bad_actors
+		x = 1
+		y = 1
+
+		completion_reward = {
+			capital_scope = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+
+	focus = {
+		id = SGA_call_on_reserves
+		icon = GFX_
+		cost = 2.2
+		prerequisite = {
+			focus = SGA_further_centralization
+		}
+		relative_position_id = SGA_further_centralization
+		x = -3
+		y = 1
+
+		available = {
+			OR = {
+				has_active_mission = deutsch_afrika_suppress_uprising_mission
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+
+		completion_reward = {
+			add_manpower = 2000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = 1000
+			}
+		}
+	}
+	focus = {
+		id = SGA_consolidate_villages
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_further_centralization
+		}
+		relative_position_id = SGA_further_centralization
+		x = -6
+		y = 1
+
+		available = {
+			has_country_flag = SGA_transfered_policy_oversight_flag
+		}
+
+		completion_reward = {
+			unlock_decision_tooltip = SGA_consolidate_villages_decision
+		}
+	}
+	focus = {
+		id = SGA_the_namib_project
+		icon = GFX_
+		cost = 10
+		prerequisite = {
+			focus = SGA_consolidate_villages
+		}
+		relative_position_id = SGA_consolidate_villages
+		x = -1
+		y = 1
+
+		available = {
+			has_country_flag = SGA_transfered_policy_oversight_flag
+		}
+
+		completion_reward = {
+			541 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = infrastructure
+							size > 0
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					else = {
+						PREV = {
+							add_political_power = 25
+						}
+					}
+				}
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 1
+							include_locked = yes
+						}
+					}
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 2
+					else_if = {
+						limit = {
+							free_building_slots = {
+								building = dockyard
+								size > 0
+								include_locked = yes
+							}
+						}
+						add_building_construction = {
+							type = dockyard
+							level = 1
+							instant_build = yes
+						}
+						add_extra_state_shared_building_slots = 2
+						PREV = {
+							add_political_power = 25
+						}
+						else = {
+							PREV = {
+								add_political_power = 50
+							}
+						}
+					}
+				}
+				increase_state_category = yes
+			}
+			custom_effect_tooltip = CHL_skip_one_line_tt
+			894 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = infrastructure
+							size > 0
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					else = {
+						PREV = {
+							add_political_power = 25
+						}
+					}
+				}
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 0
+							include_locked = yes
+						}
+					}
+					add_building_construction = {
+						type = dockyard
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					else = {
+						PREV = {
+							add_political_power = 25
+						}
+					}
+				}
+				increase_state_category = yes
+			}
+		}
+	}
+	focus = {
+		id = SGA_costal_defense_program
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_the_namib_project
+		}
+		relative_position_id = SGA_the_namib_project
+		x = 0
+		y = 1
+
+		available = {
+			has_country_flag = SGA_transfered_military_oversight_flag
+		}
+
+		completion_reward = {
+			# Costal forts + infra + naval xp
+			navy_experience = 50
+			541 = {
+				add_building_construction = {
+					type = naval_base
+					level = 1
+					province = 2207
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					province = 2207
+					instant_build = yes
+				}
+				add_victory_points = {
+					province = 2207
+					value = 1
+				}
+				custom_effect_tooltip = CHL_skip_one_line_tt
+				custom_effect_tooltip = CHL_skip_one_line_tt
+				add_building_construction = {
+					type = naval_base
+					level = 1
+					province = 5154
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					province = 5154
+					instant_build = yes
+				}
+				custom_effect_tooltip = CHL_skip_one_line_tt
+				if = {
+					limit = {
+						free_building_slots = {
+							building = infrastructure
+							size > 0
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					else = {
+						PREV = {
+							add_political_power = 25
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_luderitz_class
+		icon = GFX_
+		cost = 10
+		prerequisite = {
+			focus = SGA_costal_defense_program
+		}
+		prerequisite = {
+			focus = SGA_develop_local_industries
+		}
+		relative_position_id = SGA_costal_defense_program
+		x = 1
+		y = 1
+
+		available = {
+			has_country_flag = SGA_transfered_military_oversight_flag
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				create_equipment_variant = {
+					name = "Lüderitz Class"
+					type = ship_hull_cruiser_coastal_defense_ship
+					allow_without_tech = yes
+					modules = {
+						fixed_ship_battery_slot = ship_light_medium_battery_1
+						fixed_ship_secondaries_slot = ship_secondaries_1
+						fixed_ship_anti_air_slot = ship_anti_air_1
+						fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+						rear_1_custom_slot = ship_torpedo_1
+					}
+				}
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_cruiser_coastal_defense_ship
+						version_name = "Lüderitz Class"
+					}
+					progress = 0.75
+					requested_factories = 1
+					amount = 1
+					name = "SMS Lüderitz"
+				}
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_cruiser_coastal_defense_ship
+						version_name = "Lüderitz Class"
+					}
+					progress = 0.75
+					requested_factories = 1
+					amount = 1
+					name = "SMS Lettow-Vorbeck"
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = {
+							has_tech = basic_light_cruiser
+						}
+					}
+					create_equipment_variant = {
+						name = "Lüderitz Class"
+						type = light_cruiser_1
+					}
+					add_equipment_production = {
+						equipment = {
+							type = light_cruiser_1
+							version_name = "Lüderitz Class"
+						}
+						progress = 0.75
+						requested_factories = 1
+						amount = 1
+						name = "SMS Lüderitz"
+					}
+					add_equipment_production = {
+						equipment = {
+							type = light_cruiser_1
+							version_name = "Lüderitz Class"
+						}
+						progress = 0.75
+						requested_factories = 1
+						amount = 1
+						name = "SMS Lettow-Vorbeck"
+					}
+				}
+				else = {
+					create_equipment_variant = {
+						name = "Lüderitz Class"
+						type = light_cruiser_2
+					}
+					add_equipment_production = {
+						equipment = {
+							type = light_cruiser_2
+							version_name = "Lüderitz Class"
+						}
+						progress = 0.75
+						requested_factories = 1
+						amount = 1
+						name = "SMS Lüderitz"
+					}
+					add_equipment_production = {
+						equipment = {
+							type = light_cruiser_2
+							version_name = "Lüderitz Class"
+						}
+						progress = 0.75
+						requested_factories = 1
+						amount = 1
+						name = "SMS Lettow-Vorbeck"
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_land_grants
+		icon = GFX_
+		cost = 8.6
+		prerequisite = {
+			focus = SGA_consolidate_villages
+		}
+		relative_position_id = SGA_consolidate_villages
+		x = 2
+		y = 1
+
+		available = {
+			has_country_flag = SGA_transfered_policy_oversight_flag
+		}
+
+		completion_reward = {
+			unlock_decision_tooltip = SGA_land_grants_decision
+			custom_effect_tooltip = SGA_land_grants_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = SGA_develop_local_industries
+		icon = GFX_
+		cost = 10
+		prerequisite = {
+			focus = SGA_land_grants
+		}
+		relative_position_id = SGA_land_grants
+		x = -1
+		y = 1
+
+		available = {
+			has_country_flag = SGA_transfered_economic_oversight_flag
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+					}
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_brandberg_mine
+		icon = GFX_
+		cost = 5	
+		prerequisite = {
+			focus = SGA_land_grants
+		}
+		relative_position_id = SGA_land_grants
+		x = 1
+		y = 1
+
+		available = {
+			894 = {
+				is_owned_and_controlled_by = SGA
+			}
+			has_country_flag = SGA_transfered_economic_oversight_flag
+		}
+
+		completion_reward = {
+			894 = {
+				if = {
+					limit = {
+						free_building_slots = {
+							building = infrastructure
+							size > 0
+						}
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					else = {
+						PREV = {
+							add_political_power = 25
+						}
+					}
+				}
+				if = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+						}
+					}
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+					add_extra_state_shared_building_slots = 1
+					else = {
+						PREV = {
+							add_political_power = 25
+						}
+					}
+				}
+				add_resource = {
+					type = tungsten
+					amount = 10
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_lucrative_diamond_trade # Desc idea: "The Lüderitz region has long had some of the purest diamonds in the world, by placing a terrif on the export of these diamonds we can most certainly boost our economy further."
+		icon = GFX_
+		cost = 4.3
+		prerequisite = {
+			focus = SGA_develop_local_industries
+		}
+		prerequisite = {
+			focus = SGA_brandberg_mine
+		}
+		relative_position_id = SGA_develop_local_industries
+		x = 1
+		y = 1
+
+		cancel_if_invalid = no
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = {
+					localization_key = more_than_poltical_power_trigger_tt
+					NUMBER = "50"
+				}
+				has_political_power > 49
+			}
+			has_country_flag = SGA_transfered_economic_oversight_flag
+		}
+
+		completion_reward = {
+			add_political_power = -50
+			add_ideas = SGA_lucrative_diamond_trade_idea
+		}
+	}
+	focus = {
+		id = SGA_petition_home_rule
+		icon = GFX_
+		cost = 3
+		prerequisite = {
+			focus = SGA_further_centralization
+		}
+		relative_position_id = SGA_further_centralization
+		x = -1
+		y = 1
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = SGA_petition_home_rule_trigger_tt
+				check_variable = {
+					var = global.year
+					value = 1931
+					compare = greater_than_or_equals
+				}
+			}
+			custom_override_tooltip = {
+				tooltip = SGA_recently_petitioned_home_rule_tt
+				NOT = {
+					has_country_flag = SGA_recently_petitioned_home_rule
+				}
+			}
+		}
+		bypass = {
+			AND = {
+				is_puppet = no
+				NOT = {
+					has_country_flag = active_full_afrikan_uprising
+					has_war = yes
+				}
+			}
+		}
+
+		completion_reward = {
+			GER = {
+				country_event = {
+					id = sudafrika.18
+					days = 1
+					random_days = 6
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_begin_transfer_of_power
+		icon = GFX_
+		cost = 3
+		prerequisite = {
+			focus = SGA_petition_home_rule
+		}
+		relative_position_id = SGA_petition_home_rule
+		x = -1
+		y = 1
+
+		available = {
+			has_country_flag = SGA_home_rule_granted
+			custom_override_tooltip = {
+				tooltip = SGA_recently_petitioned_home_rule_tt
+				NOT = {
+					has_country_flag = SGA_recently_petitioned_home_rule
+				}
+			}
+		}
+
+		bypass = {
+			AND = {
+				is_puppet = no
+				NOT = {
+					has_country_flag = active_full_afrikan_uprising
+					has_war = yes
+				}
+			}
+		}
+
+		completion_reward = {
+			unlock_decision_category_tooltip = SGA_transfer_of_power
+		}
+	}
+	focus = {
+		id = SGA_achieve_home_rule
+		icon = GFX_
+		cost = 2
+		prerequisite = {
+			focus = SGA_begin_transfer_of_power
+		}
+		relative_position_id = SGA_begin_transfer_of_power
+		x = 1
+		y = 1
+
+		available = {
+			SGA_transfered_all_oversight = yes
+		}
+
+		bypass = {
+			AND = {
+				is_puppet = no
+				NOT = {
+					has_country_flag = active_full_afrikan_uprising
+					has_war = yes
+				}
+			}
+		}
+
+		completion_reward = { }
+	}
+	focus = {
+		id = SGA_exterior_trading_partners
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_begin_transfer_of_power
+		}
+		prerequisite = {
+			focus = SGA_brandberg_mine
+		}
+		relative_position_id = SGA_begin_transfer_of_power
+		x = 0
+		y = 2
+
+		available = {
+			has_completed_focus = SGA_achieve_home_rule
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = SGA_extend_an_invitation_to_argentina
+		icon = GFX_
+		cost = 1
+		prerequisite = {
+			focus = SGA_exterior_trading_partners
+		}
+		relative_position_id = SGA_exterior_trading_partners
+		x = -1
+		y = 1
+
+		available = {
+			ARG = {
+				exists = yes
+			}
+		}
+
+		completion_reward = {
+			# Invite Argentina (Argentine-Germans) to invest in infra here
+		}
+	}
+	focus = {
+		id = SGA_metals_for_grain
+		icon = GFX_
+		cost = 1
+		prerequisite = {
+			focus = SGA_extend_an_invitation_to_argentina
+		}
+		relative_position_id = SGA_extend_an_invitation_to_argentina
+		x = 1
+		y = 1
+
+		available = {
+			ARG = {
+				exists = yes
+			}
+		}
+
+		completion_reward = {
+			ARG = {
+				country_event = {
+					id = sudafrika.5
+					hours = 12
+					random_hours = 6
+				}
+			}
+			custom_override_tooltip = {
+				tooltip = SGA_brazilian_coal_trade_tt
+			}
+			effect_tooltip = {
+				add_ideas = SGA_grain_import
+				ARG = {
+					add_ideas = SGA_ARG_copper_lead_zinc_import
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_brazilian_coal_trade
+		icon = GFX_
+		cost = 1
+		prerequisite = {
+			focus = SGA_exterior_trading_partners
+		}
+		relative_position_id = SGA_exterior_trading_partners
+		x = 1
+		y = 1
+
+		available = {
+			OR = {
+				BRA = {
+					owns_state = 500
+					has_resources_in_country = {
+						resource = rubber
+						amount > 9
+					}
+				}
+				DBR = {
+					owns_state = 500
+					has_resources_in_country = {
+						resource = rubber
+						amount > 9
+					}
+				}
+				FBR = {
+					owns_state = 500
+					has_resources_in_country = {
+						resource = rubber
+						amount > 9
+					}
+				}
+			}
+		}
+
+		completion_reward = {
+			random_country = {
+				limit = {
+					owns_state = 500
+					OR = {
+						original_tag = BRA
+						original_tag = DBR
+						original_tag = FBR
+					}
+				}
+				country_event = {
+					id = sudafrika.2
+					hours = 12
+					random_hours = 6
+				}
+				set_temp_variable = {
+					temp_SGA_brazilian_coal_trade_var = THIS.id
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						BRA = {
+							exists = yes
+						}
+						DBR = {
+							exists = yes
+						}
+						FBR = {
+							exists = yes
+						}
+					}
+				}
+				custom_override_tooltip = {
+					tooltip = SGA_brazilian_coal_trade_tt
+				}
+				effect_tooltip = {
+					add_ideas = SGA_rubber_import
+					var:temp_SGA_brazilian_coal_trade_var = {
+						add_ideas = SGA_BRA_copper_lead_zinc_import
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_our_northern_border
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_further_centralization
+		}
+		relative_position_id = SGA_further_centralization
+		x = 7
+		y = 1
+
+		completion_reward = {
+			894 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			893 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			895 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = 12519
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = 13217
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_our_southern_and_eastern_border
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_further_centralization
+		}
+		relative_position_id = SGA_further_centralization
+		x = 5
+		y = 1
+
+		completion_reward = {
+			541 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			895 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = 7770
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_our_ally_to_the_north_east # Our "Ally" to the Northeast
+		icon = GFX_
+		cost = 1
+		prerequisite = {
+			focus = SGA_our_northern_border
+		}
+		prerequisite = {
+			focus = SGA_our_southern_and_eastern_border
+		}
+		relative_position_id = SGA_our_southern_and_eastern_border
+		x = 1
+		y = 1
+
+		completion_reward = { }
+	}
+	focus = {
+		id = SGA_permit_refugees # Permit Refugees
+		icon = GFX_
+		cost = 1.45
+		prerequisite = {
+			focus = SGA_our_southern_and_eastern_border
+		}
+		relative_position_id = SGA_our_southern_and_eastern_border
+		x = -1
+		y = 1
+
+		available = {
+			has_global_flag = south_african_collapse_flag
+			has_country_flag = SGA_transfered_immigration_oversight_flag
+		}
+
+		bypass = {
+			has_global_flag = south_african_collapse_over_flag
+		}
+
+		completion_reward = {
+			681 = {
+				add_manpower = -20000
+			}
+			1134 = {
+				add_manpower = -10000
+			}
+			542 = {
+				add_manpower = -5000
+			}
+			275 = {
+				add_manpower = -30000
+			}
+			1122 = {
+				add_manpower = -25000
+			}
+			custom_effect_tooltip = CHL_skip_one_line_tt
+			895 = {
+				add_manpower = 15000
+			}
+			541 = {
+				add_manpower = 75000
+			}
+		}
+	}
+	focus = {
+		id = SGA_tribal_negotiations
+		icon = GFX_
+		cost = 2
+		prerequisite = {
+			focus = SGA_further_centralization
+		}
+		relative_position_id = SGA_further_centralization
+		x = 1
+		y = 1
+
+		completion_reward = { }
+	}
+	focus = {
+		id = SGA_concessions_to_nama
+		icon = GFX_
+		cost = 1.45
+		prerequisite = {
+			focus = SGA_tribal_negotiations
+		}
+		relative_position_id = SGA_tribal_negotiations
+		x = -1
+		y = 1
+
+		completion_reward = {
+			custom_override_tooltip = {
+				tooltip = SGA_negotiations_n_faketitle
+				country_event = {
+					id = sudafrika.21
+					hours = 12
+					random_hours = 12
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_concessions_to_herero
+		icon = GFX_
+		cost = 1.45
+		prerequisite = {
+			focus = SGA_tribal_negotiations
+		}
+		relative_position_id = SGA_tribal_negotiations
+		x = 1
+		y = 1
+
+		completion_reward = {
+			custom_override_tooltip = {
+				tooltip = SGA_negotiations_h_faketitle
+				country_event = {
+					id = sudafrika.24
+					hours = 12
+					random_hours = 12
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_affirmations_to_ovambo # https://en.wikipedia.org/wiki/Ovambo_Uprising
+		icon = GFX_
+		cost = 5.75
+		prerequisite = {
+			focus = SGA_concessions_to_nama
+			focus = SGA_concessions_to_herero
+		}
+		relative_position_id = SGA_concessions_to_nama
+		x = 1
+		y = 1
+
+		completion_reward = { }
+	}
+	focus = {
+		id = SGA_contact_the_bushmen # Reach out to Bushmen in [895.GetName]
+		icon = GFX_
+		cost = 1.45
+		prerequisite = {
+			focus = SGA_concessions_to_nama
+			focus = SGA_concessions_to_herero
+		}
+		prerequisite = {
+			focus = SGA_permit_refugees
+		}
+		relative_position_id = SGA_permit_refugees
+		x = -1
+		y = 1
+
+		available = {
+			OR = {
+				BT1 = {
+					exists = yes
+				}
+				BT2 = {
+					exists = yes
+				}
+			}
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					BT2 = {
+						exists = yes
+					}
+				}
+				BT2 = {
+					country_event = {
+						id = sudafrika.12
+						hours = 12
+						random_hours = 12
+					}
+				}
+				custom_effect_tooltip = SGA_brazilian_coal_trade_tt
+				effect_tooltip = {
+					send_equipment = {
+						amount = 1000
+						target = BT2
+						type = infantry_equipment
+						old_prioritised = yes
+					}
+				}
+			}
+			else = {
+				BT1 = {
+					country_event = {
+						id = sudafrika.12
+						hours = 12
+						random_hours = 12
+					}
+				}
+				custom_effect_tooltip = SGA_brazilian_coal_trade_tt
+				effect_tooltip = {
+					send_equipment = {
+						amount = 1000
+						target = BT1
+						type = infantry_equipment
+						old_prioritised = yes
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_contact_the_tswana
+		icon = GFX_
+		cost = 1.45
+		prerequisite = {
+			focus = SGA_concessions_to_nama
+			focus = SGA_concessions_to_herero
+		}
+		prerequisite = {
+			focus = SGA_permit_refugees
+		}
+		relative_position_id = SGA_permit_refugees
+		x = 1
+		y = 1
+
+		available = {
+			BT1 = {
+				exists = yes
+			}
+		}
+
+		completion_reward = {
+			BT1 = {
+				country_event = {
+					id = sudafrika.15
+					hours = 12
+					random_hours = 12
+				}
+			}
+			custom_effect_tooltip = SGA_brazilian_coal_trade_tt
+			effect_tooltip = {
+				send_equipment = {
+					amount = 1000
+					target = BT1
+					type = infantry_equipment
+					old_prioritised = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_incorporate_tribal_states
+		icon = GFX_
+		cost = 10
+		prerequisite = {
+			focus = SGA_contact_the_bushmen
+		}
+		prerequisite = {
+			focus = SGA_contact_the_tswana
+		}
+		prerequisite = {
+			focus = SGA_achieve_home_rule
+		}
+		relative_position_id = SGA_contact_the_bushmen
+		x = 1
+		y = 1
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = SGA_incorporate_tribal_states_tt
+				any_country = {
+					NOT = { has_country_flag = SGA_unintegrable_country_flag }
+					has_country_flag = SGA_integrable_country_flag
+				}
+			}
+		}
+
+		completion_reward = {
+			random_other_country = {
+				limit = {
+					has_country_flag = SGA_integrable_country_flag
+				}
+				country_event = {
+					id = sudafrika.11
+					hours = 12
+				}
+			}
+			hidden_effect = {
+				uncomplete_national_focus = {
+					focus = SGA_incorporate_tribal_states
+				}
+			}
+		}
+	}
+
+	# ↑ In between ↓ #
+	focus = {
+		id = SGA_walfischbucht_port_authority # Walfischbucht Port Authority
+		icon = GFX_
+		cost = 5
+		prerequisite = {
+			focus = SGA_continue_trajectory
+			focus = SGA_reformist_man
+		}
+		relative_position_id = SGA_continue_trajectory
+		x = 4
+		y = 1
+		offset = {
+			x = -1
+			trigger = {
+				if = {
+					limit = {
+						has_game_rule = {
+							rule = obsolete_focus_branches_visibility
+							option = HIDE
+						}
+					}
+					has_completed_focus = SGA_continue_trajectory
+				}
+				else = {
+					always = no
+				}
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = SGA
+				}
+				prioritize = {
+					541
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				increase_state_category = yes
+			}
+			custom_override_tooltip = { tooltip = CHL_skip_one_line_tt }
+			541 = {
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					province = 2207
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SGA_recommission_alte_feste
+		icon = GFX_
+		cost = 2.2
+		prerequisite = {
+			focus = SGA_walfischbucht_port_authority
+		}
+		relative_position_id = SGA_walfischbucht_port_authority
+		x = 0
+		y = 1
+
+		completion_reward = {
+			541 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					province = 4879
+					instant_build = yes
+				}
+			}
+			add_victory_points = {
+				province = 4879
+				value = 4
+			}
+			army_experience = 50
+		}
+	}
+	# ↑ In between ↓ #
+
+	# Reformation path
+	focus = {
+		id = SGA_reformist_man # A Reformist Man
+		icon = GFX_focus_SGA_reformist_man
+		cost = 10
+		relative_position_id = SGA_continue_trajectory
+		mutually_exclusive = {
+			focus = SGA_continue_trajectory
+		}
+		x = 8
+		y = 0
+
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = SGA_continue_trajectory
+				}
+			}
+		}
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		completion_reward = {
+			add_stability = 0.01
+			add_political_power = 25
+			mark_focus_tree_layout_dirty = yes
+		}
+	}
+
+	shared_focus = AFRIKA_die_schutztruppe
+	shared_focus = AFRIKA_fatherland_instructors
+	shared_focus = AFRIKA_the_end_times
+}

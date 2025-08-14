@@ -1,0 +1,15 @@
+characters={
+	BEL_Jules_Destree={
+		name=BEL_Jules_Destree
+		portraits={
+			civilian={
+				large=gfx/leaders/BEL/BEL_Jules_Destree.png
+			}
+		}
+		country_leader={
+			ideology=social_democrat_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

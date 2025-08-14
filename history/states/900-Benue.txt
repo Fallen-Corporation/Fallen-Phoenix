@@ -1,0 +1,31 @@
+state = {
+	id = 900
+	name = STATE_900
+
+	manpower = 4749150 # Was 1163674
+	state_category = pastoral 
+
+	history = {
+		owner = WAC
+		add_core_of = WAC
+		add_core_of = NG1
+		set_variable = {
+			var = THIS.revolt_country
+			value = NG1
+		}
+
+		victory_points = {
+			8034 1 # Port Harcourt
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		1992 8034 10831
+	}
+
+	local_supplies = 0.0
+}

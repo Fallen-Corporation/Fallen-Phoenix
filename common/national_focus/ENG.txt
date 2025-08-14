@@ -1,0 +1,1530 @@
+@ENG_focus_cost_for = 8
+@ENG_focus_cost_pol = 6
+@ENG_focus_cost_army = 5
+
+focus_tree = {
+	id = england_focus_one
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 12
+			tag = ENG
+		}
+	}
+	
+	default = no
+
+	initial_show_position = { focus = ENG_1930_international_summit }
+	continuous_focus_position = { x = 5000 y = 2000 }
+	
+	focus = {
+		id = ENG_the_ground_union_army
+		icon = GFX_goal_GEN_education
+		#relative_position_id = 
+		x = 7
+		y = 0
+		#prerequisite = { focus =  }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			army_experience = 75
+			add_command_power = 50
+			custom_effect_tooltip = ENG_newline_tt
+			add_dynamic_modifier = { modifier = ENG_army }
+		}
+	}
+	focus = {
+		id = ENG_standardize_equipment_production
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_the_ground_union_army
+		x = 2
+		y = 1
+		prerequisite = { focus = ENG_the_ground_union_army }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			mio:ENG_psac_enfield_organization = {
+				add_mio_funds = 500
+				unlock_mio_trait_tooltip = ENG_mio_standardised_production
+			}
+			set_temp_variable = { ENG_industrial_capacity_factory_temp = 0.05 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_train_the_new_officer_corps
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_the_ground_union_army
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_the_ground_union_army }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					any_unit_leader = {
+						is_unit_leader = yes
+					}
+				}
+				every_unit_leader = {
+					gain_xp = 300
+					add_planning = 1
+				}
+			}
+			else = {
+				custom_effect_tooltip = ENG_we_will_add_unit_leaders_eventually
+			}
+		}
+	}
+	focus = {
+		id = ENG_aggressive_assault_doctrine
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_train_the_new_officer_corps
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_train_the_new_officer_corps }
+		mutually_exclusive = { focus = ENG_combined_arms_suprise }
+		mutually_exclusive = { focus = ENG_defensive_tactics }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = cat_mass_assault
+			}
+			set_temp_variable = { ENG_breakthrough_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_hammer_of_the_proletariat
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_aggressive_assault_doctrine
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_aggressive_assault_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			army_experience = 60
+			set_temp_variable = { ENG_army_attack_factor_temp = 0.01 }
+			set_temp_variable = { ENG_army_org_factor_temp = 0.01 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_mass_combat_schools
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_hammer_of_the_proletariat
+		x = -2
+		y = 1
+		prerequisite = { focus = ENG_hammer_of_the_proletariat }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.75
+				uses = 1
+				category = cat_mass_assault
+			}
+			set_temp_variable = { ENG_max_planning_temp = 0.025 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_victory_through_sacrifice
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_hammer_of_the_proletariat
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_hammer_of_the_proletariat }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_manpower = 120000
+			custom_effect_tooltip = ENG_newline_tt
+			add_ideas = victory_or_death_spirit
+			set_temp_variable = { ENG_army_org_factor_temp = 0.01 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_smash_the_bourgeois_lines
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_mass_combat_schools
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_mass_combat_schools }
+		prerequisite = { focus = ENG_victory_through_sacrifice }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = artillery
+			}
+			set_temp_variable = { ENG_breakthrough_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_expand_shock_battalions
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_aggressive_assault_doctrine
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_aggressive_assault_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = support_tech
+			}
+			set_temp_variable = { ENG_max_planning_temp = 0.025 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_proletarian_bayonet_tactics
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_expand_shock_battalions
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_expand_shock_battalions }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				ahead_reduction = 2
+				category = infantry_tech
+			}
+			custom_effect_tooltip = ENG_newline_tt
+			add_ideas = grand_battleplan_army_spirit
+			set_temp_variable = { ENG_max_planning_temp = 0.01 }
+			set_temp_variable = { ENG_army_speed_factor_temp = 0.005 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_storming_doctrine
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_victory_through_sacrifice
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_victory_through_sacrifice }
+		prerequisite = { focus = ENG_proletarian_bayonet_tactics }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			army_experience = 75
+			custom_effect_tooltip = ENG_newline_tt
+			add_ideas = bold_attack_spirit
+			set_temp_variable = { ENG_breakthrough_factor_temp = 0.015 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_red_banner_forever_forward
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_smash_the_bourgeois_lines
+		x = 2
+		y = 1
+		prerequisite = { focus = ENG_smash_the_bourgeois_lines }
+		prerequisite = { focus = ENG_storming_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 3
+				category = cat_mass_assault
+			}
+			set_temp_variable = { ENG_army_attack_factor_temp = 0.02 }
+			set_temp_variable = { ENG_army_defence_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_combined_arms_suprise
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_train_the_new_officer_corps
+		x = 6
+		y = 1
+		prerequisite = { focus = ENG_train_the_new_officer_corps }
+		mutually_exclusive = { focus = ENG_aggressive_assault_doctrine }
+		mutually_exclusive = { focus = ENG_defensive_tactics }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = cat_mobile_warfare
+			}
+			set_temp_variable = { ENG_army_speed_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_mechanize_the_revolution
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_combined_arms_suprise
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_combined_arms_suprise }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				ahead_reduction = 2
+				category = cat_mechanized_equipment
+			}
+			set_temp_variable = { ENG_army_org_factor_temp = 0.015 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_carden_lloyd_carriers
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_mechanize_the_revolution
+		x = -2
+		y = 1
+		prerequisite = { focus = ENG_mechanize_the_revolution }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = armor
+			}
+			custom_effect_tooltip = ENG_newline_tt
+			mio:ENG_albion_heavy_vehicle_combined = {
+				add_mio_funds = 300
+				add_mio_research_bonus = 0.05
+			}
+		}
+	}
+	focus = {
+		id = ENG_strike_coordinators_network
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_mechanize_the_revolution
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_mechanize_the_revolution }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = electronics
+			}
+			set_temp_variable = { ENG_breakthrough_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_doctrine_of_unpredictability
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_strike_coordinators_network
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_strike_coordinators_network }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.75
+				uses = 1
+				category = cat_mobile_warfare
+			}
+			set_temp_variable = { ENG_breakthrough_factor_temp = 0.015 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_red_lightning_doctrine
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_combined_arms_suprise
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_combined_arms_suprise }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = motorized_equipment
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = cat_light_armor
+			}
+			set_temp_variable = { ENG_army_speed_factor_temp = 0.025 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_workers_in_the_sky
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_red_lightning_doctrine
+		x = 2
+		y = 1
+		prerequisite = { focus = ENG_red_lightning_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = mio_cat_all_light_aircraft_and_modules
+				category = mio_cat_all_medium_aircraft_and_modules
+			}
+			set_temp_variable = { ENG_army_org_factor_temp = 0.01 }
+			set_temp_variable = { ENG_industrial_capacity_factory_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_crush_reaction_with_steel
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_red_lightning_doctrine
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_red_lightning_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_resource = { type = steel amount = 20 state = 121 }
+			add_resource = { type = tungsten amount = 15 state = 121 }
+			set_temp_variable = { ENG_army_attack_factor_temp = 0.015 }
+			set_temp_variable = { ENG_experience_loss_factor_temp = -0.05 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_revolutionary_blitz
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_crush_reaction_with_steel
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_crush_reaction_with_steel }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_war_support = 0.075
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}
+			set_temp_variable = { ENG_army_speed_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_red_tank_factories
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_strike_coordinators_network
+		x = 1
+		y = 2
+		prerequisite = { focus = ENG_strike_coordinators_network }
+		prerequisite = { focus = ENG_crush_reaction_with_steel }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			set_temp_variable = { ENG_industrial_capacity_factory_temp = 0.05 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_defensive_tactics
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_train_the_new_officer_corps
+		x = -6
+		y = 1
+		prerequisite = { focus = ENG_train_the_new_officer_corps }
+		mutually_exclusive = { focus = ENG_combined_arms_suprise }
+		mutually_exclusive = { focus = ENG_aggressive_assault_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = cat_mobile_warfare
+			}
+			set_temp_variable = { ENG_army_defence_factor_temp = 0.03 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_home_guard_revival
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_defensive_tactics
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_defensive_tactics }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_ideas = professional_officer_corps_spirit
+			set_temp_variable = { ENG_experience_gain_army_temp = 0.03 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_we_shall_not_be_moved
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_home_guard_revival
+		x = -2
+		y = 1
+		prerequisite = { focus = ENG_home_guard_revival }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_ideas = tenacious_defense_spirit
+			set_temp_variable = { ENG_max_dig_in_factor_temp = 0.01 }
+			set_temp_variable = { ENG_max_planning_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_tunnel_warfare_experiments
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_home_guard_revival
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_home_guard_revival }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			army_experience = 80
+			custom_effect_tooltip = ENG_newline_tt
+			add_ideas = static_warfare_spirit
+			set_temp_variable = { ENG_max_dig_in_factor_temp = 0.015 }
+			set_temp_variable = { ENG_experience_loss_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_build_the_red_wall
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_defensive_tactics
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_defensive_tactics }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			every_owned_state = {
+				limit = { 
+					can_construct_building = coastal_bunker
+					is_in_home_area = yes
+				}
+				add_building_construction = {
+					type = coastal_bunker
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_coastal = yes
+					}
+				}
+			}
+			set_temp_variable = { ENG_army_org_factor_temp = 0.025 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_island_fortress_doctrine
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_build_the_red_wall
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_build_the_red_wall }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = cat_fortification
+			}
+			set_temp_variable = { ENG_army_defence_factor_temp = 0.015 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_dig_trenches_not_graves
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_tunnel_warfare_experiments
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_tunnel_warfare_experiments }
+		prerequisite = { focus = ENG_island_fortress_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_manpower = 50000
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = construction_tech
+			}
+			set_temp_variable = { ENG_max_planning_temp = 0.02 }
+			set_temp_variable = { ENG_army_speed_factor_temp = -0.03 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_every_street_a_bastion
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_island_fortress_doctrine
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_island_fortress_doctrine }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			128 = {
+				add_extra_state_shared_building_slots = 1
+				add_victory_points = {
+					province = 9297
+					value = 10
+				}
+			}
+			132 = {
+				add_extra_state_shared_building_slots = 1
+				add_victory_points = {
+					province = 6318
+					value = 5
+				}
+			}
+			338 = {
+				add_extra_state_shared_building_slots = 1
+				add_victory_points = {
+					province = 3369
+					value = 5
+				}
+			}
+			set_temp_variable = { ENG_max_dig_in_factor_temp = 0.05 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_redcoats_reforged
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_dig_trenches_not_graves
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_dig_trenches_not_graves }
+		prerequisite = { focus = ENG_every_street_a_bastion }
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_command_power = 60
+			set_country_flag = ENG_army_balance_cat
+			unlock_decision_category_tooltip = ENG_army_balance_cat
+			set_temp_variable = { ENG_army_org_factor_temp = 0.02 }
+			update_ENG_army = yes
+		}
+	}
+	focus = {
+		id = ENG_for_the_global_revolution
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_red_banner_forever_forward
+		x = 0
+		y = 1
+		prerequisite = { 
+			focus = ENG_redcoats_reforged
+			focus = ENG_red_banner_forever_forward
+			focus = ENG_red_tank_factories
+		}
+		
+		cost = @ENG_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_popularity = {
+				ideology = communism 
+				popularity = 0.1
+			}
+			set_temp_variable = { ENG_army_attack_factor_temp = 0.05 }
+			set_temp_variable = { ENG_army_defence_factor_temp = 0.05 }
+			set_temp_variable = { ENG_industrial_capacity_factory_temp = 0.05 }
+			update_ENG_army = yes
+		}
+	}
+	
+	focus = {
+		id = ENG_1930_international_summit
+		icon = GFX_goal_GEN_education
+		#relative_position_id = 
+		x = 23
+		y = 0
+		#prerequisite = { focus = }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_a_toast_to_our_allies
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_1930_international_summit
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_1930_international_summit }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_the_asian_goldspot
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_a_toast_to_our_allies
+		x = -3
+		y = 1
+		prerequisite = { focus = ENG_a_toast_to_our_allies }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_support_our_indian_allies
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_the_asian_goldspot
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_the_asian_goldspot }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_war_games_with_japan
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_the_asian_goldspot
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_the_asian_goldspot }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_weapon_shipments_to_the_chinese
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_support_our_indian_allies
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_support_our_indian_allies }
+		prerequisite = { focus = ENG_war_games_with_japan }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_towards_a_global_revolution
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_1930_international_summit
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_1930_international_summit }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_the_american_socialists
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_a_toast_to_our_allies
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_a_toast_to_our_allies }
+		prerequisite = { focus = ENG_towards_a_global_revolution }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_a_jungle_on_fire
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_the_american_socialists
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_the_american_socialists }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_support_the_AWC
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_the_american_socialists
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_the_american_socialists }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_send_advisors_to_mexico
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_support_the_AWC
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_support_the_AWC }
+		prerequisite = { focus = ENG_a_jungle_on_fire }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_cheap_rubber
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_a_jungle_on_fire
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_a_jungle_on_fire }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_the_spanish_inevitability
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_towards_a_global_revolution
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_towards_a_global_revolution }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_help_with_norwegian_industry
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_towards_a_global_revolution
+		x = 3
+		y = 1
+		prerequisite = { focus = ENG_towards_a_global_revolution }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_humanitarian_aid
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_the_spanish_inevitability
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_the_spanish_inevitability }
+		prerequisite = { focus = ENG_help_with_norwegian_industry }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_global_guerilla_training
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_help_with_norwegian_industry
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_help_with_norwegian_industry }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_build_up_allied_nations
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_humanitarian_aid
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_humanitarian_aid }
+		prerequisite = { focus = ENG_global_guerilla_training }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_the_deathbed_of_monarchy
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_towards_a_global_revolution
+		x = 5
+		y = 1
+		prerequisite = { focus = ENG_towards_a_global_revolution }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_prepare_for_the_final_war
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_cheap_rubber
+		x = 0
+		y = 1
+		prerequisite = { focus = ENG_cheap_rubber }
+		prerequisite = { focus = ENG_weapon_shipments_to_the_chinese }
+		prerequisite = { focus = ENG_send_advisors_to_mexico }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_global_socialist_teamwork
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_send_advisors_to_mexico
+		x = 2
+		y = 1
+		prerequisite = { focus = ENG_send_advisors_to_mexico }
+		prerequisite = { focus = ENG_build_up_allied_nations }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = ENG_restore_the_paris_commune
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_prepare_for_the_final_war
+		x = 2
+		y = 1
+		prerequisite = { focus = ENG_prepare_for_the_final_war }
+		prerequisite = { focus = ENG_global_socialist_teamwork }
+		
+		cost = @ENG_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+}

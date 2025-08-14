@@ -1,0 +1,9 @@
+spriteTypes = {	
+	
+	spriteType = {
+		name = "GFX_idea_NUS_hired_mercenaries"
+		texturefile = "gfx/interface/ideas/NUS/hired_mercenaries.png"
+	}
+	
+	
+}

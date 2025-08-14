@@ -1,0 +1,8 @@
+YUG_balance_of_power = {
+	priority = 10
+	icon = z
+	available = {
+		tag = YUG
+		has_completed_focus = YUG_a_new_era
+	} 
+ }

@@ -1,0 +1,30 @@
+state = {
+	id = 884
+	name = STATE_884
+
+	manpower = 1130050 # Was 1040121
+	state_category = pastoral
+
+	history = {
+		owner = EA6
+		add_core_of = EA6
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA6
+		}
+
+		victory_points = {
+			13648 1 # Bor
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		10859 10877 12800 13639 13642 13644 13645 13648 13652 13655 13656 13660 13663 13665 13668 
+	}
+
+	local_supplies = 0.0
+}

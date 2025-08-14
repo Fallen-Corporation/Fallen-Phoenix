@@ -1,0 +1,14 @@
+bookmarks = {
+	bookmark = {
+		name = "COCK_DECDADE_NAME"
+		desc = "COCK_DECDADE_DESC"
+		date = 1934.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "---"
+		default = no
+		
+		"---"={
+			history = "COCK_NEW_DECADE_DESC"
+		}
+	}
+}

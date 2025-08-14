@@ -1,0 +1,30 @@
+state = {
+	id = 892
+	name = STATE_892
+
+	manpower = 1036955 # Was 1907920 # Was 960000
+	state_category = rural
+
+	history = {
+		owner = POR
+		add_core_of = MA4
+		set_variable = {
+			var = THIS.revolt_country
+			value = MA4
+		}
+
+		victory_points = {
+			8248 1 # Luanda
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		8248 14029
+	}
+
+	local_supplies = 0.0
+}

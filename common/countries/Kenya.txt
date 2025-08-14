@@ -1,0 +1,6 @@
+# Kikuyu using base Kenya tag
+
+graphical_culture = african_gfx
+graphical_culture_2d = african_2d
+
+color = rgb { 180 22 45 }

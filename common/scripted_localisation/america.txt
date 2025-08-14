@@ -1,0 +1,68 @@
+defined_text = {
+    name = USA_coporate_factions_scripted_loc
+    text = {
+        trigger = {
+            tag = USA
+            has_country_flag = USA_Coporate_factions_enabled
+        }
+        localization_key = USA_coporate_minor_factions_localization_key
+    }
+    text = {
+        localization_key = nothing_localization_key
+    }
+}
+defined_text = {
+    name = USA_dole_faction_scripted_loc
+    text = {
+        trigger = {
+            tag = USA
+            has_country_flag = USA_Coporate_factions_enabled
+        }
+        localization_key = USA_dole_faction_localization_key
+    }
+    text = {
+        localization_key = nothing_localization_key
+    }
+}
+defined_text = {
+    name = USA_ford_faction_scripted_loc
+    text = {
+        trigger = {
+            tag = USA
+            has_country_flag = USA_Coporate_factions_enabled
+        }
+        localization_key = USA_ford_faction_localization_key
+    }
+    text = {
+        localization_key = nothing_localization_key
+    }
+}
+defined_text = {
+    name = USA_general_electric_faction_scripted_loc
+    text = {
+        trigger = {
+            tag = USA
+            has_country_flag = USA_Coporate_factions_enabled
+        }
+        localization_key = USA_general_electric_faction_localization_key
+    }
+    text = {
+        localization_key = nothing_localization_key
+    }
+}
+defined_text = {
+    name = USA_company_of_america_scripted_loc
+    text = {
+        trigger = {
+            tag = USA
+            AND = {
+                has_country_flag = USA_Coporate_factions_enabled
+                has_country_flag = USA_Company_Of_America
+            }
+        }
+        localization_key = USA_company_of_america_localization_key
+    }
+    text = {
+        localization_key = nothing_localization_key
+    }
+}

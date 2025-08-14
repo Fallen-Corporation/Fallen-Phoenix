@@ -1,0 +1,24 @@
+capital = 1
+
+oob = "KUM_1930"
+
+set_research_slots = 3
+
+#set_technology = {
+#}
+
+recruit_character = KUM_yulbars_khan 
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	despotism = 70
+	national_communism = 10
+	communism = 10
+	radical_socialist = 10
+}

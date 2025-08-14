@@ -1,0 +1,22 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_bop_GRE_metaxas"
+		texturefile = "gfx/interface/bop/GRE/bop_metaxas.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bop_GRE_george"
+		texturefile = "gfx/interface/bop/GRE/bop_george.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bop_YUG_commies"
+		texturefile = "gfx/interface/bop/YUG/bop_com.dds"
+	}
+
+	spriteType = {
+		name = "GFX_bop_YUG_goverment"
+		texturefile = "gfx/interface/bop/YUG/bop_gov.dds"
+	}
+	
+}

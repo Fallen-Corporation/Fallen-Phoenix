@@ -1,0 +1,323 @@
+characters={
+	FRA_Georges_Valois={ #Fascist Leader
+		name=FRA_Georges_Valois
+		portraits={
+			civilian={
+				large="gfx/leaders/FRA/FRA_Georges_Valois.png"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			desc = FRA_Georges_Valois_desc
+			traits={ FRA_father_of_national_syndicalism }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			desc = FRA_Georges_Valois_desc
+			traits={ FRA_father_of_national_syndicalism }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=national_socialism_subtype
+			desc = FRA_Georges_Valois_desc
+			traits={ FRA_father_of_national_syndicalism }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	FRA_chaos={ #Chaos in france
+		name=FRA_chaos
+		portraits={
+			civilian={
+				large="gfx/leaders/FRA/FRA_chaos.png"
+			}
+		}
+	}
+	FRA_Jacques_Arthuys={
+		name=FRA_Jacques_Arthuys
+		portraits={
+			civilian={
+				large="gfx/leaders/FRA/FRA_Jacques_Arthuys.png"
+			}
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			traits={  }
+			desc = FRA_Jacques_Arthuys_desc
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	FRA_Edouard_Berth={
+		name=FRA_Edouard_Berth
+		portraits={
+			civilian={
+				large="gfx/leaders/FRA/FRA_Edouard_Berth.png"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={  }
+			desc = FRA_Edouard_Berth_desc
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	FRA_Jacques_Maritain={
+		name=FRA_Jacques_Maritain
+		portraits={
+			civilian={
+				large="gfx/leaders/FRA/FRA_Jacques_Maritain.png"
+			}
+		}
+		country_leader={
+			ideology=national_socialism_subtype
+			desc = FRA_Jacques_Maritain_desc
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	
+	#Advisors
+	FRA_Grand_Council_Of_Fascism={ 
+		name=FRA_Grand_Council_Of_Fascism
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Grand_Council_Of_Fascism.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Grand_Council_Of_Fascism_idea
+			traits = { FRA_council_of_fascism }
+			can_be_fired = no 
+		}
+	}
+	FRA_Charles_Maurras={ 
+		name=FRA_Charles_Maurras
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Charles_Maurras.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Charles_Maurras_idea
+			traits = { FRA_legionary_high_command }
+			available  = {
+                has_completed_focus = FRA_legionary_command
+            }
+		}
+	}
+	FRA_Maxime_Real_del_Sarte={ 
+		name=FRA_Maxime_Real_del_Sarte
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Maxime_Real_del_Sarte.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Maxime_Real_del_Sarte_idea
+			traits = { FRA_legionary_units }
+			available  = {
+                has_completed_focus = FRA_legionary_units
+            }
+		}
+	}
+	FRA_Jacques_Doriot={ 
+		name=FRA_Jacques_Doriot
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Jacques_Doriot.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Jacques_Doriot_idea
+			traits = { FRA_staunch_anti_communist }
+		}
+	}
+	FRA_Prince_Jean={ 
+		name=FRA_Prince_Jean
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Prince_Jean.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Prince_Jean_idea
+			traits = { FRA_king_of_france }
+			available  = {
+                has_completed_focus = FRA_royaliste_victory
+            }
+		}
+	}
+	
+	#GENERALS
+	FRA_Joseph_Darnand = {
+        name = FRA_Joseph_Darnand
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Joseph_Darnand_advisor.png"
+                large = "gfx/characters/FRA/FRA_Joseph_Darnand.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Edgar_Puaud = {
+        name = FRA_Edgar_Puaud
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Edgar_Puaud_advisor.png"
+                large = "gfx/characters/FRA/FRA_Edgar_Puaud.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Henri_Giraud = {
+        name = FRA_Henri_Giraud
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Henri_Giraud_advisor.png"
+                large = "gfx/characters/FRA/FRA_Henri_Giraud.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Charles_de_Gaulle = {
+        name = FRA_Charles_de_Gaulle
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Charles_de_Gaulle_advisor.png"
+                large = "gfx/characters/FRA/FRA_Charles_de_Gaulle.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Philippe_Leclerc_de_Hauteclocque = {
+        name = FRA_Philippe_Leclerc_de_Hauteclocque
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Philippe_Leclerc_de_Hauteclocque_advisor.png"
+                large = "gfx/characters/FRA/FRA_Philippe_Leclerc_de_Hauteclocque.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Georges_Catroux = {
+        name = FRA_Georges_Catroux
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Georges_Catroux_advisor.png"
+                large = "gfx/characters/FRA/FRA_Georges_Catroux.png"
+            }
+        }
+        field_marshal = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Maxime_Weygand = {
+        name = FRA_Maxime_Weygand
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Maxime_Weygand_advisor.png"
+                large = "gfx/characters/FRA/FRA_Maxime_Weygand.png"
+            }
+        }
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Charles_Huntziger = {
+        name = FRA_Charles_Huntziger
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Charles_Huntziger_advisor.png"
+                large = "gfx/characters/FRA/FRA_Charles_Huntziger.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	
+	
+	
+	## AFRICAN LEADER
+	FWA_Jules_Brevie={ #Fascist Leader
+		name=FWA_Jules_Brevie
+		portraits={
+			civilian={
+				large="gfx/leaders/FRA/FWA_Jules_Brevie.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

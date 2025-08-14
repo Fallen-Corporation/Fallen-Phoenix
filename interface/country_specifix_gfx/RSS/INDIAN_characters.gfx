@@ -1,0 +1,23 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_portrait_RSS_Golwakar"
+		texturefile = "gfx/leaders/india_shared/RSS_Golwakar.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_BNG_Savriti_Devi"
+		texturefile = "gfx/leaders/india_shared/BNG_Savriti_Devi.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_BNG_Sam_Manekshaw"
+		texturefile = "gfx/leaders/india_shared/Sam_Manekshaw.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_Porteait_IRE_Gearóid_Ó_Cuinneagáin"
+		texturefile = "gfx/leaders/IRE/Porteait_IRE_Gearóid_Ó_Cuinneagáin.dds"
+	}
+ 	spriteType = {
+		name = "GFX_portrait_Portrait_Ireland_Parliment_in_Chaos"
+		texturefile = "gfx/leaders/IRE/Portrait_Ireland_Parliment_in_Chaos.dds"
+	}                                                     
+}

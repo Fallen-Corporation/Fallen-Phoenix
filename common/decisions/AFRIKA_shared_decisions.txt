@@ -1,0 +1,682 @@
+
+#########################################################           *  *
+#                                                       #  ######  ##  ##  ######     ####    ######  ######
+# ````````````````````````````````````````````````````` #  ##      ##  ##  ##  ##     ##  ##  ##  ##  ##
+# ````````````````````````````````````````````````````` #  ######  ##  ##  ####       ##  ##  ######  ####
+# ````````````````````````````````````````````````````` #  ##      ##  ##  ##  ##     ##  ##  ##  ##    ####
+# ````````````````````````````````````````````````````` #  ##      ##  ##  ##  ##     ##  ##  ##  ##      ##
+# ##################################################### #  ##      ######  ##  ##     ####    ##  ##  ######
+# ##################################################### #  ______________________     ______________________
+# ##################################################### #
+# ##################################################### #  ##  ##  ######  ######  ######  ######  ##      ######  ######  ####
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #  ##  ##  ##  ##    ##    ##      ##  ##  ##      ##  ##  ##  ##  ##  ##
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #  ##  ##  ######    ##    ######  ####    ##      ######  ##  ##  ##  ##
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #  ##  ##  ##  ##    ##    ##      ##  ##  ##      ##  ##  ##  ##  ##  ##
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! #  ##  ##  ##  ##    ##    ##      ##  ##  ##      ##  ##  ##  ##  ##  ##
+#                                                       #    ##	   ##  ##    ##    ######  ##  ##  ######  ##  ##  ##  ##  ####
+#########################################################  ______________________________________________________________________
+
+
+
+######	######	######	######	##	##	######		######	##	##	######	######	######	####
+##	##	##		##	##	  ##	##	##	##	##		##		##	##	##	##	##	##	##		##	##
+######	######	####	  ##	####	######		####	######	######	####	######	##	##
+##	##	##		##	##	  ##	##	##	##	##		  ####	##	##	##	##	##	##	##		##	##
+##	##	##		##	##	  ##	##	##	##	##			##	##	##	##	##	##	##	##		##	##
+##	##	##		##	##	######	##	##	##	##		######	##	##	##	##	##	##	######	####
+
+deutsch_afrika_occupation_category = {
+	deutsch_afrika_suppress_uprising_mission = {
+		allowed = {
+			always = no
+		}
+
+		activation = {
+			always = no
+		}
+
+		cancel_trigger = {
+			check_variable = {
+				num_owned_states < 2
+			}
+		}
+
+		fire_only_once = yes
+
+		priority = 100
+
+		state_target = yes
+		target_array = core_states
+
+		custom_cost_trigger = {
+			has_manpower > 99
+			has_equipment = {
+				infantry_equipment > 99
+			}
+		}
+		custom_cost_text = decision_cost_100_mp_100_inf_eq
+
+		selectable_mission = yes
+		days_mission_timeout = 30
+
+		ai_will_do = {
+			base = 100
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_manpower = -100
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -100
+				}
+			}
+			custom_override_tooltip = {
+				FROM = {
+					clr_state_flag = active_afrikan_uprising
+				}
+				add_to_variable = {
+					var = successfully_suppressed_uprisings
+					value = 1
+				}
+				tooltip = deutsch_afrika_suppress_uprising_mission_tt
+			}
+		}
+
+		timeout_effect = {
+			if = { # I know it probably looks stupid that I have this as two separate ifs... because it probably is, however it is currently 4:45 in the morning.
+				limit = {
+					is_subject = yes
+					has_war_with_major = no
+				}
+				overlord = {
+					add_ai_strategy= {
+						type = send_volunteers_desire
+						id = PREV
+						value = 20000
+					}
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						is_subject = yes
+						is_in_faction = yes
+					}
+					NOT = { has_variable = global.german_africa_faction_leader }
+					has_war_with_major = no
+				}
+				save_and_leave_faction_overlord_autonomy = yes
+				hidden_effect = {
+					set_rule = {
+						can_join_factions = no
+					}
+				}
+			}
+			custom_override_tooltip = {
+				FROM = {
+					start_full_afrikan_uprising = yes
+					clr_state_flag = active_afrikan_uprising
+				}
+				add_to_variable = {
+					var = unsuccessfully_suppressed_uprisings
+					value = 1
+				}
+				set_country_flag = active_full_afrikan_uprising
+				tooltip = start_full_afrikan_uprising_tt
+			}
+		}
+	}
+}
+
+deutsch_afrika_military_imports_category = {
+	deutsch_afrika_import_small_arms = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_completed_focus = AFRIKA_small_arms_imports
+		}
+		target_array = global.majors
+		target_root_trigger = {
+			has_completed_focus = AFRIKA_small_arms_imports
+		}
+		target_trigger = {
+			OR = {
+				FROM = { tag = GER }
+				ROOT = { has_completed_focus = AFRIKA_widen_scope }
+			}
+			FROM = {
+				is_communist = no
+				has_war_with_major = no
+				has_civil_war = no
+				NOT = { has_war_with = FROM }
+			}
+		}
+		cost = 25
+		days_re_enable = 30
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_0
+				amount = 500
+			}
+		}
+	}
+}
+
+##  ###	##	# #	###
+# # #	# #	# # #
+# #	###	##	# # # #
+# #	#	# #	# # # #
+##  ###	##	### ###
+deutsch_afrika_shared_debug = {
+	deutsch_afrika_debug_uprising = { # Causes a revolt in a random state, woo hoo!
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+
+		state_target = yes
+		target_array = core_states
+
+		complete_effect = {
+			log = "Testing in debug descision - [?FROM.revolt_country.GetName]"
+			if = {
+				limit = {
+					OR = {
+						is_subject = yes
+						is_in_faction = yes
+					}
+					has_war_with_major = no
+				}
+				save_and_leave_faction_overlord_autonomy = yes
+				set_rule = {
+					can_join_factions = no
+				}
+			}
+			custom_override_tooltip = {
+				FROM = {
+					start_full_afrikan_uprising = yes
+				}
+				set_country_flag = active_full_afrikan_uprising
+				tooltip = start_full_afrikan_uprising_tt
+			}
+		}
+	}
+	MIT_faction_test = {
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+
+		complete_effect = {
+			MIT = { # Ordered MIT → OST → WGA → SGA for faction leader priority
+				if = {
+					limit = {
+						has_capitulated = no
+						is_puppet_of = GER
+						exists = yes
+					}
+					OVERLORD = {
+						set_autonomy = {
+							target = PREV
+							autonomy_state = autonomy_free
+						}
+						log = "MIT freed"
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_variable = global.german_africa_faction_leader
+							}
+						}
+						set_variable = {
+							global.german_africa_faction_leader = THIS.id
+						}
+						create_faction = GERMAN_AFRIKA_FACTION_TT
+						log = "MIT faction leader"
+					}
+					else = {
+						set_rule = {
+							can_join_factions = yes
+						}
+						var:global.german_africa_faction_leader = { add_to_faction = PREV }
+						log = "MIT faction member"
+					}
+					every_country = {
+						limit = {
+							NOT = {
+								has_country_flag = active_full_afrikan_uprising_target
+							}
+							has_war_with = PREV
+						}
+						white_peace = PREV
+						log = "MIT white peace [THIS.GetTag]"
+					}
+					log = "Faction current members as of MIT:"
+					every_allied_country = {
+						log = "[THIS.GetName]"
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+			OST = {
+				if = {
+					limit = {
+						has_capitulated = no
+						is_puppet_of = GER
+						exists = yes
+					}
+					OVERLORD = {
+						set_autonomy = {
+							target = PREV
+							autonomy_state = autonomy_free
+						}
+						log = "OST freed"
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_variable = global.german_africa_faction_leader
+							}
+						}
+						set_variable = {
+							global.german_africa_faction_leader = THIS.id
+						}
+						create_faction = GERMAN_AFRIKA_FACTION_TT
+						log = "OST faction leader"
+					}
+					else = {
+						set_rule = {
+							can_join_factions = yes
+						}
+						var:global.german_africa_faction_leader = { add_to_faction = PREV }
+						log = "OST faction member"
+					}
+					every_country = {
+						limit = {
+							NOT = {
+								has_country_flag = active_full_afrikan_uprising_target
+							}
+							has_war_with = PREV
+						}
+						white_peace = PREV
+						log = "OST white peace [THIS.GetTag]"
+					}
+					log = "Faction current members as of OST:"
+					every_allied_country = {
+						log = "[THIS.GetName]"
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+			WGA = {
+				if = {
+					limit = {
+						has_capitulated = no
+						is_puppet_of = GER
+						exists = yes
+					}
+					OVERLORD = {
+						set_autonomy = {
+							target = PREV
+							autonomy_state = autonomy_free
+						}
+						log = "WGA freed"
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_variable = global.german_africa_faction_leader
+							}
+						}
+						set_variable = {
+							global.german_africa_faction_leader = THIS.id
+						}
+						create_faction = GERMAN_AFRIKA_FACTION_TT
+						log = "WGA faction leader"
+					}
+					else = {
+						set_rule = {
+							can_join_factions = yes
+						}
+						var:global.german_africa_faction_leader = { add_to_faction = PREV }
+						log = "WGA faction member"
+					}
+					every_country = {
+						limit = {
+							NOT = {
+								has_country_flag = active_full_afrikan_uprising_target
+							}
+							has_war_with = PREV
+						}
+						white_peace = PREV
+						log = "WGA white peace [THIS.GetTag]"
+					}
+					log = "Faction current members as of WGA:"
+					every_allied_country = {
+						log = "[THIS.GetName]"
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+			SGA = {
+				if = {
+					limit = {
+						has_capitulated = no
+						is_puppet_of = GER
+						exists = yes
+					}
+					OVERLORD = {
+						set_autonomy = {
+							target = PREV
+							autonomy_state = autonomy_free
+						}
+						log = "SGA freed"
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_variable = global.german_africa_faction_leader
+							}
+						}
+						set_variable = {
+							global.german_africa_faction_leader = THIS.id
+						}
+						create_faction = GERMAN_AFRIKA_FACTION_TT
+						log = "SGA faction leader"
+					}
+					else = {
+						set_rule = {
+							can_join_factions = yes
+						}
+						var:global.german_africa_faction_leader = { add_to_faction = PREV }
+						log = "SGA faction member"
+					}
+					every_country = {
+						limit = {
+							NOT = {
+								has_country_flag = active_full_afrikan_uprising_target
+							}
+							has_war_with = PREV
+						}
+						white_peace = PREV
+						log = "SGA white peace [THIS.GetTag]"
+					}
+					log = "Faction current members as of SGA:"
+					every_allied_country = {
+						log = "[THIS.GetName]"
+					}
+					mark_focus_tree_layout_dirty = yes
+				}
+			}
+		}
+	}
+}
+debug_decisions = {
+	debug_spawn_cav_stuff = {
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		
+		visible = {
+			has_global_flag = deutsch_afrika_debug_flag
+		}
+
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = {
+						has_template = "Funny Cav"
+					}
+				}
+				division_template = {
+					name = "Funny Cav"
+					is_locked = yes
+					priority = 0
+					regiments = {
+						cavalry = { x = 0 y = 0 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "division_template = \"Funny Cav\" start_experience_factor = 1.0 start_equipment_factor = 1.0 start_manpower_factor = 1.0"
+					owner = PREV
+					count = 10
+				}
+			}
+		}
+	}
+	debug_africa_debug_flag = {
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+
+		complete_effect = {
+			set_global_flag = deutsch_afrika_debug_flag
+		}
+	}
+	debug_explode_africa = {
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		
+		visible = {
+			has_global_flag = deutsch_afrika_debug_flag
+		}
+
+		complete_effect = {
+			every_state = {
+				limit = {
+					has_variable = revolt_country
+				}
+				var:revolt_country = {
+					transfer_state = PREV
+				}
+			}
+		}
+	}
+	WAC_liberalize_me_daddy = {
+		available = {
+			is_debug = yes
+			is_ai = no
+		}
+		visible = {
+			tag = WAC
+		}
+
+		complete_effect = {
+			set_politics = {
+				ruling_party = liberal_democracy
+				elections_allowed = yes
+				election_frequency = 48
+			}
+			set_popularities = {
+				liberal_democracy = 100
+			}
+		}
+	}
+	debug_fra_ger_war_decision = { # Yes I know these are a bit goofy to have in the Afrika file but I'm too lazy to make these in a different file
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+		visible = {
+			tag = fra
+			has_global_flag = deutsch_afrika_debug_flag # To hide from Explode :trol:
+		}
+		complete_effect = {
+			every_country = {
+				limit = {
+					OR = {
+						is_in_faction_with = GER
+						tag = GER
+					}
+				}
+				country_lock_all_division_template = yes
+				delete_unit = {}
+			}
+			every_country = {
+				limit = {
+					NOT = {
+						capital_scope = {
+							is_on_continent = africa
+						}
+					}
+					OR = {
+						is_in_faction_with = GER
+						tag = GER
+					}
+				}
+				FRA = {
+					declare_war_on = {
+						target = PREV
+						type = annex_everything
+					}
+				}
+			}
+		}
+	}
+	debug_all_nations_communism = { # For testing genericos faster
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = communism
+				}
+			}
+		}
+	}
+	debug_all_nations_national_communism = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = national_communism
+				}
+			}
+		}
+	}
+	debug_all_nations_national_socialism = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = national_socialism
+				}
+			}
+		}
+	}
+	debug_all_nations_authoritarian_democracy = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = authoritarian_democracy
+				}
+			}
+		}
+	}
+	debug_all_nations_liberal_democracy = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = liberal_democracy
+				}
+			}
+		}
+	}
+	debug_all_nations_conservative_democracy = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = conservative_democracy
+				}
+			}
+		}
+	}
+	debug_all_nations_despotism = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = despotism
+				}
+			}
+		}
+	}
+	debug_all_nations_radical_socialist = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = radical_socialist
+				}
+			}
+		}
+	}
+	debug_all_nations_socialism = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = socialism
+				}
+			}
+		}
+	}
+	debug_all_nations_extreme_nationalism = {
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		complete_effect = {
+			every_country = {
+				set_politics = {
+					ruling_party = extreme_nationalism
+				}
+			}
+		}
+	}
+}

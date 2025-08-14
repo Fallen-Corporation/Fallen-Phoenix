@@ -1,0 +1,34 @@
+state = {
+	id = 1193
+	name = STATE_1193
+
+	manpower = 387255
+	state_category = pastoral
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = CA3
+		set_variable = {
+			var = THIS.revolt_country
+			value = CA3
+		}
+
+		victory_points = {
+			13636 2 # Bangui
+		}
+		victory_points = {
+			3109 1 # Ouésso
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		3109 5054 6008 11012 13636 13658
+	}
+
+	local_supplies = 0.0
+}

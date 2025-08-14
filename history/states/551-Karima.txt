@@ -1,0 +1,33 @@
+state = {
+	id = 551
+	name = STATE_551
+
+	manpower = 234286 # Was 821003
+	state_category = rural
+
+	history = {
+		owner = EGY
+		add_core_of = EGY
+		set_variable = {
+			var = THIS.revolt_country
+			value = EGY
+		}
+
+		victory_points = {
+			4963 1 # Karima
+		}
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 2
+		}
+	}
+
+	provinces = {
+		2046 4138 4963 7989 8105 10745 12796 12826 12836 13697 13700 
+	}
+
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.000
+}

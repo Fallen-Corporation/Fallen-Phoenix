@@ -1,0 +1,47 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_FRA_Edouarth_Berth_tinyIcon"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_Edouarth_Berth-tinyIcon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = { 
+		name = "GFX_FRA_Jacques_Arthuys_tinyIcon"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_Jacques_Arthuys-tinyIcon.png"
+		legacy_lazy_load = no
+	} 
+	spriteType = {
+		name = "GFX_FRA_Jacques_Maritain_tinyIcon"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_Jacques_Maritain-tinyIcon.png"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_triangle"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_triangle.png"
+	}
+	spriteType = {
+		name = "GFX_triangle_outline"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_triangle_outline.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_triangle_leftpart"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_triangle_left.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_triangle_rightpart"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_triangle_right.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_triangle_toppart"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_triangle_top.png"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_player"
+		texturefile = "gfx/interface/FRA_power_struggle/FRA_player.png"
+		transparencecheck = yes
+	} 
+}
+

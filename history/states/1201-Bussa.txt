@@ -1,0 +1,31 @@
+state = {
+	id = 1201
+	name = STATE_1201
+
+	manpower = 356970
+	state_category = pastoral
+
+	history = {
+		owner = WAC
+		add_core_of = WAC
+		add_core_of = NG6
+		set_variable = {
+			var = THIS.revolt_country
+			value = NG6
+		}
+
+		victory_points = {
+			12817 1 # Bussa
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		12817
+	}
+
+	local_supplies = 0.0
+}

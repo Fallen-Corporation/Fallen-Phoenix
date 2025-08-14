@@ -1,0 +1,19 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_idea_BRA_sawf"
+		texturefile = "gfx/interface/ideas/BRA/CBR_sawf.png"
+	}
+	SpriteType = {
+	    name = "GFX_idea_BRA_dob"
+		texturefile = "gfx/interface/ideas/BRA/BRA_dob.png"
+	}
+	SpriteType = {
+	    name = "GFX_idea_BRA_mcp"
+		texturefile = "gfx/interface/ideas/BRA/BRA_mcp.png"
+	}
+	SpriteType = {
+	    name = "GFX_idea_BRA_dob"
+		texturefile = "gfx/interface/ideas/BRA/(TBD).png"
+	}
+}

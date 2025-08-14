@@ -1,0 +1,31 @@
+update_ENG_army = {
+	add_to_variable = { ENG_experience_gain_army = ENG_experience_gain_army_temp } #include all possible modifiers
+	add_to_variable = { ENG_army_org_factor = ENG_army_org_factor_temp }
+	add_to_variable = { ENG_breakthrough_factor = ENG_breakthrough_factor_temp }
+	add_to_variable = { ENG_army_attack_factor = ENG_army_attack_factor_temp }
+	add_to_variable = { ENG_army_defence_factor = ENG_army_defence_factor_temp }
+	add_to_variable = { ENG_army_speed_factor = ENG_army_speed_factor_temp }
+	add_to_variable = { ENG_max_dig_in_factor = ENG_max_dig_in_factor_temp }
+	add_to_variable = { ENG_max_planning = ENG_max_planning_temp }
+	add_to_variable = { ENG_experience_loss_factor = ENG_experience_loss_factor_temp }
+	add_to_variable = { ENG_industrial_capacity_factory = ENG_industrial_capacity_factory_temp }
+	custom_effect_tooltip = ENG_newline_tt
+	custom_effect_tooltip = update_ENG_army_tt
+}
+
+ENG_army_balance_cat_pos = {
+	if = {
+		limit = { check_variable = { ENG_army_balance_cat > 0.5 } }
+		custom_effect_tooltip = ENG_newline_tt
+		custom_effect_tooltip = ENG_army_balance_cat_pos
+		add_stability = -0.02
+	}
+}
+ENG_army_balance_cat_neg = {
+	if = {
+		limit = { check_variable = { ENG_army_balance_cat < -0.5 } }
+		custom_effect_tooltip = ENG_newline_tt
+		custom_effect_tooltip = ENG_army_balance_cat_neg
+		add_stability = -0.02
+	}
+}

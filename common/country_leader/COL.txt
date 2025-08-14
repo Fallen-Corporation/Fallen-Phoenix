@@ -1,0 +1,19 @@
+leader_traits = {
+	
+	COL_supreme_caudillo = {
+		random = no
+		political_power_gain = 0.25
+		stability_factor = 0.05
+		war_support_factor = 0.05
+		extreme_nationalism_drift = 0.05
+		ai_desired_divisions_factor = 0.2
+	}
+
+	COL_dictator = {
+		random = no
+		political_power_gain = 0.15
+		extreme_nationalism_drift = 0.02
+	}
+	
+}
+

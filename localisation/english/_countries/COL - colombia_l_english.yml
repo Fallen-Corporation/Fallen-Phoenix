@@ -1,0 +1,104 @@
+﻿l_english:
+
+ COL_national_communism:0 "Colombian Revolutionary Front"
+ COL_national_communism_DEF:0 "the Colombian Revolutionary Front"
+ COL_national_communism_ADJ:0 "Colombian"
+
+ # MISC
+ completed_by_event:0 "Completed by an §YEvent§!"
+ nat_guard_tt:0 "Creates §Y3x División de la Guardia Nacional§! militia templates in Cartagena."
+ COL_ndlc_tt:0 "We will commence the §YNoche de los Condenados§!"
+ no_french_dependence:0 "Does not have §YFrench Dependence Spirits§!."
+ opens_mdlv_tree:0 "Will allow us to develop the §YMdlV§! through another focus tree branch."
+ COL_crush_insurgents_tt:0 "Will allow us to §YCrush Insurgents§! through decisions."
+ COL_will_modifiy_mili:0 "Modifies §YEjército Nacional de Colombia§!\n   Effective Change:"
+ COL_will_modifiy_eco:0 "Modifies §YState of the Economy§!\n   Effective Change:"
+
+# TRAITS
+ COL_supreme_caudillo:0 "Supreme Caudillo"
+ COL_dictator:0 "Dictador"
+ COL_revolutionary_marxist:0 "Revolutionary Marxist"
+
+ # DECISIONS/MISSIONS
+ venezuelan_colombian_unionism:0 "Reunite Gran Colombia"
+ venezuelan_colombian_unionism_desc:0 "Current Unionist Support Is [?global.Venezuelan_Colombian_unionism]"
+ 
+ COL_remil:0 "Crush Insurgents"
+ COL_remilitarise_493:0 "Crush Insurgents in Antioquía"
+ COL_remilitarise_1165:0 "Crush Insurgents in Santander"
+ COL_remilitarise_1164:0 "Crush Insurgents in Cauca"
+ COL_remilitarise_306:0 "Crush Insurgents in Cundinamarca"
+ COL_remilitarise_486:0 "Crush Insurgents in Meta"
+ COL_remilitarise_1163:0 "Crush Insurgents in Amazonas"
+
+ # EVENTS
+ 
+
+ # NEWS
+ COL.1.t:0 "First National Congress"
+ COL.1.d:0 "With the factionalism in the PN being catastrophic for our nation's stability in recent years, we must choose one of our party's cliques to assume national leadership, guiding our nation forth into the new decade."
+ COL.1.a:0 "§gThe Laureanismos!§!"
+ COL.1.b:0 "§RDeadlock!§!"
+ COL.1.c:0 "§LThe Nacionalistas!§!"
+
+ COL_news.1.t:0 "La Noche de los Condenados"
+ COL_news.1.d:0 "Government-backed riots emerged all across the nation of Colombia last night, as dozens of left-leaning businesses were attacked. Thousands of citizens lay dead on the streets of Bogotá, Medellín and other major cities. Emerging as a part of the Colombian persecution against the left, the event does not seem like a isolated incident. Remaining lefists rush toward the sea as they flee the nation with Carreño solidifying his party's grip on the political spectrum of the nation."
+ COL_news.1.a:0 "Horrific!"
+ COL_news.2.t:0 "Laureano Takes Colombian Leadership"
+ COL_news.2.d:0 "After factionalism in the Partido Nacional in Colombia has finally concluded, the Laureanismo Clique of the party has officially taken national leadership, with Laureano now taking leadership alongside his first speech to the nation, where he promises to return prosperity to Colombia."
+ COL_news.2.a:0 "Glory to Colombia!"
+ COL_news.3.t:0 "Carreño Maintains Leadership!"
+ COL_news.3.d:0 "After factionalism in the Partido Nacional in Colombia has finally concluded, the Nacionalistas Clique of the party has dominated in the crisis, with Laureano now stepping back from his political expansionism, and focusing more on foreign affairs."
+ COL_news.3.a:0 "Glory to Colombia!"
+
+ # PEOPLES
+ COL_Jose_Camacho_Carreno:0 "José Camacho Carreño"
+ COL_Laureano_Gomez_Castro:0 "Laureano Gómez Castro"
+ COL_Alfredo_Vasquez_Cobo:0 "Alfredo Vásquez Cobo"
+ 
+ # PARTIES
+ outlawed_party:0 "§ROUTLAWED§!"
+ COL_extreme_nationalism_party:0 "Partido Nacional - N"
+ COL_extreme_nationalism_party_long:0 "Partido Nacional - Nacionalistas"
+ COL_liberal_democracy_party:0 "Liberal"
+ COL_liberal_democracy_party_long:0 "Partido Liberal Colombiano"
+ COL_conservative_democracy_party:0 "Conservador"
+ COL_conservative_democracy_party_long:0 "Partido Conservador Colombiano"
+ COL_authoritarian_democracy_party:0 "ENdC"
+ COL_authoritarian_democracy_party_long:0 "Ejército Nacional de Colombia"
+ COL_despotism_party:0 "Partido Nacional - L"
+ COL_despotism_party_long:0 "Partido Nacional - Laureanismo"
+ COL_national_socialism_party:0 "Arquidiócesis de Bogotá"
+ COL_national_socialism_party_long:0 "Arquidiócesis de Bogotá"
+ COL_national_communism_party:0 "FARC - EP"
+ COL_national_communism_party_long:0 "Fuerzas Armadas Revolucionarias de Colombia - Ejército del Pueblo"
+ COL_communism_party:0 "PCdC"
+ COL_communism_party_long:0 "Partido Comunista de Colombia"
+ COL_radical_socialist_party:0 "ACpeC - FR"
+ COL_radical_socialist_party_long:0 "Alianza Colombiana para el Cambio - Frente Revolucionario"
+ COL_socialism_party:0 "ACpeC - FO"
+ COL_socialism_party_long:0 "Alianza Colombiana para el Cambio - Frente Obrero"
+
+ # IDEAS
+ COL_FARC:0 "FARC Influence"
+ COL_FARC_desc:0 "The §tFuerzas Armadas Revolucionarias de Colombia - Ejército del Pueblo§!, or more commonly known as §tFARC-EP§!, is a revolutionary marxist guerilla group which has plagued our nation and continues to plague it. Since it's formation in 1926, they have begun to destabilise our nation, causing our retreat to Cartagena. We must stop these insurgents, or we will face a §Rcivil war§!."
+ COL_left_purged:0 "Leftism Criminalised"
+ COL_left_criminalised:0 "Leftist Purges"
+ COL_curfew_idea:0 "National Curfew Instated"
+ COL_military:0 "Ejército Nacional de Colombia"
+ COL_mjp:0 "Maurras-Jaramillo Plan"
+ COL_economic_crisis:0 "State of the Economy"
+ 
+ # FOCUS TREE
+ COL_deadlock:0 "§RThe Death of Colombia§!"
+ COL_military_coup:0 "§RThe Last Domino Falls...§!"
+ COL_laureano:0 "§gLaureano Victorious§!"
+ COL_carreno:0 "§LCarreño Victorious§!"
+ COL_end_commies:0 "End the Marxist Threat"
+ COL_choose_leadership:0 "First National Congress"
+ COL_ecobase:0 "Reorganise the Economy"
+ COL_mjp_f:0 "Sign the Maurras-Jaramillo Plan"
+ COL_labour_union:0 "Form the National Labour Union"
+ COL_urbanisation:0 "Begin Urbanisation"
+ COL_integrated_economy:0 "Integrate the Agricultural Sector"
+ COL_housing:0 "Solve Urban Unemployment"

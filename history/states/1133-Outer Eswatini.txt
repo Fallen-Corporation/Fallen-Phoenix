@@ -1,0 +1,24 @@
+state={
+	id=1133
+	name="STATE_1133"
+	
+	history={
+		owner = NAT
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+
+		}
+
+		add_core_of = SWZ
+
+	}
+	
+	provinces={
+		14023
+	}
+	manpower=36291
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

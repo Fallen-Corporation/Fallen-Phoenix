@@ -1,0 +1,74 @@
+scripted_gui = {
+
+	intro_gui_button_gui = {
+		context_type = player_context
+		window_name = "intro_gui_button_container"
+		parent_window_token = topbar
+
+		visible = {
+            always = yes
+		}
+
+		effects = {
+			intro_gui_button_enable_click = {
+				if = {
+					limit = {
+						check_variable = { show_intro > 0.0 }
+					}
+					set_variable = { show_intro = 0.0 }
+					else = {
+						set_variable = { show_intro = 1.0 }
+					}
+				}
+			}
+		}
+	}
+
+	intro_gui = {
+		context_type = player_context
+		window_name = "intro_gui_container"
+		parent_window_token = topbar
+
+		visible = {
+            is_ai = no
+			check_variable = { show_intro > 0.0 }
+		}
+		
+		triggers = {
+			france_screen_visible = {
+				TAG = FRA
+			}
+			german_screen_visible = {
+				TAG = GER
+			}
+			american_screen_visible = {
+				TAG = USA
+			}
+			no_content_countries_screen_visible = {
+				NOT = {
+					OR = {
+						TAG = FRA
+						TAG = GER
+						TAG = USA
+					}
+				}
+			}
+		}
+		
+		effects = {
+			intro_gui_button_exit_click = {
+				set_variable = { show_intro = 0.0 }
+				set_variable = { show_lore = 0.0 }
+				set_variable = { show_paths = 0.0 }
+			}
+			LoreButton_click = {
+				set_variable = { show_lore = 1.0 }
+				set_variable = { show_paths = 0.0 }
+			}
+			GuidesButton_click = {
+				set_variable = { show_lore = 0.0 }
+				set_variable = { show_paths = 1.0 }
+			}
+		}
+	}
+}

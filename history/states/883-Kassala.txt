@@ -1,0 +1,26 @@
+state = {
+	id = 883
+	name = STATE_883
+
+	manpower = 354200 # Was 255701
+	state_category = pastoral
+
+	history = {
+		owner = ITA
+		add_core_of = EGY
+
+		victory_points = {
+			2088 1 # Kassala
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2003 2088
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,41 @@
+state = {
+	id = 541
+	name = STATE_541
+
+	manpower = 255486 # Was 254100
+	state_category = pastoral
+
+	history = {
+		owner = SGA
+		add_core_of = SGA
+		add_core_of = NM1
+		set_variable = {
+			var = THIS.revolt_country
+			value = NM1
+		}
+
+		victory_points = {
+			4879 3 # Windhuk
+		}
+		victory_points = {
+			2207 1 # Walfischbucht 
+		}
+		victory_points = {
+			5154 1 # Lüderitz
+		}
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			2207 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		2207 2229 4879 5154 5189 7605 10963
+	}
+
+	local_supplies = 0.0
+}

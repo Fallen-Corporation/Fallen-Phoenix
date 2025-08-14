@@ -1,0 +1,8 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_ideas_COL_ENdC"
+		texturefile = "gfx/interface/ideas/COL/COL_ENdC.dds"
+	}
+}
+

@@ -1,0 +1,36 @@
+state = {
+	id = 295
+	name = STATE_295
+
+	manpower = 1726595 # Was 1947522
+	state_category = rural
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = COG
+		set_variable = {
+			var = THIS.revolt_country
+			value = COG
+		}
+
+		victory_points = {
+			5117 3
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			10968 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		5117 10025 10968 12925 12945 
+	}
+
+	local_supplies = 2.0
+}

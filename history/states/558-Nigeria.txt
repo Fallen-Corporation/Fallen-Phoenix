@@ -1,0 +1,39 @@
+state = {
+	id = 558
+	name = STATE_558
+
+	manpower = 3800010 # Was 19757000
+	state_category = rural
+	resources = {
+		rubber = 2.0
+	}
+
+	history = {
+		owner = WAC
+		add_core_of = WAC
+		add_core_of = NGA
+		set_variable = {
+			var = THIS.revolt_country
+			value = NGA
+		}
+
+		victory_points = {
+			2050 3 # Lagos
+		}
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 0
+			industrial_complex = 1
+			2050 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces = {
+		2050 4952 12731 
+	}
+
+	local_supplies = 0.0
+}

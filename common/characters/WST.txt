@@ -1,0 +1,15 @@
+characters={
+	WST_James_Scullin={
+		name=WST_James_Scullin
+		portraits={
+			civilian={
+				large="gfx/leaders/WST/WST_James_Scullin.png"
+			}
+		}
+		country_leader={
+			ideology=radical_socialist_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

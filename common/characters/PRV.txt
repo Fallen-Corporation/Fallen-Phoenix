@@ -1,0 +1,16 @@
+characters={
+	PRV_oh_chin_min={
+		name = PRV_oh_chin_min
+		portraits={
+			civilian={
+				large="gfx/leaders/PRV/PRV_oh_chin_min.png"
+			}
+		}
+		country_leader={
+			ideology=communism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	
+}

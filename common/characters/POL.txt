@@ -1,0 +1,16 @@
+characters = {
+	POL_Oskar_Karl  = {
+		name=POL_Oskar_Karl
+		portraits = {
+			civilian = {
+				large="gfx/leaders/POL/POL_Oskar_Karl.png"
+			}
+		}
+		country_leader = {
+			ideology=social_democrat_subtype
+			traits = { }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

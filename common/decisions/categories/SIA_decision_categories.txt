@@ -1,0 +1,13 @@
+SIA_thai_national_development_cat = {
+	icon = GFX_decision_category_power_struggle
+	
+	allowed = {
+		original_tag = SIA
+	}
+	visible = {
+		has_completed_focus = SIA_thai_national_development
+	}
+	visible_when_empty = yes
+	
+	priority = 90
+}

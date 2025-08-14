@@ -1,0 +1,35 @@
+state = {
+	id = 545
+	name = STATE_545
+
+	manpower = 517058 # Was 1171336
+	state_category = pastoral
+	resources = {
+		chromium = 5
+		tungsten = 1
+	}
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = BT3
+		set_variable = {
+			var = THIS.revolt_country
+			value = BT3
+		}
+
+		victory_points = {
+			4851 1 # Bulawayo
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1874 2151 4851
+	}
+
+	local_supplies = 1.0
+}

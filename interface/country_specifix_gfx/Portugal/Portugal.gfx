@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_portrait_POR_oscar_carmona
+		texturefile = "gfx/leaders/POR/portrait_por_oscar_carmona.png"
+	}
+}

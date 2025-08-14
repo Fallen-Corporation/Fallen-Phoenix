@@ -1,0 +1,23 @@
+scripted_gui = {
+	FRA_Power_Struggle = {
+		context_type = player_context
+		window_name = "FRA_Power_Struggle"
+		dirty = FRA_Power_Struggle_movement_detected
+		
+		visible = {
+		
+		}
+		triggers = {
+
+		}
+		effects = {
+
+		}		
+		properties = {
+			FRA_Power_Struggle_player = {
+				x = FRA_Power_Struggle_x
+				y = FRA_Power_Struggle_y
+			}
+		}
+	}		
+}

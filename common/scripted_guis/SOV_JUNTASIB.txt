@@ -1,0 +1,362 @@
+scripted_gui = {
+
+	SOV_junta_siberia_gui = {
+		context_type = decision_category
+		window_name = "SOV_JUNTA_SIB_container"
+
+		triggers = {
+			SOV_JUNTASIB_reg1_visible = { SOV = { SOV_JUNTASIB_controls_region1 = yes } }
+			SOV_JUNTASIB_reg2_visible = { SOV = { SOV_JUNTASIB_controls_region2 = yes } }
+			SOV_JUNTASIB_reg3_visible = { SOV = { SOV_JUNTASIB_controls_region3 = yes } }
+			SOV_JUNTASIB_reg4_visible = { SOV = { SOV_JUNTASIB_controls_region4 = yes } }
+			SOV_JUNTASIB_reg5_visible = { SOV = { SOV_JUNTASIB_controls_region5 = yes } }
+			SOV_JUNTASIB_reg6_visible = { SOV = { SOV_JUNTASIB_controls_region6 = yes } }
+			SOV_JUNTASIB_reg7_visible = { SOV = { SOV_JUNTASIB_controls_region7 = yes } }
+			SOV_JUNTASIB_reg8_visible = { SOV = { SOV_JUNTASIB_controls_region8 = yes } }
+			SOV_JUNTASIB_reg1_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region1 = yes } check_variable = { JUNTASIB_escalation_reg1 > 1 } } }
+			SOV_JUNTASIB_reg2_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region2 = yes } check_variable = { JUNTASIB_escalation_reg2 > 1 } } }
+			SOV_JUNTASIB_reg3_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region3 = yes } check_variable = { JUNTASIB_escalation_reg3 > 1 } } }
+			SOV_JUNTASIB_reg4_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region4 = yes } check_variable = { JUNTASIB_escalation_reg4 > 1 } } }
+			SOV_JUNTASIB_reg5_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region5 = yes } check_variable = { JUNTASIB_escalation_reg5 > 1 } } }
+			SOV_JUNTASIB_reg6_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region6 = yes } check_variable = { JUNTASIB_escalation_reg6 > 1 } } }
+			SOV_JUNTASIB_reg7_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region7 = yes } check_variable = { JUNTASIB_escalation_reg7 > 1 } } }
+			SOV_JUNTASIB_reg8_esc2_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region8 = yes } check_variable = { JUNTASIB_escalation_reg8 > 1 } } }
+			SOV_JUNTASIB_reg1_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region1 = yes } check_variable = { JUNTASIB_escalation_reg1 > 2 } } }
+			SOV_JUNTASIB_reg2_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region2 = yes } check_variable = { JUNTASIB_escalation_reg2 > 2 } } }
+			SOV_JUNTASIB_reg3_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region3 = yes } check_variable = { JUNTASIB_escalation_reg3 > 2 } } }
+			SOV_JUNTASIB_reg4_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region4 = yes } check_variable = { JUNTASIB_escalation_reg4 > 2 } } }
+			SOV_JUNTASIB_reg5_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region5 = yes } check_variable = { JUNTASIB_escalation_reg5 > 2 } } }
+			SOV_JUNTASIB_reg6_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region6 = yes } check_variable = { JUNTASIB_escalation_reg6 > 2 } } }
+			SOV_JUNTASIB_reg7_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region7 = yes } check_variable = { JUNTASIB_escalation_reg7 > 2 } } }
+			SOV_JUNTASIB_reg8_esc3_visible = { AND = { SOV = { SOV_JUNTASIB_controls_region8 = yes } check_variable = { JUNTASIB_escalation_reg8 > 2 } } }
+		}
+
+		properties = {}
+		effects = {
+			SOV_JUNTASIB_reg1_click = {
+				set_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg2_click = {
+				set_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg3_click = {
+				set_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg4_click = {
+				set_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg5_click = {
+				set_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg6_click = {
+				set_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg7_click = {
+				set_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg8_click = {
+				set_country_flag = SOV_JUNTASIB_reg8_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+			}
+
+			SOV_JUNTASIB_reg1_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg2_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg3_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg4_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg5_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg6_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg7_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg8_uncontrolled_click = {
+				set_country_flag = SOV_JUNTASIB_reg8_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+			}
+			SOV_JUNTASIB_reg1_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg2_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg3_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg4_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg5_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg6_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg7_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg8_esc2_click = {
+				set_country_flag = SOV_JUNTASIB_reg8_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+			}
+			SOV_JUNTASIB_reg1_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg2_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg3_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg4_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg5_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg6_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg7_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg7_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg8_selected
+			}
+			SOV_JUNTASIB_reg8_esc3_click = {
+				set_country_flag = SOV_JUNTASIB_reg8_selected
+				clr_country_flag = SOV_JUNTASIB_reg1_selected
+				clr_country_flag = SOV_JUNTASIB_reg2_selected
+				clr_country_flag = SOV_JUNTASIB_reg3_selected
+				clr_country_flag = SOV_JUNTASIB_reg4_selected
+				clr_country_flag = SOV_JUNTASIB_reg5_selected
+				clr_country_flag = SOV_JUNTASIB_reg6_selected
+				clr_country_flag = SOV_JUNTASIB_reg7_selected
+			}
+
+		}
+	}
+	
+}
+

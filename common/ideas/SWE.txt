@@ -1,0 +1,26 @@
+ideas = {
+
+	country = {
+
+		SWE_monarchist_influence = {
+
+			picture = SWE_king_gustaf
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				extreme_nationalism_drift = 2
+				despotism_drift = 3
+				authoritarian_democracy_drift = 2
+			}
+		}
+	}
+}

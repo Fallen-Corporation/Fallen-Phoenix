@@ -1,0 +1,34 @@
+state = {
+	id = 1155
+	name = STATE_1155
+
+	manpower = 41184
+	state_category = wasteland
+	resources = {
+		chromium = 20
+	}
+
+	history = {
+		owner = SAF
+		add_core_of = SAF
+		add_core_of = BT2
+		set_variable = {
+			var = THIS.revolt_country
+			value = BT2
+		}
+
+		victory_points = {
+			14027 1 # Maun
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		12940 14027
+	}
+
+	local_supplies = 0.0
+}

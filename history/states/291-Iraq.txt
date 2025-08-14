@@ -1,0 +1,38 @@
+
+state={
+	id=291
+	name="STATE_291"
+	resources={
+		oil=19.000
+	}
+
+	history={
+		owner = IRK
+		victory_points = {
+			2097 10 
+		}
+		victory_points = {
+			7994 1 
+		}
+		victory_points = {
+			8001 3 
+		}
+		
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 1
+			air_base = 4
+		}
+		add_core_of = IRK
+
+	}
+
+	provinces={
+		78 2004  2097 7977 7994 8001 8123 10793 12726 12855 
+	}
+	manpower=2044165
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=6.000
+}

@@ -1,0 +1,17 @@
+guitypes = {
+	containerWindowType = {
+		name = "customs_unions_mapicon_window"
+		position = { x = 0 y = 0 }
+		size = { width = 57 height = 57 }
+
+		buttonType = {
+			name = "customs_unions_mapicon_button"
+			position = { x = 8 y = 4 }
+			quadTextureSprite = "GFX_goal_GEN_economy_improvements"
+			clicksound = click_ok
+			oversound = ui_menu_over
+			pdx_tooltip = "customs_union_button_tooltip"
+			pdx_tooltip_delayed = "customs_union_button_tooltip_delayed"
+		}
+	}
+}

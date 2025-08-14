@@ -1,0 +1,305 @@
+add_namespace = afrika_news
+add_namespace = afrika_events
+
+# Hidden events
+country_event = {
+	id = afrika_events.1
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+	immediate = {
+		MIT = { # Ordered MIT → OST → WGA → SGA for faction leader priority
+			if = {
+				limit = {
+					has_capitulated = no
+					is_puppet_of = GER
+					exists = yes
+				}
+				OVERLORD = {
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_free
+					}
+					log = "MIT freed"
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_variable = global.german_africa_faction_leader
+						}
+					}
+					set_variable = {
+						global.german_africa_faction_leader = THIS.id
+					}
+					create_faction = GERMAN_AFRIKA_FACTION_TT
+					log = "MIT faction leader"
+				}
+				else = {
+					set_rule = {
+						can_join_factions = yes
+					}
+					var:global.german_africa_faction_leader = { add_to_faction = PREV }
+					log = "MIT faction member"
+				}
+				every_country = {
+					limit = {
+						NOT = {
+							has_country_flag = active_full_afrikan_uprising_target
+						}
+						has_war_with = PREV
+					}
+					white_peace = PREV
+					log = "MIT white peace [THIS.GetTag]"
+				}
+				log = "Faction current members as of MIT:"
+				every_allied_country = {
+					log = "[THIS.GetName]"
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+		OST = {
+			if = {
+				limit = {
+					has_capitulated = no
+					is_puppet_of = GER
+					exists = yes
+				}
+				OVERLORD = {
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_free
+					}
+					log = "OST freed"
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_variable = global.german_africa_faction_leader
+						}
+					}
+					set_variable = {
+						global.german_africa_faction_leader = THIS.id
+					}
+					create_faction = GERMAN_AFRIKA_FACTION_TT
+					log = "OST faction leader"
+				}
+				else = {
+					set_rule = {
+						can_join_factions = yes
+					}
+					var:global.german_africa_faction_leader = { add_to_faction = PREV }
+					log = "OST faction member"
+				}
+				every_country = {
+					limit = {
+						NOT = {
+							has_country_flag = active_full_afrikan_uprising_target
+						}
+						has_war_with = PREV
+					}
+					white_peace = PREV
+					log = "OST white peace [THIS.GetTag]"
+				}
+				log = "Faction current members as of OST:"
+				every_allied_country = {
+					log = "[THIS.GetName]"
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+		WGA = {
+			if = {
+				limit = {
+					has_capitulated = no
+					is_puppet_of = GER
+					exists = yes
+				}
+				OVERLORD = {
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_free
+					}
+					log = "WGA freed"
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_variable = global.german_africa_faction_leader
+						}
+					}
+					set_variable = {
+						global.german_africa_faction_leader = THIS.id
+					}
+					create_faction = GERMAN_AFRIKA_FACTION_TT
+					log = "WGA faction leader"
+				}
+				else = {
+					set_rule = {
+						can_join_factions = yes
+					}
+					var:global.german_africa_faction_leader = { add_to_faction = PREV }
+					log = "WGA faction member"
+				}
+				every_country = {
+					limit = {
+						NOT = {
+							has_country_flag = active_full_afrikan_uprising_target
+						}
+						has_war_with = PREV
+					}
+					white_peace = PREV
+					log = "WGA white peace [THIS.GetTag]"
+				}
+				log = "Faction current members as of WGA:"
+				every_allied_country = {
+					log = "[THIS.GetName]"
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+		SGA = {
+			if = {
+				limit = {	
+					has_capitulated = no
+					is_puppet_of = GER
+					exists = yes
+				}
+				OVERLORD = {
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_free
+					}
+					log = "SGA freed"
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_variable = global.german_africa_faction_leader
+						}
+					}
+					set_variable = {
+						global.german_africa_faction_leader = THIS.id
+					}
+					create_faction = GERMAN_AFRIKA_FACTION_TT
+					log = "SGA faction leader"
+				}
+				else = {
+					set_rule = {
+						can_join_factions = yes
+					}
+					var:global.german_africa_faction_leader = { add_to_faction = PREV }
+					log = "SGA faction member"
+				}
+				every_country = {
+					limit = {
+						NOT = {
+							has_country_flag = active_full_afrikan_uprising_target
+						}
+						has_war_with = PREV
+					}
+					white_peace = PREV
+					log = "SGA white peace [THIS.GetTag]"
+				}
+				log = "Faction current members as of SGA:"
+				every_allied_country = {
+					log = "[THIS.GetName]"
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+}
+
+##   # ###### #     # ######
+# #  # #      #  #  # #
+# #  # ###### #  #  #  ####
+#  # # #      # # # #      #
+#  # # #      # # # #      #
+#   ## ######  #   #  ######
+
+news_event = { # Windhuk Massacre
+	id = afrika_news.1
+	title = afrika_news.1.title
+	desc = afrika_news.1.desc
+	is_triggered_only = yes
+	major = yes
+	minor_flavor = yes
+
+	picture = GFX_news_event_generic_schutztruppe_firing
+
+	option = { # Surely this isn't a sign of what comes.
+		name = afrika_news.1.a
+		trigger = {
+			is_in_array = {
+				array = global.german_afrika
+				value = THIS.id
+			}
+		}
+		add_stability = -0.01
+	}
+
+	option = { # They can handle themselves.
+		name = afrika_news.1.b
+		trigger = {
+			has_subject = SGA
+		}
+	}
+
+	option = { # Are we the baddies?
+		name = afrika_news.1.c
+		trigger = {
+			OR = {
+				is_in_faction_with = SGA
+				OVERLORD = {
+					has_subject = SGA
+				}
+			}
+			NOT = {
+				is_in_array = {
+					array = global.german_afrika
+					value = THIS.id
+				}
+			}
+			NOT = {
+				has_subject = SGA
+			}
+		}
+	}
+
+	option = { # What's a wind hook?
+		name = afrika_news.1.d
+		trigger = {
+			original_tag = USA
+		}
+	}
+
+	option = { # May the fallen rest in peace.
+		name = afrika_news.1.e
+		trigger = {
+			NOT = {
+				original_tag = USA
+				is_in_faction_with = SGA
+				has_subject = SGA
+				OVERLORD = {
+					has_subject = SGA
+				}
+			}
+		}
+	}
+}
+
+news_event = {
+	id = afrika_news.2
+	title = afrika_news.2.title
+	desc = afrika_news.2.desc
+	is_triggered_only = yes
+	major = yes
+	minor_flavor = yes
+
+	picture = GFX_news_event_generic_schutztruppe_firing # Placeholder for now
+
+	option = {
+		name = afrika_news.2.a
+	}
+}

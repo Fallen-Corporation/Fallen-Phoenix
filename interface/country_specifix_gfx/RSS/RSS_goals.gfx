@@ -1,0 +1,39 @@
+spriteTypes = {
+
+	SpriteType = {
+	name = "GFX_RSS_Tea_With_Golwakar"
+	texturefile = "gfx/interface/goals/RSS/RSS_Tea_With_Golwakar.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_Meet_Godse"
+	texturefile = "gfx/interface/goals/RSS/RSS_Meet_Godse.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_The_RSS_Meeting"
+	texturefile = "gfx/interface/goals/RSS/RSS_The_RSS_Meeting.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_Support_The_Castes"
+	texturefile = "gfx/interface/goals/RSS/RSS_Support_The_Castes.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_Protector_Of_Hinduism"
+	texturefile = "gfx/interface/goals/RSS/RSS_Protector_Of_Hinduism.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_Reject_Gandhi_Pacifism"
+	texturefile = "gfx/interface/goals/RSS/RSS_Reject_Gandhi_Pacifism.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_Savarkar"
+	texturefile = "gfx/interface/goals/RSS/RSS_Savarkar.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_Savarkar_Failure"
+	texturefile = "gfx/interface/goals/RSS/RSS_Savarkar_Failure.dds"
+	}
+	SpriteType = {
+	name = "GFX_RSS_The_Leader_Speech"
+	texturefile = "gfx/interface/goals/RSS/RSS_The_Leader_Speech.dds"
+	}
+}

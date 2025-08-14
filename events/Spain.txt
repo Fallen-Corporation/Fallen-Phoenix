@@ -1,0 +1,174 @@
+add_namespace = spain
+add_namespace = spain_CW
+
+country_event = { #Choosin your character
+	id = spain.1
+	title = spain.1.tt
+	desc = spain.1.dd
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+
+	immediate = {
+	
+	}
+	
+	option = {
+		name = spain.1.a
+		CSP = {
+			change_tag_from = KSP
+		}
+	}
+
+	option = {
+		name = spain.1.b
+		FSP = {
+			change_tag_from = KSP
+		}
+	}
+	 
+	option = {
+		name = spain.1.c
+		RSP = {
+			change_tag_from = KSP
+		}
+	}
+
+	option = {
+		name = spain.1.e
+		
+	}
+}
+
+country_event = { #Republic Victory
+	id = spain_CW.1
+	title = spain_CW.1.tt
+	desc = spain_CW.1.dd
+	picture = GFX_report_event_german_volunteers
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = RSP
+		has_global_flag = SPANISH_CW
+		NOT = {
+			country_exists = KSP
+			country_exists = FSP
+			country_exists = CSP
+		}
+	}
+
+	immediate = {
+		CAN = { add_to_faction = RSP }
+	}
+	
+	option = {
+		name = spain.1.e
+		every_state = { 
+			remove_core_of = KSP
+			remove_core_of = FSP
+			remove_core_of = CSP
+		}
+	}
+}
+
+country_event = { #Fascist Victory
+	id = spain_CW.2
+	title = spain_CW.2.tt
+	desc = spain_CW.2.dd
+	picture = GFX_report_event_german_volunteers
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = FSP
+		has_global_flag = SPANISH_CW
+		NOT = {
+			country_exists = KSP
+			country_exists = RSP
+			country_exists = CSP
+		}
+	}
+
+	immediate = {
+		FRA = { add_to_faction = FSP }
+	}
+	
+	option = {
+		name = spain.1.e
+		every_state = { 
+			remove_core_of = KSP
+			remove_core_of = RSP
+			remove_core_of = CSP
+		}
+	}
+}
+
+country_event = { #Commie Victory
+	id = spain_CW.3
+	title = spain_CW.3.tt
+	desc = spain_CW.3.dd
+	picture = GFX_report_event_german_volunteers
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = CSP
+		has_global_flag = SPANISH_CW
+		NOT = {
+			country_exists = KSP
+			country_exists = RSP
+			country_exists = FSP
+		}
+	}
+
+	immediate = {
+		ENG = { add_to_faction = CSP }
+	}
+	
+	option = {
+		name = spain.1.e
+		every_state = { 
+			remove_core_of = KSP
+			remove_core_of = RSP
+			remove_core_of = FSP
+		}
+	}
+}
+
+country_event = { #Monarchist Victory
+	id = spain_CW.4
+	title = spain_CW.4.tt
+	desc = spain_CW.4.dd
+	picture = GFX_report_event_german_volunteers
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = KSP
+		has_global_flag = SPANISH_CW
+		NOT = {
+			country_exists = CSP
+			country_exists = RSP
+			country_exists = FSP
+		}
+	}
+
+	immediate = {
+		GER = { add_to_faction = KSP }
+	}
+	
+	option = {
+		name = spain.1.e
+		every_state = { 
+			remove_core_of = CSP
+			remove_core_of = RSP
+			remove_core_of = FSP
+		}
+	}
+}

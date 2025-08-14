@@ -1,0 +1,27 @@
+
+state={
+	id=670
+	name="STATE_670"
+
+	history={
+		add_core_of = LAO
+		add_core_of = SIA
+		owner = SIA
+		victory_points = {
+			1464 1 
+		}
+		buildings = {
+			infrastructure = 1
+
+		}
+
+	}
+
+	provinces={
+		1374 1390 1464 1507 1520 1563 4339 4539 4568 4613 7075 7103 7356 10496 12332 
+	}
+	manpower=1137000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

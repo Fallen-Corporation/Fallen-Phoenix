@@ -1,0 +1,23 @@
+state={
+	id=1139
+	name="STATE_1139"
+	
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+
+		}
+		
+		add_core_of = USA
+	}
+	
+	provinces={
+		10740 10894 5038 1954
+	}
+	manpower=172662
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

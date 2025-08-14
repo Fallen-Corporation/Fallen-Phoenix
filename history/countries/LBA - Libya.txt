@@ -1,0 +1,31 @@
+﻿capital = 451
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+
+set_convoys = 20
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1930.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	authoritarian_democracy = 50
+	despotism = 42
+	conservative_democracy = 8
+}
+
+recruit_character = LBA_ahmed_sharif_as_senussi

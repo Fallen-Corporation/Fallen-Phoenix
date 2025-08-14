@@ -1,0 +1,28 @@
+characters={
+	PER_Ahmad_Shah_Qajar={
+		name = PER_Ahmad_Shah_Qajar
+		portraits={
+			civilian={
+				large=gfx/leaders/PER/PER_Ahmad_Shah_Qajar.png
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	PER_commie_junta={
+		name = PER_commie_junta
+		portraits={
+			civilian={
+				large=gfx/leaders/PER/PER_commie_junta.png
+			}
+		}
+		country_leader={
+			ideology=communism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

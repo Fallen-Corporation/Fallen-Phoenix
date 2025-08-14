@@ -1,0 +1,3 @@
+﻿l_english:
+ possible_core_tt:0 "§5[prev.GetName]§! Becomes an integrable state\n"
+ move_popularity_effect_tt: "Our current §Y[?move_popularity_effect_from.GetTokenLocalizedKey]§! support is added to §Y[?move_popularity_effect_to.GetTokenLocalizedKey]§!."

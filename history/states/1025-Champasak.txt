@@ -1,0 +1,23 @@
+
+state={
+	id=1025
+	name="STATE_1025"
+	manpower = 15000
+	
+	state_category = pastoral
+
+	history={
+		add_core_of = LAO
+		add_core_of = SIA
+		owner = SIA
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		1592
+	}
+
+	local_supplies=0.3  
+}

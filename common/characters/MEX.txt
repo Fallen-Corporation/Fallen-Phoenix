@@ -1,0 +1,67 @@
+characters={
+	MEX_jesus_magon={
+		name="Jesús Flores Magón"
+		portraits={
+			civilian={
+				large="gfx/leaders/MEX/MEX_Hernán_Laborde.png"
+			}
+		}
+		country_leader={
+			ideology=radical_socialist_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	MEX_wendell_neville={
+		name="Wendell Neville"
+		portraits={
+			civilian={
+				large="gfx/leaders/MEX/MEX_Hernán_Laborde.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	MEX_william_moffett={
+		name="William Moffett"
+		portraits={
+			civilian={
+				large="gfx/leaders/MEX/MEX_Hernán_Laborde.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	MEX_josephus_daniels={
+		name="Josephus Daniels"
+		portraits={
+			civilian={
+				large="gfx/leaders/MEX/MEX_Hernán_Laborde.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	US2_William_Pratt ={
+		name="William V. Pratt"
+		portraits={
+			civilian={
+				large="gfx/leaders/US2/William_Veazie_Pratt.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

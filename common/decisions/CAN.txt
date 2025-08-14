@@ -1,0 +1,61 @@
+
+CAN_politics_of_canada_cat = {
+	CAN_liberal_rally = {
+		icon = GFX_decision_generic_civil_support
+		
+		days_remove = 60
+		cost = 25
+		
+		visible = {
+			has_completed_focus = CAN_time_of_time
+		}
+		
+		complete_effect = {
+			set_country_flag = CAN_liberal_rally
+		}
+		
+		remove_effect = {
+			add_popularity = {
+				ideology = liberal_democracy
+				popularity = 0.03
+			}
+		}
+		
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 0
+				has_country_flag = CAN_conservative_rally
+			}
+		}
+	}
+	CAN_conservative_rally = {
+		icon = GFX_decision_generic_civil_support
+		
+		days_remove = 60
+		cost = 25
+		
+		visible = {
+			has_completed_focus = CAN_time_of_time
+		}
+		
+		complete_effect = {
+			set_country_flag = CAN_conservative_rally
+		}
+		
+		remove_effect = {
+			add_popularity = {
+				ideology = conservative_democracy
+				popularity = 0.03
+			}
+		}
+		
+		ai_will_do = {
+			base = 3
+			modifier = {
+				factor = 0
+				has_country_flag = CAN_liberal_rally
+			}
+		}
+	}
+}

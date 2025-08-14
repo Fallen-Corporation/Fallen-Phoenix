@@ -1,0 +1,15 @@
+characters={
+	BRT_edgar_puaud = { 
+		name = BRT_edgar_puaud
+		portraits = {
+			civilian = {
+				large = "gfx/characters/FRA/FRA_Edgar_Puaud.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism_subtype
+			expire = "1960.1.1.1"
+			id = -1
+		}
+	}
+}

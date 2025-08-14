@@ -1,0 +1,80 @@
+﻿capital = 679
+
+413 = {
+	possible_core = yes
+}
+676 = {
+	possible_core = yes
+}
+906 = {
+	possible_core = yes
+}
+453 = {
+	possible_core = yes
+}
+oob = "SAU_1936"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1
+	tech_recon = 1
+	tech_engineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	trench_warfare = 1
+	fuel_silos = 1
+	fuel_refining = 1
+	basic_train = 1
+}
+add_ideas = {
+	french_phoenix_membership
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+
+if = {
+	limit = {
+		has_dlc = "Battle for the Bosporus"
+	}
+	set_technology = { camelry = 1 }
+}
+
+set_convoys = 5
+
+
+recruit_character = SAU_rashid_ali_algaylani
+recruit_character = SAU_communist_junta
+
+set_politics = {
+	ruling_party = extreme_nationalism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+create_faction = SAU_ual
+add_to_faction = HEJ
+add_to_faction = OMN
+add_to_faction = YEM
+
+set_popularities = {
+	national_socialism = 0
+	extreme_nationalism = 75
+	despotism = 25
+	authoritarian_democracy = 0
+	conservative_democracy = 0
+	liberal_democracy = 0
+	socialism = 0
+	radical_socialist = 0
+	communism = 0
+	national_communism = 0
+}

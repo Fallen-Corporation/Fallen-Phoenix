@@ -1,0 +1,511 @@
+﻿focus_tree = {
+	id = COL_stabilise_tree
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = COL
+		}
+	}
+	
+	default = no
+
+	focus = {
+		id = COL_mjp_f
+		icon = GFX_goal_COL_mjp
+		x = 8
+		y = 0
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = COL_mjp
+		}
+	}
+
+	focus = {
+		id = COL_reintegrate_insurgents
+		#icon = GFX_goal_COL_mjp
+		x = 2
+		y = 1
+
+		prerequisite = {
+			focus = COL_mjp_f
+		}
+
+		relative_position_id = COL_mjp_f
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = COL_crush_insurgents_tt
+		}
+	}
+
+	focus = {
+		id = COL_choose_leadership
+		#icon = GFX_goal_COL_mjp
+		x = 0
+		y = 1
+
+		prerequisite = {
+			focus = COL_mjp_f
+		}
+		
+		available = {
+			306 = {
+				is_demilitarized_zone = no
+			}
+		}
+
+		relative_position_id = COL_mjp_f
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			country_event = COL.1
+		}
+	}
+
+	focus = {
+		id = COL_laureano
+		#icon = GFX_goal_COL_mjp
+		x = -8
+		y = 1
+
+		prerequisite = {
+			focus = COL_choose_leadership
+		}
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		relative_position_id = COL_choose_leadership
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			set_politics = {
+				ruling_party = despotism
+			}
+		}
+	}
+
+	focus = {
+		id = COL_end_commies
+		#icon = GFX_goal_COL_mjp
+		x = 1
+		y = 1
+
+		prerequisite = {
+			focus = COL_laureano
+		}
+
+		relative_position_id = COL_laureano
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			remove_ideas = COL_FARC
+		}
+	}
+
+	focus = {
+		id = COL_
+		#icon = GFX_goal_COL_mjp
+		x = 0
+		y = 2
+
+		prerequisite = {
+			focus = COL_laureano
+		}
+
+		relative_position_id = COL_laureano
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			
+		}
+	}
+
+	focus = {
+		id = COL_carreno
+		#icon = GFX_goal_COL_mjp
+		x = 8
+		y = 1
+
+		prerequisite = {
+			focus = COL_choose_leadership
+		}
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		relative_position_id = COL_choose_leadership
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			news_event = COL_news.3
+			set_politics = {
+				ruling_party = extreme_nationalism
+			}
+			
+		}
+	}
+
+	focus = {
+		id = COL_deadlock
+		#icon = GFX_goal_COL_mjp
+		x = 0
+		y = 1
+
+		prerequisite = {
+			focus = COL_choose_leadership
+		}
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		relative_position_id = COL_choose_leadership
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			
+		}
+	}
+
+	focus = {
+		id = COL_military_coup
+		#icon = GFX_goal_COL_mjp
+		x = 0
+		y = 1
+
+		cost = 2
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		prerequisite = {
+			focus = COL_deadlock
+		}
+
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		relative_position_id = COL_deadlock
+
+		completion_reward = {
+			
+		}
+	}
+
+	focus = {
+		id = COL_ecobase
+		icon = GFX_focus_generic_currency_reforms
+		x = 32
+		y = 0
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		available = {
+			has_completed_focus = COL_choose_leadership
+			NOT = {
+				has_completed_focus = COL_deadlock
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = COL_will_modifiy_eco
+			add_to_variable = {
+				var = COL_ec_cg
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = COL_ec_cs
+				value = 0.15
+				tooltip = production_speed_buildings_factor_tt
+			}
+			add_to_variable = {
+				var = COL_ec_st
+				value = 0.15
+				tooltip = stability_factor_tt
+			}
+			remove_ideas = COL_mjp
+		}
+	}
+
+	focus = {
+		id = COL_labour_union
+		icon = GFX_focus_ITA_generic_fascist_workers
+		x = 0
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		prerequisite = {
+			focus = COL_ecobase
+		}
+		relative_position_id = COL_ecobase
+
+		completion_reward = {
+			custom_effect_tooltip = COL_will_modifiy_eco
+			add_to_variable = {
+				var = COL_ec_cg
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = COL_ec_fo
+				value = 0.1
+				tooltip = industrial_capacity_factory_tt
+			}
+			add_to_variable = {
+				var = COL_ec_st
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = COL_urbanisation
+		icon = GFX_focus_SWE_urbanization
+		x = -6
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		prerequisite = {
+			focus = COL_labour_union
+		}
+		relative_position_id = COL_labour_union
+
+		available = {
+			486 = { is_demilitarized_zone = no }
+			306 = { is_demilitarized_zone = no }
+		}
+		
+		mutually_exclusive = {
+			focus = COL_integrated_economy
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = COL_will_modifiy_eco
+			add_to_variable = {
+				var = COL_ec_cg
+				value = -0.15
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = COL_ec_fo
+				value = 0.1
+				tooltip = industrial_capacity_factory_tt
+			}
+			add_to_variable = {
+				var = COL_ec_st
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			306 = { add_manpower = 35000 }
+			486 = { add_manpower = -35000 }
+		}
+	}
+
+	focus = {
+		id = COL_housing
+		icon = GFX_focus_generic_low_cost_housing
+		x = -2
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		prerequisite = {
+			focus = COL_urbanisation
+		}
+		relative_position_id = COL_urbanisation
+
+		available = {
+			306 = { is_demilitarized_zone = no }
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = COL_will_modifiy_eco
+			add_to_variable = {
+				var = COL_ec_st
+				value = 0.05
+				tooltip = stability_factor_tt
+			}
+			306 = {
+				set_state_category = large_city
+			}
+		}
+	}
+
+	focus = {
+		id = COL_infrastructure
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 0
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		prerequisite = {
+			focus = COL_urbanisation
+		}
+		relative_position_id = COL_urbanisation
+
+		available = {
+			306 = { is_demilitarized_zone = no }
+			493 = { is_demilitarized_zone = no }
+			1164 = { is_demilitarized_zone = no }
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = COL_will_modifiy_eco
+			add_to_variable = {
+				var = COL_ec_infr
+				value = 0.1
+				tooltip = production_speed_infrastructure_factor_tt
+			}
+			306 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			493 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			1164 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = COL_integrated_economy
+		icon = GFX_focus_generic_agricultural_subsidies
+		x = 6
+		y = 1
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		prerequisite = {
+			focus = COL_labour_union
+		}
+		relative_position_id = COL_labour_union
+
+		available = {
+			486 = { is_demilitarized_zone = no }
+			306 = { is_demilitarized_zone = no }
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = COL_will_modifiy_eco
+			add_to_variable = {
+				var = COL_ec_cg
+				value = -0.2
+				tooltip = consumer_goods_factor_tt
+			}
+			add_to_variable = {
+				var = COL_ec_fo
+				value = 0.025
+				tooltip = industrial_capacity_factory_tt
+			}
+			add_to_variable = {
+				var = COL_ec_st
+				value = 0.075
+				tooltip = stability_factor_tt
+			}
+		}
+	}
+
+}

@@ -1,0 +1,87 @@
+ideas = {
+    country = {
+	    BRA_dead_nation = {
+		
+		    allowed = { original_tag = BRA }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = -0.05
+				surrender_limit = -0.1
+			}
+		}
+		BRA_milk_coffee = {
+		
+		    allowed = { original_tag = BRA }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+				consumer_goods_factor = -0.15
+				industrial_capacity_factory = 0.1
+				stability_factor = -0.10
+				war_support_factor = -0.10
+			}
+		}
+		BRA_divided_military = {
+		
+		    allowed = { original_tag = BRA }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+				war_support_factor = -0.10
+			}
+		}
+	}
+	country = {
+	    FBR_secret_socities = {
+		
+		    allowed = { original_tag = FBR }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+			    political_power_gain = -0.05
+				army_speed_factor = 0.1
+				army_moral_factor = 0.1
+				army_org_factor = -0.1
+			}
+		}
+	}
+	country = {
+	    CBR_red_front = {
+		
+		    allowed = { original_tag = CBR }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+			    political_power_gain = -0.05
+				stability_weekly = 0.001
+				army_defence_factor = 0.05
+				weekly_manpower = 200
+			}
+		}
+	}
+	country = {
+	    DBR_fight = {
+		
+		    allowed = { original_tag = DBR }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+			    consumer_goods_factor = 0.1
+				stability_weekly = -0.02
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+			}
+		}
+	}
+	country = {
+	    ABR_anarchy = {
+		
+		    allowed = { original_tag = ABR }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+			    political_power_gain = -1
+				army_attack_factor = -1
+				army_defence_factor = -1
+				surrender_limit = -0.75
+				stability_factor = -1
+				war_support_factor = -1
+			}
+		}
+	}
+}

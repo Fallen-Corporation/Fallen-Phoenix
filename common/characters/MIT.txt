@@ -1,0 +1,17 @@
+characters = {
+	MIT_ernst_junger = {
+		name = MIT_ernst_junger
+		portraits = {
+			civilian = {
+				large = GFX_portrait_MIT_ernst_junger
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			traits = {
+				anti_democrat
+			}
+			expire = 1998.2.17
+		}
+	}
+}

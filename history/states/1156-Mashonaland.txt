@@ -1,0 +1,36 @@
+state = {
+	id = 1156
+	name = STATE_1156
+
+	manpower = 547942
+	state_category = pastoral
+	resources = {
+		chromium = 23
+		tungsten = 9
+		steel = 3
+	}
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = EA2
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA2
+		}
+
+		victory_points = {
+			10929 1 # Salisbury
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2216 7842 10929
+	}
+
+	local_supplies = 2.0
+}

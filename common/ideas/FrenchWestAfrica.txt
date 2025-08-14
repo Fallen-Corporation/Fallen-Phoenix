@@ -1,0 +1,27 @@
+ideas = {
+	
+	country = {
+		
+		FWA_Colonial_Economy = {
+
+			picture = FWA_Colonial_Economy
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				dockyard_donations = 1
+				industrial_factory_donations = 3
+				military_factory_donations = 3
+				non_core_manpower = 0.25
+			}
+		}
+	}
+}

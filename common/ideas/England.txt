@@ -1,0 +1,115 @@
+ideas = {
+
+	country = {
+	
+	
+	
+		ENG_scottish_resistance = {
+			picture = ENG_scottish_resistance
+			
+			allowed = {
+				 
+			}
+			
+            visible = {  }
+			
+			allowed_civil_war = {
+			
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.25
+				stability_factor = -0.1
+				industrial_capacity_factory = -0.05
+			}
+		}
+		ENG_Japanese_Military_Cooperation = {
+			picture = ENG_Japanese_Military_Cooperation
+			
+			allowed = {
+				 
+			}
+			
+            visible = {  }
+			
+			allowed_civil_war = {
+			
+			}
+			removal_cost = -1
+			
+			modifier = {
+				experience_gain_army = 0.02
+				experience_gain_navy = 0.02
+			}
+			targeted_modifier = {
+				tag = JAP
+				trade_cost_for_target_factor = -0.1
+			}
+		}
+		ENG_Party_Disagreement = {
+			picture = ENG_Party_Disagreement
+			
+			allowed = {
+				 
+			}
+			
+            visible = {  }
+			
+			allowed_civil_war = {
+			
+			}
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.1
+				political_advisor_cost_factor = 0.25
+				trade_laws_cost_factor = 0.25
+				mobilization_laws_cost_factor = 0.25
+				economy_cost_factor = 0.25
+			}
+		}
+		ENG_Christian_Resistance = {
+			picture = ENG_Christian_Resistance
+			
+			allowed = {
+				 
+			}
+			
+            visible = {  }
+			
+			allowed_civil_war = {
+			
+			}
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = -0.15
+				stability_factor = -0.1
+				research_speed_factor = -0.05
+				production_speed_buildings_factor = -0.1
+			}
+		}
+		ENG_Land_Reform = {
+			picture = generic_central_management
+			
+			allowed = {
+				 
+			}
+			
+            visible = {  }
+			
+			allowed_civil_war = {
+			
+			}
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = -0.10
+				consumer_goods_factor = 0.1
+				global_building_slots = -1				
+			}
+		}
+		
+	}
+}

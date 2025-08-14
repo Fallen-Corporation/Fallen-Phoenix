@@ -1,0 +1,113 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "cooliocommiefrenchpic"
+		position = { x=-606 y=78}
+		show_position = { x=-6 y =78 }
+		animation_time = 300
+		size = { width=10 height=110 }
+		iconType = {
+			name ="cooliocommiefrenchpic"
+			spriteType = "GFX_cooliocommiefrenchpic"
+			position = { x= 0 y = -17 } 
+			pdx_tooltip = FRA_anti_communist_points
+		}
+	}
+}
+guiTypes = {
+	containerWindowType = {
+		name = "FrenchPhoenixFactionpic"
+		position = { x=-606 y=78}
+		show_position = { x=-6 y =78 }
+		animation_time = 300
+		size = { width=10 height=110 }
+		iconType = {
+			name ="FrenchPhoenixFactionpic"
+			spriteType = "GFX_FrenchPhoenixFaction"
+			position = { x= 0 y = -17 } 
+		}
+	}
+}
+guiTypes = {
+	containerWindowType = {
+		name = "FRA_Power_Struggle"
+		position = { x=-606 y=78}
+		show_position = { x=-6 y =78 }
+		animation_time = 300
+		size = { width=10 height=270 }
+		iconType = {
+			name ="FRA_Power_Struggle_triangle_left"
+			spriteType = "GFX_triangle_leftpart"
+			position = { x= 258 y = 125 } 
+			centerposition = yes
+			pdx_tooltip = FRA_left_triangle
+			pdx_tooltip_delayed = FRA_left_triangle_desc
+		}
+		iconType = {
+			name ="FRA_Power_Struggle_triangle_right"
+			spriteType = "GFX_triangle_rightpart"
+			position = { x= 258 y = 125 } 
+			centerposition = yes
+			pdx_tooltip = FRA_right_triangle
+			pdx_tooltip_delayed = FRA_right_triangle_desc
+		}
+		iconType = {
+			name ="FRA_Power_Struggle_triangle_top"
+			spriteType = "GFX_triangle_toppart"
+			position = { x= 258 y = 125 } 
+			centerposition = yes
+			pdx_tooltip = FRA_top_triangle
+			pdx_tooltip_delayed = FRA_top_triangle_desc
+		}
+		iconType = {
+			name ="FRA_Power_Struggle_player"
+			spriteType = "GFX_player"
+			position = { x= 258 y = 150 } 
+			centerposition = yes 
+			pdx_tooltip = FRA_player_tt
+			pdx_tooltip_delayed = FRA_player_tt_desc
+		}
+		iconType = {
+			name ="FRA_Power_Struggle_triangle_border"
+			spriteType = "GFX_triangle_outline"
+			position = { x= 258 y = 125 } 
+			centerposition = yes
+			alwaystransparent = yes
+		}
+	}
+}
+guiTypes = {
+	containerWindowType = {
+		name = "FrenchPropagandaMecchanicpic"
+		position = { x=-606 y=78}
+		show_position = { x=-6 y =78 }
+		animation_time = 300
+		size = { width=10 height=110 }
+		iconType = {
+			name ="FrenchPropagandaMecchanicpic"
+			spriteType = "GFX_FRA_board"
+			position = { x= 0 y = -17 } 
+		}
+		iconType = {
+			name ="French_Propaganda_slot_1"
+			spriteType = GFX_PROP_FRA_no_propaganda_active
+			scale = 0.4
+			position = { x= 150 y = 45 } 
+			centerposition = yes
+		}
+		iconType = {
+			name ="French_Propaganda_slot_2"
+			spriteType = GFX_PROP_FRA_no_propaganda_active
+			scale = 0.4
+			position = { x= 359 y = 45 } 
+			centerposition = yes
+		}
+		iconType = {
+			name ="French_Propaganda_slot_3"
+			spriteType = GFX_PROP_FRA_no_propaganda_active
+			scale = 0.4
+			position = { x= 255 y = 45 } 
+			centerposition = yes
+		}
+	}
+}

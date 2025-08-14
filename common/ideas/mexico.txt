@@ -1,0 +1,45 @@
+ideas = {
+
+	country = {
+		MEX_loose_party_alliance = {
+			available = {
+				has_government = radical_socialist
+			}
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				original_tag = MEX
+			}
+			
+			removal_cost = -1
+
+			picture = chi_army_corruption2
+			
+			modifier = {
+			}
+		}
+		MEX_banditry = {
+			available = {
+				has_country_flag = MEX_bandits
+			}
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				original_tag = MEX
+			}
+			
+			removal_cost = -1
+
+			picture = chi_army_corruption2
+			
+			modifier = {
+			}
+		}
+	}
+}

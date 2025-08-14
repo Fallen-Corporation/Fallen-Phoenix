@@ -1,0 +1,18 @@
+DVE = {
+	original_tag = VEN
+	OR = {
+		has_country_flag = DEMOCRATIC_VENEZUELA
+	}
+}
+DCA = {
+	original_tag = PAN
+	or = {
+		has_country_flag = PAN_Despotic_CA
+	}
+}
+CPI = {
+	original_tag = PHI
+	or = {
+		has_country_flag = Communist_Philippines
+	}
+}

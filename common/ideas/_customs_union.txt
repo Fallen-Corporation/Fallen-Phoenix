@@ -1,0 +1,386 @@
+ideas = {
+	customs_union_laws = {
+		law = yes
+		no_customs_union = {
+
+			default = yes
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+
+			available = {
+				hidden_trigger = {
+					always = yes
+				}
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.1
+			}
+		}
+		german_customs_union_leader = {
+
+			picture = german_customs_union_member
+
+			available = {
+				hidden_trigger = {
+					has_idea = german_customs_union_leader
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				has_idea = german_customs_union_leader
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				custom_modifier_tooltip = GER_cheaper_stuff
+			}
+			
+		}
+		german_customs_union_member = {
+
+			picture = tradeuniongermany
+			
+			available = {
+				hidden_trigger = {
+					has_idea = german_customs_union_member
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				NOT = {
+					has_idea = german_customs_union_leader
+				}
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_factory_efficiency_gain_factor = 0.05
+				local_resources = 0.1
+			}
+			targeted_modifier = {
+				tag = GER
+				trade_cost_for_target_factor = -0.15
+			}
+		}
+		
+		french_phoenix_leader = {
+
+			picture = french_poenix
+			
+			available = {
+				hidden_trigger = {
+					has_idea = french_phoenix_leader
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				has_idea = french_phoenix_leader
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				local_resources = 0.10
+			}
+		}
+		french_phoenix_membership = {
+
+			picture = french_poenix
+			
+			available = {
+				hidden_trigger = {
+					has_idea = french_phoenix_membership
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				local_resources = 0.10
+			}
+		}
+		communist_international_council = {
+
+			picture = communist_international_council
+			
+			available = {
+				hidden_trigger = {
+					has_idea = communist_International_Council
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				research_speed_factor = 0.15
+				industrial_capacity_factory = 0.05
+			}
+		}
+		communist_international_council_leader = {
+
+			picture = communist_international_council
+			
+			
+			available = {
+				hidden_trigger = {
+					has_idea = communist_international_council_leader
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				has_idea = communist_international_council_leader
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				research_speed_factor = 0.15
+				industrial_capacity_factory = 0.05
+			}
+		}
+		
+		east_asia_trade_leader = {
+
+			picture = japan_economic_union
+			
+			
+			available = {
+				hidden_trigger = {
+					has_idea = east_asia_trade_leader
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				has_idea = east_asia_trade_leader
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				production_speed_buildings_factor = 0.0
+				industrial_capacity_factory = 0.1 
+				local_resources = 0.1
+			}
+		}
+		east_asia_trade_membership = {
+
+			picture = japan_economic_union
+			
+			available = {
+				hidden_trigger = {
+					has_idea = east_asia_trade_membership
+				}
+			}
+			
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				NOT = {
+					has_idea = east_asia_trade_leader
+				}
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				production_speed_buildings_factor = 0.0
+				industrial_capacity_factory = 0.1 
+				local_resources = 0.1
+			}
+		}
+		EEC_leader = {
+
+			picture = eurasian_concord
+			
+			available = {
+				hidden_trigger = {
+					has_idea = EEC_leader
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				has_idea = EEC_leader
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				base_fuel_gain_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industry_repair_factor = 0.1
+				local_resources = 0.1
+			}
+		}
+		EEC_member = {
+
+			picture = eurasian_concord
+			
+			available = {
+				hidden_trigger = {
+					has_idea = EEC_member
+				}
+			}
+			
+			allowed = {
+				NOT = {
+					has_idea = EEC_leader
+				}
+			}
+			
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				base_fuel_gain_factor = 0.1
+				industrial_capacity_factory = 0.1
+				industry_repair_factor = 0.1
+				local_resources = 0.05
+			}
+		}
+	}
+
+}

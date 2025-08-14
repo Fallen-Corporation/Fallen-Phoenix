@@ -1,0 +1,30 @@
+state = {
+	id = 1160
+	name = STATE_1160
+
+	manpower = 336790
+	state_category = pastoral
+
+	history = {
+		owner = POR
+		add_core_of = CG1
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG1
+		}
+
+		victory_points = {
+			14030 1 # Saurimo / Henrique de Carvalho
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		7548 14030
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,28 @@
+﻿l_english:
+ # PARTIES #
+ MEX_national_communism_party: "PLM"
+ MEX_national_communism_party_long: "Mexican Liberal Party (Partido Liberal Mexicano)"
+ MEX_radical_socialist_party: "Popular Front"
+ MEX_liberal_democracy_party: "PCP"
+ MEX_liberal_democracy_party_long: "Progressive Constitutionalist Party (Partido Constitucional Progresista)"
+ MEX_socialism_party: "PLM"
+ MEX_socialism_party_long: "Mexican Labor Party (Partido Laborista Mexicano)"
+ MEX_communism_party: "PCM"
+ MEX_communism_party_long: "Mexican Communist Party (Partido Comunista Mexicano)"
+ MEX_conservative_democracy_party: "PAN"
+ MEX_conservative_democracy_party_long: "National Action Party"
+ 
+ # COUNTRY NAMES #
+
+ # STATES AND VPS #
+ STATE_1184: "Eastern Mexican Ports"
+ STATE_1204: "Morelos"
+ STATE_1205: "Durango"
+ VICTORY_POINTS_14035: "Cuernavaca"
+ VICTORY_POINTS_14031: "Tampico"
+ VICTORY_POINTS_14032: "Veracruz"
+ VICTORY_POINTS_14033: "Coatzacoalcos"
+
+ ## Ideas ##
+ MEX_banditry: "Banditry"
+ MEX_loose_party_alliance: "Unstable Party Cotalition"

@@ -1,0 +1,25 @@
+state={
+	id=1136
+	name="STATE_1136"
+	
+	history={
+		owner = NAT
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+
+		}
+		add_core_of = LST
+		victory_points = {
+			4556 3
+		}
+	}
+	
+	provinces={
+		4556
+	}
+	manpower=543281
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

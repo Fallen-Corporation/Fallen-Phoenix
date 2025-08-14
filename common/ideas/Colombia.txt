@@ -1,0 +1,98 @@
+ideas = {
+	country = {
+
+		COL_left_criminalised = {
+			#picture = generic_improved_industries
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				national_communism_drift = -0.05
+				communism_drift = -0.05
+				radical_socialist_drift = -0.05
+				socialism_drift = -0.05
+			}
+		}
+
+		COL_left_purged = {
+			#picture = generic_improved_industries
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				national_communism_drift = -0.03
+				communism_drift = -0.03
+				radical_socialist_drift = -0.03
+				socialism_drift = -0.03
+			}
+		}
+
+		COL_mjp = {
+			picture = generic_improved_industries
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				local_resources_factor = 0.05
+				production_speed_buildings_factor = 0.15
+				consumer_goods_factor = -0.25
+				political_power_gain = -0.15
+			}
+		}
+
+		COL_factionalism = {
+			#picture = generic_improved_industries
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_weekly_factor = -0.001
+				political_power_gain = -0.25
+			}
+		}
+
+		COL_FARC = {
+			#picture = generic_improved_industries
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				national_communism_drift = 0.03
+				resistance_growth = 0.1
+				stability_weekly_factor = -0.001
+				political_power_gain = -0.45
+			}
+		}
+
+		COL_curfew_idea = {
+			#picture = generic_improved_industries
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				resistance_growth = -0.1
+				stability_factor = -0.1
+				political_power_gain = -0.05
+			}
+		}
+
+	}
+}

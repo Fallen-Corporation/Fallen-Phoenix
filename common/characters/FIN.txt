@@ -1,0 +1,17 @@
+characters = {
+
+	FIN_King_Vaino_I = {
+		name = FIN_King_Vaino_I
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/FIN/FIN_King_Väinö_I.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype 
+			expire = "1965.1.1.1"
+			id = -1
+			traits = { }
+		}
+	}
+}

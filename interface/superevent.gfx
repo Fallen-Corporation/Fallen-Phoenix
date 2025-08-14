@@ -1,0 +1,43 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_superevent_frame"
+		texturefile = "gfx/interface/SUPEREVENT.png"
+	}
+	spriteType = {
+		name = "GFX_SE_test"
+		texturefile = "gfx/interface/SE_test.png"
+	}
+	spriteType = {
+		name = "GFX_SE_austrian_collapse"
+		texturefile = "gfx/interface/SE_austrian_collapse.png"
+	}
+	spriteType = {
+		name = "GFX_SE_russian_collapse"
+		texturefile = "gfx/interface/SE_russian_collapse.png"
+	}
+	spriteType = {
+		name = "GFX_SE_american_civil_war"
+		texturefile = "gfx/interface/SE_american_civil_war.png"
+	}
+	spriteType = {
+		name = "GFX_SE_AWG_Unify"
+		texturefile = "gfx/interface/SE_AWG_Unify.png"
+	}
+	spriteType = {
+		name = "GFX_SE_USF_Unify"
+		texturefile = "gfx/interface/SE_USF_Unify.png"
+	}
+	spriteType = {
+		name = "GFX_SE_USA_Unify"
+		texturefile = "gfx/interface/SE_USA_Unify.png"
+	}
+	spriteType = {
+		name = "GFX_SE_USA_Army_Unify"
+		texturefile = "gfx/interface/SE_USA_Army_Unify.png"
+	}
+	spriteType = {
+		name = "GFX_SE_USA_Longists_Unification"
+		texturefile = "gfx/interface/SE_USA_Longists_Unify.png"
+	}
+
+}

@@ -1,0 +1,548 @@
+﻿add_namespace = balkan_war
+
+country_event = { #bul wg
+	id = balkan_war.1
+	title = balkan_war.1.t
+	desc = balkan_war.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+
+	option = {
+		name = balkan_war.1.a
+		trigger = {
+			tag = GRE
+		}
+		
+		declare_war_on = {
+			target = BUL
+			type = annex_everything
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = balkan_war.1.b
+		trigger = {
+			tag = YUG
+		}
+		
+		declare_war_on = {
+			target = BUL
+			type = annex_everything
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = balkan_war.1.c
+		trigger = {
+			tag = ROM
+		}
+		
+		declare_war_on = {
+			target = BUL
+			type = annex_everything
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #hun wg
+	id = balkan_war.2
+	title = balkan_war.2.t
+	desc = balkan_war.2.d
+	picture = GFX_report_event_generic_defensive_preparations
+
+	is_triggered_only = yes
+
+	option = {
+		name = balkan_war.2.a
+		
+		declare_war_on = {
+			target = HUN
+			type = annex_everything
+		}
+		trigger = {
+			tag = ROM
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = balkan_war.2.b
+		
+		declare_war_on = {
+			target = HUN
+			type = annex_everything
+		}
+		trigger = {
+			tag = YUG
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #greek wg
+	id = balkan_war.3
+	title = balkan_war.3.t
+	desc = balkan_war.3.d
+	picture = GFX_report_event_generic_military_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = balkan_war.3.a
+		
+		declare_war_on = {
+			target = GRE
+			type = annex_everything
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #bulgarian units puppet albania
+	id = balkan_war.4
+	title = balkan_war.4.t
+	desc = balkan_war.4.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = balkan_war.4.a
+		
+		BUL = {
+			puppet = ALB
+		}
+		ALB = {
+			185 = {
+				possible_core = yes
+			}
+			set_politics = {
+				ruling_party = despotism
+				elections_allowed = no
+				last_election = "1930.12.17"
+				election_frequency = 48
+			}
+			set_cosmetic_tag = BUL_Albania
+			add_country_leader_role = {
+				character = ALB_Boris_III
+				promote_leader = yes
+				country_leader = {
+					ideology = despotism_subtype
+					expire = "1965.1.1.1"
+					traits = { }
+				}
+			}
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST BULGARIA
+	id = balkan_war.5
+	title = balkan_war.5.t
+	desc = balkan_war.5.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		48 = {
+			NOT = {
+				is_controlled_by = BUL
+			}
+		}
+		211 = {
+			NOT = {
+				is_controlled_by = BUL
+			}
+		}
+		NOT = {
+			has_global_flag = BULGARIA_BALKAN_WAR
+		}
+	}
+
+	option = {
+		name = balkan_war.5.a
+		ROM = {
+			transfer_state = 1044
+			transfer_state = 77
+		}
+		GRE = {
+			transfer_state = 184
+			transfer_state = 981
+			transfer_state = 341
+			transfer_state = 797
+			transfer_state = 805
+		}
+		YUG = {
+			transfer_state = 108
+			transfer_state = 803
+			transfer_state = 106
+			transfer_state = 48
+			transfer_state = 212
+			transfer_state = 801
+			transfer_state = 211
+			transfer_state = 934
+			transfer_state = 1054
+			transfer_state = 802
+			
+			if = {
+				limit = {
+					ROM = {
+						has_war_with = HUN
+						NOT = {
+							owns_state = 154
+						}
+					}
+				}
+				country_event = { days = 1 id = balkan_war.2 } 
+			}
+			else_if = {
+				limit = {
+					ROM = {
+						owns_state = 154
+					}
+				}
+				SOV = {
+					add_to_faction = ROM 
+				}
+				SOV = {
+					add_to_faction = YUG 
+				}
+			}
+			else_if = {
+				limit = {
+					ROM = {
+						NOT = {
+							owns_state = 154
+							has_war_with = HUN
+						}
+					}
+				}
+				SOV = {
+					add_to_faction = YUG 
+				}
+			}
+			
+		}
+		ITA = {
+			transfer_state = 44
+			transfer_state = 979
+		}
+		set_global_flag = BULGARIA_BALKAN_WAR
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+
+country_event = { #TURKISH-GREEK WAR: TURKISH VICTORY
+	id = balkan_war.6
+	title = balkan_war.6.t
+	desc = balkan_war.6.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		339 = {
+			NOT = {
+				is_controlled_by = GRE
+			}
+		}
+		NOT = {
+			has_global_flag = TURKISH_GREEK_WAR
+		}
+	}
+
+	option = {
+		name = balkan_war.6.a
+		TUR = {
+			transfer_state = 339
+			transfer_state = 987
+			transfer_state = 187
+			white_peace = GRE
+		}
+		set_global_flag = TURKISH_GREEK_WAR
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+
+country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST HUNGARY
+	id = balkan_war.7
+	title = balkan_war.7.t
+	desc = balkan_war.7.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		76 = {
+			NOT = {
+				is_controlled_by = HUN
+			}
+		}
+		45 = {
+			NOT = {
+				is_controlled_by = HUN
+			}
+		}
+		NOT = {
+			has_global_flag = HUNGARY_BALKAN_WAR
+		}
+	}
+
+	option = {
+		name = balkan_war.7.a
+		set_global_flag = HUNGARY_BALKAN_WAR
+		YUG = {
+			transfer_state = 764
+			transfer_state = 45
+			white_peace = HUN
+		}
+		ROM = {
+			transfer_state = 82
+			transfer_state = 84
+			transfer_state = 83
+			transfer_state = 997
+			transfer_state = 998
+			transfer_state = 76
+			transfer_state = 154
+			white_peace = HUN
+		}
+		SLO = {
+			transfer_state = 1042
+			transfer_state = 1074
+			transfer_state = 71
+			transfer_state = 1043
+			transfer_state = 1075
+			transfer_state = 996
+			transfer_state = 73
+		}
+		664 = {
+			set_demilitarized_zone = yes
+		}
+		HUN = {
+			transfer_state = 43
+			transfer_state = 664
+			transfer_state = 155
+			transfer_state = 1029
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+		if = {
+			limit = {
+				NOT = {
+					ROM = {
+						has_war_with = BUL
+					}
+				}
+			}
+			SOV = {
+				add_to_faction = YUG 
+			}
+			SOV = {
+				add_to_faction = ROM
+			}
+		}
+	}
+}
+
+country_event = { #BULGARIAN VICTORY AGAINST GREECE AND YUGOSLAVIA
+	id = balkan_war.8
+	title = balkan_war.8.t
+	desc = balkan_war.8.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		731 = {
+			NOT = {
+				is_controlled_by = GRE
+			}
+		}
+		107 = {
+			NOT = {
+				is_controlled_by = YUG
+			}
+		}
+		NOT = {
+			has_global_flag = BULGARIA_BALKAN_WAR
+		}
+	}
+
+	option = {
+		name = balkan_war.8.a
+		ALB = {
+			transfer_state = 185
+			transfer_state = 1054
+			white_peace = GRE
+			white_peace = YUG
+		}
+		BUL = {
+			transfer_state = 731
+			white_peace = GRE
+			white_peace = YUG
+		}
+		983 = {
+			set_demilitarized_zone = yes
+		}
+		107 = {
+			set_demilitarized_zone = yes
+		}
+		YUG = {
+			set_capital = {
+				state = 104
+			}
+		}
+		set_global_flag = BULGARIA_BALKAN_WAR
+		ai_chance = {
+			factor = 50
+		}
+		if = {
+			limit = {
+				NOT = {
+					BUL = {
+						has_war_with = ROM
+					}
+				}
+			}
+			GER = {
+				add_to_faction = BUL
+			}
+		}
+	}
+}
+
+country_event = { #TURKISH-GREEK WAR: GREEK VICTORY
+	id = balkan_war.9
+	title = balkan_war.9.t
+	desc = balkan_war.9.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		340 = {
+			NOT = {
+				is_controlled_by = TUR
+			}
+		}
+		NOT = {
+			has_global_flag = TURKISH_GREEK_WAR
+		}
+	}
+
+	option = {
+		name = balkan_war.9.a
+		GRE = {
+			transfer_state = 340
+			transfer_state = 978
+			transfer_state = 342
+			transfer_state = 1040
+			white_peace = TUR
+		}
+		set_global_flag = TURKISH_GREEK_WAR
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #HUNGARIAN VICTORY AGAINST ROMANIA
+	id = balkan_war.10
+	title = balkan_war.10.t
+	desc = balkan_war.10.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {	
+		or = {
+			and = {
+				46 = {
+					NOT = {
+						is_controlled_by = ROM
+					}
+				}
+				79 = {
+					NOT = {
+						is_controlled_by = ROM
+					}
+				}
+			}
+			ROM = {
+				surrender_progress > 0.8
+			}
+		}
+		
+		NOT = {
+			has_global_flag = HUNGARY_BALKAN_WAR
+		}
+	}
+
+	option = {
+		name = balkan_war.10.a
+		set_global_flag = HUNGARY_BALKAN_WAR
+		HUN = {
+			white_peace = ROM
+		}
+		BUL = {
+			white_peace = ROM
+		}
+		766 = {
+			set_demilitarized_zone = yes
+		}
+		81 = {
+			set_demilitarized_zone = yes
+		}
+		if = {
+			limit = {
+				NOT = {
+					HUN = {
+						has_war_with = ROM
+					}
+				}
+			}
+			GER = {
+				add_to_faction = BUL
+			}
+		}
+		
+		ai_chance = {
+			factor = 50
+		}
+		
+	}
+}

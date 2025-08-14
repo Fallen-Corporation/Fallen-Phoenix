@@ -1,0 +1,14 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			random_list = {
+				1 = {
+					set_global_flag = AI_COLOMBIA_INTEGRATE_VENEZUELA
+				}
+				1 = {
+					set_global_flag = AI_VENEZUELA_RESIST_INTEGRATION
+				}
+			}
+        }
+	}
+}

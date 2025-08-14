@@ -1,0 +1,32 @@
+state = {
+	id = 894
+	name = STATE_894
+
+	manpower = 103257 # Was 69300
+	state_category = pastoral
+
+	history = {
+		owner = SGA
+		add_core_of = SGA
+		add_core_of = NM2
+		set_variable = {
+			var = THIS.revolt_country
+			value = NM2
+		}
+
+		victory_points = {
+			10957 1 # Okahandja
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		10957 10978 12921 
+	}
+	
+	local_supplies = 0.0
+}

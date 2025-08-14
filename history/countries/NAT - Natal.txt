@@ -1,0 +1,22 @@
+﻿capital = 719
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 20
+
+recruit_character = NAT_george_villiers
+
+set_politics = {
+	ruling_party = conservative_democracy
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	authoritarian_democracy = 25
+	conservative_democracy = 75
+}

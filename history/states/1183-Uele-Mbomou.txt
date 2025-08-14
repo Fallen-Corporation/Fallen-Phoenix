@@ -1,0 +1,33 @@
+state = {
+	id = 1183
+	name = STATE_1183
+
+	manpower = 39445
+	state_category = wasteland
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG9
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG9
+		}
+
+		set_demilitarized_zone = yes
+
+		victory_points = {
+			11934 1 # Bondo
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2034 11934
+	}
+
+	local_supplies = 0.0
+}

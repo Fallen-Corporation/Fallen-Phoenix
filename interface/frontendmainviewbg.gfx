@@ -1,0 +1,20 @@
+spriteTypes = {
+	corneredTileSpriteType = {
+		name = "GFX_frontend_bg"
+		texturefile = "gfx/loadingscreens/load_1.dds"
+		borderSize = { x=0 y=0 }
+		size = { x=1920 y=1440 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate.shader"
+	}
+	
+	spriteType = {
+		name = "GFX_country_selection_overlay"
+		texturefile = "gfx/interface/country_selection_overlay.dds"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_select_date_1930"
+		texturefile = "gfx/interface/select_date_1930.dds"
+	}
+}

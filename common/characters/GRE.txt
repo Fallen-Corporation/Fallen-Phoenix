@@ -1,0 +1,15 @@
+characters={
+	GRE_Eleftherios_Venizelos={
+		name=GRE_Eleftherios_Venizelos
+		portraits={
+			civilian={
+				large="gfx/leaders/GRE/GRE_Eleftherios_Venizelos.png"
+			}
+		}
+		country_leader={
+			ideology=liberal_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

@@ -1,0 +1,25 @@
+capital = 295
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 0
+
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	authoritarian_democracy = 50
+	conservative_democracy = 15
+	despotism = 12.7
+	liberal_democracy = 12.2
+	socialism = 10.1
+}
+
+recruit_character = COG_Pedro_VII

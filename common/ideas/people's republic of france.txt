@@ -1,0 +1,35 @@
+ideas = {
+	country = {
+	
+		
+		CFR_Exiled_Governament = {
+
+			picture = CFR_Exiled_Governament
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				weekly_manpower = 1000
+				military_factory_donations = 5
+				dockyard_donations = 5
+				army_attack_factor = 0.1 
+				naval_invasion_prep_speed = 0.33
+				naval_invasion_capacity = 5
+			}
+			targeted_modifier = {
+				tag = FRA
+				attack_bonus_against = 0.2
+				defense_bonus_against = 0.2
+			}
+		}
+		
+	}
+}

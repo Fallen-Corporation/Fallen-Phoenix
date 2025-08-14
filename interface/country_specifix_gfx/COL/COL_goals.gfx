@@ -1,0 +1,33 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_goal_COL_mjp"
+		texturefile = "gfx/interface/goals/COL/mjp.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_COL_french_loans"
+		texturefile = "gfx/interface/goals/COL/french_loans.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_COL_french_trade"
+		texturefile = "gfx/interface/goals/COL/french_trade.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_COL_french_industrial_assistance"
+		texturefile = "gfx/interface/goals/COL/french_industrial_assistance.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_COL_secure_politics"
+		texturefile = "gfx/interface/goals/COL/secure_politics.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_COL_french_garrison"
+		texturefile = "gfx/interface/goals/COL/french_garrison.dds"
+	}
+}
+

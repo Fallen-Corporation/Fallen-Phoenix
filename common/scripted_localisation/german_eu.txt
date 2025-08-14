@@ -1,0 +1,148 @@
+defined_text = {
+	name = GetTradeUnion
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					OR = { 
+						has_idea = german_customs_union_member 
+					} 
+				}
+			}
+		}
+		localization_key = GCS_member
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = {
+					has_idea = german_customs_union_leader
+				} 
+			}
+		}
+		localization_key = GCS_leader
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = {
+					has_idea = french_phoenix_membership
+				} 
+			}
+		}
+		localization_key = UPF_member
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = {
+					has_idea = french_phoenix_leader
+				} 
+			}
+		}
+		localization_key = UPF_leader
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = east_asia_trade_leader 
+				} 
+			}
+		}
+		localization_key = EATU_leader
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = east_asia_trade_membership 
+				} 
+			}
+		}
+		localization_key = EATU_member
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = communist_international_council 
+				} 
+			}
+		}
+		localization_key = CIC_member
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = communist_international_council_leader
+				} 
+			}
+		}
+		localization_key = CIC_leader
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = EEC_leader
+				} 
+			}
+		}
+		localization_key = EEC_leader_tt
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = EEC_member
+				} 
+			}
+		}
+		localization_key = EEC_member_tt
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = no_customs_union
+					}  
+				}
+			}
+		localization_key = NoCustoms
+	}
+}
+defined_text = {
+	name = GetCustomsUnionIcon
+	text = {
+		trigger = { 
+			has_idea = german_customs_union_leader
+		} 
+		localization_key = "GFX_idea_german_customs_union_member"
+	}
+	text = {
+		trigger = { 
+			has_idea = EEC_leader
+		} 
+		localization_key = "GFX_idea_eurasian_concord"
+	}
+	text = {
+		trigger = { 
+			has_idea = communist_international_council_leader
+		} 
+		localization_key = "GFX_idea_communist_international_council"
+	}
+	text = {
+		trigger = { 
+			has_idea = east_asia_trade_leader
+		} 
+		localization_key = "GFX_idea_japan_economic_union"
+	}
+	text = {
+		trigger = { 
+			has_idea = french_phoenix_leader
+		} 
+		localization_key = "GFX_idea_french_poenix"
+	}
+}

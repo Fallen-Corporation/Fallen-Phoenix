@@ -1,0 +1,382 @@
+﻿add_namespace = Philippines
+
+country_event = {
+	id = Philippines.1
+	title = Philippines.1.t
+	desc = Philippines.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	
+	immediate = {
+		USA = {
+			end_puppet = PHI
+		}
+		drop_cosmetic_tag = yes
+		leave_faction = yes
+		
+		country_event = {
+			id = Philippines.2
+			days = 3
+		}
+	}
+	
+	option = {
+		name = Philippines.1.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = Philippines.2
+	title = Philippines.2.t
+	desc = Philippines.2.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	
+	immediate = {
+		every_owned_state = {
+			limit = {
+				NOT = {
+					STATE =327
+				}
+			}
+			set_demilitarized_zone = yes
+		}
+		
+		country_event = {
+			id = Philippines.3
+			days = 7
+		}
+	}
+	
+	option = {
+		name = Philippines.2.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = Philippines.3
+	title = Philippines.3.t
+	desc = Philippines.3.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	
+	immediate = {
+		set_popularities = {
+			national_socialism = 0
+			extreme_nationalism = 10
+			despotism = 0
+			authoritarian_democracy = 0
+			conservative_democracy = 30
+			liberal_democracy = 25
+			socialism = 25
+			radical_socialist = 10
+			communism = 0
+			national_communism = 0
+		}
+		set_politics = {
+			ruling_party = conservative_democracy
+			elections_allowed = yes
+			last_election = "1930.1.1"
+			election_frequency = 48
+		}
+		hold_election = ROOT
+		
+		country_event = {
+			id = Philippines.4
+			days = 7
+		}
+	}
+	
+	option = {
+		name = Philippines.3.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = Philippines.4
+	title = Philippines.4.t
+	desc = Philippines.4.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	
+	immediate = {
+		every_owned_state = {
+			limit = {
+				NOT = {
+					STATE =327
+				}
+			}
+			set_demilitarized_zone = no
+		}
+		create_dynamic_country = {
+			original_tag = PHI
+			transfer_state = 625
+			transfer_state = 627
+			transfer_state = 628
+			transfer_state = 626
+			set_country_flag = Communist_Philippines
+			reserve_dynamic_country = yes
+		}
+		delete_unit = {} 
+		transfer_units_fraction= {
+			target = CPI
+			size = 0.5
+			stockpile_ratio = 0.5
+		}
+		set_popularities = {
+			national_socialism = 0
+			extreme_nationalism = 20
+			despotism = 0
+			authoritarian_democracy = 5
+			conservative_democracy = 40
+			liberal_democracy = 35
+			socialism = 
+			radical_socialist = 0
+			communism = 0
+			national_communism = 0
+		}
+		PHI_Crisanto_Evangelista = {
+			set_nationality = CPI
+		}
+		CPI = {
+			add_ideas = {
+				east_asia_trade_membership
+			}
+			set_cosmetic_tag = Communist_Philippines
+			set_popularities = {
+				national_socialism = 0
+				extreme_nationalism = 0
+				despotism = 0
+				authoritarian_democracy = 0
+				conservative_democracy = 0
+				liberal_democracy = 0
+				socialism = 7
+				radical_socialist = 30
+				communism = 33
+				national_communism = 30
+			}
+			set_capital = {state = 627}
+			set_politics = {
+				ruling_party = communism
+				elections_allowed = yes
+				last_election = "1930.1.1"
+				election_frequency = 48
+			}
+			hold_election = ROOT
+			kill_country_leader = yes
+		}
+		
+		country_event = {
+			id = Philippines.5
+			days = 31
+		}
+		
+		division_template = {
+			name = "Militias"
+			is_locked = yes
+			division_names_group = AUS_INF_01
+			priority = 0
+			template_counter = 0
+			regiments = {
+				marine = { x = 0 y = 0 }
+				marine = { x = 0 y = 1 }
+				marine = { x = 0 y = 2 }
+				marine = { x = 0 y = 3 }
+			}
+		}
+		327 = {
+			create_unit = {
+				division = "name = \"Militias\" division_template = \"Militias\" "
+				owner = PHI
+				count = 5
+			}
+		}
+		
+		CPI = {
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = AUS_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					marine = { x = 0 y = 0 }
+					marine = { x = 0 y = 1 }
+					marine = { x = 0 y = 2 }
+					marine = { x = 0 y = 3 }
+				}
+			}
+			627 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = CPI
+					count = 5
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = Philippines.4.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = Philippines.5
+	title = Philippines.5.t
+	desc = Philippines.5.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	
+	immediate = {
+		set_global_flag = Philippines_civil_war_started
+		declare_war_on = {
+			target = CPI
+			type = civil_war
+		}
+		CAN = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "PHI"
+				value = 20000
+			}
+		}
+		JAP = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "CPI"
+				value = 20000
+			}
+		}
+		CPI = {
+			add_ideas = {
+				philipinocivilwar
+			}
+		}
+		PHI = {
+			add_ideas = {
+				philipinocivilwar
+			}
+		}
+	}
+	
+	option = {
+		name = Philippines.5.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = Philippines.6
+	title = Philippines.6.t
+	desc = Philippines.6.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		627 = {
+			owner = {
+				tag = PHI
+				has_government = conservative_democracy
+			}
+		}
+		
+		has_global_flag = Philippines_civil_war_started
+	}
+	
+	immediate = {
+		set_global_flag = Philippines_civil_war_ended
+		PHI = {
+			remove_ideas = philipinocivilwar
+		}
+		
+		CAN = {
+			add_to_faction = PHI
+		}
+		set_global_flag = {
+			flag = Philippines_civil_war_started
+			value = 0
+		}
+	}
+	
+	option = {
+		name = Australia.6.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = Philippines.7
+	title = Philippines.7.t
+	desc = Philippines.7.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = no
+	fire_only_once = yes
+	trigger = {
+		327 = {
+			owner = {
+				tag = CPI
+				has_government = communism
+			}
+		}
+		
+		has_global_flag = Philippines_civil_war_started
+	}
+	
+	immediate = {
+		set_global_flag = Philippines_civil_war_ended
+		
+		CPI = {
+			remove_ideas = philipinocivilwar
+		}
+		JAP = {
+			add_to_faction = CPI
+		}
+		set_global_flag = {
+			flag = Philippines_civil_war_started
+			value = 0
+		}
+	}
+	
+	option = {
+		name = Australia.6.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}

@@ -1,0 +1,30 @@
+
+state={
+	id=455
+	name="STATE_455"
+
+	history={
+		owner = LEV
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+		}
+		victory_points = {
+			11976 3
+		}
+		victory_points = {
+			7151 2
+		}
+		add_core_of = LEV
+
+	}
+
+	provinces={
+		1     4591  7001  11976 13893 12101 4115 4017 7151 10089 7170 
+	}
+	manpower=932000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

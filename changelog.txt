@@ -1,0 +1,685 @@
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 14 -  Brittany has too many buildings : -2
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 21 -  Bouches-du-Rhône has too many buildings : -2
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 35 -  Brabant has too many buildings : -1
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 58 -  Holstein has too many buildings : -1
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 110 -  Oslofjord has too many buildings : -2
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 282 -  North Kanto has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 489 -  Zulia has too many buildings : -2
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 601 -  Xikang has too many buildings : -1
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 616 -  Ningxia has too many buildings : -1
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 851 -  Var has too many buildings : -1
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 974 -  Eswatini has too many buildings : -2
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1003 -  Lublin has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1020 -  Malazhyn has too many buildings : -1
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1104 -  South Kyushu has too many buildings : -1
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1105 -  North Tohoku has too many buildings : -3
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1120 -  Upington has too many buildings : -2
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1121 -  Rustenburg has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1122 -  Oranje has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1123 -  Sikkim has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1124 -  Nagaland has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1125 -  Meghalaya has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1126 -  Mizoram has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1127 -  Manipur has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1128 -  Tripura has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1129 -  Sylhet has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1130 -  Chittagong has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1131 -  North Bangladesh has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1132 -  North Calcutta has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1168 -  STATE_1168 has too many buildings : -4
+[18:37:22][1930.01.01.12][gamestate.cpp:6605]: 1169 -  STATE_1169 has too many buildings : -1
+
+#increased size of state category to fit all of the existing buildings
+
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins India and for country India
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins India and for country India
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Princely States Confederation and for country Princely States Confederation
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Princely States Confederation and for country Princely States Confederation
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Princely States Confederation and for country Princely States Confederation
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Janata Front and for country Janata Front
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins United Indian Commune and for country United Indian Commune
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins United Indian Commune and for country United Indian Commune
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins United Indian Commune and for country United Indian Commune
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Khanat of Kalat and for country Khanat of Kalat
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Khanat of Kalat and for country Khanat of Kalat
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Khanat of Kalat and for country Khanat of Kalat
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Khanat of Kalat and for country Khanat of Kalat
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Jammu and Kashmir and for country Jammu and Kashmir
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Jammu and Kashmir and for country Jammu and Kashmir
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Bengalese Military Administration and for country Bengalese Military Administration
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Militärbezirk Kenia and for country Militärbezirk Kenia
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Militärbezirk Kenia and for country Militärbezirk Kenia
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Militärbezirk Kenia and for country Militärbezirk Kenia
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Ostafrika and for country Koloniale Verwaltung von Ostafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Ostafrika and for country Koloniale Verwaltung von Ostafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Westafrika and for country Koloniale Verwaltung von Westafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Westafrika and for country Koloniale Verwaltung von Westafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Westafrika and for country Koloniale Verwaltung von Westafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Südafrika and for country Koloniale Verwaltung von Südafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Mittelafrika and for country Koloniale Verwaltung von Mittelafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Koloniale Verwaltung von Mittelafrika and for country Koloniale Verwaltung von Mittelafrika
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Kurdistan and for country Kurdistan
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Kurdistan and for country Kurdistan
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Kurdistan and for country Kurdistan
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Indochina and for country Indochina
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Indochina and for country Indochina
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Natal and for country Natal
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Natal and for country Natal
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Deutsch-Ostasien and for country Deutsch-Ostasien
+[19:09:16][1930.01.01.12][character_manager.cpp:255]: Failed to generate a name for a character of origins Brazilian Federation and for country Brazilian Federation
+
+#added common/names/FP_names.txt
+#all were copied from a similar country
+
+[19:08:44][no_game_date][strategicregiontemplate.cpp:187]: Kurdistan Region temperature doesn't cover the whole year, ending on 0.0 instead of 30.11
+[19:08:44][no_game_date][strategicregiontemplate.cpp:187]: Novorossya Region temperature doesn't cover the whole year, ending on 0.0 instead of 30.11
+[19:08:44][no_game_date][strategicregiontemplate.cpp:187]: Smolensk Region temperature doesn't cover the whole year, ending on 0.0 instead of 30.11
+[19:08:44][no_game_date][strategicregiontemplate.cpp:187]: Albania Region temperature doesn't cover the whole year, ending on 0.0 instead of 30.11
+[19:08:44][no_game_date][strategicregiontemplate.cpp:187]: Constantinople Region temperature doesn't cover the whole year, ending on 0.0 instead of 30.11
+
+#all were copied from a similar region
+
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_rain_light
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_rain_heavy
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_snow
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_blizzard
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_sandstorm
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_arctic_water
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_mud
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_extreme_cold
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_very_cold
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_very_hot
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_extreme_hot
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_ground_snow_medium
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: weather_ground_snow_high
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: night
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: resistance_effect_base
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: resistance_effect
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: compliance_effect_base
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: compliance_effect
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: lacking_consumer_goods
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: stability_good_modifier
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: stability_bad_modifier
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: war_support_good_modifier
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: war_support_bad_modifier
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: war_support_during_war
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: attache_sent
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: gain_focus
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: non_core
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: non_core_controller
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: pride_of_the_fleet
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: pride_of_the_fleet_country
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: pride_of_the_fleet_sunk_temporary
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: air_wing_experience_bonus_max
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: air_wing_experience_malus_min
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: ship_experience_bonus_max
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: ship_experience_malus_min
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: carrier_experience_bonus_max
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: carrier_experience_malus_min
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: naval_mines_effect
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: screening_bonus
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: capital_screening_bonus
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: passive_decryption_modifier
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: active_decryption_modifier
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: intel_network_state_level_bonus
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: intel_network_state_level_penalty
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: created_intelligence_agency
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: root_out_resistance_mission_modifier
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: operative_nationality_mission
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: operative_nationality_operation
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: country_is_at_peace
+[19:08:44][no_game_date][modifier.cpp:2304]: missing static modifier definition: country_is_at_war
+
+#added common/modifiers/00_static_modifiers.txt from the base game
+
+[19:08:44][no_game_date][lexer.cpp:495]: Location: common/characters/CFR_characters.txt(6): Backslash followed by neither quote nor backslash, if you meant to write a single backslash, write two backslashes.
+
+#large = "gfx/leaders/CFR/CFR_jean_zay.png"
+
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/modifiers/00_static_modifiers.txt line: 629 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/modifiers/00_static_modifiers.txt line: 638 fascism. use var:var_name to explicitly use variables in effects/triggers
+
+#remove instances of ideologies
+
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 49 fascism. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 106 democratic. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 200 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 292 fascism. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 347 fascism. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 400 democratic. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 454 democratic. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 511 fascism. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 565 democratic. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 663 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 715 fascism. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 766 democratic. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 872 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 924 fascism. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 974 democratic. use var:var_name to explicitly use variables in effects/triggers
+[19:08:44][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/scorers/country/generic_platonic_scorers.txt line: 1066 neutrality. use var:var_name to explicitly use variables in effects/triggers
+
+#added base game version of file
+#replaces instances of has_government = <ideology> with one of the scripted triggers in common/scripted_triggers/ideology_triggers.txt
+
+[19:08:44][no_game_date][trigger.cpp:697]: Invalid trigger 'is_literally_china' in common/military_industrial_organization/organizations/00_generic_organization.txt line : 6713
+
+#+ others, used an automated python script to add any legitimate triggers from the base game into a common/scripted_triggers/error_triggers.txt file which makes them valid but always false
+
+[19:08:50][no_game_date][triggerimplementation.cpp:3418]: Invalid focus scripted in trigger. has_completed_focus = ITA_italian_tankettes (common/special_projects/projects/land_projects.txt:46: has_completed_focus)
+
+#+ others, used an automated python script to add any legitimate foci from the base game into a common/national_focus/error_focus.txt file which makes them valid but hidden
+
+[19:08:50][no_game_date][effect.cpp:802]: common/special_projects/projects/nuclear_projects.txt:150: add_timed_idea: Invalid idea: special_project_consumer_costs_high. If you wanted to reference a variable, you need to explicitly prefix it with var: or temp_var:.
+
+#+ others, used an automated python script to add any legitimate ideas from the base game into a common/ideas/error_ideas.txt file which makes them valid but hidden 
+
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country XYZ : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DEV : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country HOL : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KRL : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country LEN : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NCY : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NFL : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NIR : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country TUN : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UBD : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country HON : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NIC : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NZL : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ELS : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country GUA : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country COS : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country BRM : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IST : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KAR : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DKU : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NCE : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ALA : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country BSM : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UZN : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KIV : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country SAP : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ANA : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DPA : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FSA : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NGL : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KRK : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country PON : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CRE : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CPE : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FCF : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FMG : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country GMG : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IEZ : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IEC : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IES : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KGM : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country EUA : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUD : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUM : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUF : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UCS : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CMG : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country TKS : Ideology national_communism : Path gfx/flags/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country XYZ : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DEV : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country HOL : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KRL : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country LEN : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NCY : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NFL : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NIR : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country TUN : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UBD : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country HON : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NIC : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NZL : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ELS : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country GUA : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country COS : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country BRM : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IST : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KAR : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DKU : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NCE : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ALA : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country BSM : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UZN : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KIV : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country SAP : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ANA : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DPA : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FSA : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NGL : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KRK : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country PON : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CRE : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CPE : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FCF : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FMG : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country GMG : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IEZ : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IEC : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IES : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KGM : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country EUA : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUD : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUM : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUF : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UCS : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CMG : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:33][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country TKS : Ideology national_communism : Path gfx/flags/medium/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country XYZ : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DEV : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KRL : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country LEN : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NCY : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NFL : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NIR : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country TUN : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UBD : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country BRM : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IST : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KAR : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DKU : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NCE : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ALA : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country BSM : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UZN : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KIV : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country SAP : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ANA : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DPA : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FSA : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country NGL : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KRK : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country PON : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CRE : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CPE : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FCF : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country FMG : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country GMG : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IEZ : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IEC : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country IES : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country KGM : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country EUA : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUD : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUM : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country RUF : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country UCS : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country CMG : Ideology national_communism : Path gfx/flags/small/ : File not found
+[20:14:34][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country TKS : Ideology national_communism : Path gfx/flags/small/ : File not found
+
+#used a python script to add a temp flag for each nation missing one
+
+[20:20:14][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MAD : Ideology national_communism : Path gfx/flags/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:14][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country VOL : Ideology national_communism : Path gfx/flags/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ALG : Ideology national_communism : Path gfx/flags/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MLI : Ideology national_communism : Path gfx/flags/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MRT : Ideology national_communism : Path gfx/flags/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country SEN : Ideology national_communism : Path gfx/flags/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DES : Ideology national_communism : Path gfx/flags/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MAD : Ideology national_communism : Path gfx/flags/medium/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country VOL : Ideology national_communism : Path gfx/flags/medium/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ALG : Ideology national_communism : Path gfx/flags/medium/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MLI : Ideology national_communism : Path gfx/flags/medium/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MRT : Ideology national_communism : Path gfx/flags/medium/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country SEN : Ideology national_communism : Path gfx/flags/medium/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DES : Ideology national_communism : Path gfx/flags/medium/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MAD : Ideology national_communism : Path gfx/flags/small/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country VOL : Ideology national_communism : Path gfx/flags/small/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country ALG : Ideology national_communism : Path gfx/flags/small/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MLI : Ideology national_communism : Path gfx/flags/small/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country MRT : Ideology national_communism : Path gfx/flags/small/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country SEN : Ideology national_communism : Path gfx/flags/small/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+[20:20:15][no_game_date][flagtextureatlas.cpp:524]: Error loading flag for country DES : Ideology national_communism : Path gfx/flags/small/ : Warning slow to read format - Consider using 32bpp instead of 24bpp
+
+#resaved files without compressing them
+
+[20:27:00][1930.01.01.12][railway_manager.cpp:108]: Railway level > NDefines::NSupply::MAX_RAILWAY_LEVEL (province 13570, neighbor index 6, level 8)
+
+#+ others, second number was incorrect so used excel to correct them
+
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Battleships, Battle Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Battleships, Battle Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Carrier Division, Battle Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Carrier Division, Battle Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 9814 (Cruisers, Battle Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 9814 (Cruisers, Battle Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Cruiser Division 3)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Cruiser Division 3)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Destroyer Flotilla 1)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Destroyer Flotilla 1)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 9814 (Destroyer Flotilla 2)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 9814 (Destroyer Flotilla 2)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 9814 (Scouting Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 9814 (Scouting Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Submarine Base Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Submarine Base Force)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (6th Submarine Squadron)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (6th Submarine Squadron)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Pacific Reserve Destroyers)
+[21:34:02][1930.01.01.12][province.cpp:578]: Trying to move navy to land province with no port: 1562 (Pacific Reserve Destroyers)
+
+#added ports
+
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_newport_news_shipbuilding_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_newport_news_shipbuilding_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_newport_news_shipbuilding_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_newport_news_shipbuilding_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_newport_news_shipbuilding_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+[21:34:02][1930.01.01.12][scopedvariable.cpp:553]: mio:USA_norfolk_naval_yard_organization does not match any MIO in database
+
+#+ other MIO stuff, removed replace path for MIOs
+#THIS WILL NEED TO BE DONE BY PEOPLE PULLING THIS TOO
+
+[21:45:54][no_game_date][trigger.cpp:118]: Trigger failed to validate: common/military_industrial_organization/organizations/AUS_organization.txt:149: has_completed_focus
+
+#+ others, redid above python scripts for foci, ideas and triggers
+
+[21:48:44][no_game_date][history.cpp:270]: XYZ - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: UBD - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: NGA - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: ICE - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: PHI - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: NZL - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: IST - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: DKU - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: NCE - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: ALA - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: BSM - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: UZN - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: KIV - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: SAP - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: KRK - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: CRE - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: FMG - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: GMG - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: IEZ - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: IEC - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: IES - is missing a history file.
+[21:48:44][no_game_date][history.cpp:270]: EUA - is missing a history file.
+
+#added empty ones
+
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO GER_heinkel_organization has been incorrectly attached to a production line with 'He 111'. reason=[Equipment no match]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_crda_organization has been incorrectly attached to a production line with 'Conte Di Cavour Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_crda_organization has been incorrectly attached to a production line with 'Conte Di Cavour Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_crda_organization has been incorrectly attached to a production line with 'Littorio Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_crda_organization has been incorrectly attached to a production line with 'Littorio Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_cantiere_oto_organization has been incorrectly attached to a production line with 'Montecuccoli Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_cantiere_oto_organization has been incorrectly attached to a production line with 'Duca degli Abruzzi Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_cantiere_oto_organization has been incorrectly attached to a production line with 'Duca degli Abruzzi Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_cantiere_oto_organization has been incorrectly attached to a production line with 'Maestrale Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_cantiere_oto_organization has been incorrectly attached to a production line with 'Maestrale Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_cantieri_navali_tosi_organization has been incorrectly attached to a production line with 'Calvi Class'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_caproni_organization has been incorrectly attached to a production line with 'Ba.65'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_caproni_organization has been incorrectly attached to a production line with 'Ca.111'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_beretta_organization has been incorrectly attached to a production line with 'Carcano M38'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_lancia_organization has been incorrectly attached to a production line with 'Fiat 626'. reason=[Not Available]
+[21:54:33][1930.01.01.12][industrial_organisation.cpp:531]: in history files, MIO ITA_brescia_arsenal_organization has been incorrectly attached to a production line with 'Support Equipment'. reason=[Not Available]
+
+#removed mio reference from history/units file
+
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/America.txt line : 31
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 31" in file: "events/America.txt" near line: 33
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/America.txt line : 69
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 69" in file: "events/America.txt" near line: 71
+[21:53:27][no_game_date][eventmanager.cpp:558]: events/America.txt:37: USA.2: Event is set to trigger every day.
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/America.txt line : 91
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 91" in file: "events/America.txt" near line: 93
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/America.txt line : 114
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 114" in file: "events/America.txt" near line: 116
+[21:53:27][no_game_date][effectimplementation.cpp:5393]: events/American Civil War.txt:21: recruit_character should only happen in game/history files in order to be executed only at game start
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 72
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 72" in file: "events/American Civil War.txt" near line: 74
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 143
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 143" in file: "events/American Civil War.txt" near line: 145
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 169
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 169" in file: "events/American Civil War.txt" near line: 171
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 184
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 184" in file: "events/American Civil War.txt" near line: 186
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 198
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 198" in file: "events/American Civil War.txt" near line: 200
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 243
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 243" in file: "events/American Civil War.txt" near line: 245
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 282
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 282" in file: "events/American Civil War.txt" near line: 284
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 689
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 689" in file: "events/American Civil War.txt" near line: 691
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 718
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 718" in file: "events/American Civil War.txt" near line: 720
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 747
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 747" in file: "events/American Civil War.txt" near line: 749
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 776
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 776" in file: "events/American Civil War.txt" near line: 778
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/American Civil War.txt line : 799
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 799" in file: "events/American Civil War.txt" near line: 801
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 22
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 22" in file: "events/Balkan War.txt" near line: 24
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 37
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 37" in file: "events/Balkan War.txt" near line: 39
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 52
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 52" in file: "events/Balkan War.txt" near line: 54
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 77
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 77" in file: "events/Balkan War.txt" near line: 79
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 92
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 92" in file: "events/Balkan War.txt" near line: 94
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 114
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 114" in file: "events/Balkan War.txt" near line: 116
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 156
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 156" in file: "events/Balkan War.txt" near line: 158
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 255
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 255" in file: "events/Balkan War.txt" near line: 257
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 291
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 291" in file: "events/Balkan War.txt" near line: 293
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 359
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 359" in file: "events/Balkan War.txt" near line: 361
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 429
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 429" in file: "events/Balkan War.txt" near line: 431
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 475
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 475" in file: "events/Balkan War.txt" near line: 477
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'ai_will_do' in events/Balkan War.txt line : 541
+[21:53:27][no_game_date][persistent.cpp:68]: Error: "Unknown effect-type: ai_will_do, near line: 541" in file: "events/Balkan War.txt" near line: 543
+
+#replace every ai_will_do with ai_chance because that's what events use
+
+[21:53:27][no_game_date][eventmanager.cpp:555]: events/Baltic.txt:4: ubd_event.1: Event is triggered only, but does not have a 1 base-factor.
+[21:53:27][no_game_date][eventmanager.cpp:555]: events/Baltic.txt:24: ubd_event.2: Event is triggered only, but does not have a 1 base-factor.
+[21:53:27][no_game_date][eventmanager.cpp:555]: events/Baltic.txt:55: ubd_event.3: Event is triggered only, but does not have a 1 base-factor.
+[21:53:27][no_game_date][eventmanager.cpp:555]: events/Baltic.txt:77: ubd_event.4: Event is triggered only, but does not have a 1 base-factor.
+
+#removed mtth on events with is_triggered_only = yes
+
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 23 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 24 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 31 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 32 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 134 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 135 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 142 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/CapitulationEvents.txt line: 143 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 418 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 454 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 502 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 537 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 586 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 602 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 665 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 725 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 754 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 778 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/ElectionEvents.txt line: 837 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 186 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 188 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 220 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 222 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 259 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 261 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 358 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 360 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 390 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 508 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 510 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 544 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 546 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 580 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 582 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 626 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 628 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 671 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 673 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 705 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 707 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 745 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 747 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 780 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 870 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 872 democratic. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: events/Generic.txt line: 904 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[21:53:27][no_game_date][effect.cpp:439]: Invalid effect 'CHI_set_ally_strat_on_current_leader' in events/Generic.txt line : 934
+
+#replaced with scripted_triggers/ideology_triggers
+
+[22:04:49][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: democratic_drift, near line: 2105" in file: "common/country_leader/00_traits.txt" near line: 2105
+[22:04:49][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: democratic_drift, near line: 2122" in file: "common/country_leader/00_traits.txt" near line: 2122
+[22:04:49][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_drift, near line: 2138" in file: "common/country_leader/00_traits.txt" near line: 2138
+[22:04:49][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_drift, near line: 2146" in file: "common/country_leader/00_traits.txt" near line: 2146
+[22:04:49][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: neutrality_drift, near line: 2154" in file: "common/country_leader/00_traits.txt" near line: 2154
+[22:04:49][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: neutrality_drift, near line: 2163" in file: "common/country_leader/00_traits.txt" near line: 2163
+
+#+ others, added a common/modifier_definitions, this will need testing
+
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: democratic_acceptance, near line: 963" in file: "common/country_leader/00_traits.txt" near line: 963
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_acceptance, near line: 1202" in file: "common/country_leader/00_traits.txt" near line: 1202
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_acceptance, near line: 1347" in file: "common/country_leader/00_traits.txt" near line: 1347
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: democratic_acceptance, near line: 1400" in file: "common/country_leader/00_traits.txt" near line: 1400
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_acceptance, near line: 1401" in file: "common/country_leader/00_traits.txt" near line: 1401
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: democratic_acceptance, near line: 1411" in file: "common/country_leader/00_traits.txt" near line: 1411
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_acceptance, near line: 2029" in file: "common/country_leader/00_traits.txt" near line: 2029
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_acceptance, near line: 2047" in file: "common/country_leader/00_traits.txt" near line: 2047
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: democratic_acceptance, near line: 2057" in file: "common/country_leader/00_traits.txt" near line: 2057
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: fascism_acceptance, near line: 2083" in file: "common/country_leader/00_traits.txt" near line: 2083
+
+#+ others, commented out
+
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: production_speed_nuclear_reactor_factor, near line: 6705" in file: "common/country_leader/00_traits.txt" near line: 6705
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Unknown modifier: production_speed_nuclear_reactor_factor, near line: 6869" in file: "common/country_leader/00_traits.txt" near line: 6869
+
+#updated buildings file
+
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Malformed token: @cost, near line: 10" in file: "common/unit_medals/00_default.txt" near line: 10
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Malformed token: @cost, near line: 31" in file: "common/unit_medals/00_default.txt" near line: 31
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Malformed token: @cost, near line: 52" in file: "common/unit_medals/00_default.txt" near line: 52
+[22:18:29][no_game_date][persistent.cpp:68]: Error: "Malformed token: @cost, near line: 72" in file: "common/unit_medals/00_default.txt" near line: 72
+
+#added @cost = 30 back in
+
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2014 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2036 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2037 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2060 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2061 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2085 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2086 neutrality. use var:var_name to explicitly use variables in effects/triggers
+[22:19:43][1930.01.04.16][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: common/ideas/italy.txt line: 2532 fascism. use var:var_name to explicitly use variables in effects/triggers
+
+#replaced all instances of have government with common/scripted_triggers/ideology_triggers
+
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/_songs.txt line: 81 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/_songs.txt line: 94 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/_songs.txt line: 211 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/_songs.txt line: 224 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 14 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 36 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 50 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 65 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 70 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 84 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 99 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 104 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 118 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 133 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/alliedradio.txt line: 140 democratic. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/dod_songs.txt line: 19 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/dod_songs.txt line: 51 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/dod_songs.txt line: 80 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/lar_songs.txt line: 74 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/lar_songs.txt line: 81 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/mtg_songs.txt line: 20 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/mtg_songs.txt line: 67 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/mtg_songs.txt line: 76 fascism. use var:var_name to explicitly use variables in effects/triggers
+[22:39:30][no_game_date][database_scoped_variables.h:60]: invalid database object for effect/trigger:  file: music/mtg_songs.txt line: 95 democratic. use var:var_name to explicitly use variables in effects/triggers
+
+#replaced all instances of have government with common/scripted_triggers/ideology_triggers
+
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_light_1" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_light_1" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_light_2" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_light_2" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_light_2" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_light_2" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_light_2" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_heavy_1" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_heavy_1" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_heavy_1" version 0 created by "GER".
+[22:56:10][1930.01.01.12][equipmentpool.cpp:1369]: Country "GER" does not have any equipment variant for type "ship_hull_heavy_1" version 0 created by "GER".
+
+#+ others, a mix of correcting the units file and adding various ship designs
+#navy nerds will notice some corners cut, but it's navy so IDC
+
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:24: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:25: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:26: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:27: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:28: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:29: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:30: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:31: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:32: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:33: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:34: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:35: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:36: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:37: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:38: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:39: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:40: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:41: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:42: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/BRM - Burma.txt:43: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:535: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:536: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:537: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:538: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:539: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:540: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:541: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:542: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:5413]: history/countries/SWE - Sweden.txt:543: recruit_character: Unknown character 
+[23:12:39][1936.01.01.12][effectimplementation.cpp:492]: history/countries/PAK - Pakistan.txt:133: create_country_leader: Ideology centrism not found
+[23:12:39][1936.01.01.12][effectimplementation.cpp:492]: history/countries/PAK - Pakistan.txt:144: create_country_leader: Ideology liberalism not found
+[23:12:39][1936.01.01.12][effectimplementation.cpp:492]: history/countries/PAK - Pakistan.txt:155: create_country_leader: Ideology marxism not found
+
+#removing them
+
+[23:27:59][1936.01.01.12][country.cpp:6993]: Attempting to set capital state #500 for Socialist States of Brazil, they dont own it!
+[23:27:59][1936.01.01.12][country.cpp:6993]: Attempting to set capital state #500 for Salvation Order of Brazil, they dont own it!
+[23:27:59][1936.01.01.12][country.cpp:6993]: Attempting to set capital state #500 for Brazilian Federation, they dont own it!
+[23:27:59][1936.01.01.12][country.cpp:6993]: Attempting to set capital state #500 for Amazonian Anarchy, they dont own it!
+[23:27:59][1936.01.01.12][country.cpp:6993]: Attempting to set capital state #616 for Cuba, they dont own it!
+
+#+ others, correcting capital to the one the game picks

@@ -1,0 +1,30 @@
+state = {
+	id = 1188
+	name = STATE_1188
+
+	manpower = 303667 # Was 432737
+	state_category = wasteland
+
+	history = {
+		owner = CA8
+		add_core_of = CA8
+		set_variable = {
+			var = THIS.revolt_country
+			value = CA8
+		}
+
+		victory_points = {
+			13688 1 # Nokou
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		3123 13687 13688
+	}
+
+	local_supplies = 0.0
+}

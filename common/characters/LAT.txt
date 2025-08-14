@@ -1,0 +1,17 @@
+characters={
+	LAT_alberts_kviesis={ #Starting leader
+		name=LAT_alberts_kviesis
+		portraits={
+			civilian={
+				large=gfx/leaders/LAT/portrait_LAT_alberts_kviesis.png
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+}

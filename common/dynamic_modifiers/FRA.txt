@@ -1,0 +1,166 @@
+FRA_communists = { 
+	icon = GFX_idea_FRA_south_communists
+	remove_trigger = { 
+		controller = {
+			NOT = { tag = FRA }
+		}
+	}
+	disable_strategic_redeployment = 1
+	local_manpower = -0.33
+	state_production_speed_buildings_factor = -0.1
+}
+FRA_small_commies = { 
+	icon = GFX_idea_FRA_south_communists
+	remove_trigger = { 
+		controller = {
+			NOT = { tag = FRA }
+		}
+	}
+	local_manpower = -0.1
+	state_production_speed_buildings_factor = -0.05
+	custom_modifier_tooltip = communists_rising_up_after_british_war
+}
+
+FRA_britanny_reconquered = { 
+	icon = GFX_idea_FRA_breton_nationalism
+	
+	local_manpower = -0.05
+	state_production_speed_buildings_factor = -0.05
+	local_resources = -0.1
+}
+
+FRA_entranched_nationalism = { 
+	icon = GFX_idea_FRA_entranched_nationalism
+	remove_trigger = { 
+		owner = {
+			NOT = { tag = FRA }
+		}
+	}
+	local_manpower = 0.1
+	state_production_speed_buildings_factor = 0.05
+	army_core_defence_factor = 0.05
+	custom_modifier_tooltip = cantbecommunized_tt
+}
+
+FRA_algerian_region = { 
+	icon = GFX_idea_FRA_algerian_region
+	remove_trigger = { 
+		controller = {
+			NOT = { tag = FRA }
+		}
+	}
+	local_manpower = -0.66
+}
+
+
+FRA_waking_economy = { 
+	icon = GFX_idea_FRA_carefully_manage_production
+	
+	production_speed_arms_factory_factor = FRA_sleeping_economy_psaff         #  -0.25
+	production_speed_industrial_complex_factor = FRA_sleeping_economy_psicf         #   +0.10
+	conscription_factor = FRA_sleeping_economy_cf         #  -0.10
+	industrial_capacity_factory = FRA_sleeping_economy_icf #         -0.30
+	global_building_slots = FRA_sleeping_economy_gbs         # -1
+	industry_repair_factor = FRA_sleeping_economy_irf         # +0.15
+	industrial_factory_donations = FRA_sleeping_economy_ifd         # 2
+	production_lack_of_resource_penalty_factor = FRA_sleeping_economy_plorpf         # -0.15
+	line_change_production_efficiency_factor = FRA_sleeping_economy_lcpef         # 0.25
+	consumer_goods_factor = FRA_sleeping_economy_cgf
+}
+
+FRA_new_regime = { 
+	icon = GFX_idea_generic_constitutional_guarantees
+	
+	political_power_factor = FRA_new_regime_ppf
+	AntiCommunistPointGain = FRA_AntiCommunistPointGain
+	stability_weekly = FRA_new_regime_sw
+	war_support_weekly = FRA_new_regime_wsw
+	drift_defence_factor = FRA_new_regime_ddf
+	stability_factor = FRA_new_regime_sf
+	war_support_factor = FRA_new_regime_wsf
+	production_speed_buildings_factor = FRA_new_regime_psbf
+	consumer_goods_factor = FRA_new_regime_cgf
+	weekly_casualties_war_support = FRA_new_regime_wcws
+	industry_free_repair_factor = FRA_new_regime_idrf
+	research_speed_factor = FRA_new_regime_rsf
+	
+	extreme_nationalism_drift = FRA_ex_drift
+	national_socialism_drift = FRA_ns_drift
+	despotism_drift = FRA_rs_drift
+	radical_socialist_drift = FRA_radical_socialist_drift
+	communism_drift = FRA_communism_drift
+	national_communism_drift = FRA_national_communism_drift
+	socialism_drift = FRA_socialism_drift
+	liberal_democracy_drift = FRA_liberal_democracy_drift
+	conservative_democracy_drift = FRA_conservative_democracy_drift
+}
+
+
+FRA_Phoenix_Dynamic_Modifier = { 
+	icon = GFX_idea_french_poenix
+	
+	consumer_goods_factor = global.Phoenix_Dynamic_Modifier_cgf  #
+	political_power_factor = global.Phoenix_Dynamic_Modifier_ppf #0.05
+	war_support_factor = global.Phoenix_Dynamic_Modifier_wsf #
+	army_attack_factor = global.Phoenix_Dynamic_Modifier_aaf #
+	production_speed_buildings_factor = global.Phoenix_Dynamic_Modifier_psbf #
+	industrial_capacity_factory = global.Phoenix_Dynamic_Modifier_icf #
+	supply_node_range = global.Phoenix_Dynamic_Modifier_snr
+	production_speed_arms_factory_factor = global.Phoenix_Dynamic_Modifier_psaff         
+	production_speed_industrial_complex_factor = global.Phoenix_Dynamic_Modifier_psicf         
+}
+
+
+FRA_the_army_of_the_Third_Empire = { 
+
+	icon = GFX_idea_FRA_the_army_of_the_Third_Empire
+	
+
+	army_attack_factor = FRA_the_army_of_the_Third_Empire_army_attack_factor
+	army_defence_factor =	FRA_the_army_of_the_Third_Empire_army_defence_factor		 		
+	breakthrough_factor =	FRA_the_army_of_the_Third_Empire_breakthrough_factor
+	experience_gain_army_unit_factor = FRA_the_army_of_the_Third_Empire_experience_gain_army_unit_factor
+	max_planning_factor =	FRA_the_army_of_the_Third_Empire_max_planning_factor
+	army_morale_factor = 	FRA_the_army_of_the_Third_Empire_army_morale_factor
+	army_core_defence_factor = 	FRA_the_army_of_the_Third_Empire_army_core_defence_factor
+	army_armor_attack_factor  = FRA_the_army_of_the_Third_Empire_army_armor_attack_factor
+	planning_speed = FRA_the_army_of_the_Third_Empire_planning_speed
+	conscription = FRA_the_army_of_the_Third_Empire_conscription
+	army_leader_start_planning_level = FRA_the_army_of_the_Third_Empire_army_leader_start_planning_level
+	dig_in_speed_factor = FRA_the_army_of_the_Third_Empire_dig_in_speed_factor
+	cas_damage_reduction = FRA_the_army_of_the_Third_Empire_cas_damage_reduction
+	army_speed_factor = FRA_the_army_of_the_Third_Empire_army_speed_factor
+	army_artillery_attack_factor = FRA_the_army_of_the_Third_Empire_army_artillery_attack_factor
+}
+
+FRA_the_navy_of_the_Third_Empire = { 
+
+	icon = GFX_idea_FRA_the_navy_of_the_Third_Empire
+	
+	experience_gain_navy_unit_factor = 	FRA_the_army_of_the_Third_Empire_experience_gain_navy_unit_factor
+	naval_coordination = 	FRA_the_army_of_the_Third_Empire_naval_coordination
+	naval_damage_factor = FRA_the_army_of_the_Third_Empire_naval_damage_factor
+	naval_defense_factor =	FRA_the_army_of_the_Third_Empire_naval_defense_factor							
+	naval_retreat_chance =	FRA_the_army_of_the_Third_Empire_naval_retreat_chance
+	navy_org_factor =	FRA_the_army_of_the_Third_Empire_navy_org_factor
+	repair_speed_factor =	FRA_the_army_of_the_Third_Empire_repair_speed_factor
+	industrial_capacity_dockyard = FRA_the_army_of_the_Third_Empire_industrial_capacity_dockyard
+	extra_marine_supply_grace = FRA_the_army_of_the_Third_Empire_extra_marine_supply_grace
+	navy_submarine_attack_factor = FRA_the_army_of_the_Third_Empire_navy_submarine_attack_factor
+	navy_submarine_defence_factor = FRA_the_army_of_the_Third_Empire_navy_submarine_defence_factor
+	special_forces_training_time_factor = FRA_the_army_of_the_Third_Empire_special_forces_training_time_factor
+}
+
+
+
+FRA_the_air_of_the_Third_Empire = { 
+
+	icon = GFX_idea_FRA_the_air_of_the_Third_Empire
+	
+	air_accidents_factor =	FRA_the_army_of_the_Third_Empire_air_accidents_factor
+	air_agility_factor =	FRA_the_army_of_the_Third_Empire_air_agility_factor
+	air_training_xp_gain_factor =	FRA_the_army_of_the_Third_Empire_air_training_xp_gain_factor
+	air_cas_efficiency = FRA_the_army_of_the_Third_Empire_air_cas_efficiency
+	air_range_factor = FRA_the_army_of_the_Third_Empire_air_range_factor 
+	air_superiority_efficiency = FRA_the_army_of_the_Third_Empire_air_superiority_efficiency
+}

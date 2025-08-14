@@ -1,0 +1,177 @@
+ENG_enemies_of_the_revolution = {
+    
+}
+ENG_army_balance_cat = {
+	ENG_increase_quality_of_home_guard_training = {
+		icon = GFX_decision_generic_civil_support
+		
+		days_remove = 60
+		days_re_enable = 180
+		
+		custom_cost_trigger = {
+			command_power > 24.9
+			has_army_experience > 14.9
+		}
+		custom_cost_text = decision_cost_CP_25_ArmXP_15
+		
+		complete_effect = {
+			hidden_effect = { add_command_power = -25 }
+			hidden_effect = { army_experience = -15 }
+		}
+		
+		remove_effect = {
+			army_experience = 30
+			add_to_variable = { ENG_army_balance_cat = 0.15 }
+			ENG_army_balance_cat_pos = yes
+		}
+		
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 0
+				check_variable = { ENG_army_balance_cat > 0.5 }
+			}
+		}
+	}
+	ENG_increase_home_guard_funding = {
+		icon = GFX_decision_generic_civil_support
+		
+		days_remove = 30
+		days_re_enable = 90
+		cost = 40
+		
+		remove_effect = {
+			add_command_power = 20
+			add_to_variable = { ENG_army_balance_cat = 0.1 }
+			ENG_army_balance_cat_pos = yes
+		}
+		
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 0
+				check_variable = { ENG_army_balance_cat > 0.5 }
+			}
+		}
+	}
+	ENG_celebrate_the_home_guard = {
+		icon = GFX_decision_generic_civil_support
+		
+		days_remove = 45
+		days_re_enable = 180
+		
+		custom_cost_trigger = {
+			command_power > 14.9
+			has_army_experience > 4.9
+		}
+		custom_cost_text = decision_cost_CP_15_ArmXP_5
+		
+		complete_effect = {
+			hidden_effect = { add_command_power = -15 }
+			hidden_effect = { army_experience = -5 }
+		}
+		
+		remove_effect = {
+			add_political_power = 40
+			add_war_support = 0.01
+			add_to_variable = { ENG_army_balance_cat = 0.05 }
+			ENG_army_balance_cat_pos = yes
+		}
+		
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 0
+				check_variable = { ENG_army_balance_cat > 0.5 }
+			}
+		}
+	}
+	ENG_pull_political_redcoat_strings = {
+		icon = GFX_decision_generic_belgian_colonial_helmet
+		
+		days_remove = 30
+		days_re_enable = 90
+		cost = 60
+		
+		remove_effect = {
+			add_popularity = {
+				ideology = ROOT
+				popularity = 0.03
+			}
+			add_to_variable = { ENG_army_balance_cat = -0.2 }
+			ENG_army_balance_cat_neg = yes
+		}
+		
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 0
+				check_variable = { ENG_army_balance_cat < -0.5 }
+			}
+		}
+	}
+	ENG_traditional_redcoat_recruitment = {
+		icon = GFX_decision_generic_belgian_colonial_helmet
+		
+		days_remove = 45
+		days_re_enable = 180
+		
+		custom_cost_trigger = {
+			command_power > 49.9
+			has_army_experience > 14.9
+		}
+		custom_cost_text = decision_cost_CP_50_ArmXP_15
+		
+		complete_effect = {
+			hidden_effect = { add_command_power = -50 }
+			hidden_effect = { army_experience = -15 }
+		}
+		
+		remove_effect = {
+			add_manpower = 12500
+			set_temp_variable = { ENG_army_org_factor_temp = 0.01 }
+			update_ENG_army = yes
+			add_to_variable = { ENG_army_balance_cat = -0.12 }
+			ENG_army_balance_cat_neg = yes
+		}
+		
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 0
+				check_variable = { ENG_army_balance_cat < -0.5 }
+			}
+		}
+	}
+	ENG_colonial_militia_training = {
+		icon = GFX_decision_generic_belgian_colonial_helmet
+		
+		days_remove = 60
+		days_re_enable = 200
+		
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = decision_cost_CP_25
+		
+		complete_effect = {
+			hidden_effect = { add_command_power = -25 }
+		}
+		
+		remove_effect = {
+			army_experience = 35
+			set_temp_variable = { ENG_experience_gain_army_temp = 0.01 }
+			update_ENG_army = yes
+			add_to_variable = { ENG_army_balance_cat = -0.05 }
+			ENG_army_balance_cat_neg = yes
+		}
+		
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 0
+				check_variable = { ENG_army_balance_cat < -0.5 }
+			}
+		}
+	}
+}

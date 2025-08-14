@@ -1,0 +1,20 @@
+state={
+	id=1114
+	name="STATE_1114"
+	provinces={
+		 9309 9335 9403 11318  
+	}
+	history={
+		owner = HOL
+		add_core_of = HOL
+		buildings = {
+			infrastructure = 3
+		}
+		
+	}
+	
+	manpower=1344000
+	state_category=city
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,65 @@
+spriteTypes = {
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_bg"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiabg.png"
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region1"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions1.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region2"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions2.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region3"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions3.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region4"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions5.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region5"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions6.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region6"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions7.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region7"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions8.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+	spriteType = {
+        name = "GFX_SOV_decisions_JUNTA_SIB_region8"
+        texturefile = "gfx/interface/decisions/SOV/FP_siberiaregions9.png"
+        noOfFrames = 4
+        transparencecheck = yes
+
+    }
+
+}

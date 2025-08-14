@@ -1,0 +1,30 @@
+state = {
+	id = 1187
+	name = STATE_1187
+
+	manpower = 313344 # Was 403888
+	state_category = wasteland
+
+	history = {
+		owner = EA5
+		add_core_of = EA5
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA5
+		}
+
+		victory_points = {
+			13897 1 # Abéché
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1473 4978 13650 13897
+	}
+
+	local_supplies = 0.0
+}

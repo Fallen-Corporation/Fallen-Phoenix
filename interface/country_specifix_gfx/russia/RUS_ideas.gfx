@@ -1,0 +1,48 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_idea_RUS_russification"
+		texturefile = "gfx/interface/ideas/SOV/RUS_russification.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_corruption"
+		texturefile = "gfx/interface/ideas/SOV/RUS_corruption.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_transition"
+		texturefile = "gfx/interface/ideas/SOV/RUS_transition.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_okhrana"
+		texturefile = "gfx/interface/ideas/SOV/RUS_okhrana.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_surrounded_by_enemies"
+		texturefile = "gfx/interface/ideas/SOV/RUS_surrounded_by_enemies.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_revanchism"
+		texturefile = "gfx/interface/ideas/SOV/RUS_revanchism.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_jewish_question"
+		texturefile = "gfx/interface/ideas/SOV/RUS_jewish_question.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_legacy_of_black_terror"
+		texturefile = "gfx/interface/ideas/SOV/RUS_legacy_of_black_terror.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_OKR_spasiteli"
+		texturefile = "gfx/interface/ideas/SOV/RUS_OKR_Spasiteli.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_CW_CA_bw_lost"
+		texturefile = "gfx/interface/ideas/SOV/RUS_CW_CA_bw_lost.png"
+	}
+	spriteType = {
+		name = "GFX_idea_RUS_CW_failed_directive"
+		texturefile = "gfx/interface/ideas/SOV/RUS_CW_failed_directive.png"
+	}
+
+}

@@ -1,0 +1,66 @@
+scripted_gui = {
+	SE_Window = {
+		context_type = player_context
+		window_name = "SE_Window"
+
+		visible = {
+			OR = {
+				has_country_flag = se_test
+				has_global_flag = se_austrian_collapse
+				has_global_flag = se_russian_collapse
+				has_global_flag = se_american_civil_war
+				has_global_flag = SE_AWG_Unification
+				has_global_flag = SE_AWG_natcom_Unification
+				has_global_flag = SE_USF_Unification
+				has_global_flag = SE_USA_Unification
+				has_global_flag = SE_USA_Army_Unification
+				has_global_flag = SE_USA_Longists_Unification
+			}
+		}
+		triggers = {
+			SE_test_visible = {
+				has_country_flag = se_test
+			}
+			SE_austrian_collapse_visible = {
+				has_global_flag = se_austrian_collapse
+			}
+			SE_russian_collapse_visible = {
+				has_global_flag = se_russian_collapse
+			}
+			SE_american_civil_war_visible = {
+				has_global_flag = se_american_civil_war
+			}
+			SE_AWG_Unification_visible = {
+				has_global_flag = SE_AWG_Unification
+			}
+			SE_AWG_natcom_Unification_visible = {
+				has_global_flag = SE_AWG_natcom_Unification
+			}
+			SE_USF_Unification_visible = {
+				has_global_flag = SE_USF_Unification
+			}
+			SE_USA_Unification_visible = {
+				has_global_flag = SE_USA_Unification
+			}
+			SE_USA_Army_Unification_visible = {
+				has_global_flag = SE_USA_Army_Unification
+			}
+			SE_USA_Longists_Unification_visible = {
+				has_global_flag = SE_USA_Longists_Unification
+			}
+		}
+		effects = {
+			SE_Option_click = {
+				clr_country_flag = se_test
+				clr_global_flag = se_austrian_collapse
+				clr_global_flag = se_russian_collapse
+				clr_global_flag = se_american_civil_war
+				clr_global_flag = SE_AWG_Unification
+				clr_global_flag = SE_AWG_natcom_Unification
+				clr_global_flag = SE_USF_Unification
+				clr_global_flag = SE_USA_Unification
+				clr_global_flag = SE_USA_Longists_Unification
+			}
+		}		
+	}		
+}

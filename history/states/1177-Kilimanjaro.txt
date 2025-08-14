@@ -1,0 +1,31 @@
+state = {
+	id = 1177
+	name = STATE_1177
+
+	manpower = 125657
+	state_category = wasteland
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TG4
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG4
+		}
+
+		victory_points = {
+			5224 1 # Moshi
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		5224 13651
+	}
+
+	local_supplies = 0.0
+}

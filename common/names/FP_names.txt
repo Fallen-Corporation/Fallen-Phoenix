@@ -1,0 +1,507 @@
+INR = {
+	male = {
+		names = {
+			Mohandas Narenda Dalbir Bipin Subrata Amarjeet Sanijv Ravi Praveen Surinder Balwant Sarath Amit Bimal Kumar Ranbir Manoj Suresh Sunil Sushila Meena Velu Aniruddha Shokin Ashwani Ashok Abhay Devraj Rudramurti Punita Anand Dipankar Ramnath Bahadur Atan Syed Kesur Bana Chain Ganga Gian Jadunath Mukund Surinder Triveni Varinder Sonam Ram Yogendra
+		  }
+	}
+	female = {
+		names = { Indira Aditi Amita Anasuya Kavita Puja Rani Rashmi Sania Dusha Neha Neetu Deepti Deepa Bipasha Preeti Padmavati Uma Vibha }
+	}
+	surnames = {
+		Neru Gandhi Modi Singh Suhag Rawat Hira Saha Sharma Nimbhorkar Talwar Thoge Hooda Bakshi Negi Hariz Chand Soni Verma Reddy Gupta Cheema Prasad Bharali Shivane Unni Sarin Patyal Chakravarty Bali Datta Naravane Chavan Chandra Bandyopadhyay Krishna Pannu Ambre Ahir Varadarajan Wangchuk Yadav
+		}
+	callsigns = { }
+}
+CPS = {
+	male = {
+		names = {
+			Mohandas Narenda Dalbir Bipin Subrata Amarjeet Sanijv Ravi Praveen Surinder Balwant Sarath Amit Bimal Kumar Ranbir Manoj Suresh Sunil Sushila Meena Velu Aniruddha Shokin Ashwani Ashok Abhay Devraj Rudramurti Punita Anand Dipankar Ramnath Bahadur Atan Syed Kesur Bana Chain Ganga Gian Jadunath Mukund Surinder Triveni Varinder Sonam Ram Yogendra
+		  }
+	}
+	female = {
+		names = { Indira Aditi Amita Anasuya Kavita Puja Rani Rashmi Sania Dusha Neha Neetu Deepti Deepa Bipasha Preeti Padmavati Uma Vibha }
+	}
+	surnames = {
+		Neru Gandhi Modi Singh Suhag Rawat Hira Saha Sharma Nimbhorkar Talwar Thoge Hooda Bakshi Negi Hariz Chand Soni Verma Reddy Gupta Cheema Prasad Bharali Shivane Unni Sarin Patyal Chakravarty Bali Datta Naravane Chavan Chandra Bandyopadhyay Krishna Pannu Ambre Ahir Varadarajan Wangchuk Yadav
+		}
+	callsigns = { }
+}
+RSS = {
+	male = {
+		names = {
+			Mohandas Narenda Dalbir Bipin Subrata Amarjeet Sanijv Ravi Praveen Surinder Balwant Sarath Amit Bimal Kumar Ranbir Manoj Suresh Sunil Sushila Meena Velu Aniruddha Shokin Ashwani Ashok Abhay Devraj Rudramurti Punita Anand Dipankar Ramnath Bahadur Atan Syed Kesur Bana Chain Ganga Gian Jadunath Mukund Surinder Triveni Varinder Sonam Ram Yogendra
+		  }
+	}
+	female = {
+		names = { Indira Aditi Amita Anasuya Kavita Puja Rani Rashmi Sania Dusha Neha Neetu Deepti Deepa Bipasha Preeti Padmavati Uma Vibha }
+	}
+	surnames = {
+		Neru Gandhi Modi Singh Suhag Rawat Hira Saha Sharma Nimbhorkar Talwar Thoge Hooda Bakshi Negi Hariz Chand Soni Verma Reddy Gupta Cheema Prasad Bharali Shivane Unni Sarin Patyal Chakravarty Bali Datta Naravane Chavan Chandra Bandyopadhyay Krishna Pannu Ambre Ahir Varadarajan Wangchuk Yadav
+		}
+	callsigns = { }
+}
+CIR = {
+	male = {
+		names = {
+			Mohandas Narenda Dalbir Bipin Subrata Amarjeet Sanijv Ravi Praveen Surinder Balwant Sarath Amit Bimal Kumar Ranbir Manoj Suresh Sunil Sushila Meena Velu Aniruddha Shokin Ashwani Ashok Abhay Devraj Rudramurti Punita Anand Dipankar Ramnath Bahadur Atan Syed Kesur Bana Chain Ganga Gian Jadunath Mukund Surinder Triveni Varinder Sonam Ram Yogendra
+		  }
+	}
+	female = {
+		names = { Indira Aditi Amita Anasuya Kavita Puja Rani Rashmi Sania Dusha Neha Neetu Deepti Deepa Bipasha Preeti Padmavati Uma Vibha }
+	}
+	surnames = {
+		Neru Gandhi Modi Singh Suhag Rawat Hira Saha Sharma Nimbhorkar Talwar Thoge Hooda Bakshi Negi Hariz Chand Soni Verma Reddy Gupta Cheema Prasad Bharali Shivane Unni Sarin Patyal Chakravarty Bali Datta Naravane Chavan Chandra Bandyopadhyay Krishna Pannu Ambre Ahir Varadarajan Wangchuk Yadav
+		}
+	callsigns = { }
+}
+BLC = {
+	male = {
+		names = {
+			Abbas Abdolazim Abdolhossein Abdolsamad Abolghasem Afshin Ahmad Ali Amir Ammar
+			Arash Ardashir Aria Arman Armand Arshad Arvin Atash Aziz Babak Bahram Bardia
+			Basir Bijan Dalir Dariush Derafsh Ebrahim Ehsan Ervin Esmail Farbod Farhad
+			Farrokh Farshid Fazlollah Hamid Hamzeh Hasan Hassan Hormuzd Hossein Iman Izad
+			Jamshid Kamran Karim Kasra Khashayar Khosrow Kourosh Mahmoud Manuchehr Marzban
+			Massoud Mazdak Mazdan Maziar Mehdi Mehran Mehrdad Milad Mir Mohammad Muhsin Murad
+			Nosret Omid Papak Parsa Parviz Payam Pedram Piruz Pouria Ramin Rexa Reza Rostam
+			Sadegh Sassan Sepehr Shahin Shahryar Shams Shapour Shervin Sohrab Soroush Turan
+			Vahid Vandad Yousef Zand Zartosh Zurvan
+		}
+	}
+	female = {
+		names = { Mehrnaz Farnaz Afsaneh Ahu Arghavan Azarmidokht Asa Azadeh Bahar Banafsheh Behnaz Burandokht Darya Delaram
+			Delbar Dinah Donya Elham Elnaz Farah Fareedeh Farnaz Farrin Farva Furuzan Ghamze Ghazal
+			Ghoncheh Ghoncheh Golbahar Golbahar Golnaz Golnaz Golpari Golshan Hamdam Hurmat Irandokht
+			Jamileh Javaneh Leila Mahdokht Mahtab Mariam Mariam Navvaba Nazgol Nazgol Nazilla Noor Parvaneh
+			Parvaneh Parvin Pertevniyal Pourandokht Pourandokht Roshanora Roxana Salomeh Shahrzad Shahzadeh
+			Shirin Soraya Touran Tourandokht Yasaman Yekta Zarrindokht Zeynab Zohreh Atiya }
+	}
+	surnames = {
+		Abed Ahura Airom Ansari Ayrum Buzarjomehri Davallu Ebrahimi Esfahani Esfandiari
+		Faghihinejad Farahmand Farhani Farrokhzad Ghademi Ghorbani Homayoun Hooshang
+		Jahanbani Jahandar Jahandideh Jahangir Jahanshah Jamshidi Jorjani Kashani Kavoosi
+		Khadem Khiabni Khorasani Khorram-din Khuzai Lajani Madani Mazandarani Mazdaki
+		Mazdani Mehregan Meshhedi Mohsen Mokri Nakhchevani Paria Parsi Pesyan Pouran
+		Rahbar Rajavi Rezaei Rokni Rostamian Sassani Shafaei Shahbakhti Shamshiri
+		Shir-Del Shirazi Tabrizi Tahmasebi Tehrani Turani Zahedi
+	}
+	callsigns = { }
+}
+JAK = {
+	male = {
+		names = {
+			Syad Ahmad Muhammed Aga Nawab Maulvi Karamat Abdul Nasir Maulana Ibraheem Bhai Hussain Malik Raees Choudhry Rahmat
+		}
+	}
+	female = {
+		names = { "Chand Kaur" "Ratan Kaur" "Kanwal Kaur" "Datar Kaur" "Nand Kaur" Mahtab Sunayna }
+	}
+	surnames = {
+			Khan Ali Malik Nabiullah Sadiq Shafi Pirbhai Ahmed Baig Johar
+	}
+	callsigns = { }
+}
+BNG = {
+	male = {
+		names = { Albert Alexander Alfred Archibald Arthur Bernard Charles Colbert
+			Colin Cyril David Donald Douglas Edmund Edward Fairfax  Francis
+			Geoffrey George Graham Henrey Herbert Horatio Hubert Hugh Ian
+			James Jeremy John Leopold Lester Martin Nigel Oswald Max
+			Percy Reginald Richard Robert Russell Stanley Thomas Wallace William Winston Zachary Jake
+		  }
+	}
+	female = {
+		names = { Elizabeth Anne }
+	}
+	surnames = { 	Allenby Battemberg Beatty Beresford Brown Buller Butler Campbell Cardigan Churchill
+			Cochrane Cockburn Dundas Fisher French Gough Grant Grenfell Haig Murphy
+			Hamilton Hardinge Havelock Hope Jellicoe Kitchener Lyons Madden Milne Montgomery
+			Moresby Mundy Napier Plummer Ragland Roberts Seaton Seymour Collin
+			Smith Stewart Thesiger Tyron Tyrwhitt Williams Windsor Wolseley Wood Leiper Roberts
+
+		}
+	callsigns = { }
+}
+GER_OST = {
+	male = {
+		names = {
+			Adolf Alfred Anton Christian Dieter Emil Erich Erwin Felix Fritz Gabriel Gerhard
+			Gunther Hans Heinrich Heinz Helmuth Hermann Horst Joachim Karl Ludwig Marco
+			Markus Max Maximilian Otto Otto Paul Peter Philipp Ralph Samuel Staffan Theodor
+			Tobias Walter Wilhelm
+			Karl Willhelm Heinrich Hans Otto Hermann Paul Walther Friedrich Ernst Willi Fritz Max Franz Gustav August Johannes Johann Rudolph Emil Alfred Georg Albert Adolf Richard Erich Arthur Kurt Robert Josef Hugo Ludwig Bruno Bernhard Oskar Herbert Theodor Martin Peter Eduard Henri Werner Toni John Julius Christian Helmut Reinhold Erwin Ferdinand Gottlieb Siegfried
+		}
+	}
+	female = {
+		names = {
+			Jessica Emma Hanna Sofia Marie Hildegard
+			Anna Frida Marta Erna Emma Marie Gertrud Margarethe Maria Elisabeth Berta Elsa Helene Louise Johanna Hedwig Klara Minna Else Paula Ella Ida Wilhelmine Mathilde
+		}
+	}
+	surnames = {
+		Barkhorn Becker Behrmann Beisswenger Berglen Blum Brandt Brendel Dietrich
+		Duttmann Ehrler Fischer Graf Haas Hafner Hartmann Hoffmann Huber Kirschner Konig
+		Kraus Kuhn Lang Lehmann Lipfert Meyer Muller Rall Roth Schmidt Schneider Schulte
+		Schulz Sommer Stotz Sturm Vogt Wagner Weber Wilbs Winkler Winter Wolff Zimmermann
+		Adler Adolph Albach Albert Alles Alt Altergott Amen Appelhans Deisel Dellos Derr Detterer Diehl Dierlam Dieser Dietz Ditmar Döll Dorn Dörr Dorsch Dortman Driess Dumler Eberhard Eberhardt Eberling Ebert Eckert Eckhardt Eckler Edel Eich Eichhorn Eichmann Eisele Eisenach Eisenhuth Eitenmüller Elsässer Engel Engelhardt Erck Erder Eüler Euler Eurich Ewig Faber Falkenstein Faust Fech Fein Fendel Feuerstein Fischer Göttmann Götz Graf Gramlich Grasmück Grosch Gross Grún Grünemeier Grünwald Gutherich Gutmann Gutscher Guttmann Hegele Hegwald Heidenreich Heimbüchner Hein Heinrich Heitzenreder Helbrecht Heldt Helfenbein Heller Helmuth Helwig Hempel Henkel Henn Herber Herdt Hergenheim Hergert Hessler Hettinger Hetzel Heusel Hieronymus Hildt Hill Kammerzell Kappel Kappes Kaucher Kechter Kembel Kempel Kexel Kiehn Kildau Kimmel Kinderknecht Kindsvater Kirschbaum Kissler Kister Klamm Klaus Kleiber Klein Kleinfelder Klink Kloberdanz Kloster Knaus Kniss Knödler Kober Koch Köhler Kohlmann Langlitz Lapp Laubhan Lauck Lauterbach Lederer Lederhos Legler Lehr Lei Leichner Leiker Lein Leinweber Leister Lenz Leonhardt Lerch Lesser Licht Lichtenberger Lichtenwald Linenberg Lingelbach Link Lipps Lissmann Litzenberger Mill Miltenberger Mohn Mohr Mohrlang Molko Moninger Morasch Moritz Morkel Müller Müller Müller Münster Müntermann Muth Mützig Näb Nafts Nagelschmidt Nazarenus Neubauer Neuberger Neuhard Nickel Niedecker Niedenthal Oberheim Oberitter Oblander Ochsenhirt Oldt Orth Ostertag Oswald Ott Pappenheim Pickelhaubt Pinnecker Plouqet Präfried Prasch Preisendorf Quindt Raab Rauh Rausch Ravensberg Rebuhn Reh Rehn Reifschneider Reimer Rein Reinhardt Reinick Reis Reiswig Reiter Reitz Repp Rettig Reuscher Reuss Reuter Richter Ries Saalfeld Sack Sauer Sauerbrey Schäfer Schreieck Schremser Schuh Schultheis Schultz Schwab Schwabauer Schwabenland Schwan Schwartz Schwartzkopf  Seib Steinbach Steinbrecher Stellwagen Stiehl Stoll Störger Stork Stössel Streck Stroh Strohmann Stromberger Stürtz Suppes Thierolf Traub Traudt Traut Trin Trippel Trupp Ubert Uhrich Ulrich Urbach Urban Usinger Utz Vogel Vogler Voigt Völck Volk Volz Wasmuth Wassen Wassinger Weber Weckesser Weidemann Weidhardt Weigandt Weisgerber Weisheim Weiss Weitz Weitzel Welsch Wentz Wenzel Wenzereich Werth Wiedemann Wiederspahn Wiegand Wilhelm Will Willmann Windecker Winkelhausen Wittwanger Wolff Würtz Zell Zentner Zieg Ziegler Zitzmann Zorn Zürckgiebel
+	}
+	callsigns = { }
+}
+GER_MIT = {
+	male = {
+		names = {
+			Adolf Alfred Anton Christian Dieter Emil Erich Erwin Felix Fritz Gabriel Gerhard
+			Gunther Hans Heinrich Heinz Helmuth Hermann Horst Joachim Karl Ludwig Marco
+			Markus Max Maximilian Otto Otto Paul Peter Philipp Ralph Samuel Staffan Theodor
+			Tobias Walter Wilhelm
+			Karl Willhelm Heinrich Hans Otto Hermann Paul Walther Friedrich Ernst Willi Fritz Max Franz Gustav August Johannes Johann Rudolph Emil Alfred Georg Albert Adolf Richard Erich Arthur Kurt Robert Josef Hugo Ludwig Bruno Bernhard Oskar Herbert Theodor Martin Peter Eduard Henri Werner Toni John Julius Christian Helmut Reinhold Erwin Ferdinand Gottlieb Siegfried
+		}
+	}
+	female = {
+		names = {
+			Jessica Emma Hanna Sofia Marie Hildegard
+			Anna Frida Marta Erna Emma Marie Gertrud Margarethe Maria Elisabeth Berta Elsa Helene Louise Johanna Hedwig Klara Minna Else Paula Ella Ida Wilhelmine Mathilde
+		}
+	}
+	surnames = {
+		Barkhorn Becker Behrmann Beisswenger Berglen Blum Brandt Brendel Dietrich
+		Duttmann Ehrler Fischer Graf Haas Hafner Hartmann Hoffmann Huber Kirschner Konig
+		Kraus Kuhn Lang Lehmann Lipfert Meyer Muller Rall Roth Schmidt Schneider Schulte
+		Schulz Sommer Stotz Sturm Vogt Wagner Weber Wilbs Winkler Winter Wolff Zimmermann
+		Adler Adolph Albach Albert Alles Alt Altergott Amen Appelhans Deisel Dellos Derr Detterer Diehl Dierlam Dieser Dietz Ditmar Döll Dorn Dörr Dorsch Dortman Driess Dumler Eberhard Eberhardt Eberling Ebert Eckert Eckhardt Eckler Edel Eich Eichhorn Eichmann Eisele Eisenach Eisenhuth Eitenmüller Elsässer Engel Engelhardt Erck Erder Eüler Euler Eurich Ewig Faber Falkenstein Faust Fech Fein Fendel Feuerstein Fischer Göttmann Götz Graf Gramlich Grasmück Grosch Gross Grún Grünemeier Grünwald Gutherich Gutmann Gutscher Guttmann Hegele Hegwald Heidenreich Heimbüchner Hein Heinrich Heitzenreder Helbrecht Heldt Helfenbein Heller Helmuth Helwig Hempel Henkel Henn Herber Herdt Hergenheim Hergert Hessler Hettinger Hetzel Heusel Hieronymus Hildt Hill Kammerzell Kappel Kappes Kaucher Kechter Kembel Kempel Kexel Kiehn Kildau Kimmel Kinderknecht Kindsvater Kirschbaum Kissler Kister Klamm Klaus Kleiber Klein Kleinfelder Klink Kloberdanz Kloster Knaus Kniss Knödler Kober Koch Köhler Kohlmann Langlitz Lapp Laubhan Lauck Lauterbach Lederer Lederhos Legler Lehr Lei Leichner Leiker Lein Leinweber Leister Lenz Leonhardt Lerch Lesser Licht Lichtenberger Lichtenwald Linenberg Lingelbach Link Lipps Lissmann Litzenberger Mill Miltenberger Mohn Mohr Mohrlang Molko Moninger Morasch Moritz Morkel Müller Müller Müller Münster Müntermann Muth Mützig Näb Nafts Nagelschmidt Nazarenus Neubauer Neuberger Neuhard Nickel Niedecker Niedenthal Oberheim Oberitter Oblander Ochsenhirt Oldt Orth Ostertag Oswald Ott Pappenheim Pickelhaubt Pinnecker Plouqet Präfried Prasch Preisendorf Quindt Raab Rauh Rausch Ravensberg Rebuhn Reh Rehn Reifschneider Reimer Rein Reinhardt Reinick Reis Reiswig Reiter Reitz Repp Rettig Reuscher Reuss Reuter Richter Ries Saalfeld Sack Sauer Sauerbrey Schäfer Schreieck Schremser Schuh Schultheis Schultz Schwab Schwabauer Schwabenland Schwan Schwartz Schwartzkopf  Seib Steinbach Steinbrecher Stellwagen Stiehl Stoll Störger Stork Stössel Streck Stroh Strohmann Stromberger Stürtz Suppes Thierolf Traub Traudt Traut Trin Trippel Trupp Ubert Uhrich Ulrich Urbach Urban Usinger Utz Vogel Vogler Voigt Völck Volk Volz Wasmuth Wassen Wassinger Weber Weckesser Weidemann Weidhardt Weigandt Weisgerber Weisheim Weiss Weitz Weitzel Welsch Wentz Wenzel Wenzereich Werth Wiedemann Wiederspahn Wiegand Wilhelm Will Willmann Windecker Winkelhausen Wittwanger Wolff Würtz Zell Zentner Zieg Ziegler Zitzmann Zorn Zürckgiebel
+	}
+	callsigns = { }
+}
+GER_WGA = {
+	male = {
+		names = {
+			Adolf Alfred Anton Christian Dieter Emil Erich Erwin Felix Fritz Gabriel Gerhard
+			Gunther Hans Heinrich Heinz Helmuth Hermann Horst Joachim Karl Ludwig Marco
+			Markus Max Maximilian Otto Otto Paul Peter Philipp Ralph Samuel Staffan Theodor
+			Tobias Walter Wilhelm
+			Karl Willhelm Heinrich Hans Otto Hermann Paul Walther Friedrich Ernst Willi Fritz Max Franz Gustav August Johannes Johann Rudolph Emil Alfred Georg Albert Adolf Richard Erich Arthur Kurt Robert Josef Hugo Ludwig Bruno Bernhard Oskar Herbert Theodor Martin Peter Eduard Henri Werner Toni John Julius Christian Helmut Reinhold Erwin Ferdinand Gottlieb Siegfried
+		}
+	}
+	female = {
+		names = {
+			Jessica Emma Hanna Sofia Marie Hildegard
+			Anna Frida Marta Erna Emma Marie Gertrud Margarethe Maria Elisabeth Berta Elsa Helene Louise Johanna Hedwig Klara Minna Else Paula Ella Ida Wilhelmine Mathilde
+		}
+	}
+	surnames = {
+		Barkhorn Becker Behrmann Beisswenger Berglen Blum Brandt Brendel Dietrich
+		Duttmann Ehrler Fischer Graf Haas Hafner Hartmann Hoffmann Huber Kirschner Konig
+		Kraus Kuhn Lang Lehmann Lipfert Meyer Muller Rall Roth Schmidt Schneider Schulte
+		Schulz Sommer Stotz Sturm Vogt Wagner Weber Wilbs Winkler Winter Wolff Zimmermann
+		Adler Adolph Albach Albert Alles Alt Altergott Amen Appelhans Deisel Dellos Derr Detterer Diehl Dierlam Dieser Dietz Ditmar Döll Dorn Dörr Dorsch Dortman Driess Dumler Eberhard Eberhardt Eberling Ebert Eckert Eckhardt Eckler Edel Eich Eichhorn Eichmann Eisele Eisenach Eisenhuth Eitenmüller Elsässer Engel Engelhardt Erck Erder Eüler Euler Eurich Ewig Faber Falkenstein Faust Fech Fein Fendel Feuerstein Fischer Göttmann Götz Graf Gramlich Grasmück Grosch Gross Grún Grünemeier Grünwald Gutherich Gutmann Gutscher Guttmann Hegele Hegwald Heidenreich Heimbüchner Hein Heinrich Heitzenreder Helbrecht Heldt Helfenbein Heller Helmuth Helwig Hempel Henkel Henn Herber Herdt Hergenheim Hergert Hessler Hettinger Hetzel Heusel Hieronymus Hildt Hill Kammerzell Kappel Kappes Kaucher Kechter Kembel Kempel Kexel Kiehn Kildau Kimmel Kinderknecht Kindsvater Kirschbaum Kissler Kister Klamm Klaus Kleiber Klein Kleinfelder Klink Kloberdanz Kloster Knaus Kniss Knödler Kober Koch Köhler Kohlmann Langlitz Lapp Laubhan Lauck Lauterbach Lederer Lederhos Legler Lehr Lei Leichner Leiker Lein Leinweber Leister Lenz Leonhardt Lerch Lesser Licht Lichtenberger Lichtenwald Linenberg Lingelbach Link Lipps Lissmann Litzenberger Mill Miltenberger Mohn Mohr Mohrlang Molko Moninger Morasch Moritz Morkel Müller Müller Müller Münster Müntermann Muth Mützig Näb Nafts Nagelschmidt Nazarenus Neubauer Neuberger Neuhard Nickel Niedecker Niedenthal Oberheim Oberitter Oblander Ochsenhirt Oldt Orth Ostertag Oswald Ott Pappenheim Pickelhaubt Pinnecker Plouqet Präfried Prasch Preisendorf Quindt Raab Rauh Rausch Ravensberg Rebuhn Reh Rehn Reifschneider Reimer Rein Reinhardt Reinick Reis Reiswig Reiter Reitz Repp Rettig Reuscher Reuss Reuter Richter Ries Saalfeld Sack Sauer Sauerbrey Schäfer Schreieck Schremser Schuh Schultheis Schultz Schwab Schwabauer Schwabenland Schwan Schwartz Schwartzkopf  Seib Steinbach Steinbrecher Stellwagen Stiehl Stoll Störger Stork Stössel Streck Stroh Strohmann Stromberger Stürtz Suppes Thierolf Traub Traudt Traut Trin Trippel Trupp Ubert Uhrich Ulrich Urbach Urban Usinger Utz Vogel Vogler Voigt Völck Volk Volz Wasmuth Wassen Wassinger Weber Weckesser Weidemann Weidhardt Weigandt Weisgerber Weisheim Weiss Weitz Weitzel Welsch Wentz Wenzel Wenzereich Werth Wiedemann Wiederspahn Wiegand Wilhelm Will Willmann Windecker Winkelhausen Wittwanger Wolff Würtz Zell Zentner Zieg Ziegler Zitzmann Zorn Zürckgiebel
+	}
+	callsigns = { }
+}
+GER_SGA = {
+	male = {
+		names = {
+			Adolf Alfred Anton Christian Dieter Emil Erich Erwin Felix Fritz Gabriel Gerhard
+			Gunther Hans Heinrich Heinz Helmuth Hermann Horst Joachim Karl Ludwig Marco
+			Markus Max Maximilian Otto Otto Paul Peter Philipp Ralph Samuel Staffan Theodor
+			Tobias Walter Wilhelm
+			Karl Willhelm Heinrich Hans Otto Hermann Paul Walther Friedrich Ernst Willi Fritz Max Franz Gustav August Johannes Johann Rudolph Emil Alfred Georg Albert Adolf Richard Erich Arthur Kurt Robert Josef Hugo Ludwig Bruno Bernhard Oskar Herbert Theodor Martin Peter Eduard Henri Werner Toni John Julius Christian Helmut Reinhold Erwin Ferdinand Gottlieb Siegfried
+		}
+	}
+	female = {
+		names = {
+			Jessica Emma Hanna Sofia Marie Hildegard
+			Anna Frida Marta Erna Emma Marie Gertrud Margarethe Maria Elisabeth Berta Elsa Helene Louise Johanna Hedwig Klara Minna Else Paula Ella Ida Wilhelmine Mathilde
+		}
+	}
+	surnames = {
+		Barkhorn Becker Behrmann Beisswenger Berglen Blum Brandt Brendel Dietrich
+		Duttmann Ehrler Fischer Graf Haas Hafner Hartmann Hoffmann Huber Kirschner Konig
+		Kraus Kuhn Lang Lehmann Lipfert Meyer Muller Rall Roth Schmidt Schneider Schulte
+		Schulz Sommer Stotz Sturm Vogt Wagner Weber Wilbs Winkler Winter Wolff Zimmermann
+		Adler Adolph Albach Albert Alles Alt Altergott Amen Appelhans Deisel Dellos Derr Detterer Diehl Dierlam Dieser Dietz Ditmar Döll Dorn Dörr Dorsch Dortman Driess Dumler Eberhard Eberhardt Eberling Ebert Eckert Eckhardt Eckler Edel Eich Eichhorn Eichmann Eisele Eisenach Eisenhuth Eitenmüller Elsässer Engel Engelhardt Erck Erder Eüler Euler Eurich Ewig Faber Falkenstein Faust Fech Fein Fendel Feuerstein Fischer Göttmann Götz Graf Gramlich Grasmück Grosch Gross Grún Grünemeier Grünwald Gutherich Gutmann Gutscher Guttmann Hegele Hegwald Heidenreich Heimbüchner Hein Heinrich Heitzenreder Helbrecht Heldt Helfenbein Heller Helmuth Helwig Hempel Henkel Henn Herber Herdt Hergenheim Hergert Hessler Hettinger Hetzel Heusel Hieronymus Hildt Hill Kammerzell Kappel Kappes Kaucher Kechter Kembel Kempel Kexel Kiehn Kildau Kimmel Kinderknecht Kindsvater Kirschbaum Kissler Kister Klamm Klaus Kleiber Klein Kleinfelder Klink Kloberdanz Kloster Knaus Kniss Knödler Kober Koch Köhler Kohlmann Langlitz Lapp Laubhan Lauck Lauterbach Lederer Lederhos Legler Lehr Lei Leichner Leiker Lein Leinweber Leister Lenz Leonhardt Lerch Lesser Licht Lichtenberger Lichtenwald Linenberg Lingelbach Link Lipps Lissmann Litzenberger Mill Miltenberger Mohn Mohr Mohrlang Molko Moninger Morasch Moritz Morkel Müller Müller Müller Münster Müntermann Muth Mützig Näb Nafts Nagelschmidt Nazarenus Neubauer Neuberger Neuhard Nickel Niedecker Niedenthal Oberheim Oberitter Oblander Ochsenhirt Oldt Orth Ostertag Oswald Ott Pappenheim Pickelhaubt Pinnecker Plouqet Präfried Prasch Preisendorf Quindt Raab Rauh Rausch Ravensberg Rebuhn Reh Rehn Reifschneider Reimer Rein Reinhardt Reinick Reis Reiswig Reiter Reitz Repp Rettig Reuscher Reuss Reuter Richter Ries Saalfeld Sack Sauer Sauerbrey Schäfer Schreieck Schremser Schuh Schultheis Schultz Schwab Schwabauer Schwabenland Schwan Schwartz Schwartzkopf  Seib Steinbach Steinbrecher Stellwagen Stiehl Stoll Störger Stork Stössel Streck Stroh Strohmann Stromberger Stürtz Suppes Thierolf Traub Traudt Traut Trin Trippel Trupp Ubert Uhrich Ulrich Urbach Urban Usinger Utz Vogel Vogler Voigt Völck Volk Volz Wasmuth Wassen Wassinger Weber Weckesser Weidemann Weidhardt Weigandt Weisgerber Weisheim Weiss Weitz Weitzel Welsch Wentz Wenzel Wenzereich Werth Wiedemann Wiederspahn Wiegand Wilhelm Will Willmann Windecker Winkelhausen Wittwanger Wolff Würtz Zell Zentner Zieg Ziegler Zitzmann Zorn Zürckgiebel
+	}
+	callsigns = { }
+}
+OST = {
+	male = {
+		names = {
+			Albert Ali Andrianafidisoa Andrianary Andre Andry Anicet Antoine Armand Azaly Benja Bruce Cecile Charles Christian Claude Desire Didier Dimitri Elie Emmanuel Erick Eugene Eusebe Fetra Fidelis Francisque Francois Frank
+			Fulgene Gabriel Gilles Guy Honore Jacques Jean "Jean-Patrick" Jerome Jerry Jo Joel Jonah Joseph Justin Laurent Mahasumpo Mamy Marc Marcel Mazinot Mily Monja Nicolas Norbert Rahajason Odon Omer Pascal Paulin Philibert
+			Philippe Pierre Pierrot Rainivoninahitriniony Rakoto Ralijaona Ramilison Raymond Regis Richard Sebastien Tantely Toto Toussaint Victor
+		}
+	}
+	female = {
+		names = {
+			Anziza Dally Elia Framboise Josiane Lalao Lila Mialy Michele Naka Nataly Nathalia Nicole Ninie Nirina Norovelomampionona Ranavalona Rasoherina Rosa Sennen Tojohanitra Vaiavy Zarah
+		}
+	}
+	surnames = {
+		Andria Andriamahazo Andriamanjatoarimanana Andriamirado Andrianarivo Bayle Benard Beriziky Besigara Botokeky Chila Clement Doniah Eidel Folin Frah Givazo Gommend Hubert Jaojoby Jaona Kame Laingo Lebel Manana Mangalaza
+		Manorohanta Marcoss Marofo Mwandjani Norbert Rabemahafaly Rabemananjara Rabemanantsoa Rabenala Rabetafika Rahajason Rajaonarivelo Rajoelina Rakotoarijanoa Rakotoarimanana Rakotomalala Rakotomanana Rakotomavo
+		Rakotondramanana Rakotoniaina Rakotoson Rakotovahiny Rakotozafy Ralaimongo Ramahatra Ramalalanirina Ramampy Ramanantsoa Ranaivo Ranaivoniarivo Randriantefy Ranjeva Rasoanaivo Rasolondraibe Ratianarivo Ratsifandrihamanana
+		Ratsimantsoa Ratsimiziva Ratsirahonana Ratsiraka Ravalomanana Ravelomanantsoa Raveloson Ravony Razafimahaleo Razafimahatrata Razafimbahiny Razafindramianda Razafindratandra Razanakolona Razanamasy Resampa Richard Roindefo
+		Salema Samazan Sana Schlesser Simon "de Dieu Soloniaina" Soloniaine Sylla Tholix Tsaralaza Tsiahoana Tsiranana Valentin Vali Vatomanga Vital Voavy Zafimahova Zafy Zozimar Zubir
+	}
+	callsigns = { }
+}
+MIT = {
+	male = {
+		names = {
+			Albert Ali Andrianafidisoa Andrianary Andre Andry Anicet Antoine Armand Azaly Benja Bruce Cecile Charles Christian Claude Desire Didier Dimitri Elie Emmanuel Erick Eugene Eusebe Fetra Fidelis Francisque Francois Frank
+			Fulgene Gabriel Gilles Guy Honore Jacques Jean "Jean-Patrick" Jerome Jerry Jo Joel Jonah Joseph Justin Laurent Mahasumpo Mamy Marc Marcel Mazinot Mily Monja Nicolas Norbert Rahajason Odon Omer Pascal Paulin Philibert
+			Philippe Pierre Pierrot Rainivoninahitriniony Rakoto Ralijaona Ramilison Raymond Regis Richard Sebastien Tantely Toto Toussaint Victor
+		}
+	}
+	female = {
+		names = {
+			Anziza Dally Elia Framboise Josiane Lalao Lila Mialy Michele Naka Nataly Nathalia Nicole Ninie Nirina Norovelomampionona Ranavalona Rasoherina Rosa Sennen Tojohanitra Vaiavy Zarah
+		}
+	}
+	surnames = {
+		Andria Andriamahazo Andriamanjatoarimanana Andriamirado Andrianarivo Bayle Benard Beriziky Besigara Botokeky Chila Clement Doniah Eidel Folin Frah Givazo Gommend Hubert Jaojoby Jaona Kame Laingo Lebel Manana Mangalaza
+		Manorohanta Marcoss Marofo Mwandjani Norbert Rabemahafaly Rabemananjara Rabemanantsoa Rabenala Rabetafika Rahajason Rajaonarivelo Rajoelina Rakotoarijanoa Rakotoarimanana Rakotomalala Rakotomanana Rakotomavo
+		Rakotondramanana Rakotoniaina Rakotoson Rakotovahiny Rakotozafy Ralaimongo Ramahatra Ramalalanirina Ramampy Ramanantsoa Ranaivo Ranaivoniarivo Randriantefy Ranjeva Rasoanaivo Rasolondraibe Ratianarivo Ratsifandrihamanana
+		Ratsimantsoa Ratsimiziva Ratsirahonana Ratsiraka Ravalomanana Ravelomanantsoa Raveloson Ravony Razafimahaleo Razafimahatrata Razafimbahiny Razafindramianda Razafindratandra Razanakolona Razanamasy Resampa Richard Roindefo
+		Salema Samazan Sana Schlesser Simon "de Dieu Soloniaina" Soloniaine Sylla Tholix Tsaralaza Tsiahoana Tsiranana Valentin Vali Vatomanga Vital Voavy Zafimahova Zafy Zozimar Zubir
+	}
+	callsigns = { }
+}
+WGA = {
+	male = {
+		names = {
+			Albert Ali Andrianafidisoa Andrianary Andre Andry Anicet Antoine Armand Azaly Benja Bruce Cecile Charles Christian Claude Desire Didier Dimitri Elie Emmanuel Erick Eugene Eusebe Fetra Fidelis Francisque Francois Frank
+			Fulgene Gabriel Gilles Guy Honore Jacques Jean "Jean-Patrick" Jerome Jerry Jo Joel Jonah Joseph Justin Laurent Mahasumpo Mamy Marc Marcel Mazinot Mily Monja Nicolas Norbert Rahajason Odon Omer Pascal Paulin Philibert
+			Philippe Pierre Pierrot Rainivoninahitriniony Rakoto Ralijaona Ramilison Raymond Regis Richard Sebastien Tantely Toto Toussaint Victor
+		}
+	}
+	female = {
+		names = {
+			Anziza Dally Elia Framboise Josiane Lalao Lila Mialy Michele Naka Nataly Nathalia Nicole Ninie Nirina Norovelomampionona Ranavalona Rasoherina Rosa Sennen Tojohanitra Vaiavy Zarah
+		}
+	}
+	surnames = {
+		Andria Andriamahazo Andriamanjatoarimanana Andriamirado Andrianarivo Bayle Benard Beriziky Besigara Botokeky Chila Clement Doniah Eidel Folin Frah Givazo Gommend Hubert Jaojoby Jaona Kame Laingo Lebel Manana Mangalaza
+		Manorohanta Marcoss Marofo Mwandjani Norbert Rabemahafaly Rabemananjara Rabemanantsoa Rabenala Rabetafika Rahajason Rajaonarivelo Rajoelina Rakotoarijanoa Rakotoarimanana Rakotomalala Rakotomanana Rakotomavo
+		Rakotondramanana Rakotoniaina Rakotoson Rakotovahiny Rakotozafy Ralaimongo Ramahatra Ramalalanirina Ramampy Ramanantsoa Ranaivo Ranaivoniarivo Randriantefy Ranjeva Rasoanaivo Rasolondraibe Ratianarivo Ratsifandrihamanana
+		Ratsimantsoa Ratsimiziva Ratsirahonana Ratsiraka Ravalomanana Ravelomanantsoa Raveloson Ravony Razafimahaleo Razafimahatrata Razafimbahiny Razafindramianda Razafindratandra Razanakolona Razanamasy Resampa Richard Roindefo
+		Salema Samazan Sana Schlesser Simon "de Dieu Soloniaina" Soloniaine Sylla Tholix Tsaralaza Tsiahoana Tsiranana Valentin Vali Vatomanga Vital Voavy Zafimahova Zafy Zozimar Zubir
+	}
+	callsigns = { }
+}
+SGA = {
+	male = {
+		names = {
+			Albert Ali Andrianafidisoa Andrianary Andre Andry Anicet Antoine Armand Azaly Benja Bruce Cecile Charles Christian Claude Desire Didier Dimitri Elie Emmanuel Erick Eugene Eusebe Fetra Fidelis Francisque Francois Frank
+			Fulgene Gabriel Gilles Guy Honore Jacques Jean "Jean-Patrick" Jerome Jerry Jo Joel Jonah Joseph Justin Laurent Mahasumpo Mamy Marc Marcel Mazinot Mily Monja Nicolas Norbert Rahajason Odon Omer Pascal Paulin Philibert
+			Philippe Pierre Pierrot Rainivoninahitriniony Rakoto Ralijaona Ramilison Raymond Regis Richard Sebastien Tantely Toto Toussaint Victor
+		}
+	}
+	female = {
+		names = {
+			Anziza Dally Elia Framboise Josiane Lalao Lila Mialy Michele Naka Nataly Nathalia Nicole Ninie Nirina Norovelomampionona Ranavalona Rasoherina Rosa Sennen Tojohanitra Vaiavy Zarah
+		}
+	}
+	surnames = {
+		Andria Andriamahazo Andriamanjatoarimanana Andriamirado Andrianarivo Bayle Benard Beriziky Besigara Botokeky Chila Clement Doniah Eidel Folin Frah Givazo Gommend Hubert Jaojoby Jaona Kame Laingo Lebel Manana Mangalaza
+		Manorohanta Marcoss Marofo Mwandjani Norbert Rabemahafaly Rabemananjara Rabemanantsoa Rabenala Rabetafika Rahajason Rajaonarivelo Rajoelina Rakotoarijanoa Rakotoarimanana Rakotomalala Rakotomanana Rakotomavo
+		Rakotondramanana Rakotoniaina Rakotoson Rakotovahiny Rakotozafy Ralaimongo Ramahatra Ramalalanirina Ramampy Ramanantsoa Ranaivo Ranaivoniarivo Randriantefy Ranjeva Rasoanaivo Rasolondraibe Ratianarivo Ratsifandrihamanana
+		Ratsimantsoa Ratsimiziva Ratsirahonana Ratsiraka Ravalomanana Ravelomanantsoa Raveloson Ravony Razafimahaleo Razafimahatrata Razafimbahiny Razafindramianda Razafindratandra Razanakolona Razanamasy Resampa Richard Roindefo
+		Salema Samazan Sana Schlesser Simon "de Dieu Soloniaina" Soloniaine Sylla Tholix Tsaralaza Tsiahoana Tsiranana Valentin Vali Vatomanga Vital Voavy Zafimahova Zafy Zozimar Zubir
+	}
+	callsigns = { }
+}
+KRD = {
+	male = {
+		names = {
+			Abdullah Abdulhamid Abdulkerim Abdulrahim Ahmet Akif Ali Arif
+			Bahaeddin Bekir Cemal Cevad Celaleddin Cevdet Daud Edhem Emin Enver
+			Fahri Fevzi Ferid Fuat Hafiz Hamza Halil Halim Hasan Hayrullah Husrev
+			Ibrahim Iskender Ismet Izzet Kamil Kazim Kemal Lutfi
+			Mahmut Mehmet Mithat Muhtar Murat Musa Mustafa
+			Namik Nazim Nurettin Nuri Numan Omar Osman
+			Pertev Rauf Receb Reshad Refet Rifat Riza
+			Sabaheddin Said Selim Shevket Shukru Suleyman
+			Talat Tevfik Vefik Yusuf Yunus Ziya Ziyauddin
+		 }
+	}
+	female = {
+		names = {
+			Bozçin Canan Ceylan Dunya Dilber Dilek Emine Esin Fatma Firuze
+			Fatima Gulay Gulbahar Gulfem Leyla Mala Mansure Merve Mutlu Nagihan
+			Nergis Neslihan Nilufer Nur Peksen Terkhen Samur Sarica Umay
+		}
+	}
+	surnames = {
+		Altay Karabekir Cakmak Gürman Orbay Subasi Erkilet Koval Omurtak Özsü Atli Gökberk
+
+	}
+	callsigns = { }
+}
+PRV = {
+	male = {
+		names = {
+			Nangklao Mongkut Rama Chulalongkorn Chao Vajiravudh Prajadhipok Naritsaranuwatiwong Phya Plaek
+		  }
+	}
+	female = {
+		names = { "Amporn" "Chanarong" "Sri Suriyothai" "Panjapapee" "Komol" }
+	}
+	surnames = {
+		Suriyawongse Saovabha Chichalerm Nitithada Phonphayuhasena
+
+	 }
+	callsigns = { }
+}
+NAT = {
+	male = {
+		names = {
+			Sarel Rudolf Andries Hendrik Piet Racheltjie Dirkie Siener Koos Danie Christiaan Louis Petrus Paul Eugene Joubert
+		  }
+	}
+	female = {
+		names = { Iminathi Minenhle Rethabile Bokamoso Karabo Amogelang Tshegofatso Lesedi }
+	}
+	surnames = { Cilliers Botha Joubert Kruger Duquesne Potgieter "van Rensburg" "de la Rey" Theron "de Wet" Pretorius Retief "de Beer" Uys }
+	callsigns = { }
+}
+GPI = {
+	male = {
+		names = {
+			Adriaan Albert Anthony Antonius Berend Bodo Carsten Christiaan Cornelis Dirk Ferdinand Freek Frits Gerard Godfried Govert Hendrik Henri Jacob Jacobus Jan "Jan Willem" Johan Johannes Laurens Mathias Matthijs Nicolaas Peter Petrus Philippus Pieter Quirinus Sijmen Theodorus Tjerk Willem
+		 }
+	}
+
+	female = {
+		names = { Coba Corrie Frieda Hannie Helena Ina Jet Joke Miep Reina Truus }
+	}
+
+	surnames = {
+	Boers "'t Mannetje" Best "Bischoff van Heemskerk" "de Visser" "den Hollander" "den Ouden" "Jacometti" "van den Bent" "van den Briel" "van den Hof" "van der Bijl" "van Helsdingen" "van Liempd" "van Setten" "van Voorst tot Voorst" "van Zinnicq Bergmann" "Wittert van Hoogland" Bosch Bruggink Bruinier Buijs Buurman Carstens "den Breejen" Elias Folmer Giesen Ham Harberts Hilberdink Hoogewerff Hoving Jaapies Janssen Jolles Kaak Kraak Krouwel Kuiper Landzaat Leegstra Lukkien Maas Migchelbrink Reijnierse Rijnders Roelofsen Sandberg Scherpenhuijzen Schippers Steen Tebrunsvelt Varwijk Verhoef Visscher Vos Winkelman
+	  }
+}
+DBR = {
+	male = {
+		names = {
+			Afonso Antônio Artur Augusto Aurélio Benjamin Cândido Carlos Celso Custódio
+			Delfim Deodoro Eduardo Emílio Epitácio Ernesto Fábio Fernando Filipe Floriano
+			"Francisco de Paula" "Francisco Xavier" Federico Gaspar Gastão Getúlio Henrique Hermes Humberto Isaías
+			João Joaquim José Júlio Juscelino Luís Manuel "Marco Antônio" Mário Miguel
+			Nereu Nilo Paulo Pedro Prudente Silviano Tancredo Urbano Venceslau Vital
+		  }
+	}
+	female = {
+		names = { Aldara Beatriz Berengaria Branca Blanche Constance Estevainha Stephania Fruilhe Guiomar Joana Leonor Margarida Maria Sancha Teresa Constança }
+	}
+	surnames = {
+		Barreto Bernardes Bittencourt Brandão Bras "Cabral da Silva" Caldwell Constant Costa "da Camara"
+		"da Costa" "da Fonseca" "de Aguiar" "de Barros" "de Beaurepaire-Rohan" "de Bragança" "de Carvalho" "de Itapevi" "de Lima e Silva" "de Melo"
+		"de Noronha" "de Oliveira" "de Orleans" "de Souza Neto" "de Suruf" Dutra Fragoso Frontin Galvão Jordão
+		Labatut Lopes Maciel Mallet Marques "Marques de Sousa" Maurity Moreira Osório Peixoto
+		Pena Pessoa Pinto Rondon "Saldanha da Gama" Santos Soares Tavares Vargas Wandenkolk
+	}
+	callsigns = { }
+}
+FBR = {
+	male = {
+		names = {
+			Afonso Antônio Artur Augusto Aurélio Benjamin Cândido Carlos Celso Custódio
+			Delfim Deodoro Eduardo Emílio Epitácio Ernesto Fábio Fernando Filipe Floriano
+			"Francisco de Paula" "Francisco Xavier" Federico Gaspar Gastão Getúlio Henrique Hermes Humberto Isaías
+			João Joaquim José Júlio Juscelino Luís Manuel "Marco Antônio" Mário Miguel
+			Nereu Nilo Paulo Pedro Prudente Silviano Tancredo Urbano Venceslau Vital
+		  }
+	}
+	female = {
+		names = { Aldara Beatriz Berengaria Branca Blanche Constance Estevainha Stephania Fruilhe Guiomar Joana Leonor Margarida Maria Sancha Teresa Constança }
+	}
+	surnames = {
+		Barreto Bernardes Bittencourt Brandão Bras "Cabral da Silva" Caldwell Constant Costa "da Camara"
+		"da Costa" "da Fonseca" "de Aguiar" "de Barros" "de Beaurepaire-Rohan" "de Bragança" "de Carvalho" "de Itapevi" "de Lima e Silva" "de Melo"
+		"de Noronha" "de Oliveira" "de Orleans" "de Souza Neto" "de Suruf" Dutra Fragoso Frontin Galvão Jordão
+		Labatut Lopes Maciel Mallet Marques "Marques de Sousa" Maurity Moreira Osório Peixoto
+		Pena Pessoa Pinto Rondon "Saldanha da Gama" Santos Soares Tavares Vargas Wandenkolk
+	}
+	callsigns = { }
+}
+CBR = {
+	male = {
+		names = {
+			Afonso Antônio Artur Augusto Aurélio Benjamin Cândido Carlos Celso Custódio
+			Delfim Deodoro Eduardo Emílio Epitácio Ernesto Fábio Fernando Filipe Floriano
+			"Francisco de Paula" "Francisco Xavier" Federico Gaspar Gastão Getúlio Henrique Hermes Humberto Isaías
+			João Joaquim José Júlio Juscelino Luís Manuel "Marco Antônio" Mário Miguel
+			Nereu Nilo Paulo Pedro Prudente Silviano Tancredo Urbano Venceslau Vital
+		  }
+	}
+	female = {
+		names = { Aldara Beatriz Berengaria Branca Blanche Constance Estevainha Stephania Fruilhe Guiomar Joana Leonor Margarida Maria Sancha Teresa Constança }
+	}
+	surnames = {
+		Barreto Bernardes Bittencourt Brandão Bras "Cabral da Silva" Caldwell Constant Costa "da Camara"
+		"da Costa" "da Fonseca" "de Aguiar" "de Barros" "de Beaurepaire-Rohan" "de Bragança" "de Carvalho" "de Itapevi" "de Lima e Silva" "de Melo"
+		"de Noronha" "de Oliveira" "de Orleans" "de Souza Neto" "de Suruf" Dutra Fragoso Frontin Galvão Jordão
+		Labatut Lopes Maciel Mallet Marques "Marques de Sousa" Maurity Moreira Osório Peixoto
+		Pena Pessoa Pinto Rondon "Saldanha da Gama" Santos Soares Tavares Vargas Wandenkolk
+	}
+	callsigns = { }
+}
+ABR = {
+	male = {
+		names = {
+			Afonso Antônio Artur Augusto Aurélio Benjamin Cândido Carlos Celso Custódio
+			Delfim Deodoro Eduardo Emílio Epitácio Ernesto Fábio Fernando Filipe Floriano
+			"Francisco de Paula" "Francisco Xavier" Federico Gaspar Gastão Getúlio Henrique Hermes Humberto Isaías
+			João Joaquim José Júlio Juscelino Luís Manuel "Marco Antônio" Mário Miguel
+			Nereu Nilo Paulo Pedro Prudente Silviano Tancredo Urbano Venceslau Vital
+		  }
+	}
+	female = {
+		names = { Aldara Beatriz Berengaria Branca Blanche Constance Estevainha Stephania Fruilhe Guiomar Joana Leonor Margarida Maria Sancha Teresa Constança }
+	}
+	surnames = {
+		Barreto Bernardes Bittencourt Brandão Bras "Cabral da Silva" Caldwell Constant Costa "da Camara"
+		"da Costa" "da Fonseca" "de Aguiar" "de Barros" "de Beaurepaire-Rohan" "de Bragança" "de Carvalho" "de Itapevi" "de Lima e Silva" "de Melo"
+		"de Noronha" "de Oliveira" "de Orleans" "de Souza Neto" "de Suruf" Dutra Fragoso Frontin Galvão Jordão
+		Labatut Lopes Maciel Mallet Marques "Marques de Sousa" Maurity Moreira Osório Peixoto
+		Pena Pessoa Pinto Rondon "Saldanha da Gama" Santos Soares Tavares Vargas Wandenkolk
+	}
+	callsigns = { }
+}
+IRK = {
+	male = {
+		names = { Karim
+			"Abd Allah" "Abd al-Karim" "Abd al-Malik" "Abd al-Qadir" "Abd al-Rahman" Ahmad Ali
+			Fawzi Fuad Halil Hasan Hisham Ibrahim Ishaq Iskandar Jamal Kamil Khalid
+			Muhammad Mustafa "Nur al-Din" "Sa'd al-Din" Salim Shukri
+			Tawfiq Umar Uthman Yahya Yusuf Zafir
+		 }
+	}
+	female = {
+		names = {
+			Badr Fatimah Acenith Alia Amunet Andali Asanet Asenath Asenet Azenet Badiat Cena Fatima Halima
+			Jamila Khadija Majida Mariam Maria Nabila Nura Radiya Rana Sacmis Safiya
+			Samira Suhaila Tawaret Taweret Titi Thuriya Zara Zahra Zahra
+		}
+	}
+	surnames = { Muammar "al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi"
+			"al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami"
+			"ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" "ibn Ali"
+			"ibn Fuad" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja'far" "ibm Kamil" "ibn Khalid"
+			"ibn Muhammad" "ibn Mustafa" "ibn Salim"
+			"ibn Umar" "ibn Uthman" "ibn Yusuf"
+
+	}
+	callsigns = { }
+}
+WAC = {
+	male = {
+		names = {
+			Sarel Rudolf Andries Hendrik Piet Racheltjie Dirkie Siener Koos Danie Christiaan Louis Petrus Paul Eugene Joubert
+		  }
+	}
+	female = {
+		names = { Iminathi Minenhle Rethabile Bokamoso Karabo Amogelang Tshegofatso Lesedi }
+	}
+	surnames = { Cilliers Botha Joubert Kruger Duquesne Potgieter "van Rensburg" "de la Rey" Theron "de Wet" Pretorius Retief "de Beer" Uys }
+	callsigns = { }
+}

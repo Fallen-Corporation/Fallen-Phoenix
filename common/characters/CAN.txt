@@ -1,0 +1,15 @@
+characters = {
+	CAN_W_L_Mackenzie_King = {
+		name = CAN_W_L_Mackenzie_King
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/CAN_W_L_Mackenzie_King.png"
+			}
+		}
+		country_leader = {
+			ideology = liberal_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+}

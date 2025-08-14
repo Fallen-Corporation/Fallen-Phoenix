@@ -1,0 +1,30 @@
+characters={
+
+	GER_otto_wels={
+		name=GER_otto_wels
+		portraits={
+			civilian={
+				large="gfx/leaders/GER/portrait_germany_otto_wels.png"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat_subtype
+			expire = "1965.1.1.1"
+			traits = { resolute_social_democrat }
+		}
+	}
+	
+	GER_Erich_Ludendorff ={
+		name=GER_Erich_Ludendorff
+		portraits={
+			civilian={
+				large="gfx/leaders/GER/GER_Erich_Ludendorff.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1965.1.1.1"
+			traits = { }
+		}
+	}
+}

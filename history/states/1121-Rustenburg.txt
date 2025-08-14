@@ -1,0 +1,35 @@
+
+state={
+	id=1121
+	name="STATE_1121"
+	resources={
+		steel=11.000
+		chromium=53.000
+	}
+
+	history={
+		owner = SAF
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 5
+			air_base = 3
+
+		}
+		
+		add_core_of = SAF
+
+		victory_points = {
+			2213 2
+		}
+
+	}
+
+	provinces={
+		2213 5217
+	}
+	manpower=2002
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

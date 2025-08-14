@@ -1,0 +1,13 @@
+spriteTypes = {
+	# Events
+	spriteType = {
+		name = GFX_report_event_generic_schutztruppe_firing
+		textureFile = "gfx/event_pictures/report_event_generic_schutztruppe_firing.dds"
+	}
+
+	# News events
+	spriteType = {
+		name = GFX_news_event_generic_schutztruppe_firing
+		textureFile = "gfx/event_pictures/news_event_generic_schutztruppe_firing.dds"
+	}
+}

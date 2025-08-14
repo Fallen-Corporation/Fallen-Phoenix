@@ -1,0 +1,55 @@
+﻿capital = 277
+
+OOB = "MEX_1936"
+
+set_country_flag = MEX_bandits
+
+ every_state = {
+                    limit = {
+                        OR = {
+						state= 1140
+						state= 1139
+						state= 1141
+                        }
+                    }
+                    possible_core = yes
+                }
+				
+				
+
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	tech_support = 1
+	tech_recon = 1
+	gw_artillery = 1
+}
+
+add_ideas = {
+	communist_international_council
+	MEX_loose_party_alliance
+	MEX_banditry
+}
+
+set_politics = {
+	ruling_party = radical_socialist
+	last_election = "1928.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+recruit_character = MEX_jesus_magon
+set_popularities = {
+	national_socialism = 0
+	extreme_nationalism = 0
+	despotism = 0
+	authoritarian_democracy = 0
+	conservative_democracy = 12
+	liberal_democracy = 21
+	socialism = 13
+	radical_socialist = 35
+	communism = 5
+	national_communism = 14
+}
+
+set_convoys = 5
+

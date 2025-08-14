@@ -1,0 +1,34 @@
+state = {
+	id = 1179
+	name = STATE_1179
+
+	manpower = 88879
+	state_category = pastoral
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG6
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG6
+		}
+
+		victory_points = {
+			1181 1 # Goma
+		}
+		victory_points = {
+			13694 2 # Bukavu
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1181 13694
+	}
+
+	local_supplies = 0.0
+}

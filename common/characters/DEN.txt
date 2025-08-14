@@ -1,0 +1,15 @@
+characters = {
+	DEN_Peter_Rochegune_Munch = {
+        name = DEN_Peter_Rochegune_Munch
+        portraits = {
+            civilian = {
+				large = "gfx/leaders/DEN/DEN_Peter_Rochegune_Munch.png"
+			}
+        }
+		country_leader={
+			ideology=liberal_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+    }
+}

@@ -1,0 +1,49 @@
+venezuelan_colombian_unionism = {
+	 
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		OR = {
+			TAG = COL
+			TAG = VEN
+		}
+	}
+	visible = {
+		VEN = {
+			is_in_faction_with = COL
+		}
+	}
+} 
+
+COL_remil = {
+	 
+	priority = 9
+	icon = GFX_category_icon
+
+	allowed = {
+		tag = COL
+	}
+	visible = {
+		any_owned_state = {
+			is_demilitarized_zone = yes
+		}
+		has_completed_focus = COL_reintegrate_insurgents
+	}
+}
+
+COL_PN_factionalism_cat = {
+	 
+	priority = 12
+	icon = GFX_category_icon
+
+	allowed = {
+		tag = COL
+	}
+
+	visible = {
+		has_power_balance = {
+			id = COL_PN_factionalism
+		}
+	}
+} 

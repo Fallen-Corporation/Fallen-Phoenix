@@ -1,0 +1,30 @@
+state = {
+	id = 896
+	name = STATE_896
+
+	manpower = 1002788 # Was 188600
+	state_category = pastoral
+
+	history = {
+		owner = POR
+		add_core_of = EA2
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA2
+		}
+
+		victory_points = {
+			2120 1 # Beira
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2120 5155 12935 
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,16 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_USA_Economic_Crash_Banner"
+		texturefile = "gfx/texticons/banners/USA/USA_Economic_Crash.png"
+		legacy_lazy_load = no
+	}
+
+	spriteType = {
+		name = "GFX_USA_Coporate_Influence_Banner"
+		texturefile = "gfx/texticons/banners/USA/USA_Coporate_Influence.png"
+		legacy_lazy_load = no
+	}
+
+
+}

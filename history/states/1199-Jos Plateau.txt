@@ -1,0 +1,31 @@
+state = {
+	id = 1199
+	name = STATE_1199
+
+	manpower = 568700
+	state_category = pastoral
+
+	history = {
+		owner = WAC
+		add_core_of = WAC
+		add_core_of = NG5
+		set_variable = {
+			var = THIS.revolt_country
+			value = NG5
+		}
+
+		victory_points = {
+			3181 1 # Jos
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		3181
+	}
+
+	local_supplies = 0.0
+}

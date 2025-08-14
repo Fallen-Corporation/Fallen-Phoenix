@@ -1,0 +1,2887 @@
+focus_tree={
+
+	id = TRU_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SIA
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+
+	continuous_focus_position = { x = 10000 y = 10000 }
+
+	focus = {
+		id = SIA_thai_national_development
+		icon = GFX_goal_GEN_education
+		#relative_position_id = 
+		x = 7
+		y = 0
+		#prerequisite = { focus =  }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.03
+			custom_effect_tooltip = SIA_newline
+			unlock_decision_category_tooltip = SIA_thai_national_development_cat
+			custom_effect_tooltip = SIA_newline
+			add_popularity = { ideology = despotism popularity = 0.06 }
+			add_popularity = { ideology = liberal_democracy popularity = 0.03 }
+			add_popularity = { ideology = socialism popularity = 0.03 }
+		}
+	}
+	
+	focus = {
+		id = SIA_reduce_farmer_taxes
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_thai_national_development
+		x = -6
+		y = 1
+		prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_rural_subsidy_increase
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_reduce_farmer_taxes
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_reduce_farmer_taxes }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_promote_agrotourism
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_reduce_farmer_taxes
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_reduce_farmer_taxes }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_develop_the_kho_rong_kloen_lae
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_thai_national_development
+		x = -3
+		y = 1
+		prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_upgrade_our_equipment
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_develop_the_kho_rong_kloen_lae
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_develop_the_kho_rong_kloen_lae }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_revamp_the_kota_bharu_shipyards
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_upgrade_our_equipment
+		x = -2
+		y = 1
+		prerequisite = { focus = SIA_upgrade_our_equipment }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_invest_in_the_royal_thai_airforce
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_upgrade_our_equipment
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_upgrade_our_equipment }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_potent_military_industries
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_revamp_the_kota_bharu_shipyards
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_invest_in_the_royal_thai_airforce }
+		prerequisite = { focus = SIA_revamp_the_kota_bharu_shipyards }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_rapid_government-directed_industrialisation
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_thai_national_development
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_invest_in_urban_industries
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rapid_government-directed_industrialisation
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_rapid_government-directed_industrialisation }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_udyokkamakam_nai_muang
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_invest_in_urban_industries
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_invest_in_urban_industries }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_nationalisation_of_farmlands
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rapid_government-directed_industrialisation
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_rapid_government-directed_industrialisation }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_adopt_western_farming_techniques
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_nationalisation_of_farmlands
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_nationalisation_of_farmlands }
+		mutually_exclusive = { focus = SIA_adopt_chinese_farming_techniques }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_adopt_chinese_farming_techniques
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_nationalisation_of_farmlands
+		x = 2
+		y = 1
+		prerequisite = { focus = SIA_nationalisation_of_farmlands }
+		mutually_exclusive = { focus = SIA_adopt_western_farming_techniques }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_further_naval_expansion_in_malay_peninsula
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_thai_national_development
+		x = 3
+		y = 1
+		prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_airports_outside_bangkok
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_further_naval_expansion_in_malay_peninsula
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_further_naval_expansion_in_malay_peninsula }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_introduce_limited_workers_rights
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_thai_national_development
+		x = 6
+		y = 1
+		prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_new_cambodian_workshops
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_introduce_limited_workers_rights
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_introduce_limited_workers_rights }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_reduce_national_working_hours
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_introduce_limited_workers_rights
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_introduce_limited_workers_rights }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_accept_german_economic_advice
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_new_cambodian_workshops
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_reduce_national_working_hours }
+		prerequisite = { focus = SIA_new_cambodian_workshops }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { has_government = GER }
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_a_new_decade_in_the_land_of_temples
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_thai_national_development
+		x = 10
+		y = 0
+		#prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_hail_king_prajadhipok
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_a_new_decade_in_the_land_of_temples
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_a_new_decade_in_the_land_of_temples }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_new_succession_laws
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_hail_king_prajadhipok
+		x = 2
+		y = 1
+		prerequisite = { focus = SIA_hail_king_prajadhipok }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_state_of_the_kingdom_address
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_hail_king_prajadhipok
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_hail_king_prajadhipok }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_kings_reform_program
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_state_of_the_kingdom_address
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_state_of_the_kingdom_address }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_a_king_of_the_people
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_state_of_the_kingdom_address
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_state_of_the_kingdom_address }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_crack_down_on_royal_corruption
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_state_of_the_kingdom_address
+		x = 3
+		y = 1
+		prerequisite = { focus = SIA_state_of_the_kingdom_address }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_national_industrialisation_program
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_kings_reform_program
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_the_kings_reform_program }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_small_step_into_the_future
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_kings_reform_program
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_the_kings_reform_program }
+		prerequisite = { focus = SIA_a_king_of_the_people }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_founding_of_thammasat_university
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_a_king_of_the_people
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_a_king_of_the_people }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_coup_of_1932
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_a_new_decade_in_the_land_of_temples
+		x = 6
+		y = 0
+		#prerequisite = { focus = SIA_a_new_decade_in_the_land_of_temples }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_troublesome_days_in_siam
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_coup_of_1932
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_the_coup_of_1932 }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_compromise_with_the_cliques
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_troublesome_days_in_siam
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_troublesome_days_in_siam }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_stop_the_national_unrest
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_troublesome_days_in_siam
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_troublesome_days_in_siam }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_restoration_of_peace_in_the_empire
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_stop_the_national_unrest
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_stop_the_national_unrest }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_kings_decree
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_compromise_with_the_cliques
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_stop_the_national_unrest }
+		prerequisite = { focus = SIA_compromise_with_the_cliques }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_aftermath
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_kings_decree
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_the_kings_decree }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_father_of_democracy
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_thai_national_development
+		x = 0
+		y = 5
+		#prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_write_the_constitution_of_1932
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_father_of_democracy
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_the_father_of_democracy }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_khana_ratsadons_government
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_write_the_constitution_of_1932
+		x = -3
+		y = 1
+		prerequisite = { focus = SIA_write_the_constitution_of_1932 }
+		mutually_exclusive = { focus = SIA_pridi_banyoming_cabinet }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_political_restructuring
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_khana_ratsadons_government
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_khana_ratsadons_government }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_purge_left_and_right_extremists
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_political_restructuring
+		x = -3
+		y = 1
+		prerequisite = { focus = SIA_political_restructuring }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_announce_first_elections
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_political_restructuring
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_political_restructuring }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_winner_takes_it_all
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_political_restructuring
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_political_restructuring }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_exile_khana_extremists
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_political_restructuring
+		x = 3
+		y = 1
+		prerequisite = { focus = SIA_political_restructuring }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_center_and_the_center
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_announce_first_elections
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_announce_first_elections }
+		prerequisite = { focus = SIA_winner_takes_it_all }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_elect_a_party_president
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_winner_takes_it_all
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_announce_first_elections }
+		prerequisite = { focus = SIA_winner_takes_it_all }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_hold_the_election
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_center_and_the_center
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_center_and_the_center }
+		prerequisite = { focus = SIA_elect_a_party_president }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_pridi_banyoming_cabinet
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_write_the_constitution_of_1932
+		x = 3
+		y = 1
+		prerequisite = { focus = SIA_write_the_constitution_of_1932 }
+		mutually_exclusive = { focus = SIA_khana_ratsadons_government }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_crowns_compromise
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_pridi_banyoming_cabinet
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_pridi_banyoming_cabinet }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_siamese_civic_revival
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_crowns_compromise
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_the_crowns_compromise }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_oath_of_2475_reaffirmed
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_crowns_compromise
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_the_crowns_compromise }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_land_reform_through_legal_means
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_siamese_civic_revival
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_siamese_civic_revival }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_chakri_doctrine
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_siamese_civic_revival
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_siamese_civic_revival }
+		prerequisite = { focus = SIA_oath_of_2475_reaffirmed }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_educate_the_monarchs_people
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_oath_of_2475_reaffirmed
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_oath_of_2475_reaffirmed }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_and_the_loser_has_to_fall
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_chakri_doctrine
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_the_chakri_doctrine }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_winds_of_change
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_father_of_democracy
+		x = 10
+		y = 1
+		#prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_curtains_on_the_revolution
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_winds_of_change
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_winds_of_change }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_rule_by_constitution_not_consent
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_curtains_on_the_revolution
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_curtains_on_the_revolution }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_diplomacy_through_legitimacy
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_curtains_on_the_revolution
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_curtains_on_the_revolution }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_reform_the_ministry_of_justice
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rule_by_constitution_not_consent
+		x = -1
+		y = 2
+		prerequisite = { focus = SIA_rule_by_constitution_not_consent }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_a_civilian_army_of_clerks
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rule_by_constitution_not_consent
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_rule_by_constitution_not_consent }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_no_need_for_an_empire
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_diplomacy_through_legitimacy
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_diplomacy_through_legitimacy }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_asian_statesmens_circle
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_diplomacy_through_legitimacy
+		x = 1
+		y = 2
+		prerequisite = { focus = SIA_diplomacy_through_legitimacy }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_a_wealthy_future_for_everyone
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_a_civilian_army_of_clerks
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_a_civilian_army_of_clerks }
+		prerequisite = { focus = SIA_no_need_for_an_empire }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_end_of_the_revolution
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_winds_of_change
+		x = 6
+		y = 0
+		#prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_appoint_direk_jayanama
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_end_of_the_revolution
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_the_end_of_the_revolution }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_technocratic_development_plan
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_appoint_direk_jayanama
+		x = -2
+		y = 1
+		prerequisite = { focus = SIA_appoint_direk_jayanama }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_rig_the_national_assembly
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_appoint_direk_jayanama
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_appoint_direk_jayanama }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_education_before_expansion
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rig_the_national_assembly
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_rig_the_national_assembly }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_treaty_of_southeast_sovereigns
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rig_the_national_assembly
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_rig_the_national_assembly }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_strength_in_isolation
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rig_the_national_assembly
+		x = 3
+		y = 1
+		prerequisite = { focus = SIA_rig_the_national_assembly }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_send_envoys_to_the_empire
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_treaty_of_southeast_sovereigns
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_treaty_of_southeast_sovereigns }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_president_of_the_people
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_send_envoys_to_the_empire
+		x = -2
+		y = 1
+		prerequisite = { focus = SIA_send_envoys_to_the_empire }
+		prerequisite = { focus = SIA_education_before_expansion }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_suppress_political_dissent
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_send_envoys_to_the_empire
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_send_envoys_to_the_empire }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}focus = {
+		id = SIA_khana_radicals
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_end_of_the_revolution
+		x = 11
+		y = -1
+		#prerequisite = { focus = SIA_thai_national_development }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_proletariat_of_the_khana
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_khana_radicals
+		x = -3
+		y = 1
+		prerequisite = { focus = SIA_khana_radicals }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_national_press_act
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_khana_radicals
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_khana_radicals }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_fate_of_the_royal_family
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_national_press_act
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_the_national_press_act }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_fate_of_the_empire
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_national_press_act
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_the_national_press_act }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_a_revolution_in_chains
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_proletariat_of_the_khana
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_proletariat_of_the_khana }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_establish_the_PRC
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_a_revolution_in_chains
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_a_revolution_in_chains }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_purge_the_moderates
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_establish_the_PRC
+		x = -3
+		y = 1
+		prerequisite = { focus = SIA_establish_the_PRC }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_mobilise_the_worker_battalions
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_establish_the_PRC
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_establish_the_PRC }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_socialist_education
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_establish_the_PRC
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_establish_the_PRC }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_crush_the_shadow_state
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_mobilise_the_worker_battalions
+		x = -2
+		y = 1
+		prerequisite = { focus = SIA_mobilise_the_worker_battalions }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_from_mekong_to_malacca
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_mobilise_the_worker_battalions
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_mobilise_the_worker_battalions }
+		prerequisite = { focus = SIA_the_socialist_education }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_export_the_revolution
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_socialist_education
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_mobilise_the_worker_battalions }
+		prerequisite = { focus = SIA_the_socialist_education }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_war_college_of_the_revolution
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_socialist_education
+		x = 2
+		y = 1
+		prerequisite = { focus = SIA_mobilise_the_worker_battalions }
+		prerequisite = { focus = SIA_the_socialist_education }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_siam_is_the_vanguard
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_from_mekong_to_malacca
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_from_mekong_to_malacca }
+		prerequisite = { focus = SIA_export_the_revolution }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_november_rain
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_siam_is_the_vanguard
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_siam_is_the_vanguard }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_soul_of_siam
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_khana_radicals
+		x = 3
+		y = 1
+		prerequisite = { focus = SIA_khana_radicals }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_a_new_thai_identity
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_soul_of_siam
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_the_soul_of_siam }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_revive_the_state_council
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_a_new_thai_identity
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_a_new_thai_identity }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_national_dress_act
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_a_new_thai_identity
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_a_new_thai_identity }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_temples_and_guns
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_revive_the_state_council
+		x = -2
+		y = 1
+		prerequisite = { focus = SIA_revive_the_state_council }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_pure_schools_pure_hearts
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_revive_the_state_council
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_revive_the_state_council }
+		prerequisite = { focus = SIA_the_national_dress_act }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_resotre_bureaucratic_harmony
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_national_dress_act
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_revive_the_state_council }
+		prerequisite = { focus = SIA_the_national_dress_act }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_suppress_the_reds
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_national_dress_act
+		x = 2
+		y = 1
+		prerequisite = { focus = SIA_the_national_dress_act }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_mandala_must_return
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_pure_schools_pure_hearts
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_pure_schools_pure_hearts }
+		prerequisite = { focus = SIA_resotre_bureaucratic_harmony }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_asian_path
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_mandala_must_return
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_the_mandala_must_return }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_greater_thai_authority
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_the_mandala_must_return
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_the_mandala_must_return }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_council_of_peoples
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_khana_radicals
+		x = 10
+		y = -1
+		#prerequisite = { focus = SIA_the_coup_of_1932 }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_end_the_ramas_rule
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_council_of_peoples
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_council_of_peoples }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_draft_the_peoples_constitution
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_end_the_ramas_rule
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_end_the_ramas_rule }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_balance_the_army_and_civil_power
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_draft_the_peoples_constitution
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_draft_the_peoples_constitution }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_constitutional_council_of_siam
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_draft_the_peoples_constitution
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_draft_the_peoples_constitution }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_national_economic_plan
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_balance_the_army_and_civil_power
+		x = -1
+		y = 1
+		prerequisite = { focus = SIA_balance_the_army_and_civil_power }
+		prerequisite = { focus = SIA_constitutional_council_of_siam }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_rural_reforms_and_land_distribution
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_national_economic_plan
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_national_economic_plan }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_strength_through_neutrality
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_balance_the_army_and_civil_power
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_balance_the_army_and_civil_power }
+		prerequisite = { focus = SIA_constitutional_council_of_siam }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_unite_the_thai_peoples
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_strength_through_neutrality
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_strength_through_neutrality }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_peoples_militia_corps
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_constitutional_council_of_siam
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_balance_the_army_and_civil_power }
+		prerequisite = { focus = SIA_constitutional_council_of_siam }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_khana_council_intelligence_bureau
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_peoples_militia_corps
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_peoples_militia_corps }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_found_the_southeast_asian_league
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_rural_reforms_and_land_distribution
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SIA_rural_reforms_and_land_distribution
+			focus = SIA_unite_the_thai_peoples
+		}
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_technocrats_over_aristocrats
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_unite_the_thai_peoples
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = SIA_khana_council_intelligence_bureau
+			focus = SIA_unite_the_thai_peoples
+		}
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_pridis_vision
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_found_the_southeast_asian_league
+		x = 1
+		y = 1
+		prerequisite = { focus = SIA_technocrats_over_aristocrats }
+		prerequisite = { focus = SIA_found_the_southeast_asian_league }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	focus = {
+		id = SIA_the_eternal_father_of_the_constitution
+		icon = GFX_goal_GEN_education
+		relative_position_id = SIA_pridis_vision
+		x = 0
+		y = 1
+		prerequisite = { focus = SIA_pridis_vision }
+		
+		cost = 7
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	
+}

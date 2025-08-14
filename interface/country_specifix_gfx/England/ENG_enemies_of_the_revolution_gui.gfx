@@ -1,0 +1,18 @@
+spriteTypes = {
+	spriteType = { 
+		name = "GFX_eng_eotr_bg"
+		texturefile = "gfx/interface/EnglandEnemiesOfTheRevolution/Background.png"
+	}
+	spriteType = { 
+		name = "GFX_eng_eotr_Baldwin"
+		texturefile = "gfx/interface/EnglandEnemiesOfTheRevolution/Baldwin.png"
+	}
+	spriteType = {  
+		name = "GFX_eng_eotr_Bishop"
+		texturefile = "gfx/interface/EnglandEnemiesOfTheRevolution/Bishop.png"
+	} 
+	spriteType = { 
+		name = "GFX_eng_eotr_MacDonalds"
+		texturefile = "gfx/interface/EnglandEnemiesOfTheRevolution/MacDonalds.png"
+	}
+}

@@ -1,0 +1,31 @@
+state = {
+	id = 1196
+	name = STATE_1196
+
+	manpower = 1831435
+	state_category = wasteland
+	
+	history = {
+		owner = WAC
+		add_core_of = WAC
+		add_core_of = NG3
+		set_variable = {
+			var = THIS.revolt_country
+			value = NG3
+		}
+
+		victory_points = {
+			10820 1 # Yola
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		4889 4997 10820
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,142 @@
+defined_text = { 
+	name = COL_dependency_sl
+
+	
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_dependence_var
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_french_dependence_1
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_dependence_var
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_french_dependence_2
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_dependence_var
+					value = 3
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_french_dependence_3
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_dependence_var
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_french_dependence_4
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_dependence_var
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_french_dependence_5
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_dependence_var
+					value = 6
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_french_dependence_6
+	}
+}
+defined_text = { 
+	name = COL_eco_crisis_sl
+
+	
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_eco_var
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_economic_crisis_1
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_eco_var
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_economic_crisis_2
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_eco_var
+					value = 3
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_economic_crisis_3
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_eco_var
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_economic_crisis_4
+	}
+	text = {
+		trigger = {
+			COL = {
+				check_variable = {
+					var = COL.COL_eco_var
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		localization_key = COL_economic_crisis_5
+	}
+}

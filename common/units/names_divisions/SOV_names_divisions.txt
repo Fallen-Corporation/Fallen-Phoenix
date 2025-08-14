@@ -1,0 +1,117 @@
+SOV_INF_01 = {
+	name = "Infantry division"
+
+	for_countries = { SOV }
+
+	can_use = { always = yes }
+
+	division_types = { "Infantry" }
+
+
+	fallback_name = "%d-aya Pekhotnaya dyviziya"
+
+	ordered ={
+		1 = { "Pervaya pekhotnaya dyviziya" }
+	}
+}
+
+SOV_MTT_01 = {
+	name = "Mountain division"
+
+	for_countries = { SOV }
+
+	can_use = { always = yes }
+
+	division_types = { "mountaineers" }
+
+
+	fallback_name = "%d-aya Gorskaya dyviziya"
+
+	ordered ={
+		1 = { "Pervaya gorskaya dyviziya" }
+	}
+}
+
+SOV_MOT_01 = {
+	name = "Motorized division"
+
+	for_countries = { SOV }
+
+	can_use = { always = yes }
+
+	division_types = { "Motorized" }
+
+
+	fallback_name = "%d-aya Motorizovanaya Dyviziya"
+
+	ordered ={
+		1 = { "Pervaya motorizovanaya Dyviziya" }
+	}
+}
+
+SOV_CAV_01 = {
+	name = "Cavalry division"
+
+	for_countries = { SOV }
+
+	can_use = { always = yes }
+
+	division_types = { "Cavalry" }
+
+
+	fallback_name = "%d-aya Kavaleriyskaya Dyviziya"
+
+	ordered ={
+		1 = { "Pervaya kavaleriyskaya Dyviziya" }
+	}
+}
+
+SOV_PAR_01 = {
+	name = "Paratrooper division"
+
+	for_countries = { SOV }
+
+	can_use = { always = yes }
+
+	division_types = { "Paratrooper" }
+
+
+	fallback_name = "%d-aya Desantnaya Dyviziya"
+
+	ordered ={
+		1 = { "Pervaya desantnaya Dyviziya" }
+	}
+}
+SOV_GTC_01 = 
+{
+	name = "Guards Tanks"
+
+	for_countries = { SOV }
+
+	can_use = { always = yes }
+
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { SOV_INF_01 }
+
+	fallback_name = "%dya Gvds. Tankovaya Korpus"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%dya Gvds. Tankovaya Korpus" }
+		2 = { "%dya 'Tatsinskaya' Gvds. Tank. Korpus" }
+		3 = { "%dya Gvds. Tankovaya Korpus" }
+		4 = { "%dya 'Kantemirovskaya' Gvds. Tank. Korpus" }
+		5 = { "%dya Gvds. Tankovaya Korpus" }
+		6 = { "%dya Gvds. Tankovaya Korpus" }
+		7 = { "%dya Gvds. Tankovaya Korpus" }
+		8 = { "%dya Gvds. Tankovaya Korpus" }
+		9 = { "%dya Gvds. Tankovaya Korpus" }
+		10 = { "%dya 'Uralsko-Lvovskaya' Gvds. Tank. Korpus" }
+		11 = { "%dya Gvds. Tankovaya Korpus" }
+		12 = { "%dya Gvds. Tankovaya Korpus" }
+	}
+}

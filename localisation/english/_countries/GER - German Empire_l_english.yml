@@ -1,0 +1,25 @@
+﻿l_english:
+ ## PARTIES ##
+ GER_national_socialism_party: "CSP"
+ GER_national_socialism_party_long: "Christlich-soziale Partei"
+ GER_extreme_nationalism_party: "DvP"
+ GER_extreme_nationalism_party_long: "Deutsche Volkspartei"
+ GER_despotism_party: "DRP"
+ GER_despotism_party_long: "Deutsche Reichspartei"
+ GER_authoritarian_democracy_party: "DkP"
+ GER_authoritarian_democracy_party_long: "Deutschkonservative Partei"
+ GER_conservative_democracy_party: "DZP"
+ GER_conservative_democracy_party_long: "Deutsche Zentrumspartei"
+ GER_liberal_democracy_party: "NLP"
+ GER_liberal_democracy_party_long: "Nationalliberale Partei"
+ GER_socialism_party: "SPD - FVP"
+ GER_socialism_party_long: "Sozialdemokratische Union" # Sozialdemokratische Partei Deutschlands + Fortschrittliche Volkspartei
+ # GER_radical_socialist_party: ""
+ # GER_radical_socialist_party_long: ""
+ # GER_communism_party: "Vanguardism"
+ # GER_communism_party_long: "Vanguardism"
+ # GER_national_communism_party: "National Communism"
+ # GER_national_communism_party_long: "National Communism"
+
+ ## MISC ##
+ GER_central_powers: "WeltBund"

@@ -1,0 +1,605 @@
+﻿###########################
+# Austrian Events
+###########################
+
+add_namespace = Austria
+
+
+country_event = {
+	id = austria.1
+	title = austria.1.t
+	desc = austria.1.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = austria.1.a
+			88 = {
+			set_demilitarized_zone = yes
+			add_core_of = POL
+			remove_core_of = AUS
+			force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = POL
+				}
+				start_resistance = POL
+			add_compliance = 30
+			add_resistance = 40
+			}
+			990 = {
+			set_demilitarized_zone = yes
+				add_core_of = UKR
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = UKR
+				}
+				start_resistance = UKR
+				add_compliance = 30
+			add_resistance = 40
+			}
+			80 = {
+			set_demilitarized_zone = yes
+				add_core_of = ROM
+				add_core_of = UKR
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = ROM
+				}
+				start_resistance = ROM
+				add_compliance = 30
+			add_resistance = 40
+			}
+			89 = {
+			set_demilitarized_zone = yes
+				add_core_of = UKR
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = UKR
+				}
+				start_resistance = UKR
+				add_compliance = 30
+			add_resistance = 40
+			}
+			91 = {
+			set_demilitarized_zone = yes
+				add_core_of = POL
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = POL
+				}
+				start_resistance = POL
+				add_compliance = 30
+				
+			add_resistance = 40
+			}
+			1059 = {
+			set_demilitarized_zone = yes
+				add_core_of = POL
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = POL
+				}
+				start_resistance = POL
+				add_compliance = 30
+				
+			add_resistance = 40
+			}
+			991 = {
+			set_demilitarized_zone = yes
+				add_core_of = POL
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = POL
+				}
+				start_resistance = POL
+				add_compliance = 30
+			add_resistance = 40
+			}
+			992 = {
+			set_demilitarized_zone = yes
+				add_core_of = POL
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = POL
+				}
+				start_resistance = POL
+				add_compliance = 30
+			add_resistance = 40
+			}
+			993 = {
+			set_demilitarized_zone = yes
+				add_core_of = POL
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = POL
+				}
+				start_resistance = POL
+				add_compliance = 30
+			add_resistance = 40
+			}
+			994 = {
+			set_demilitarized_zone = yes
+				add_core_of = POL
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = POL
+				}
+				start_resistance = POL
+				add_compliance = 30
+			add_resistance = 40
+			}
+			995 = {
+			set_demilitarized_zone = yes
+				add_core_of = ROM
+				remove_core_of = AUS
+				force_enable_resistance = { 
+					clear = no
+					occupier = AUS
+					occupied = ROM
+				}
+				start_resistance = ROM
+				add_compliance = 30
+			add_resistance = 40
+			}
+			
+			
+			country_event = { days = 20 id = austria.2 }
+	}
+}
+country_event = {
+	id = austria.2
+	title = austria.2.t
+	desc = austria.2.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = austria.2.a
+		88 = {
+			remove_from_array = {
+				array = POL.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = POL
+		}
+		990 = {
+			remove_from_array = {
+				array = UKR.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = UKR
+		}
+		80 = {
+			remove_from_array = {
+				array = ROM.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = ROM
+		}
+		89 = {
+			remove_from_array = {
+				array = UKR.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = UKR
+		}
+		91 = {
+			remove_from_array = {
+				array = POL.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = POL
+		}
+		1059 = {
+			remove_from_array = {
+				array = POL.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = POL
+		}
+		991 = {
+			remove_from_array = {
+				array = POL.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = POL
+		}
+		992 = {
+			remove_from_array = {
+				array = POL.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = POL
+		}
+		993 = {
+			remove_from_array = {
+				array = POL.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = POL
+		}
+		994 = {
+			remove_from_array = {
+				array = POL.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = POL
+		}
+		995 = {
+			remove_from_array = {
+				array = ROM.possiblecores
+				value = THIS.id
+			}
+			set_demilitarized_zone = no
+			transfer_state_to = ROM
+		}
+		country_event = { days = 5 id = austria.3 }
+	}
+}
+
+country_event = {
+	id = austria.3
+	title = austria.3.t
+	desc = austria.3.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = austria.3.a
+		HUN = {
+			leave_faction = yes
+			add_ideas = no_customs_union
+			set_cosmetic_tag = HUN_free_hungary
+		}
+		end_puppet = HUN
+		declare_war_on = {
+			target = HUN
+			type = annex_everything
+		}
+		
+		country_event = { days = 3 id = austria.7 }
+		country_event = { days = 5 id = austria.4 }
+		country_event = { days = 31 id = austria.5 }
+		country_event = { days = 43 id = austria.8 }
+	}
+}
+country_event = {
+	id = austria.4
+	title = austria.4.t
+	desc = austria.4.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		dismantle_faction = yes
+		name = austria.4.a
+		end_puppet = YUG
+		declare_war_on = {
+			target = YUG
+			type = annex_everything
+		}
+		set_global_flag = austrian_collapse
+		set_global_flag = se_austrian_collapse
+		YUG = {
+			country_event = yugoslavia.1
+			
+			add_ideas = EEC_member
+			add_popularity = {
+				ideology = extreme_nationalism
+				popularity = 0.25
+			}
+			add_popularity = {
+				ideology = despotism
+				popularity = 0.21
+			}
+			white_peace = HUN
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = YUG_yugoslavia
+			set_capital = {
+				state = 107
+				remember_old_capital = no
+			}
+			set_politics = {
+				ruling_party = extreme_nationalism
+				elections_allowed = no
+				last_election = "190.12.17"
+				election_frequency = 48
+			}
+			retire_country_leader = yes
+			add_country_leader_role = {
+				character = YUG_Alexander_I
+				promote_leader = yes
+				country_leader = {
+					ideology = extreme_nationalism_subtype
+					expire = "1965.1.1.1"
+					traits = {  }
+				}
+			}
+		}
+		country_event = { days = 31 id = austria.6 }
+		
+	}
+}
+country_event = {
+	id = austria.5
+	title = austria.5.t
+	desc = austria.5.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		trigger = {
+			NOT = {
+				43 = {
+					is_controlled_by = AUS
+				}
+			}
+		}
+		
+		name = austria.5.a
+		white_peace = HUN
+		HUN = {
+			country_event = { days = 6 id = hungary.1 }
+		}
+		982 = {
+			transfer_state_to = AUS
+			remove_core_of = HUN
+		}
+		70 = {
+			transfer_state_to = AUS
+			remove_core_of = HUN
+		}
+		70 = {
+			possible_core = yes
+		}
+	}
+	option = {
+		name = austria.5.b
+		trigger = {
+			43 = {
+				is_controlled_by = AUS
+			}
+		}
+		annex_country = {
+			target = HUN
+			transfer_troops = no
+		}
+	}
+}
+country_event = {
+	id = austria.6
+	title = austria.6.t
+	desc = austria.6.d
+	picture = GFX_report_event_polish_tanks_02
+	
+ 
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		trigger = {
+			NOT = {
+				107 = {
+					is_controlled_by = AUS
+				}
+			}
+		}
+		name = austria.6.a
+		white_peace = YUG
+		
+		
+	}
+	option = {
+		name = austria.6.b
+		trigger = {
+			107 = {
+				is_controlled_by = AUS
+			}
+		}
+		annex_country = {
+			target = YUG
+			transfer_troops = no
+		}
+	}
+}
+country_event = {
+	id = austria.7
+	title = austria.7.t
+	desc = austria.7.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = austria.7.a
+		850 = {
+			set_demilitarized_zone = no
+			transfer_state_to = ITA
+			remove_core_of = AUS
+		}
+		39 = {
+			set_demilitarized_zone = no
+			transfer_state_to = ITA
+		}
+		736 = {
+			set_demilitarized_zone = no
+			transfer_state_to = ITA
+			add_core_of = ITA
+			remove_core_of = AUS
+		}
+		852 = {
+			set_demilitarized_zone = no
+			transfer_state_to = ITA
+			add_core_of = ITA
+			remove_core_of = AUS
+		}
+		853 = {
+			set_demilitarized_zone = no
+			transfer_state_to = ITA
+			add_core_of = ITA
+			
+		}
+		163 = {
+			set_demilitarized_zone = no
+			transfer_state_to = ITA
+		}
+		736 = {
+			possible_core = yes
+		}
+		852 = {
+			possible_core = yes
+		}
+		850 = {
+			possible_core = yes
+		}
+	}
+}
+country_event = {
+	id = austria.8
+	title = austria.8.t
+	desc = austria.8.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = austria.8.a
+		9 = {
+			set_demilitarized_zone = yes
+			remove_core_of = AUS
+		}
+		75 = {
+			set_demilitarized_zone = yes
+			remove_core_of = AUS
+		}
+		69 = {
+			set_demilitarized_zone = yes
+			remove_core_of = AUS
+		}
+		74 = {
+			set_demilitarized_zone = yes
+			remove_core_of = AUS
+		}
+		72 = {
+			set_demilitarized_zone = yes
+			remove_core_of = AUS
+		}
+		country_event = { days = 31 id = austria.9 }
+		AUS = {
+			for_loop_effect = {
+				start = 1
+				end = 34
+				random_country_division = { 
+					destroy_unit = yes
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = austria.9
+	title = austria.9.t
+	desc = austria.9.d
+	picture = GFX_report_event_polish_tanks_02
+	
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = austria.9.a
+		every_state = {
+			limit = {
+				OR = {
+					is_core_of = CZE
+				}
+			}
+			possible_core = yes
+		}
+		9 = {
+			set_demilitarized_zone = no
+			transfer_state_to = CZE
+		}
+		75 = {
+			set_demilitarized_zone = no
+			transfer_state_to = CZE
+		}
+		69 = {
+			set_demilitarized_zone = no
+			transfer_state_to = CZE
+		}
+		74 = {
+			set_demilitarized_zone = no
+			transfer_state_to = CZE
+		}
+		72 = {
+			set_demilitarized_zone = no
+			transfer_state_to = CZE
+		}
+		set_cosmetic_tag = AST_collapse
+		puppet = CZE
+		GER = { 
+			add_to_faction = AUS 
+		}
+		CZE = { 
+			set_cosmetic_tag = CZE_AUS
+			set_politics = {
+				ruling_party = conservative_democracy
+				elections_allowed = no
+				last_election = "1930.1.1"
+				election_frequency = 48
+			}
+			set_popularities = {
+				national_socialism = 0
+				extreme_nationalism = 6
+				despotism = 10
+				authoritarian_democracy = 16 
+				conservative_democracy = 18
+				liberal_democracy = 18
+				socialism = 16
+				radical_socialist = 10
+				communism = 6
+				national_communism = 0
+			}
+		}
+	}
+}

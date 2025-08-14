@@ -1,0 +1,17 @@
+characters = {
+	POR_oscar_carmona = {
+		name = POR_oscar_carmona
+		portraits = {
+			civilian = {
+				large = GFX_portrait_POR_oscar_carmona
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = 1951.4.18.1
+			traits = {
+				autocratic_ruler
+			}
+		}
+	}
+}

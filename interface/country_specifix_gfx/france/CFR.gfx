@@ -1,0 +1,11 @@
+spriteTypes = {	
+ #  IDEAS
+ #  IDEAS
+ #  IDEAS
+ #  IDEAS
+ #  IDEAS
+	spriteType = {
+		name = "GFX_idea_CFR_Exiled_Governament"
+		texturefile = "gfx/interface/ideas/FRA/CFR_the_Exiles.png"
+	}
+}

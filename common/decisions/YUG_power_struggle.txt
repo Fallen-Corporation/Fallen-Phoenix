@@ -1,0 +1,144 @@
+YUG_balance_of_power = {
+	YUG_establish_communication_lines = {
+		icon = GFX_empty
+		priority = 90
+		visible = {
+			tag = YUG
+		}
+		available = {
+			tag = YUG
+		}
+		cost = 50
+		fire_only_once = no
+		days_remove = 15
+		days_re_enable = 15
+		remove_effect = {
+			add_power_balance_value = {
+				id = YUG_power_balance
+				value = -0.05
+			}
+		}
+	 }
+	 YUG_assasinate_goverment_officials = {
+		icon = GFX_empty
+		priority = 85
+		visible = { 
+			tag = YUG
+		 }
+		 available = {
+			tag = YUG
+		 }	 
+		 cost = 100
+		 days_re_enable = 25
+		 days_remove = 10
+		 fire_only_once = no
+		 remove_effect = {
+			add_power_balance_value = {
+				id = YUG_power_balance
+				value = -0.1
+			}
+		  }
+	}
+	YUG_storm_goverment_buildings = {
+		icon = GFX_empty
+		priority = 80
+		visible = { 
+			tag = YUG
+		}
+		available = {
+			tag = YUG
+		}
+		cost = 150
+		fire_only_once = no
+		days_remove = 50
+		days_re_enable = 50
+		remove_effect = {
+			add_power_balance_value = {
+				id = YUG_power_balance
+				value = -0.15
+			}
+		}	 
+	 }
+	 YUG_communist_coup = {
+		       icon = GFX_empty
+               days_mission_timeout = 35
+			   visible = {
+			   tag = YUG
+			  }
+			  available = {
+				has_completed_focus = YUG_communism
+				tag = YUG
+			  }
+			  activation = {
+				power_balance_value = {
+					id = YUG_power_balance
+					value < -0.74 
+				}
+				tag = YUG
+			  }
+			   fire_only_once = no
+			   timeout_effect = {
+				start_civil_war = {
+					ideology = authoritarian_democracy
+				}
+				set_politics = {
+					 ruling_party = communism
+				}
+				remove_power_balance = {
+					id = YUG_power_balance
+				}
+			}
+	}
+	     #debug decisions
+		 YUG_very_left_side = {
+			icon = GFX_empty
+			days_remove = 0
+			visible = {
+			}
+			days_remove = 0
+			activation = {
+				is_debug = yes
+			}
+			remove_effect = {
+				add_power_balance_value = {
+					id = YUG_power_balance
+					value = -2
+				}
+			}
+		  }
+		  YUG_very_left_right = {
+			icon = GFX_empty
+			days_remove = 0
+			visible = {
+			}
+			activation = {
+				is_debug = yes
+				
+			}
+			remove_effect = {
+				add_power_balance_value = {
+					id = YUG_power_balance
+					value = 2
+				}
+			}
+		  }
+		           #end debug
+
+				   YUG_goverment_authority_complete = {
+					icon = GFX_empty
+					days_remove = 0
+					visible = {
+					}
+					activation = {
+						is_power_balance_in_range = {
+							id = YUG_power_balance
+							range = YUG_further_right_side_range
+						}
+					}
+					remove_effect = {
+						remove_power_balance = {
+							id = YUG_power_balance
+						}
+					}
+				    }
+}

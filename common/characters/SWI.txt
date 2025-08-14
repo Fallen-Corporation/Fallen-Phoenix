@@ -1,0 +1,30 @@
+characters={
+	SWI_federal_assembly={
+		name=SWI_federal_assembly
+		portraits={
+			civilian={
+				large=GFX_portrait_SWI_federal_assembly
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=social_conservative_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=liberal_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=social_democrat_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

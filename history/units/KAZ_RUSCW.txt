@@ -1,0 +1,101 @@
+division_template = {
+	name = "Kazaki"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 0 y = 1 }
+		cavalry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+		cavalry = { x = 2 y = 0 }
+		cavalry = { x = 2 y = 1 }
+		cavalry = { x = 2 y = 2 }
+	}
+}
+
+units = {
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.9
+		start_equipment_factor = 1
+		location = 10253
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.8
+		start_equipment_factor = 1
+		location = 10253
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 4523
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 10312
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 10312
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 1668
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 4333
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 12594
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 7708
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 1312
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 10508
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 4374
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 7337
+	}
+	division= {
+		division_template = "Kazaki"	
+		start_experience_factor = 0.4
+		start_equipment_factor = 1
+		location = 7711
+	}
+}

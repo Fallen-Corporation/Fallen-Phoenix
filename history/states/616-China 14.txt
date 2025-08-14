@@ -1,0 +1,29 @@
+state = {
+	id = 616
+	name = "STATE_616"
+
+	history = {
+		owner = PRC
+		add_core_of = PRC
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+		}
+
+		victory_points = {
+			8127 2 #Yinchuan
+		}
+
+	}
+
+	provinces = {
+		1630 5057 7511 8055 8127 10724 12750 12776 7803
+	}
+	manpower = 1077600
+	buildings_max_level_factor = 1.000
+	state_category = town
+
+	local_supplies = 0.0 
+}

@@ -1,0 +1,17 @@
+characters={
+	IRK_Ja_far_al-Askari ={
+		name=IRK_Ja_far_al-Askari
+		portraits={
+			civilian={
+				large=gfx/leaders/IRK/IRK_JafarPashalAskari.png
+			}
+		}
+		country_leader={
+			ideology=liberal_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+}

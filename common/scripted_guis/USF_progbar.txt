@@ -1,0 +1,18 @@
+scripted_gui = {
+	USF_mormon_bar_gui = {
+		context_type = decision_category
+		window_name = "USF_mormon_bar_gui"
+
+		visible = {
+		}
+
+		effects = {
+		}
+
+		properties = {
+			USF_morman_progbar = {
+				frame = mormon_percent_var
+			}
+		}
+	}
+}

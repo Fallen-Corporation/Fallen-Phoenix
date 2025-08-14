@@ -1,0 +1,16 @@
+characters={
+	SYR_auth_governament = {
+		name = SYR_auth_governament
+		portraits = {
+			civilian = {
+				large = gfx/leaders/SYR/SYR_auth_governament.png
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1953.3.1.1"
+			traits={  }
+			id = -1
+		}
+	}
+}

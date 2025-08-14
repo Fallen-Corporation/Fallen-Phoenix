@@ -1,0 +1,67 @@
+america_custom_stuff = {		
+	macarthur_portrait = {
+
+		icon = GFX_decision_icon_default		
+		available = {
+			always = yes
+		}
+		visible = {
+			AND = {
+				is_ai = no
+				has_country_leader = {
+					character = USA_Douglas_MacArthur
+					ruling_only = yes
+				}
+			}
+		}
+
+		complete_effect = {
+			country_event = USA_Custom.1
+		}
+	}
+}
+
+USF_mormon_resistance_category = {
+	increase_test = {
+
+		icon = GFX_decision_icon_default		
+		available = {
+
+		}
+		visible = {
+
+		}
+
+		complete_effect = {
+			
+		}
+		remove_effect = {
+			if = {
+				limit = {
+					check_variable = { mormon_percent_var < 100 }
+				}
+				add_to_variable = {
+					var = mormon_percent_var
+					value = 10
+				}
+			}
+		}
+	}
+}
+
+USF_balance_of_power_category = {
+	time_running_out = {
+		activation = {
+			ROOT = {
+				or = {
+					has_completed_focus = USF_Side_Macarthur
+					has_completed_focus = USF_Side_Bradley
+				}
+			}
+		}
+		days_mission_timeout = 100
+		timeout_effect = {
+			
+		}
+	}
+}

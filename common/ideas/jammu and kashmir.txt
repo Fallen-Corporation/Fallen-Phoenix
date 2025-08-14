@@ -1,0 +1,21 @@
+ideas = {
+
+
+	country = {
+		JAK_ghosts_of_the_past = {
+			picture = idea_eng_the_sun_never_sets
+			
+			allowed = {
+			original_tag = JAK 
+			}
+            allowed_civil_war = {
+			}
+			removal_cost = -1
+			
+			modifier = {
+			  stability_factor = -0.05
+
+			}
+	    }
+    }
+} 

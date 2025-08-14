@@ -1,0 +1,19 @@
+state = {
+	id = 775
+	name = STATE_775
+
+	manpower = 15360 # wAS 18744
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = LBA
+		add_core_of = LBA
+	}
+
+	provinces = {
+		4902 5136 7987 10893 13693 13696 13699 13701 13730
+	}
+
+	local_supplies = 1.0
+}

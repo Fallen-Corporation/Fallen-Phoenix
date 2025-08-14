@@ -1,0 +1,167 @@
+capital = 1166
+
+set_research_slots = 2
+
+oob = "COL_1930"
+
+set_technology = {
+	tech_support = 1		
+	infantry_weapons = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	basic_train = 1
+}
+
+# ------------------ BOP
+set_power_balance = {
+	id = COL_PN_factionalism
+    set_value = 0.25
+}
+
+# ------------------ BOP
+set_country_flag = COL_leftist_crisis
+
+# ------------------ CHARACTERS
+recruit_character = COL_Jose_Camacho_Carreno
+recruit_character = COL_Laureano_Gomez_Castro
+recruit_character = COL_Pedro_Ramos
+recruit_character = COL_Alfredo_Vasquez_Cobo
+
+# ------------------ VARIABLES
+
+# Military
+set_variable = {
+    var = COL_military_atk
+    value = -0.15
+}
+set_variable = {
+    var = COL_military_def
+    value = -0.05
+}
+set_variable = {
+    var = COL_military_spd
+    value = 0
+}
+set_variable = {
+    var = COL_military_exp
+    value = 0
+}
+set_variable = {
+    var = COL_military_org
+    value = -0.1
+}
+set_variable = {
+	var = COL_military_pp_gain
+	value = 0
+}
+set_variable = {
+	var = COL_military_research
+	value = 0
+}
+
+# Economy
+set_variable = {
+	var = COL_ec_pp
+	value = -0.25
+}
+set_variable = {
+	var = COL_ec_cg
+	value = 0.5
+}
+set_variable = {
+	var = COL_ec_st
+	value = -0.5
+}
+set_variable = {
+	var = COL_ec_cs
+	value = -0.5
+}
+set_variable = {
+	var = COL_ec_infr
+	value = 0
+}
+set_variable = {
+	var = COL_ec_fo
+	value = -0.25
+}
+set_variable = {
+	var = COL_ec_research
+	value = -0.15
+}
+
+# ------------------ IDEAS
+add_ideas = {
+	french_phoenix_membership
+	COL_FARC
+	COL_factionalism
+}
+
+COL = {
+	add_dynamic_modifier = {
+		modifier = COL_economic_crisis
+	}
+	add_dynamic_modifier = {
+		modifier = COL_military
+	}
+}
+
+# ------------------ POSSIBLE CORES
+every_state = {
+	limit = {
+		OR = {
+			state= 489
+			state= 304
+			state= 685
+			state= 1038
+		}
+	}
+	possible_core = yes
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "By Blood Alone" }
+	}
+	set_technology = {
+		early_fighter = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+	}
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+
+# ------------------ POLITICS
+set_convoys = 10
+set_politics = {
+	ruling_party = extreme_nationalism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	national_communism = 2
+	communism = 4
+	radical_socialist = 6
+	socialism = 3
+	liberal_democracy = 14
+	conservative_democracy = 13
+	authoritarian_democracy = 17
+	despotism = 13
+	extreme_nationalism = 23
+	national_socialism = 5
+}

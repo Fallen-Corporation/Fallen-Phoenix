@@ -1,0 +1,16 @@
+characters = {
+	Brazilian_Anarchy = {
+		name = Anarchy
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/_anarchies/Brazilian_Anarchy.png"
+			}
+		}
+		country_leader = {
+			ideology = anarchist
+			expire = "1965.1.1.1"
+			traits = {  }
+			id = -1
+		}
+	}
+}

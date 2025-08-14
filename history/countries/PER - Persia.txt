@@ -1,0 +1,92 @@
+﻿capital = 266
+
+oob = "PER_1930"
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		set_air_oob = "PER_1930_air_bba"
+	else = {
+		set_air_oob = "PER_1930_air_legacy"
+		set_technology = {
+			early_fighter = 1
+			CAS1 = 1
+
+		}
+	}
+}
+
+every_state = {
+	
+	limit = {
+		OR = {
+			state = 352
+			state = 800
+			state = 676
+			state = 1095
+			state = 675
+			state = 656
+			state = 291
+			state = 232
+			state = 821
+			state = 229
+			state = 1094
+			state = 1093
+			state = 742
+			state = 1069
+			state = 405
+			state = 830
+			state = 831
+			state = 584
+			state = 832
+			state = 444
+			is_core_of = AFG
+		}
+	}
+	possible_core = yes
+}
+
+set_stability = 0.3
+set_war_support = 0.7
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_trucks = 1
+	gw_artillery = 1
+}
+
+add_ideas = {
+#	victory_in_the_sgtwper
+#	PER_german_persian_oil_company
+#	PER_army_1_focus
+#	PER_monarchist_resistance
+#	PER_disloyal_military
+#	PER_traditional_islam_gov
+#	islam_religion
+#	PER_agrarian_society
+#	PER_dream
+}
+
+recruit_character = PER_Ahmad_Shah_Qajar
+recruit_character = PER_commie_junta
+
+set_convoys = 10
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	national_socialism = 0
+	extreme_nationalism = 0
+	despotism = 25
+	authoritarian_democracy = 75
+	conservative_democracy = 0
+	liberal_democracy = 0
+	socialism = 0
+	radical_socialist = 0
+	communism = 0
+	national_communism = 0
+}

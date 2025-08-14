@@ -1,0 +1,34 @@
+state = {
+	id = 548
+	name = STATE_548
+
+	manpower = 1674829 # Was 3515625
+	state_category = pastoral
+	resources = {
+		rubber = 3 # was: 4
+	}
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = UGA
+		set_variable = {
+			var = THIS.revolt_country
+			value = UGA
+		}
+
+		victory_points = {
+			12989 1 # Kampala
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		3854 7088 12929 12989 
+	}
+
+	local_supplies = 0.0
+}

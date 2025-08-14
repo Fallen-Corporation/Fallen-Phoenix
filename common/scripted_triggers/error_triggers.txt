@@ -1,0 +1,285 @@
+is_literally_china = {
+	always = no
+}
+wuw_HUN_does_not_have_trianon = {
+	always = no
+}
+NOR_AAT = {
+	always = no
+}
+ITA_is_northern_designer = {
+	always = no
+}
+ITA_is_southern_designer = {
+	always = no
+}
+NOR_johan_ludwig_mowinckel = {
+	always = no
+}
+SPR_scw_in_progress = {
+	always = no
+}
+nuclear_reactor_heavy_water = {
+	always = no
+}
+is_raj_or_raj_inheritor = {
+	always = no
+}
+NORDIC_basic_joint_trigger = {
+	always = no
+}
+HABSBURG_is_a_habsburg_viable_nation = {
+	always = no
+}
+SOV_is_right_opposition = {
+	always = no
+}
+SOV_is_left_opposition = {
+	always = no
+}
+has_air_academy = {
+	always = no
+}
+has_air_force_command = {
+	always = no
+}
+has_military_academy = {
+	always = no
+}
+has_overlord = {
+	always = no
+}
+ITA_is_northern_designer_improved = {
+	always = no
+}
+ITA_is_southern_designer_improved = {
+	always = no
+}
+has_naval_academy = {
+	always = no
+}
+should_have_any_unique_medals_trigger = {
+	always = no
+}
+GER_is_RKU_state = {
+	always = no
+}
+GER_is_RKO_state = {
+	always = no
+}
+GER_is_RKG_state = {
+	always = no
+}
+GER_is_RKN_state = {
+	always = no
+}
+GER_is_RKB_state = {
+	always = no
+}
+GER_is_RKK_state = {
+	always = no
+}
+GER_is_RKT_state = {
+	always = no
+}
+GER_is_RK_south_urals_state = {
+	always = no
+}
+GER_is_additional_RKT_xinjang_state = {
+	always = no
+}
+GER_is_RKM_state = {
+	always = no
+}
+GER_is_soviet_greater_finland_state = {
+	always = no
+}
+GER_is_additional_soviet_greater_finland_state = {
+	always = no
+}
+GER_is_RK_north_urals_state = {
+	always = no
+}
+GER_is_RK_west_yenisei_state = {
+	always = no
+}
+GER_is_additional_RKM_siberia_state = {
+	always = no
+}
+GER_is_RKH_state = {
+	always = no
+}
+GER_is_GEN_state = {
+	always = no
+}
+GER_is_east_GEN_state = {
+	always = no
+}
+GER_is_RKI_state = {
+	always = no
+}
+GER_is_RKC_state = {
+	always = no
+}
+GER_is_north_RKC_state = {
+	always = no
+}
+GER_is_far_north_RKC_state = {
+	always = no
+}
+GER_is_south_RKC_state = {
+	always = no
+}
+GER_is_RGB_state = {
+	always = no
+}
+GER_is_RGB_ireland_state = {
+	always = no
+}
+GER_is_RNA_state = {
+	always = no
+}
+GER_is_RKA_state = {
+	always = no
+}
+GER_is_additional_RKA_state = {
+	always = no
+}
+GER_is_RKV_state = {
+	always = no
+}
+GER_is_RAN_state = {
+	always = no
+}
+GER_is_RCO_state = {
+	always = no
+}
+GER_is_west_coast_north_america_state = {
+	always = no
+}
+GER_is_RUS_state = {
+	always = no
+}
+GER_is_RAR_state = {
+	always = no
+}
+GER_is_additional_RAR_turkey_state = {
+	always = no
+}
+GER_is_additional_RAR_iran_state = {
+	always = no
+}
+GER_is_RHD_state = {
+	always = no
+}
+GER_is_ROA_state = {
+	always = no
+}
+GER_is_RAA_state = {
+	always = no
+}
+ETH_is_horn_of_africa_original_tag = {
+	always = no
+}
+ITA_is_italian_tag_for_music = {
+	always = no
+}
+GER_naval_interest_trigger = {
+	always = no
+}
+NOR_prep_his_mod_remove_trigger = {
+	always = no
+}
+NOR_prep_fasc_mod_remove_trigger = {
+	always = no
+}
+TUR_cannot_form_kurdish_collaboration_government = {
+	always = no
+}
+WTT_is_ROOT_current_leader_of_china = {
+	always = no
+}
+TUR_is_friend_for_bosphorus = {
+	always = no
+}
+TUR_is_friend_for_dardanelles = {
+	always = no
+}
+DEN_aat = {
+	always = no
+}
+can_lose_unity = {
+	always = no
+}
+can_lose_democracy_support = {
+	always = no
+}
+NOR_aat = {
+	always = no
+}
+FIN_is_lone_wolf_finland = {
+	always = no
+}
+is_at_war = {
+	always = no
+}
+ITA_is_historical_ai = {
+	always = no
+}
+ITA_is_alt_fascist_balbo_ai = {
+	always = no
+}
+is_chinese_warlord = {
+	always = no
+}
+CHL_hub_of_the_revolution_trigger = {
+	always = no
+}
+DEN_aat_is_subject = {
+	always = no
+}
+SWE_rapid_mob_manpower_law_trigger = {
+	always = no
+}
+BUL_has_restored_greater_bulgaria = {
+	always = no
+}
+BUL_has_abolished_monarchy = {
+	always = no
+}
+BUL_is_balkan_nation = {
+	always = no
+}
+BUL_is_valid_subject = {
+	always = no
+}
+DEN_designer_can_be_improved = {
+	always = no
+}
+DEN_improved_designer = {
+	always = no
+}
+league_of_nations_is_active = {
+	always = no
+}
+NORDIC_valid_decision_target = {
+	always = no
+}
+NORDIC_is_nordic = {
+	always = no
+}
+SWI_bba_lar = {
+	always = no
+}
+SWI_bba = {
+	always = no
+}
+SWI_is_historical_ai = {
+	always = no
+}
+TUR_debt_council_has_no_sway = {
+	always = no
+}
+TUR_a_monopoly_has_been_formed = {
+	always = no
+}

@@ -1,0 +1,151 @@
+﻿# TEMPLATES
+division_template = {
+	name = "Milicia" 		# Militia for the borders of the cw
+	division_names_group = SPR_GAR_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }	
+		infantry = { x = 0 y = 1 }	
+		infantry = { x = 0 y = 2 }
+	}
+	support = {
+	
+	}
+}
+
+###### OOB ######
+units = {
+
+	division = {
+		location = 4065
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7196
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 1192
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 12083
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 950
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 3871
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 3810
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 6948
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 985
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 11780
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 9917
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 11756
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 794
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 3874
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	
+	#Sevilla Garrison Miltias
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+	division = {
+		location = 7183
+		division_template = "Milicia"
+		start_equipment_factor = 1
+	}
+}

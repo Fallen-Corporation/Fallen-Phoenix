@@ -1,0 +1,31 @@
+state = {
+	id = 901
+	name = STATE_901
+
+	manpower = 503280 # Was 166240
+	state_category = pastoral
+
+	history = {
+		owner = WAC
+		add_core_of = WAC
+		add_core_of = CA8
+		set_variable = {
+			var = THIS.revolt_country
+			value = CA8
+		}
+
+		victory_points = {
+			8109 1 # Maiduguri
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}  
+
+	provinces = {
+		8109 13680
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,53 @@
+AFRIKA_schutztruppe = {
+	icon = GFX_idea_afrika_schutztruppe
+
+	enable = {
+		OR = {
+			original_tag = OST
+			original_tag = MIT
+			original_tag = WGA
+			original_tag = SGA
+		}
+	}
+
+	remove_trigger = {
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = active_full_afrikan_uprising
+				}
+			}
+			NOT = {
+				is_puppet_of = GER
+			}
+		}
+		else = {
+			always = no
+		}
+	}
+
+	weekly_manpower = schutztruppe_manpower
+	army_core_attack_factor = schutztruppe_core_attack
+	army_core_defence_factor = schutztruppe_core_defense
+	experience_gain_army = schutztruppe_experience_gain_army
+}
+
+SGA_NM1_concessions = {
+	icon = GFX_
+
+	consumer_goods_factor = SGA_NM1_cgf # 0.05 # Reparations ← Pay for the demages you caused
+	industrial_capacity_factory = SGA_NM1_icf # -0.2 # Payed Time Off ← Pay us while we take breaks from your factories
+	army_attack_factor = SGA_NM1_aaf # -0.25 # Demobilized Army ← Demobilize so you can't genocide us again
+	army_defence_factor = SGA_NM1_adf # -0.1 # ↑              ↑
+	army_org_factor = SGA_NM1_aof # -0.15 #    |              |
+}
+
+SGA_NM2_concessions = {
+	icon = GFX_
+
+	consumer_goods_factor = SGA_NM2_cgf # 0.05 # Reparations ← Pay for the demages you caused
+	industrial_capacity_factory = SGA_NM2_icf # -0.2 # Payed Time Off ← Pay us while we take breaks from your factories
+	army_attack_factor = SGA_NM2_aaf # -0.25 # Demobilized Army ← Demobilize so you can't genocide us again
+	army_defence_factor = SGA_NM2_adf # -0.1 # ↑              ↑
+	army_org_factor = SGA_NM2_aof # -0.15 #    |              |
+}

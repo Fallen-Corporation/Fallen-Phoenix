@@ -1,0 +1,4625 @@
+focus_tree = {
+	id = error_focus
+	
+	country = {
+		factor = 0
+		modifier = {
+			factor = 0
+			always = yes
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 50 y = 2000 }
+
+
+	focus = {
+		id = USA_limited_intervention
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AFG_shipyards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AFG_new_army
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AFG_khyber_pass_riflining
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_cockatoo_island_shipyards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_kangaroo_point_shipyards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_commonwealth_aircraft_corporation
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_invite_foreign_tank_designers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_integrate_bohemian_and_austrian_industries
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_revive_stt
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_elin
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_graf_und_stift_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_saurerwerke
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_fonderie_royale_de_canons_liege
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_compagnie_belge_maritime_du_congo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_standardize_military_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_fn_herstal
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_expand_production_facilities
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_stampe_et_vertrongen
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_cockerill
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_minerva_imperia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SMB_domestic_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SMB_foreign_designs
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SMB_establish_aircraft_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SMB_motorized
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_fabrica_nacional_de_motores
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_expand_varna_naval_base
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_an_aegean_sea_fleet
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_darzhavna_aeroplanna_rabotilnitsa
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_prussia_of_the_balkans
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_kaproni_bulgarski
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_darzhavna_voenna_fabrika
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_found_dvf_sopot
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CAN_fund_fairchilds_development
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CAN_cookie_carriers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_chinese_panzers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_camco
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_local_fighter_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_local_bomber_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_modernize_force_publique
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_societe_africaine_dexplosifs_congo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_invite_foreign_industrialists
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_czech_tanks
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_modernize_the_navy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_appropriate_odense_staalskibsvaerft
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_refit_civilian_ships
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_unify_flyvevabnet
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_flyveskolen
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_expand_dansk_industri_syndikat
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_expand_haerens_tekniske_korps
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_new_artillery_tactics
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_convert_automobile_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_nationalization
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_invite_foreign_companies
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_invite_transnational_manufacturers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BALTIC_british_designers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BALTIC_crossley_motors
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_invest_in_the_west
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_invest_in_the_north
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_salvaged_and_retooled
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_wartsila_engine_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_modernize_the_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_acquire_andros_dockyards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_rapid_raiders
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_deep_sea_raiders
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_integrate_oy_tikkakoski
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_tire_factory_at_nokia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_contract_with_yhteissisu
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_invite_german_engineers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_german_tanks
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_fate_of_czechoslovakia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_integrate_czechoslovakia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_carve_up_czechoslovakia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_german_tanks
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_invite_german_tank_organization
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_plan_z
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_grosskampfschiff_construction
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_cruiser_warfare
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_panzerschiff_raiders
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_u_boat_efforts
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_expand_kriegsmarinewerft
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_aerodynamic_research_institute
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_amerikabomber
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_seek_german_contracts
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_nationalize_ford_factories
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_panzergrenadier
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_crack_down_on_foreign_monopolies
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HOL_expand_the_artillerieinrichtingen
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_the_turan
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_develop_tanks
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_establish_the_mavag_army_division
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_assault_gun_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_license_fiat_tankettes
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_naval_warfare
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_enlarge_the_ganz_danubius_division
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_reinstate_the_navy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_the_matyasfold_fighter_factory
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_establish_the_air_force
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_establish_the_mavag_aircraft_factory
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_danuvia_submachine_guns
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_danuvia_submachine_guns
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_establish_iraqi_coastal_defense_force
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_create_repair_yards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_develop_the_kuwaiti_port
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_expand_habbaniya_airbase
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_air_research_bonus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_bomber_training
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_rapprochement_with_the_italians
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_italian_trucks
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_new_industrialization_program
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_strengthen_northern_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_modernize_the_mezzogiorno
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_italian_aircraft
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_new_ricostruzione_industriale
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_supremacy_of_the_battlefleet
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_the_ultimate_battleship
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_agility_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_range_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MAN_mamc
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_tank_workshops
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_gulf_coast_naval_yards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_pacific_coast_naval_yards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_aviation_workshops
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_the_royal_norwegian_navy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_increase_air_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_buy_aa_from_sweden
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_invite_cadillac_to_norway
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_establish_tehran_armor
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_found_iranian_shipyards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POR_ogma
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POR_ogme
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POR_portuguese_artillery
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_gun_and_shell_factory_cossipore
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_ordnance_factory_khamaria_jabalpur
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_rifle_factory_ishapore_west_bengal
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_ordnance_factory_kanpur_uttar_pradesh
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_cordite_factory_aruvankadu_tamil_nadu
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_ordnance_factory_medak
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_chariot_of_victory
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_mobile_tank_destroyers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_coastal_defense_navy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_black_sea_dominance
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_invest_in_the_iar
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_hire_soviet_designer
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_invite_soviet_designers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_merge_tank_and_materiel_plants
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_mytishchi-ababa_plant
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_invite_soviet_tank_makers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_merge_naval_plants
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_soviet-ethiopian_trade_agreement
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ARG_russian_manufacturers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_soviet_arms_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_surface_warfare
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_submarine_warfare
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_merge_aircraft_plants
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_appeal_to_the_soviet_union
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AFG_truck_factory
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWE_allow_landsverk_to_operate
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWE_gotaverken
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_swedish_artillery
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWE_bofors_fly_swatter
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWE_bofors_anti_tank_gun
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWE_defense_in_depth
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_swiss_airplane_designs
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_main_battle_tanks
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_tank_destroyer_doctrine
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BALTIC_ford_motors
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_expand_fordlandia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = YUG_ikarus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = YUG_rogozarski
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = YUG_zmaj
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_italian_tankettes
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_norwegian_engineering
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_the_ordnance_factories_board
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_second_brothers_war
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_deal_with_the_german_threat
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_strike_eastward
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_expanding_the_luftwaffe
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_indian_gurkhas
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ENG_decolonization
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_oppose_hitler
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_antidisestablishmentarianism
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_ejido_worker_militias
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_unify_the_nationalist_front
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_return_of_the_kaiser
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_the_monarchy_compromise
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_revive_the_kaiserreich_ww
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_the_monarchy_compromise_ww
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_start_the_proletarian_revolution
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_the_third_rome
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_honor_the_confederacy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_the_toldi
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_advanced_panzer_research
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_end_fiat_ansaldo_duopoly
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_modernize_ansaldo_facilities
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_assault_gun_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_ferrea_mole_ferreo_cuore
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_expand_kummersdorfs_capacity
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_capo_supremo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_modern_musculus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_a_time_for_war
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_cripps_mission
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_adopt_westminster
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_abandon_the_westminster_system
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_sever_ties_with_uk
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SAF_abandon_westminster
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_overseas_department_of_belgium
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_republic_of_congo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_dominion_of_congo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_demand_hungarian_submission
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_bring_hungary_back_into_the_fold
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_the_lands_of_the_crown_of_saint_stephen
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_european_community
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_the_council_of_europe
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_via_danube_to_europe
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HOL_foundations_for_a_european_union
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_establish_volkskommissariats
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CZE_faction_tech_sharing
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_regional_defense_council_of_aragon
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_export_saboteurs
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FRA_carry_the_revolution_north
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FRA_carry_the_revolution_south
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FRA_carry_the_revolution_west
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FRA_carry_the_revolution_east
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_behead_the_snake
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_soviet_atomic_bomb_project
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POL_niech_zyje_opor
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POL_niech_zyje_opor_no_mtg
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_the_fourth_international
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_national_specialists
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_improve_railway_network
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_foreign_experts
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_officers_academy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_national_armor_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_conversion_of_civilian_vessels
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_national_aircraft_production
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_national_firepower
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_found_pohjolan_voima
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_security_militias
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_italian_irredentism
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_pact_of_steel
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_corpo_di_truppe_volontarie
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_new_forms_of_weaponry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_monarchia_d_italia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_setting_course
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_seek_papal_support
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_agents_of_the_church
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_strengthen_the_papacy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_the_papacy_reborn
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_deus_vult
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_the_catholic_dominion
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_guarantee_austrian_independence
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_italys_destiny
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_il_vento_aureo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_political_commissars
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_empower_the_carabinieri
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_defense_against_capitalism
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_the_fight_against_stalinism
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_the_italian_confederation
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_planned_economy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_aid_for_the_spanish_republic
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_bring_down_fascist_strongholds
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_union_in_the_party
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_common_ground
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_appease_the_military
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_divino_duce
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_blackshirt_loyalty
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_a_greater_purpose
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_spreading_the_eagles_wings
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_italian_hegemony
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_reorganize_regio_esercito
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_reinforce_regia_aeronautica
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_proclaim_the_italian_empire
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_towards_a_greater_italy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_railway_innovations
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_nationalize_the_hydro_plants
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SAF_south_african_railways
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_wartime_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_posts_for_generals
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_issue_lordships
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_free_speech
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_prepare_for_second_intentona
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_equality_for_women
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_anaue
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_work_with_the_integralists
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_romanticize_the_old_empire
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_promote_agriculture
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_sway_the_cangaco
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_army_expansion
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_the_unthinkable_option
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_strengthen_civilian_government
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SAF_support_the_afrikaner_broederbond
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SAF_support_the_policy_of_appeasement
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SAF_empower_the_workers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_suspend_the_presecution
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_america_first
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_invite_the_habsburg_prince
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_comandante_diavolo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_strengthen_ascari_corps
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_novus_ordo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_strengthen_the_blackshirts
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_overthrow_the_tsar
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_abolish_the_monarchy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_depose_the_tsar
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_plot_against_boris
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_the_return_of_ferdinand_i
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_crush_the_communists
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_buero_ha
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_federal_police
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = EST_national_pride_in_finland
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POR_the_empire_of_brazil
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_the_kings_no
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_pol_d_9
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_pol_d_24
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = TUR_industrialization_at_last
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = TUR_great_leap_forwards
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = UKR_ukraine_above_all
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_plan_WXYZ
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_pol_2
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ROM_pol_3
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ICE_not_our_king
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ICE_break_with_the_crown
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_radio_nacional
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = spr_regional_defense_council_of_aragon
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_reclaim_the_mithriatic
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_metaxas_project_megisti_idea
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_deimos_and_fobos
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_roman_gloty
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_kordian_knot
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_oppose_hitler_ww
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FRA_darnaud
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_escalate_the_sabotages
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_expand_the_resistance
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_declare_independence
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_anti-italian_propaganda
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_the_patriots
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_armed_neutrality
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_secure_danish_freedom
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_avenging_1864
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_finnish_irredentism
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_spheres_of_influence
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_divide_and_conquer
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_liberate_oppressed_people
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_il_sol_dell_avvenire
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_spiritual_mobilization
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_uplift_the_rosenberg_office
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_a_great_spain
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_the_popular_front
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_democratic_socialism
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_anschluss
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_disband_the_blackshirts
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FRA_division_cuirassee
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = USA_two_ocean_navy_act
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_revolution
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_the_pro_german_mwami_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_the_umwami_of_rwanda_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_the_mwami_of_burundi_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_cooperate_with_the_mafia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_realign_ourselves_with_the_central_powers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_support_macedonian_organizations
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_the_fate_of_the_balkans
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_balkan_federation_of_socialist_republics
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_a_balkan_confederation
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_democratic_principles
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_the_left_opposition
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_dare_to_die_corps
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = JAP_warrior_spirit
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_cultivate_fanaticism
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWE_winter_drill
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_forward_bloc
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = TUR_a_common_destiny_for_all_of_turkey
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = TUR_permit_regional_elections
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_albanian_fascist_militia
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_ministry_of_italian_africa
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_force_publique
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_regional_development
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ITA_polizia_dell_africa_italiana
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_secretaries_general
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = uk_china_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = NOR_join_the_comintern
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = LAT_alignment_with_germany
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POL_morges_pact
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GER_pool_technical_know_how
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SOV_covert_support_for_spanish_poum
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ENG_enforce_the_naval_treaties
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_give_falkenhausen_citizenship
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_hire_chennault
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PRC_military_intelligence_department
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_bureau_of_investigation_and_statistics
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_financial_policy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PRC_socialist_market_economy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_legislative_yuan
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_demand_ministerial_positions
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_crush_the_revolution
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_masters_of_our_own_fate
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_no_compromise_on_carlist_ideals
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_supremacy_of_the_communion
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_eliminate_the_carlists
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_the_condor_legion
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_communists_in_the_government
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_communal_military_strategies
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_oppose_the_communists
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_the_stalinist_doctrine
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_maintain_the_second_republic
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_hinder_nkvd_interference
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_the_anti_fascist_workers_revolution
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_new_leadership
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_banish_the_party_leaders
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_the_phalanx_ascendant
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPA_primo_de_rivera_prisoner_exchange
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_citizen_military_forces
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CAN_commit_to_the_war
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ENG_concessions_to_the_trade_unions
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SPR_all_must_bear_the_torch
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AFG_adopt_nufus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_fight_work_or_perish
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CAN_if_day
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GUAY_coup_detat
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CAN_compromise_with_quebec
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CAN_forced_quebec_conscription
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = FIN_militarized_society
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_professionalize_militias
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_join_the_allies
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_join_france
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_jump_into_action
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ARG_regulated_national_salaries
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ARG_social_welfare_fund
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ARG_banco_central_de_la_republica_argentina
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ARG_yacimientos_petroliferos_fiscales
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ARG_invest_in_the_railways
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AST_standard_gauge_railway
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_spanish_intervention
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_hirtenberger_artillery
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_steyr_arms_investment
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_revitalize_austrian_air_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_osterreichische_luftstreitkrafte
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_bbo_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_invest_in_alpen_elektrowerke
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = AUS_invest_in_kapsch
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BEL_renard_constructions_aeronautiques
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_societe_generale_de_belgique
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_banco_do_brasil
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BRA_coffee_crisis_aftermath
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_give_me_blood_and_i_will_grant_you_freedom
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_ammunition_factory_khadki
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = RAJ_azad_hind_dlc_bank
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_seek_cooperation_with_the_tsar
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_found_the_brannik
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_utmost_optimization
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_invigorate_national_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = BUL_the_anti_capitalist_fight
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CAN_canada_pacific_railway
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_invest_in_shipping
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_advancements_in_telecommunications
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_strengthen_the_central_bank
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_inflation_control_by_the_central_bank
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_contract_efe
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_expand_the_forestry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_establish_corfo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_utlilize_famae
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_domestic_production_of_the_willys_mb
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHL_expand_the_naval_arsenal
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CHI_mining_commission
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_rawji_group
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_ccci
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_forminiere
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_societe_nationale_chemins_du_congo
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CONGO_office_des_transports_coloniaux
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = COG_establish_new_sabena_air_routes
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = CZE_industrial_legacy
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_aalborg_portland_cement_plant
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = DEN_danske_stalvalsevaerket
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_expanding_the_railway_network
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_invest_in_the_east
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_modernizing_the_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ETH_invite_foreign_prospectors
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_lignite_liquefaction
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = GRE_cooperate_with_foreign_monopolies
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_responsible_government
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HUN_renounce_the_treaty_of_trianon
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_magyar_allamvasutak
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_tap_newfound_oil_deposits
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = wuw_HUN_the_botond
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ICE_american_investments
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ICE_develop_icelandic_shipping
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ICE_research_cooperation
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ICE_state_owned_industry
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = ICE_industrial_cooperation
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_found_the_iraqi_state_railways
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_found_the_state_company_for_iron_and_steel
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_nationalize_the_anglo_iraqi_oil_company
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = IRQ_demand_greater_stake_in_the_company
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_royal_dutch_shell
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_nationalize_the_oil_fields
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_national_bank
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = MEX_focus_engineering_school
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HOL_the_only_man_in_the_dutch_government
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HOL_fokker
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HOL_daf
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HOL_expand_curacao_oil_refineries
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = HOL_philips_focus
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PAR_central_bank_of_paraguay
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_national_bank
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_form_oil_company
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = PER_develop_qorkhaneh
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = POL_adaptive_designs
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWE_nordic_protection_complex
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = SWI_swiss_armored_divisions
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = TUR_turkish_state_railways
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = TUR_the_sanayiciler
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = URG_pay_of_all_external_debts
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+	focus = {
+		id = URG_brou
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {}
+	}
+}

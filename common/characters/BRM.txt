@@ -1,0 +1,16 @@
+characters={
+	BRM_Aung_San={
+		name=BRM_Aung_San
+		portraits={
+			civilian={
+				large="gfx/leaders/BRM/BRM_Aung_San.png"
+			}
+		}
+		country_leader={
+			ideology=social_democrat_subtype
+			traits={ }
+			expire="1989.1.1.1"
+			id=700
+		}
+	}
+}

@@ -1,0 +1,72 @@
+characters = {
+	COL_Jose_Camacho_Carreno = {
+		name = COL_Jose_Camacho_Carreno
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COL/COL_José_Camacho_Carreño.png"
+			}
+		}
+		country_leader = {
+			ideology = real_nationalism
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	COL_Laureano_Gomez_Castro = {
+		name = COL_Laureano_Gomez_Castro
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COL/COL_Laureano_Gomez_Castro.dds"
+			}
+		}
+		country_leader = {
+			ideology = laureanism
+			traits = { COL_dictator }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	COL_Pedro_Ramos = {
+		name = COL_Pedro_Ramos
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COL/COL_Pedro_Ramos.dds"
+			}
+		}
+		country_leader = {
+			ideology = national_socialism_subtype
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	COL_Alfredo_Vasquez_Cobo = {
+		name = COL_Alfredo_Vasquez_Cobo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/COL/COL_Alfredo_Vasquez_Cobo.dds"
+			}
+			army = {
+				large = "gfx/leaders/COL/COL_Alfredo_Vasquez_Cobo.dds"
+			}
+		}
+		field_marshal = {
+  			traits = { old_guard organizer }
+    		skill = 5
+    		attack_skill = 4
+    		defense_skill = 3
+   			 planning_skill = 6
+    		logistics_skill = 5
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}

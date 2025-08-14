@@ -1,0 +1,12 @@
+defined_text = {
+	name = SGA_petition_home_rule_sl
+	text = {
+		trigger = {
+			has_country_flag = SGA_recently_petitioned_home_rule
+		}
+		localization_key = SGA_has_recently_petition_home_rule
+	}
+	text = {
+		localization_key = SGA_not_recently_petition_home_rule
+	}
+}

@@ -1,0 +1,208 @@
+defined_text = {
+	name = GetSupereventTitle
+	text = { 
+		trigger = {
+			has_country_flag = se_test
+		}
+		localization_key = SE_TEST_T
+		
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_austrian_collapse
+		}
+		localization_key = SE_AUSTRIAN_COLLAPSE_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_russian_collapse
+		}
+		localization_key = SE_RUSSIAN_COLLAPSE_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_american_civil_war
+		}
+		localization_key = SE_ACW_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_AWG_Unification
+		}
+		localization_key = SE_AWG_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_AWG_natcom_Unification
+		}
+		localization_key = SE_AWG_natcom_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USF_Unification
+		}
+		localization_key = SE_USF_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Unification
+		}
+		localization_key = SE_USA_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Army_Unification
+		}
+		localization_key = SE_USA_Army_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_NUS_Unification
+		}
+		localization_key = SE_NUS_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Longists_Unification
+		}
+		localization_key = SE_USA_Longists_T
+	}
+}
+defined_text = {
+	name = GetSupereventQuote
+	text = { 
+		trigger = {
+			has_country_flag = se_test
+		}
+		localization_key = SE_TEST_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_austrian_collapse
+		}
+		localization_key = SE_AUSTRIAN_COLLAPSE_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_russian_collapse
+		}
+		localization_key = SE_RUSSIAN_COLLAPSE_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_american_civil_war
+		}
+		localization_key = SE_ACW_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_AWG_Unification
+		}
+		localization_key = SE_AWG_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_AWG_natcom_Unification
+		}
+		localization_key = SE_AWG_natcom_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USF_Unification
+		}
+		localization_key = SE_USF_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Unification
+		}
+		localization_key = SE_USA_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Army_Unification
+		}
+		localization_key = SE_USA_Army_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_NUS_Unification
+		}
+		localization_key = SE_NUS_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Longists_Unification
+		}
+		localization_key = SE_USA_Longists_Q
+	}
+}
+defined_text = { 
+	name = GetSupereventOption
+	text = { 
+		trigger = {
+			has_country_flag = se_test
+		}
+		localization_key = SE_TEST_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_austrian_collapse
+		}
+		localization_key = SE_AUSTRIAN_COLLAPSE_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_russian_collapse
+		}
+		localization_key = SE_RUSSIAN_COLLAPSE_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = se_american_civil_war
+		}
+		localization_key = SE_ACW_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_AWG_Unification
+		}
+		localization_key = SE_AWG_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_AWG_natcom_Unification
+		}
+		localization_key = SE_AWG_natcom_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USF_Unification
+		}
+		localization_key = SE_USF_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Unification
+		}
+		localization_key = SE_USA_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Army_Unification
+		}
+		localization_key = SE_USA_Army_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_NUS_Unification
+		}
+		localization_key = SE_NUS_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_USA_Longists_Unification
+		}
+		localization_key = SE_USA_Longists_A
+	}
+}	

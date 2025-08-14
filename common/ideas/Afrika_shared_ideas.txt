@@ -1,0 +1,60 @@
+ideas = {
+	country = {
+		# Normal schutztruppe #
+		AFRIKA_schutztruppe_SGA_fake = {
+			name = AFRIKA_schutztruppe
+
+			removal_cost = -1
+
+			picture = afrika_schutztruppe
+			
+			modifier = {
+				weekly_manpower = 62.5
+			}
+		}
+		AFRIKA_schutztruppe_OST_WGA_fake = {
+			name = AFRIKA_schutztruppe
+
+			removal_cost = -1
+
+			picture = afrika_schutztruppe
+			
+			modifier = {
+				weekly_manpower = 125
+			}
+		}
+		AFRIKA_schutztruppe_MIT_fake = {
+			name = AFRIKA_schutztruppe
+
+			removal_cost = -1
+
+			picture = afrika_schutztruppe
+			
+			modifier = {
+				weekly_manpower = 250
+			}
+		}
+
+		AFRIKA_deutsch_afrika_leader = {
+			name = AFRIKA_deutsch_afrika
+
+			removal_cost = -1
+
+			picture = AFRIKA_deutsch_afrika_leader
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.15
+			}
+		}
+		AFRIKA_deutsch_afrika = {
+			removal_cost = -1
+
+			picture = AFRIKA_deutsch_afrika
+
+			modifier = {
+				stability_factor = 0.05
+			}
+		}
+	}
+}

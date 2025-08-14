@@ -1,0 +1,32 @@
+state = {
+	id = 1174
+	name = STATE_1174
+
+	manpower = 993621
+	state_category = rural
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TG5
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG5
+		}
+
+		victory_points = {
+			8144 2 # Ujiji
+		}
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+	}
+
+	provinces = {
+		2176 4171 8144
+	}
+
+	local_supplies = 0.0
+}

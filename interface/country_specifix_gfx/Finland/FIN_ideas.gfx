@@ -1,0 +1,11 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_idea_FIN_lion"
+		texturefile = "gfx/interface/ideas/FIN/FIN_lion.png"
+	}
+	SpriteType = {
+	    name = "GFX_idea_future_prospects"
+		texturefile = "gfx/interface/ideas/FIN/FIN_future_prospects.png"
+	}
+}

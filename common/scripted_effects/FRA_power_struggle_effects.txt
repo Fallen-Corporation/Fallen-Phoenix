@@ -1,0 +1,196 @@
+@x_offset = 135
+@y_offset = 8
+@triangle_height = 216
+@triangle_width = 250
+
+FRA_Power_Struggle_init = {
+
+	#Initial position (Perfect center)
+	set_variable = { FRA_Power_Struggle_x = 260 }
+	set_variable = { FRA_Power_Struggle_y = 150 }
+	
+	#Yeah, that's kind of it lol
+}
+
+#Use variable temp_amount for the amount (pixels)
+FRA_Power_Struggle_add_y = {
+	
+	#####################################################
+	###calculate max_y based on the current x position###
+	#####################################################
+	
+	
+	
+	#Remove the offset so that the positions are properly aligned with the equations
+	set_temp_variable = { result_1 = FRA_Power_Struggle_x }
+	subtract_from_temp_variable = { result_1 = @x_offset }
+	
+	#Calculate y = 1.732x
+	multiply_temp_variable = { result_1 = 1.732 }
+	
+	#Calculate y = 432.5-1.732x
+	set_temp_variable = { result_2 = 432.5 }
+	subtract_from_temp_variable = { result_2 = result_1 }
+	
+	#Find the min of the two
+	if = {
+		limit = {
+			check_variable = { result_1 < result_2 }
+		}
+		set_temp_variable = { max_y = result_1 }
+	}
+	else = {
+		set_temp_variable = { max_y = result_2 }
+	}
+	
+	#Calculate temp_y cause the actual Y is both offset and inverted
+	set_temp_variable = { temp_var = FRA_Power_Struggle_y }
+	subtract_from_temp_variable = { temp_var = @y_offset }
+	set_temp_variable = { temp_y = @triangle_height }
+	subtract_from_temp_variable = { temp_y = temp_var }
+	add_to_temp_variable = { temp_y = temp_amount }
+	
+	
+	log = "Max Y:[?max_y]"
+	log = "Target Y:[?temp_y]"
+	
+	#Now that we have Max y we can just see if it's less than what we want to set Y to
+	if = {
+		limit = {
+			check_variable = { max_y < temp_y }
+		}
+		
+		#Set FRA_Power_Struggle_y to max_y
+		set_variable = { FRA_Power_Struggle_y = @triangle_height }
+		subtract_from_variable = { FRA_Power_Struggle_y = max_y }
+		add_to_variable = { FRA_Power_Struggle_y = @y_offset }
+	}
+	else = {
+		subtract_from_variable = { FRA_Power_Struggle_y = temp_amount }
+	}
+	
+	#Clamp it to make sure it never dips below 0
+	#Have to do this bullshit cause of the offset and Y inversion
+	set_temp_variable = { temp_max = @triangle_height }
+	add_to_temp_variable = { temp_max = @y_offset }
+	
+	clamp_variable = {
+		var = FRA_Power_Struggle_y
+		min = @y_offset
+		max = temp_max
+	}
+	
+	update_winning_side = yes
+}
+
+#Use variable temp_amount for the amount (pixels)
+FRA_Power_Struggle_add_x = {
+	#The equations used here are the inverse of the ones used above
+	
+	#Get temp_y for calculations
+	set_temp_variable = { temp_var = FRA_Power_Struggle_y }
+	subtract_from_temp_variable = { temp_var = @y_offset }
+	set_temp_variable = { temp_y = @triangle_height }
+	subtract_from_temp_variable = { temp_y = temp_var }
+	
+	#Calculate the equation x = y/1.732
+	set_temp_variable = { result_1 = temp_y }
+	divide_temp_variable = { result_1 = 1.732 }
+	
+	#Calculate the equation x = 249.711 - y/1.732
+	set_temp_variable = { result_2 = 249.711 }
+	subtract_from_temp_variable = { result_2 = result_1 }
+	
+	#Get temp_x
+	set_temp_variable = { temp_x = FRA_Power_Struggle_x }
+	subtract_from_temp_variable = { temp_x = @x_offset }
+	add_to_temp_variable = { temp_x = temp_amount }
+	
+	#Unlike with the Y, result_1 will be the min X and result_2 will be the max X
+	if = {
+		limit = {
+			check_variable = { temp_x < result_1 }
+		}
+		#Set FRA_Power_Struggle_x to result_1
+		set_variable = { FRA_Power_Struggle_x = result_1 }
+		add_to_variable = { FRA_Power_Struggle_x = @x_offset }
+	}
+	else_if = {
+		limit = {
+			check_variable = { temp_x > result_2 }
+		}
+		#Set FRA_Power_Struggle_x to result_2
+		set_variable = { FRA_Power_Struggle_x = result_2 }
+		add_to_variable = { FRA_Power_Struggle_x = @x_offset }
+	}
+	else = {
+		add_to_variable = { FRA_Power_Struggle_x = temp_amount }
+	}
+	
+	update_winning_side = yes
+}
+
+#Utility function that sets a country flag depending on which section the icon is in.
+update_winning_side = {
+
+	clr_country_flag = FRA_PS_left_winning
+	clr_country_flag = FRA_PS_right_winning
+	clr_country_flag = FRA_PS_top_winning
+	
+	#Get temp_x
+	set_temp_variable = { temp_x = FRA_Power_Struggle_x }
+	subtract_from_temp_variable = { temp_x = @x_offset }
+	set_temp_variable = { temp_offset = @triangle_width }
+	divide_temp_variable = { temp_offset = 2 }
+	
+	#Offset it so the middle of the triangle is 0,0
+	subtract_from_temp_variable = { temp_x = temp_offset }
+	
+	#Get temp_y
+	set_temp_variable = { temp_var = FRA_Power_Struggle_y }
+	subtract_from_temp_variable = { temp_var = @y_offset }
+	set_temp_variable = { temp_y = @triangle_height }
+	subtract_from_temp_variable = { temp_y = temp_var }
+	
+	#Offset it so the middle of the triangle is 0,0
+	subtract_from_temp_variable = { temp_y = 74 } #I didn't want to hardcode this value, but oh well.
+	
+	if = {
+		limit = {
+			check_variable = { temp_x > 0 }
+		}
+		
+		#We calculate the equation y = 0.5
+		set_temp_variable = { temp_result = temp_x }
+		multiply_temp_variable = { temp_result = 0.5 }
+		
+		if = {
+			limit = {
+				check_variable = { temp_y > temp_result }
+			}
+			set_country_flag = FRA_PS_top_winning
+			log = "FRA_PS_top_winning"
+		}
+		else = {
+			set_country_flag = FRA_PS_right_winning
+			log = "FRA_PS_right_winning"
+		}
+	}
+	else = {
+		#We calculate the equation y = -0.5
+		set_temp_variable = { temp_result = temp_x }
+		multiply_temp_variable = { temp_result = -0.5 }
+		
+		if = {
+			limit = {
+				check_variable = { temp_y > temp_result }
+			}
+			set_country_flag = FRA_PS_top_winning
+			log = "FRA_PS_top_winning"
+		}
+		else = {
+			set_country_flag = FRA_PS_left_winning
+			log = "FRA_PS_left_winning"
+		}
+	}
+}

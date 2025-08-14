@@ -1,0 +1,28 @@
+characters={
+	AST_King_George_V={
+		name=AST_King_George_V
+		portraits={
+			civilian={
+				large="gfx/leaders/AST/AST_King_George_V.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	AST_Jock_Garden={
+		name=AST_Jock_Garden
+		portraits={
+			civilian={
+				large="gfx/leaders/AST/AST_Jock_Garden.png"
+			}
+		}
+		country_leader={
+			ideology=communism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

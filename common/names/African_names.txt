@@ -1,0 +1,917 @@
+## Template (Containing a few German names)
+# <TAG> = {
+# 	male = {
+# 		names = {
+# 			Fritz Friedrich Ekkehard Ekkehardt Bernd Bernhard Achim Stephen Sven Adolf Walther Benedikt Joschka Hauke Lars Rudolf Falk Alexander
+# 		}
+# 	}
+# 	female = {
+# 		names = {
+# 			Fritzi Frida Frieda Friede Elise Edith Berta Bertha Ada Stephanie Susi Jessika Lotte Ursula Margitta Heidemarie Desiderata Lilli
+# 		}
+# 	}
+# 	surnames = {
+# 		Salomon Freund Klein Sulzbach Blum Trump Meissner Hoffmann Stoppelbein Brotz Protz Schuchardt Kuntz Gaertner Häusler Ebner Heintze Huber
+# 	}
+# 	callsigns = {}
+# }
+
+## Colonial Names ##
+
+## Releasable Names ##
+NM1 = {
+	male = {
+		names = {
+			Fritz Friedrich Ekkehard Ekkehardt Bernd Bernhard Achim Stephen Sven Adolf Walther Benedikt Joschka Hauke Lars Rudolf Falk Alexander Godfrey Tsudao "Theo-Ben" Hage Moses Justus Ui Nub Nani Goas Khomab Aob Gaib Ares Nabas Hubeb Gaib Gurib Nanis Khamab Guib Uris Hoasib Goas Naob Harob Arob Guros Unas Karas Hub Omab Taras Kairos Xanis Haris Gabeb Hubab Gomab Goas Naob Xaris Gurub Seb Hubes Khaib
+		}
+	}
+	female = {
+		names = {
+			Fritzi Frida Frieda Friede Elise Edith Berta Bertha Ada Stephanie Susi Jessika Lotte Ursula Margitta Heidemarie Desiderata Lilli Krotoa Kroket Goas Hoa Nus Ois Nanib Goas Gamab Husis Aris Hubeb Kairos Nomas Aros Xub Noas Goasis Gabis Gais Hubis Kauris Xas Taris Kai Naris Khamas Goris Xubis Gans Namis Uibis Aros Gamais Harubis Sibis Xanis Gobis Nabas Kamabis Oros Rabis Kuabis Xubebis
+		}
+	}
+	surnames = {
+		Salomon Freund Klein Sulzbach Blum Trump Meissner Hoffmann Stoppelbein Brotz Protz Schuchardt Kuntz Gaertner Häusler Ebner Heintze Huber Gaoseb Gurirab Geingob Stuurman Narib Hoab Gabeb Khoab Naob Goliath Isaak Narib Gabeb Hoab Khoab Naob Gurub Omab Uib Taris Harub Isaak Goliath "van Wyk" Fredericks Ganaseb Gertse Willemse Gamxamab Gomab Uiseb Uris Khaeb Nams Hoseb Hoeb Guruseb Sebes Gamses Naobes Namses Hubes Xamis Guros Oros Khomoses Haib Gomes Namases Diergaardt
+	}
+	callsigns = {}
+}
+NM2 = {
+	male = {
+		names = {
+			Fritz Friedrich Ekkehard Ekkehardt Bernd Bernhard Achim Stephen Sven Adolf Walther Benedikt Joschka Hauke Lars Rudolf Falk Alexander Godfrey Tsudao "Theo-Ben" Hage Moses Justus Ui Nub Nani Goas Khomab Aob Gaib Ares Nabas Hubeb Gaib Gurib Nanis Khamab Guib Uris Hoasib Goas Naob Harob Arob Guros Unas Karas Hub Omab Taras Kairos Xanis Haris Gabeb Hubab Gomab Goas Naob Xaris Gurub Seb Hubes Khaib
+		}
+	}
+	female = {
+		names = {
+			Fritzi Frida Frieda Friede Elise Edith Berta Bertha Ada Stephanie Susi Jessika Lotte Ursula Margitta Heidemarie Desiderata Lilli Krotoa Kroket Goas Hoa Nus Ois Nanib Goas Gamab Husis Aris Hubeb Kairos Nomas Aros Xub Noas Goasis Gabis Gais Hubis Kauris Xas Taris Kai Naris Khamas Goris Xubis Gans Namis Uibis Aros Gamais Harubis Sibis Xanis Gobis Nabas Kamabis Oros Rabis Kuabis Xubebis
+		}
+	}
+	surnames = {
+		Salomon Freund Klein Sulzbach Blum Trump Meissner Hoffmann Stoppelbein Brotz Protz Schuchardt Kuntz Gaertner Häusler Ebner Heintze Huber Gaoseb Gurirab Geingob Stuurman Narib Hoab Gabeb Khoab Naob Goliath Isaak Narib Gabeb Hoab Khoab Naob Gurub Omab Uib Taris Harub Isaak Goliath "van Wyk" Fredericks Ganaseb Gertse Willemse Gamxamab Gomab Uiseb Uris Khaeb Nams Hoseb Hoeb Guruseb Sebes Gamses Naobes Namses Hubes Xamis Guros Oros Khomoses Haib Gomes Namases Diergaardt
+	}
+	callsigns = {}
+}
+NM3 = {
+	male = {
+		names = {
+			Fritz Friedrich Ekkehard Ekkehardt Bernd Bernhard Achim Stephen Sven Adolf Walther Benedikt Joschka Hauke Lars Rudolf Falk Alexander Godfrey Tsudao "Theo-Ben" Hage Moses Justus Ui Nub Nani Goas Khomab Aob Gaib Ares Nabas Hubeb Gaib Gurib Nanis Khamab Guib Uris Hoasib Goas Naob Harob Arob Guros Unas Karas Hub Omab Taras Kairos Xanis Haris Gabeb Hubab Gomab Goas Naob Xaris Gurub Seb Hubes Khaib
+		}
+	}
+	female = {
+		names = {
+			Fritzi Frida Frieda Friede Elise Edith Berta Bertha Ada Stephanie Susi Jessika Lotte Ursula Margitta Heidemarie Desiderata Lilli Krotoa Kroket Goas Hoa Nus Ois Nanib Goas Gamab Husis Aris Hubeb Kairos Nomas Aros Xub Noas Goasis Gabis Gais Hubis Kauris Xas Taris Kai Naris Khamas Goris Xubis Gans Namis Uibis Aros Gamais Harubis Sibis Xanis Gobis Nabas Kamabis Oros Rabis Kuabis Xubebis
+		}
+	}
+	surnames = {
+		Salomon Freund Klein Sulzbach Blum Trump Meissner Hoffmann Stoppelbein Brotz Protz Schuchardt Kuntz Gaertner Häusler Ebner Heintze Huber Gaoseb Gurirab Geingob Stuurman Narib Hoab Gabeb Khoab Naob Goliath Isaak Narib Gabeb Hoab Khoab Naob Gurub Omab Uib Taris Harub Isaak Goliath "van Wyk" Fredericks Ganaseb Gertse Willemse Gamxamab Gomab Uiseb Uris Khaeb Nams Hoseb Hoeb Guruseb Sebes Gamses Naobes Namses Hubes Xamis Guros Oros Khomoses Haib Gomes Namases Diergaardt
+	}
+	callsigns = {}
+}
+BT1 = {
+	male = {
+		names = {
+			Seretse Goitsebeng Maphiri Sekgoma Quett Ketumile Joni Ian Tebogo Dikgakgamatso Kabelo Tau Thabo Kgosi Kagiso Lebogang Boitumelo Onalerona Thato Tebogo Tumisang Tumelo Lesedi Kefilwe Lethabo Itumeleng Mpho Refilwe Neo Karabo Katlego Amogelang Means Boipelo Lesego Tshepo Keitumetse Kelebogile Thabang
+		}
+	}
+	female = {
+		names = {
+			Barulaganye Dikeledi Goitsemedi Aizivaishe Akatendeka Zendaya Vimbo Sethunya Dikeledi Tsholofelo Masego Kagiso Lebogang Boitumelo Onalerona Thato Tebogo Tumisang Tumelo Lesedi Kefilwe Lethabo Itumeleng Mpho Refilwe Neo Karabo Katlego Amogelang Means Boipelo Lesego Tshepo Keitumetse Kelebogile Thabang
+		}
+	}
+	surnames = {
+		Seakanyeng Moticoe Gabankalfe Mokoena Batlokwa Taunyane Tshireletso Letheo Mogorosi Makgwakae Ngele Phukuntsi Balone Makgantai Khama Masire Mogae Segokgo
+	}
+	callsigns = {}
+}
+BT2 = {
+	male = {
+		names = {
+			Godfrey Tsudao "Theo-Ben" Hage Moses Justus Ui Nub Nani Goas Khomab Aob Gaib Ares Nabas Hubeb Gaib Gurib Nanis Khamab Guib Uris Hoasib Goas Naob Harob Arob Guros Unas Karas Hub Omab Taras Kairos Xanis Haris Gabeb Hubab Gomab Goas Naob Xaris Gurub Seb Hubes Khaib
+		}
+	}
+	female = {
+		names = {
+			Goas Hoa Nus Ois Nanib Goas Gamab Husis Aris Hubeb Kairos Nomas Aros Xub Noas Goasis Gabis Gais Hubis Kauris Xas Taris Kai Naris Khamas Goris Xubis Gans Namis Uibis Aros Gamais Harubis Sibis Xanis Gobis Nabas Kamabis Oros Rabis Kuabis Xubebis
+		}
+	}
+	surnames = {
+		Gaoseb Gurirab Geingob Narib Hoab Gabeb Khoab Naob Goliath Isaak Narib Gabeb Hoab Khoab Naob Gurub Omab Uib Taris Harub Isaak Goliath Ganaseb Gertse Willemse Gamxamab Gomab Uiseb Uris Khaeb Nams Hoseb Hoeb Guruseb Sebes Gamses Naobes Namses Hubes Xamis Guros Oros Khomoses Haib Gomes Namases
+	}
+	callsigns = {}
+}
+BT3 = {
+	male = {
+		names = {
+			Seretse Goitsebeng Maphiri Sekgoma Quett Ketumile Joni Ian Tebogo Dikgakgamatso Kabelo Tau Thabo Kgosi Kagiso Lebogang Boitumelo Onalerona Thato Tebogo Tumisang Tumelo Lesedi Kefilwe Lethabo Itumeleng Mpho Refilwe Neo Karabo Katlego Amogelang Means Boipelo Lesego Tshepo Keitumetse Kelebogile Thabang
+		}
+	}
+	female = {
+		names = {
+			Barulaganye Dikeledi Goitsemedi Aizivaishe Akatendeka Zendaya Vimbo Sethunya Dikeledi Tsholofelo Masego Kagiso Lebogang Boitumelo Onalerona Thato Tebogo Tumisang Tumelo Lesedi Kefilwe Lethabo Itumeleng Mpho Refilwe Neo Karabo Katlego Amogelang Means Boipelo Lesego Tshepo Keitumetse Kelebogile Thabang
+		}
+	}
+	surnames = {
+		Seakanyeng Moticoe Gabankalfe Mokoena Batlokwa Taunyane Tshireletso Letheo Mogorosi Makgwakae Ngele Phukuntsi Balone Makgantai Khama Masire Mogae Segokgo
+	}
+	callsigns = {}
+}
+EA1 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha
+	}
+	callsigns = {}
+}
+EA2 = {
+	male = {
+		names = {
+			Desmond Abel Kadungure Sekuru Robert Lobengula Joshua Dumiso Leopold Joseph Gabriel Mqabuko Nyongolo Thomas Letswansto Ndabaningi Simba Tichaona Munyaradzi Dakarai Munashe Taurai Tendai Itai Tinashe Tatenda Farai Mudiwa Rutendo Fungai Rudo Tafadzwa
+		}
+	}
+	female = {
+		names = {
+			Barulaganye Dikeledi Goitsemedi Aizivaishe Akatendeka Zendaya Vimbo Nyarai Chipo Tambudzai Rufaro Netsai Manyara Sekai Tapiwa Danai Fadzai Rumbidzai Tariro Munashe Taurai Tendai Itai Tinashe Tatenda Farai Mudiwa Rutendo Fungai Rudo Tafadzwa
+		}
+	}
+	surnames = {
+		Tutu Muzorewa Nkomo Mapondera Kaguvi Khumalo Dabengwa Msika Takawira Masuku Sithole Tekere Nkala Isheanesu Chamapiwa Mombeshora Zvaitika Wonai Vimbai Mudzuri Tonderai Zuva Vonai Chinouriri Gwinyai Chiroto Chikomborero Rangarirai Dangarembga Mawere Chenai Tawanda Onai Anotidaishe Masamvu Chiweshe Dudzai Farai Rufaro Wadzanai Kyagumbo Zororo Majange Wongai Vongai Moyo Zivanai Mwaruwari Jeyi Ongai Hatendi Dambudzo Mathema Gurira Tafara Muzorewa Mufaro Mbangwa Lumumba Mushohwe Zivai Nengomasha Tinetariro Rwizi Zadzisai Yeukai
+	}
+	callsigns = {}
+}
+EA3 = {
+	male = {
+		names = {
+			Assane Issufo Abudo Mussa Sulemane Ali Ibrahimo Juma Ramadane Salimo Bomani Dulani Sabola Masamba Chimwala Jabari Azizi Simba Nuru Sadik Chikondi Mphatso Kondwani Tadala Mavuto Chikumbutso Madalitso Chifundo Tiyamike Yamikani
+		}
+	}
+	female = {
+		names = {
+			Amina Fatima Zainabu Halima Saida Rukia Mariam Salma Nasra Jamila Abikanile Alile Buseje Chiwa Mesi Zuri Amani Neema Subira Nia Chikondi Mphatso Kondwani Tadala Chikumbutso Madalitso Chifundo Tiyamike Yamikani
+		}
+	}
+	surnames = {
+		Mussa Ali Issufo Abudo Sulemane Ibrahimo Juma Ramadane Salimo Assane Chirwa Mbewe Phiri Banda Gondwe Ahmed Omar Ibrahim Musa Yusuf Abdi Adili Amani Bahati Bakari Mvula Nkhoma Mwale Chilenga Manda Chilima Mutharika Msowoya Mhango Mpasu
+	}
+	callsigns = {}
+}
+EA4 = {
+	male = {
+		names = {
+			Limbani Ganizani Kondwani Mavuto Mayamiko Chikumbutso Pemphero Fatsani Alinafe Kumbukani Thoko Takondwa Chifuniro Mwenya Tamandani Madalitso Zikomo Thokozani Yamikani Tiyamike Mwayi Dalitso Chiyembekezo Chifundo Pilirani Mayeso Tionge Tiwonge Chikondi Wongani Khumbo Mtendere Mphatso Chisomo Chimwemwe Chipiliro
+		}
+	}
+	female = {
+		names = {
+			Tadala Mayamiko Chikumbutso Pemphero Fatsani Alinafe Kumbukani Thoko Takondwa Chifuniro Mwenya Tamandani Madalitso Zikomo Thokozani Yamikani Tiyamike Mwayi Dalitso Chiyembekezo Chifundo Pilirani Mayeso Tionge Tiwonge Chikondi Wongani Khumbo Mtendere Mphatso Chisomo Chimwemwe Chipiliro
+		}
+	}
+	surnames = {
+		Baiton Masiye Nkosi Phiri Banda Mbewe Zulu Chirwa Mphande Jere Mvula Lungu Kamanga Nkhoma Mwale Chilenga Mbewe Gondwe Manda Kaunda Nyondo Kalua Chimaliro Mhone Makawa Nyirenda Chihana Maluwa Mlenga Kazembe Tembo Nkhata Chiumia Chakwera Kumwenda Chinsinga Kachali Mutharika Msowoya Mhango Mpasu Chilima Mbwana
+	}
+	callsigns = {}
+}
+EA5 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+EA6 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+EA7 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+EA8 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+MA1 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+MA2 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+MA3 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+MA4 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG1 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG2 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG3 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG4 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG5 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG6 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG7 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CG8 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+COG = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+TZN = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+BRD = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+RWA = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+UGA = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+KEN = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+TG1 = {
+	male = {
+		names = {
+			"Abd Allah" "Abd al-Karim" "Abd al-Malik" "Abd al-Qadir" "Abd al-Rahman" Ahmad Ali Fawzi Fuad Halil Hasan Hisham Ibrahim Ishaq Iskandar Jamal Kamil Khalid Muhammad Mustafa "Nur al-Din" "Sa'd al-Din" Salim Shukri Tawfiq Umar Uthman Yahya Yusuf Zafir
+		}
+	}
+	female = {
+		names = {
+			Nadiyya Adila Amsha Asiya Faghira Habiba Hanifa Jahaira Kamala Layla Maryam Nafisa Nyawela Parand Parween Paymaneh Paywand Qamara Rafiqa Rasa Rashida Reshawna Saaman Sabba Saghar Sahba Sajida Samira Semeah Setara Shahrbano Shahzadah Shameem Shararah Sheeftah Sheeva Shogofa Shokouh Shola Sholah Simin Souzan Taliba Tanaz Taneen Yagana Yakta Yasmin Zaynab
+		}
+	}
+	surnames = {
+		"al-Baghdadi" "al-Basri" "al-Ghazzawi" "al-Halabi" "al-Hamawi" "al-Himsi" "al-Mawsili" "al-Nablusi" "al-Qudsi" "al-Shami" "ibn Abd Allah" "ibn Abd al-Qadir" "ibn Abu Bakr" "ibn Ahmad" "ibn Ali" "ibn Fuad" "ibn Halil" "ibn Hasan" "ibn Hisham" "ibn Ishaq" "ibn Ja'far" "ibm Kamil" "ibn Khalid" "ibn Muhammad" "ibn Mustafa" "ibn Salim" "ibn Umar" "ibn Uthman" "ibn Yusuf"
+	}
+	callsigns = {}
+}
+TG2 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+TG3 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+TG4 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+TG5 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+TG6 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+TG7 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA1 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA2 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA3 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA4 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA5 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA6 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA7 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CA8 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+NG1 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+NG2 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+NG3 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+NG4 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+NG5 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+NG6 = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+CMR = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+NGA = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}
+SUD = {
+	male = {
+		names = {
+			Akani Kurhula Rhangani Ngisaveni Nghezimani Yinhla Dyondzani Murhangeli Khumbuza Vukosi Mulweri Uakile Famandha Makhahlela Makasela Rifumu Nganakani Kotani Hanyani Mhlava Sikhalele Murisi Khayizeni Masiza Soyaphi "Ndhe'neza" Dzunani Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	female = {
+		names = {
+			Xiavelo Mpahlela Tengisa Mbhoni Risuna Mikateko Hlori Fikile Kurisani Sasekisa Nganakati Basambilu Vukona Rivoningo Ndaheni Ntlakuso Nsulo Nsoma Mbazima Sasekani Masingita Gavaza Masana Enelo Wisani Ntsakisi Basani Twelani Nyeleti Xihlamariso Saseka Vutivi Xichavo Madzivandlela Xiluva Khanyisa Mijaji Ntsumi Ponisa Nhlalala Pfunani N'wayitelo Rhabela Tintswalo Migiyo Katekani Vulombe Nxalati Mbhurhi Ripfumelo Kwatisa Makhanani Sayina Ximphephani Ndzalama Ntshuxeko Amukelani Mixo Malwandla Tinyiko Hlulani Mheho Nhlohlotelo Vutomi Xikombiso Langavi Shiluva Hlamalani Andzile Ntsako Xisomisani Muhluri Khensani Sasavona Risima Ntsetselelo Tsundzuka Mikhenso Khomelani Langutani Hlawuleka Nhlamulo Cheyeza Rhulani Nsovo Nyiko Hetisani Xitshembhiso Rindzela Nhlayiseko Tiyani Hlawulani Hlekani Amukelo Matimba Nyikiwa Rhandzu Vutshila Endlani Andzani Vutlhari Hlayisani Vonani Tlangelani Nkateko Landzani Miyelani Xisungulo Ntwanano Tiyiselani Xitsundzuxo Makungu Nhluvuko Murhi Tsakani Tirhani Hlengani Rhengu Pfukani Nsuku Kuhlula Khongelani Dzunisani Miehleketo 
+		}
+	}
+	surnames = {
+		Baloyi Maluleke Chauke Shiburi Mhlongo Ndlovu Mukhari Xilongo Hlungwani Masiya Rikhotso "Ntsan'wisi" Mavasa Makhubele Hlungwane Manganyi Sithole Mathebula Mabunda Khosa Nkhwashu Mahlaule Risimati Xikunda Mhinga Ndlovhu Nkuna Makhubela Nyathi Nwamitwa Malima Nwaneri Tlakula Ntsanwisi Xilaveko Xivambu Xilombe Tsanwani Dlamini Zitha Adebayo Kariuki Olayinka Maina Pretorius Afolabi Ayodele Kayode Okeke Opeyemi Obama Okafor Mwangi Temitope Ibrahim Kenyatta Otieno Botha Okorie Idowu Kamau Abiodun Babatunde Okonkwo Mandela 
+	}
+	callsigns = {}
+}

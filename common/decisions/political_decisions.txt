@@ -1,0 +1,178 @@
+
+political_actions = {
+	give_refuge_sov = {
+
+		icon = generic_research
+
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_democratic = yes
+			is_major = yes
+			is_government_in_exile = no
+		}
+
+		cost = 100
+		fire_only_once = yes
+		
+		days_remove = -1
+
+		available = {
+			NOT = {
+				OR = {
+					SOV = { is_democratic = yes }
+					SOV = { is_neutrality = yes }
+				}
+			}
+			hidden_trigger = {
+				NOT = { has_global_flag = give_refuge_sov_now }
+			}
+		}
+
+		modifier = {
+			research_speed_factor = 0.1
+			stability_factor = -0.05
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				set_global_flag = give_refuge_sov_now
+			}
+		}
+
+		remove_trigger = {
+			OR = {
+				NOT = {
+					OR = {
+						SOV = { is_democratic = yes }
+						SOV = { is_neutrality = yes }
+					}
+				}
+				SOV = { is_democratic = yes }
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				tag = ENG
+				has_War = no
+				date < 1937.3.1
+				factor = 0
+			}
+		}
+	}
+	give_refuge_fra = {
+
+		icon = generic_research
+
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			NOT = { has_government = extreme_nationalism }
+			is_communist = no
+			is_major = yes
+			is_government_in_exile = no
+		}
+		cost = 100
+		fire_only_once = yes
+		days_remove = -1
+
+		available = {
+			NOT = {
+				FRA = { is_democratic = yes }
+			}
+			hidden_trigger = {
+				NOT = { has_global_flag = give_refuge_fra_now }
+			}
+		}
+
+		modifier = {
+			research_speed_factor = 0.1
+			stability_factor = -0.05
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				set_global_flag = give_refuge_fra_now
+			}
+		}
+
+		remove_trigger = {
+			OR = {
+				NOT = {
+					is_democratic = yes
+				}
+				FRA = { is_democratic = yes }
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				tag = ENG
+				has_War = no
+				date < 1937.3.1
+				factor = 0
+			}
+		}
+	}
+	give_refuge_jap = {
+
+		icon = generic_research
+
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			NOT = { has_government = extreme_nationalism }
+			is_communist = no
+			is_major = yes
+			is_government_in_exile = no
+		}
+		cost = 100
+		fire_only_once = yes
+		days_remove = -1
+
+		available = {
+			NOT = {
+				OR = {
+					JAP = { is_democratic = yes }
+					JAP = { is_neutrality = yes }
+				}
+			}
+			hidden_trigger = {
+				NOT = { has_global_flag = give_refuge_jap_now }
+			}
+		}
+
+		modifier = {
+			research_speed_factor = 0.1
+			stability_factor = -0.05
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				set_global_flag = give_refuge_jap_now
+			}
+		}
+
+		remove_trigger = {
+			OR = {
+				JAP = { is_democratic = yes }
+				JAP = { is_neutrality = yes }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+			modifier = {
+				tag = USA
+				factor = 1
+			}
+		}
+	}
+}

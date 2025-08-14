@@ -1,0 +1,30 @@
+
+state={
+	id=477
+	name="STATE_477"
+	manpower = 1301460
+	
+	state_category = town
+	
+	resources={
+		oil=9
+	}
+
+	history={
+		owner = MEX
+		buildings = {
+			infrastructure = 2
+		}
+		add_core_of = MEX
+		victory_points = {
+			8089 10
+		}
+	}
+
+	provinces={
+		8079 8089 10732 12810 
+	}
+	
+
+	local_supplies=0.0 
+}

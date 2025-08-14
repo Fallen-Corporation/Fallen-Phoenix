@@ -1,0 +1,17 @@
+characters={
+	XRD_Mahmud_Barzanji ={
+		name=XRD_Mahmud_Barzanji
+		portraits={
+			civilian={
+				large=gfx/leaders/KRD/XRD_Mahmud_Barzanji.png
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+}

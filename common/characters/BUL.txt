@@ -1,0 +1,16 @@
+characters = {
+	BUL_ferdinand_i = {
+		name = BUL_ferdinand_i
+		portraits = {
+			civilian = {
+				large="gfx/leaders/BUL/portrait_bul_ferdinand_modded.png"
+			}
+		}
+		country_leader = {
+				ideology = authoritarian_democracy_subtype
+				traits = {  }
+				expire = "1965.1.1.1"
+				id = -1
+		}
+	}
+}

@@ -1,0 +1,77 @@
+﻿l_english:
+
+ 
+ TUR_german_influence_in_government:0 "German Influence in the Government"
+ TUR_german_influence_in_government_desc:0 "After the collapse of the Ottoman Empire, the Turkish Sultanate has been extremely unstable, leading to a power vacuum forming in the government. Several nations tried to influence the Sultanate, filling the vacuum, but Germany has managed to influence our government the most. If the Turkish Sultanate wants to act as a truly independent state, the German influence shall be diminished."
+
+ TUR_international_bidding_war:0 "International Bidding War"
+ TUR_international_bidding_war_desc:0 "With the great powers vying for a Turkish alliance, we are far more prosperous than the Ottoman Empire of the old was for centuries. This may be the chance we need to start a new. Whether that be a peaceful bastion, or a new empire remains to be seen."
+
+ TUR_traditional_society:0 "Traditional Society"
+ TUR_traditional_society_desc:0 "For decades the Young Turk movement has tried to modernize the Ottoman Empire, and when they finally seized power in 1908 it was looking like the Turkish State was finally going to modernize. But to no avail. The Ottoman Empire returned to traditionalism after the end of the Great War, opposing the european values and modernization as a whole. But the traditional society the Ottoman Empire has built is a major roadblock to research and scientific activities."
+
+ TUR_humiliation_of_25:0 "Humiliation of 1925"
+ TUR_humiliation_of_25_desc:0 "1925. The year of the collapse of the Ottoman Empire, which proved how incompetent the Turkish military became. While left unattended, the once great Turkish Military who once stood at the gates of Vienna were now forced to sit in defence themselves. The Turkish best generals are drinking alcohol more than doing their job, and without a major military reform the Turkish State would not survive an invasion by a relevant power."
+ TUR_humiliation_of_25_2:0 "Humiliation of 1925"
+ TUR_humiliation_of_25_2_desc:0 "1925. The year of the collapse of the Ottoman Empire, which proved how incompetent the Turkish military became. While left unattended, the once great Turkish Military who once stood at the gates of Vienna were now forced to sit in defence themselves. The Turkish best generals are drinking alcohol more than doing their job, and without a major military reform the Turkish State would not survive an invasion by a relevant power."
+ TUR_humiliation_of_25_3:0 "Humiliation of 1925"
+ TUR_humiliation_of_25_3_desc:0 "1925. The year of the collapse of the Ottoman Empire, which proved how incompetent the Turkish military became. While left unattended, the once great Turkish Military who once stood at the gates of Vienna were now forced to sit in defence themselves. The Turkish best generals are drinking alcohol more than doing their job, and without a major military reform the Turkish State would not survive an invasion by a relevant power."
+ TUR_humiliation_of_25_4:0 "Humiliation of 1925"
+ TUR_humiliation_of_25_4_desc:0 "1925. The year of the collapse of the Ottoman Empire, which proved how incompetent the Turkish military became. While left unattended, the once great Turkish Military who once stood at the gates of Vienna were now forced to sit in defence themselves. The Turkish best generals are drinking alcohol more than doing their job, and without a major military reform the Turkish State would not survive an invasion by a relevant power."
+
+ islam_religion:0 "Muslim Faith"
+ islam_religion_desc:0 "[ROOT.GetName] is overwhelmingly a muslim majority country."
+ discrimination_focus:0 "National Superiority"
+ discrimination_focus_desc:0 "[ROOT.GetAdjective] people are biologically the strongest. To remain in that opsition we have to unite and work together."
+ centralization_focus:0 "Centralization"
+ centralization_focus_desc:0 "The authority of the state has been too split for too long. By reducing the powers of our substates compared to our central government, we will overcome regionalism and factionalism to make a stronger nation, which will inevitably open the door to enact further measures."
+ welfare_focus:0 "Welfare Program"
+ welfare_focus_desc:0 "We are ensuring that the poorest in our society receive the help they need to survive, so that they do not have to fend for themselves and may work for our economy one day."
+
+ japanese_socialist:0 "Japanese Socialist"
+ JAP_japanese_socialist_modf_tt:0 "Ikuo Oyama is a Japanese socialist, a new type of socialist based off Japanese values"
+
+ cheap_workforce:0 "Forced Labor"
+ focused_military_factories:0 "Focus on War Economy"
+ focused_civilian_factories:0 "Focus on Civilian Economy"
+ increased_taxes_idea:0 "High Taxes"
+ supress_revolts:0 "Supress Dissent"
+
+ victory_in_the_sgtw:0 "Victory in the Second Great Turkish War"
+ victory_in_the_sgtw_desc:0 "[ROOT.GetName] was victorious in the Second Great Turkish War and increased onfidence in the army."
+
+ french_phoenix_membership:0 "Union du Phénix Français Member"
+ french_phoenix_leader:0 "Union du Phénix Français Leader"
+ east_asia_trade_membership:0 "Dai Tōa Kyōeiken Member"
+ east_asia_trade_leader:0 "Dai Tōa Kyōeiken Leader"
+ communist_international_council:0 "Grand Assembly of All Equals Member"
+ communist_international_council_leader:0 "Grand Assembly of All Equals Leader"
+ EEC_leader:0 "Eurasian Economic Concord Leader"
+ 
+
+ JTS_balkan_zion:0 "Balkan Zion"
+ JTS_balkan_zion_desc:0 "The whole and sole purpose of the State of New Jerusalem was and is to house the Jews of the Balkans. Every day, Jewish families and communities flock to what was once Salonica to seek a better life among people like them. With the rise of extremist ideologies in Europe, New Jerusalem serves as one, and possibly the only safe haven for semitic communities to live and prosper."
+ JTS_pinnacle_of_modern_capitalism:0 "Pinnacle of European Capitalism"
+ JTS_pinnacle_of_modern_capitalism_desc:0 "The State of New Jerusalem is in quite a favorable position: located as a neutral trading hub in the north of the Aegean, it enjoys free trade with its chaotic neighbours of the Tsardom of Bulgaria, the Kingdom of Greece and the Sultanate of Turkey. New Jerusalem capitalises its position to the maximum, replicating the economic model of the United States. Perhaps, the state will at some point become the pinnacle of European Capitalism"
+ 
+ FIN_future_prospects:0 "Future Prospects"
+ FIN_future_prospects_desc:0 "Although communist parties are banned, Socialist and Communist ideas are still popular among urban workers, especially in the south where memories of the 1919 revolt still live. It’s a growing threat and threatens the stability of our great nation."
+ FIN_lion_of_north:0 "Lion of the North"
+ FIN_lion_of_north_desc:0 "Swedes we are no more,\nRussians we cannot become,\n§3therefore Finns we must be.§!"
+ 
+ BRA_dead_nation:0 "The Death of Brazil"
+ BRA_dead_nation_desc:0 "Brazil, the giant of South America has always been a little divided. Someone has always claimed to know a better path, but the fog always obscured it. Now as the jungle falls to anarchy, what will come of South America?"
+ BRA_milk_coffee:0 "Milk Coffee Politics"
+ BRA_milk_coffee_desc:0 "The agreement between the dairy oligarchs of Minas Gerais and the coffee barons of São Paulo, known as the "Café com Leite Politics", is the foundation of the Republic. This alliance makes sure that power changes hands between the two states in a predictable way, which keeps the rural aristocracy stable but limits wider democratization. Despite being presented as a "civil compromise", it really is just a gentleman's agreement between two regional powerbrokers. Brazil's political system as of now sticks to its roots, defending agrarianism in an era of growing industrialism and expanding social unrest as the world is toppled by war and revolution. Who will break the pact is the question, not if it will happen. "
+ BRA_divided_military:0 "Divided Military"
+ BRA_divided_military_desc:0 ""
+ 
+ FBR_secret_socities:0 "PlaceHolderTBD"
+ FBR_secret_socities_desc:0 ""
+ CBR_red_front:0 "South American Workers Front"
+ CBR_red_front_desc:0 "Oh workers of South America! The hour is upon us! We shall break the chains of exploitation and liberate working class! The oligarchs do not speak for you, the falangists will not represent you and the dying Old Republic will only push you aside! So workers of the South, join the United Front!"
+ DBR_fight:0 "PlaceHolderTBD"
+ DBR_fight_desc:0 ""
+ ABR_anarchy:0 "Anarchy"
+ ABR_anarchy_desc:0 ""
+

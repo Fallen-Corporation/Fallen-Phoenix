@@ -1,0 +1,66 @@
+characters = {
+	WAC_Councuil_of_BWAC = {
+		name = WAC_Councuil_of_BWAC
+		portraits = {
+			civilian = {
+				large = GFX_portrait_WAC_Councuil_of_BWAC
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	WAC_herbert_macaulay = {
+		name = WAC_herbert_macaulay
+		portraits = {
+			civilian = {
+				large = GFX_portrait_WAC_herbert_macaulay
+			}
+		}
+		country_leader = {
+			ideology = liberal_subtype
+			expire = "1946.5.7.1"
+		}
+	}
+
+	TG1_Khalifa_bin_Harub = {
+		name = TG1_Khalifa_bin_Harub
+		portraits = {
+			civilian = {
+				large = GFX_portrait_TG1_Khalifa_bin_Harub
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1960.10.9.1"
+		}
+	}
+
+	COG_Pedro_VII = {
+		name = COG_Pedro_VII
+		portraits = {
+			civilian = {
+				large = GFX_portrait_COG_Pedro_VII
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1955.4.17.1"
+		}
+	}
+
+	EA7_badi_ix = {
+		name = EA7_badi_ix
+		portraits = {
+			civilian = {
+				large = GFX_portrait_EA7_badi_ix
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1967.2.15.2"
+		}
+	}
+}

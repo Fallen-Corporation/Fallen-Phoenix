@@ -1,0 +1,630 @@
+﻿###########################
+# News Events
+###########################
+
+add_namespace = fp_news
+add_namespace = India_news
+
+news_event = { #French-German WAR
+	id = fp_news.1
+	title = fp_news.1.t
+	desc = fp_news.1.d
+	picture = GFX_report_event_persia_king_dead
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+		FRA = {
+			has_war_with = GER
+		}
+	}
+	
+	immediate = {
+		set_global_flag = SECOND_WORLD_WAR_STARTED
+	}
+	
+	option = {
+	   name = fp_news.1.a 
+	}
+}
+
+news_event = { #Second Balkan War
+	id = fp_news.2
+	title = fp_news.2.t
+	desc = fp_news.2.d
+	picture = GFX_news_event_battle_for_the_bosporus
+	
+	major = yes
+	
+	is_triggered_only = no
+	
+	mean_time_to_happen = {
+		days = 10
+	}
+	trigger = {
+		date > 1932.6.1
+		NOT = {
+			has_global_flag = third_balkan_war
+		}
+	}
+	
+	 
+	immediate = {
+		hidden_effect = {
+		set_global_flag = third_balkan_war
+			news_event = {
+				id = extra_news.1
+				days = 2
+			}
+		}
+	}
+	
+	option = {
+	   name = fp_news.2.a
+	   set_global_flag = se_third_balkan_war
+	   YUG = {
+			country_event = { days = 12 id = balkan_war.1 }
+			add_timed_idea = {
+				idea = scripted_peace_deal
+				days = 547
+			}
+		}
+		GRE = {
+			country_event = { days = 14 id = balkan_war.1 }
+			add_timed_idea = {
+				idea = scripted_peace_deal
+				days = 547
+			}
+		}
+		
+		TUR = {
+			country_event = { days = 17 id = balkan_war.3 }
+			add_timed_idea = {
+				idea = scripted_peace_deal
+				days = 547
+			}
+		}
+		ROM = {
+			country_event = { days = 12 id = balkan_war.2 }
+			add_timed_idea = {
+				idea = scripted_peace_deal
+				days = 547
+			}
+			country_event = { days = 25 id = balkan_war.1 }
+			add_timed_idea = {
+				idea = scripted_peace_deal
+				days = 547
+			}
+		}
+		BUL = {
+			country_event = { days = 13 id = balkan_war.4 }
+			add_timed_idea = {
+				idea = scripted_peace_deal
+				days = 547
+			}
+		}
+		HUN = {
+			add_timed_idea = {
+				idea = scripted_peace_deal
+				days = 547
+			}
+		}
+	}
+}
+
+news_event = { #SPANISH CW
+	id = fp_news.3
+	title = fp_news.3.t
+	desc = fp_news.3.d
+	picture = GFX_empty
+	
+	major = yes
+	
+	is_triggered_only = no
+	mean_time_to_happen = {
+		days = 10
+	}
+	trigger = {
+		date > 1933.3.27
+		NOT = {
+			has_global_flag = SPANISH_CW
+		}
+	}
+	
+	 
+	immediate = {
+		hidden_effect = {
+			set_global_flag = SPANISH_CW
+			FRA = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "FSP"
+					value = 20000
+				}
+			}
+			CAN = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "RSP"
+					value = 20000
+				}
+			}
+			GER = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "KSP"
+					value = 20000
+				}
+			}
+			ENG = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "CSP"
+					value = 20000
+				}
+			}
+			461 = {
+				owner = { 
+					country_event = FP_france_foreign_policy.5
+				}
+			}
+			KSP = {
+				delete_unit = {}
+				set_popularities = {
+					national_socialism = 15
+					extreme_nationalism = 25
+					despotism = 30
+					authoritarian_democracy = 30
+				}
+				add_ideas = german_customs_union_member
+				load_oob = "ksp_cw"
+				country_event = spain.1
+			}
+			RSP = {
+				every_state = { 
+					limit = {
+						is_core_of = KSP
+					}
+					add_core_of = PREV
+				}
+				
+				transfer_state = 168 
+				transfer_state = 41
+				transfer_state = 175
+				transfer_state = 793
+				load_oob = "rsp_cw"
+				declare_war_on = {
+					target = KSP
+					type = annex_everything
+				}
+			}
+			CSP = {
+				every_state = { 
+					limit = {
+						is_core_of = KSP
+					}
+					add_core_of = PREV
+				}
+				create_faction = CSP_peoples_union
+				add_to_faction = RSP
+				
+				transfer_state = 167
+				transfer_state = 794
+				transfer_state = 166
+				transfer_state = 165
+				transfer_state = 172
+				transfer_state = 1119
+				transfer_state = 177
+				load_oob = "csp_cw"
+				declare_war_on = {
+					target = KSP
+					type = annex_everything
+				}
+			}
+			FSP = {
+				create_faction = FSP_national_front
+				add_to_faction = KSP
+				add_ideas = french_phoenix_membership
+				
+				every_state = { 
+					limit = {
+						is_core_of = KSP
+					}
+					add_core_of = PREV
+				}
+				transfer_state = 171
+				transfer_state = 790
+				transfer_state = 174
+				transfer_state = 791
+				transfer_state = 176
+				transfer_state = 792
+				load_oob = "fsp_cw"
+				declare_war_on = {
+					target = CSP
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = RSP
+					type = annex_everything
+				}
+			}
+			
+		}
+	}
+	
+	option = {
+		name = fp_news.3.a
+	}
+}
+
+news_event = { #SPANISH CW - fascist showoff
+	id = fp_news.4
+	title = fp_news.4.t
+	desc = fp_news.4.d
+	picture = GFX_empty
+	
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = no
+	
+	trigger = {
+		NOT = {
+			country_exists = RSP
+			country_exists = CSP
+		}
+		country_exists = KSP
+		country_exists = FSP
+	}
+	
+	 
+	immediate = {
+		hidden_effect = {
+			FSP = {
+				dismantle_faction = yes
+				declare_war_on = {
+					target = KSP
+					type = annex_everything
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = fp_news.4.a
+	}
+}
+
+news_event = { #SPANISH CW - commie showoff
+	id = fp_news.5
+	title = fp_news.5.t
+	desc = fp_news.5.d
+	picture = GFX_empty
+	
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = no
+	trigger = {
+		NOT = {
+			country_exists = KSP
+			country_exists = FSP
+		}
+		country_exists = RSP
+		country_exists = CSP
+	}
+	
+	 
+	immediate = {
+		hidden_effect = {
+			CSP = {
+				dismantle_faction = yes
+				declare_war_on = {
+					target = RSP
+					type = annex_everything
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = fp_news.5.a
+	}
+}
+
+news_event = { #Central American War
+	id = fp_news.6
+	title = fp_news.6.t
+	desc = fp_news.6.d
+	picture = GFX_empty
+	
+	major = yes
+	
+	is_triggered_only = no
+	trigger = {
+		date > 1931.3.4
+		not = {
+			has_global_flag = Central_American_Revolution
+		}
+	}
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	 
+	immediate = {
+		hidden_effect = {
+			set_global_flag = Central_American_Revolution
+			1038 = { 
+				transfer_state_to = COL
+			}
+			PAN = {
+				leave_faction = yes
+				start_civil_war = {
+					ruling_party = radical_socialist
+					
+					ideology = despotism
+					
+					size = 0.5
+					capital = 316
+					states = {
+						304 316 317 685
+					}
+					set_country_flag = PAN_Despotic_CA
+					set_cosmetic_tag = PAN_Despotic_CA
+					keep_political_party_members = yes
+				}
+			}
+			FRA = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "DCA"
+					value = 20000
+				}
+			}
+			ENG = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "PAN"
+					value = 20000
+				}
+			}
+			
+			
+			
+			
+			PAN = {
+				division_template = {
+					name = "Militias"
+					is_locked = yes
+					division_names_group = USA_INF_01
+					priority = 0
+					template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				314 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = PAN
+						count = 1
+					}
+				}
+				312 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = PAN
+						count = 2
+					}
+				}
+				313 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = PAN
+						count = 1
+					}
+				}
+			}
+			DCA = {
+				division_template = {
+					name = "Militias"
+					division_names_group = USA_INF_01
+					priority = 0
+					template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				add_ideas = french_phoenix_membership
+				317 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = DCA
+						count = 2
+					}
+				}
+				316 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = DCA
+						count = 2
+					}
+				}
+				304 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = DCA
+						count = 1
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = fp_news.6.a
+	}
+}
+
+news_event = { #Central American War - Despot Wins
+	id = fp_news.7
+	title = fp_news.7.t
+	desc = fp_news.7.d
+	picture = GFX_empty
+	
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = no
+	trigger = {
+		has_global_flag = Central_American_Revolution
+		313 = {
+			owner = { 
+				has_government = despotism
+			}
+		}
+	}
+	
+	 
+	immediate = {
+		hidden_effect = {
+			FRA = { 
+				add_to_faction = DCA
+			}
+			685 = {
+				transfer_state_to = FRA
+			}
+		}
+	}
+	
+	option = {
+		name = fp_news.7.a
+	}
+}
+
+news_event = { #Central American War - Commie Win
+	id = fp_news.8
+	title = fp_news.8.t
+	desc = fp_news.8.d
+	picture = GFX_empty
+	
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = no
+	trigger = {
+		has_global_flag = Central_American_Revolution
+		304 = {
+			owner = { 
+				has_government = radical_socialist
+			}
+		}
+	}
+	
+	 
+	immediate = {
+		hidden_effect = {
+			ENG = { 
+				add_to_faction = PAN
+			}
+		}
+	}
+	
+	option = {
+		name = fp_news.8.a
+	}
+}
+
+news_event = { #IndiaUnificationRepublic
+	id = India_news.1
+	title = India_news.1.t
+	desc = India_news.1.d
+	picture = GFX_news_event_INR_Unification
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+
+	}
+	
+	immediate = {
+		set_global_flag = India_united_republic
+	}
+	
+	option = {
+	   name = India_news.1.a
+	}
+}
+news_event = { #IndiaUnificationRSS
+	id = India_news.2
+	title = India_news.2.t
+	desc = India_news.2.d
+	picture = GFX_news_event_RSS_Unification
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+
+	}
+	
+	immediate = {
+		set_global_flag = India_united_RSS
+	}
+	
+	option = {
+	   name = India_news.2.a
+	}
+}
+news_event = { #IndiaUnificationCommunist
+	id = India_news.3
+	title = India_news.3.t
+	desc = India_news.3.d
+	picture = GFX_news_event_CIR_Unification
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+
+	}
+	
+	immediate = {
+		set_global_flag = India_united_Communist
+	}
+	
+	option = {
+	   name = India_news.3.a
+	}
+}
+news_event = { #IndiaUnificationPrinces
+	id = India_news.4
+	title = India_news.4.t
+	desc = India_news.4.d
+	picture = GFX_news_event_CPS_Unification
+	
+	major = yes
+	
+	fire_only_once = yes
+	
+	trigger = {
+
+	}
+	
+	immediate = {
+		set_global_flag = India_united_Princes
+	}
+	
+	option = {
+	   name = India_news.4.a
+	}
+}

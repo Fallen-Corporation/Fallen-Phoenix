@@ -1,0 +1,70 @@
+peace_ai_desires = {
+    cores_first = {
+        peace_action_type = { take_states }
+        enable = {
+			ROOT = { tag = ROOT.FROM }
+            FROM.FROM.FROM = {
+                is_core_of = ROOT
+            }
+        }
+        ai_desire = 100
+    }
+    possible_cores_second = {
+        peace_action_type = { take_states }
+        enable = {
+			ROOT = { tag = ROOT.FROM }
+            FROM.FROM.FROM = {
+                is_in_array = {
+                    array = ROOT.possiblecores
+                    value = THIS.id
+                }
+            }
+        }
+        ai_desire = 75
+    }
+    claims_third = {
+        peace_action_type = { take_states }
+        enable = {
+			ROOT = { tag = ROOT.FROM }
+            FROM.FROM.FROM = {
+                AND = {
+                    is_claimed_by = ROOT
+                    NOT = {
+                        is_in_array = {
+                            array = ROOT.possiblecores
+                            value = THIS.id
+                        }
+                    }
+                }
+            }
+        }
+        ai_desire = 50
+    }
+    everything_else_outta_my_eyes = {
+        peace_action_type = { take_states }
+        enable = {
+			ROOT = { tag = ROOT.FROM }
+            FROM.FROM.FROM = {
+                NOT = {
+                    OR = {
+                        is_core_of = ROOT
+                        is_in_array = {
+                            array = ROOT.possiblecores
+                            value = THIS.id
+                        }
+                        is_claimed_by = ROOT
+                    }
+                }
+            }
+        }
+        ai_desire = 25
+    }
+	Annex_Only = {
+        peace_action_type = { puppet force_government liberate }
+        enable = {
+			ROOT = { tag = ROOT.FROM }
+            always = yes
+        }
+        ai_desire = -100
+    }
+}

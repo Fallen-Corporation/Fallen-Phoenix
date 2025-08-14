@@ -1,0 +1,19 @@
+ITA_undeveloped = {
+	icon = GFX_idea_generic_pp_unity_bonus
+	consumer_goods_factor = ud_consumer_goods_factor
+	research_speed_factor = ud_research_speed_factor
+	production_speed_buildings_factor = ud_production_speed
+	production_factory_efficiency_gain_factor = ud_production_factory_e
+	production_factory_max_efficiency_factor = ud_production_factory_m
+	supply_factor = ud_supply_factor
+	industrial_capacity_dockyard = ud_dockyard
+	industrial_capacity_factory = ud_factory
+}
+ITA_backwards_army = {
+	icon = GFX_idea_ITA_backwards_army
+	army_attack_factor = bw_attack_factor
+	army_defence_factor = bw_defence_factor
+	max_dig_in_factor = bw_max_entrenchment
+	army_speed_factor = bw_speed_factor
+	army_org_factor = bw_org_factor
+}

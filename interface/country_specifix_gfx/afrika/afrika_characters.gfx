@@ -1,0 +1,63 @@
+spriteTypes = {
+	# Mittelafrika
+	spriteType = {
+		name = "GFX_portrait_MIT_ernst_junger"
+		textureFile = "gfx/leaders/MIT/portrait_MIT_ernst_junger.png"
+	}
+
+	# Ostafrika
+	spriteType = {
+		name = "GFX_portrait_OST_heydrich"
+		texturefile = "gfx/leaders/OST/GFX_OST_heydrich.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_OST_Wilhelm_Solf"
+		texturefile = "gfx/leaders/OST/GFX_Leader_OST_Wilhelm_Solf.dds"
+	}
+
+	# Südafrika
+	spriteType = {
+		name = "GFX_portrait_SGA_paul_von_lettow_vorbeck"
+		textureFile = "gfx/leaders/SGA/portrait_SGA_paul_von_lettow_vorbeck.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_SGA_hermann_ehrhardt"
+		textureFile = "gfx/characters/SGA/portrait_SGA_hermann_ehrhardt.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SGA_hermann_ehrhardt"
+		textureFile = "gfx/characters/SGA/idea_SGA_hermann_ehrhardt.png"
+	}
+
+	# Westafrika 
+	spriteType = {
+		name = "GFX_portrait_WGA_theodor_seitz"
+		textureFile = "gfx/leaders/WGA/portrait_WGA_theodor_seitz.png"
+	}
+
+	# Natives #
+	spriteType = { # Zanzibar
+		name = GFX_portrait_TG1_Khalifa_bin_Harub
+		textureFile = "gfx/leaders/africa_shared/portrait_TG1_Khalifa_bin_Harub.png"
+	}
+	spriteType = { # Kongo
+		name = GFX_portrait_COG_Pedro_VII
+		textureFile = "gfx/leaders/africa_shared/portrait_COG_Pedro_VII.png"
+	}
+	spriteType = { # Nigeria/West African Federation
+		name = GFX_portrait_WAC_Councuil_of_BWAC
+		textureFile = "gfx/leaders/africa_shared/portrait_WAC_Councuil_of_BWAC.png"
+	}
+	spriteType = { # Nigeria/West African Federation
+		name = GFX_portrait_WAC_herbert_macaulay
+		textureFile = "gfx/leaders/africa_shared/portrait_WAC_herbert_macaulay.png"
+	}
+	spriteType = { # Funj
+		name = GFX_portrait_EA7_badi_ix
+		textureFile = "gfx/leaders/africa_shared/portrait_EA7_badi_ix.png"
+	}
+	spriteType = { # Senussi
+		name = GFX_portrait_LBA_ahmed_sharif_as_senussi
+		textureFile = "gfx/leaders/LBA/portrait_LBA_ahmed_sharif_as_senussi.png"
+	}
+}

@@ -1,0 +1,22 @@
+
+state={
+	id=1095
+	name="STATE_1095"
+
+	history={
+		owner = IRK
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		add_core_of = IRK
+	}
+
+	provinces={
+		901 1600 1938 3795 10876 10882 12046 12372 12839 14017 13894
+	}
+	manpower=1011289
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

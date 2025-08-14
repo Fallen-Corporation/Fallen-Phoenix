@@ -1,0 +1,37 @@
+music_station = "superevents"
+music = {
+	song = "American_Civil_War"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "American_Socialist_Unification"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "American_National_Communists_Unification"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "Legion_Unification"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "Federal_Unification"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "Longist_Unification"
+	chance = {
+		factor = 0
+	}
+}

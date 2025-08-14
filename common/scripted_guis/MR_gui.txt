@@ -1,0 +1,62 @@
+scripted_gui = {
+	MR_neg_stability = {
+        window_name = MR_neg_stability_window
+        context_type = player_context
+        parent_window_token = politics_tab
+         
+        visible = {
+            has_country_flag = FP_negative_stability
+        }
+        
+        effects = {
+            
+        }
+        
+        triggers = {
+			
+        }
+        
+        properties = {
+        }
+        
+        # ai_enabled = {
+           
+        # }
+        
+        # ai_test_parent = <string>
+        
+        # ai_test_interval = <int>
+        # ai_test_variance = <float>
+        # ai_test_scopes = <type>
+        
+        # ai_check = {
+            # <triggers>
+        # }
+        
+        # ai_check_scope = {
+            # <triggers>
+        # }
+        
+        # ai_max_weight_taken_per_test = <int>
+        
+        # ai_weights = {
+            # <element>_<modifiers>_click = {
+                # ai_will_do = {
+                    # base = <int>
+                    # factor = <float>
+                    # add = <float>
+                    
+                    # modifier = {
+                        # factor = <float>
+                        # add = <float>
+                        
+                        # <triggers>
+                    # }
+                # }
+                # ignore_lower_weights = {
+                    # factor = <float>
+                # }
+            # }
+        # }
+    }
+}

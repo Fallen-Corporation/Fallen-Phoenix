@@ -1,0 +1,428 @@
+@CAN_focus_cost_for = 8
+@CAN_focus_cost_pol = 6
+@CAN_focus_cost_army = 5
+
+focus_tree = {
+	id = canada_focus_one
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 12
+			tag = CAN
+		}
+	}
+	
+	default = no
+
+	#initial_show_position = { focus = ENG_1930_international_summit }
+	continuous_focus_position = { x = 5000 y = 2000 }
+	
+	focus = {
+		id = CAN_time_of_time
+		icon = GFX_goal_GEN_education
+		#relative_position_id = 
+		x = 7
+		y = 0
+		#prerequisite = { focus =  }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			add_political_power = 100
+			custom_effect_tooltip = CAN_newline_tt
+			unlock_decision_tooltip = CAN_liberal_rally
+			unlock_decision_tooltip = CAN_conservative_rally
+		}
+	}
+	focus = {
+		id = CAN_the_american_stranglers
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_time_of_time
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_time_of_time }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			country_event = canada_event.1
+		}
+	}
+	focus = {
+		id = CAN_issue_of_quebec
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_time_of_time
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_time_of_time }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			country_event = canada_event.2
+		}
+	}
+	focus = {
+		id = CAN_position_within_the_BIN
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_time_of_time
+		x = -3
+		y = 1
+		prerequisite = { focus = CAN_time_of_time }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			country_event = canada_event.4
+		}
+	}
+	focus = {
+		id = CAN_question_of_refugees
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_time_of_time
+		x = 3
+		y = 1
+		prerequisite = { focus = CAN_time_of_time }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			country_event = canada_event.5
+		}
+	}
+	focus = {
+		id = CAN_the_1930_election
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_time_of_time
+		x = 0
+		y = 2
+		prerequisite = { focus = CAN_position_within_the_BIN }
+		prerequisite = { focus = CAN_issue_of_quebec }
+		prerequisite = { focus = CAN_the_american_stranglers }
+		prerequisite = { focus = CAN_question_of_refugees }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = CAN_the_1930_election_tt
+				always = no 
+			}
+		}
+		
+		completion_reward = {
+			country_event = canada_event.5
+		}
+	}
+	focus = {
+		id = CAN_four_more_years_of_mackenzie
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_the_1930_election
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_the_1930_election }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			has_government = liberal_democracy
+		}
+		
+		completion_reward = {
+			add_political_power = 200
+			add_country_leader_trait = CAN_liberal_giant
+		}
+	}
+	focus = {
+		id = CAN_abandon_the_gold_standard
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_four_more_years_of_mackenzie
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_four_more_years_of_mackenzie }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = CAN_economic_uncertainty
+				days = 180
+			}
+			custom_effect_tooltip = CAN_on_idea_end_tooltip
+			effect_tooltip = { add_ideas = CAN_economic_recovery }
+		}
+	}
+	focus = {
+		id = CAN_welfare_reform
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_abandon_the_gold_standard
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_abandon_the_gold_standard }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			NOT = { has_idea = CAN_economic_uncertainty }
+		}
+		
+		completion_reward = {
+			add_political_power = 150
+			effect_tooltip = { add_ideas = CAN_welfare_spending_dummy }
+			hidden_effect = {
+				add_timed_idea = {
+					idea = CAN_welfare_spending
+					days = 365
+				}
+			}
+			custom_effect_tooltip = CAN_welfare_reform_tt
+		}
+	}
+	focus = {
+		id = CAN_question_of_american_welfare
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_welfare_reform
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_welfare_reform }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			country_event = canada_event.6
+		}
+	}
+	focus = {
+		id = CAN_the_housing_scheme
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_abandon_the_gold_standard
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_abandon_the_gold_standard }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			add_stability = 0.05
+			every_owned_state = {
+				limit = { 
+					is_controlled_by = ROOT
+					state_population_k > 200
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+	focus = {
+		id = CAN_reconfirm_BIN_commitments
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_four_more_years_of_mackenzie
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_four_more_years_of_mackenzie }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			add_political_power = 30
+			add_war_support = 0.1
+			hidden_effect = {
+				if = {
+					limit = { 
+						any_country = {
+							original_tag = AST
+							#is_my_canada = yes #TODO find out what this condition is
+							has_civil_war = yes
+						}
+					}
+					every_country = {
+						limit = {
+							original_tag = AST
+							#is_my_canada = no
+						}
+						CAN = {
+							declare_war_on = {
+								target = PREV
+								type = annex_everything
+							}
+						}
+						country_event = canada_event.8
+					}
+				}
+			}
+			custom_effect_tooltip = CAN_on_AST_civil_war
+			AST = { country_event = canada_event.7 }
+			custom_effect_tooltip = CAN_newline_tt
+			add_threat = 5
+		}
+	}
+	focus = {
+		id = CAN_public_works
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_welfare_reform
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = CAN_welfare_reform
+			focus = CAN_the_housing_scheme
+		}
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			add_timed_idea = {
+				idea = CAN_public_works_idea
+				days = 365
+			}
+			custom_effect_tooltip = CAN_on_idea_end_tooltip
+			effect_tooltip = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+				}
+			}
+			hidden_effect = { #to be used by public works focus later for tooltip purposes
+				random_owned_controlled_state = {
+					limit = { check_variable = { CAN_public_works = 0 } }
+					set_variable = { CAN_public_works = 1 }
+				}
+				random_owned_controlled_state = {
+					limit = { check_variable = { CAN_public_works = 0 } }
+					set_variable = { CAN_public_works = 2 }
+				}
+				random_owned_controlled_state = {
+					limit = { check_variable = { CAN_public_works = 0 } }
+					set_variable = { CAN_public_works = 3 }
+				}
+			}
+		}
+	}
+}

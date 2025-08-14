@@ -1,0 +1,32 @@
+state = {
+	id = 457
+	name = STATE_457
+
+	manpower = 257895
+	state_category = pastoral
+
+	history = {
+		owner = EGY
+		add_core_of = EGY
+
+		victory_points = {
+			12002 1
+		}
+		victory_points = {
+			12725 1
+		}
+
+		buildings = {
+			infrastructure = 1
+			12725 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces = {
+		1080 1977 4068 4910 5069 7156 9957 10126 10902 12002 12725 12889 13706 13707 
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,120 @@
+bookmarks = {
+	bookmark = {
+		name = "NEW_DECDADE_NAME"
+		desc = "NEW_DECDADE_DESC"
+		date = 1930.1.1.12
+		picture = "GFX_select_date_1930"
+		default_country = "---"
+		default = yes
+		
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"FRA"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"GER"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"ENG"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"SOV"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "FRA_NEW_DECADE_DESC"
+		}
+		"CHI"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"CAN"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		
+		"USA"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"JAP"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"COL"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"YUG"={
+			history = "SOV_NEW_DECADE_DESC"
+		}
+		"SAU"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"BRA"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"GXC"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"PRV"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"MEX"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"UKR"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"POL"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+		"---"={
+			history = "OTHER_NEW_DECADE_DESC"
+		}
+	}
+}

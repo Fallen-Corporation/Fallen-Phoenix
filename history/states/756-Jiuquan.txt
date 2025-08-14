@@ -1,0 +1,23 @@
+state={
+	id=756
+	name="STATE_756"
+	provinces={
+		1778 2028 4783  7727 5031 12327  7971 8102 10770 10899  12820 
+	}
+	manpower=106784
+	buildings_max_level_factor=1.000
+	state_category = wasteland
+	history={
+		owner = ZHE
+		add_core_of = ZHE
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			8102 2
+		}
+
+	}
+
+	local_supplies=0.0 
+}

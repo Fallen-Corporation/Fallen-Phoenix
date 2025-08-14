@@ -1,0 +1,31 @@
+state = {
+	id = 539
+	name = STATE_539
+
+	state_category = pastoral
+	manpower = 218451 # Was 409752
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = CA1
+		set_variable = {
+			var = THIS.revolt_country
+			value = CA1
+		}
+
+		victory_points = {
+			8207 1 # Tchibanga
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		2192 8207 13210 
+	}
+
+	local_supplies = 1.0
+}

@@ -1,0 +1,190 @@
+Communist_Philippines = {
+	color = rgb { 166 65 98 }
+	color_ui = rgb { 166 65 98 }
+}
+NEG_canadian_military_dictatorship = {
+	color = rgb { 140 60 60 }
+	color_ui = rgb { 140 60 60 }
+}
+USA_Army = {
+	color = rgb { 51 90 145 }
+	color_ui = rgb { 51 90 145 }
+}
+COMMUNIST_AUSTRALASIA = {
+	color = rgb { 138 32 58 }
+	color_ui = rgb { 138 32 58 }
+}
+DEMOCRATIC_VENEZUELA = {
+    color = rgb { 43 48 105 }
+    color_ui = rgb { 43 48 105 }
+}
+FASCIST_VENEZUELA = {
+    color = rgb { 212 161 140 }
+    color_ui = rgb { 212 161 140 }
+}
+PER_Commie = {
+	color = rgb { 204 0 0}
+	color_ui = rgb { 204 0 0 }
+}
+New_Gran_Colombia = {
+	color = rgb { 193 164 96 }
+	color_ui = rgb { 193 164 96 }
+}
+PAN_Despotic_CA = {
+    color = rgb { 50 50 120 }
+    color_ui = rgb { 50 50 120 }
+}
+PAN_Despotic_CA = {
+    color = rgb { 50 50 120 }
+    color_ui = rgb { 50 50 120 }
+}
+YUG_yugoslavia = {
+    color = rgb { 74 112 148 }
+    color_ui = rgb { 74 112 148 }
+}
+HUN_free_hungary = {
+    color = rgb { 90 130 93 }
+    color_ui = rgb { 90 130 93 }
+}
+CZE_AUS = {
+    color = rgb { 107 121 135 }
+    color_ui = rgb { 107 121 135 }
+}
+BUL_Albania = {
+    color = rgb { 30 130 70 }
+    color_ui = rgb { 30 130 70 }
+}
+Exiled_portugal = {
+    color = rgb { 111 173 144 }
+    color_ui = rgb { 111 173 144 }
+}
+IRE_UK = {
+    color = rgb { 242 71 71 }
+    color_ui = rgb { 242 71 71 }
+}
+MED_UN = {
+	color = rgb { 155 13 24 }
+	color_ui = rgb { 173 17 31 }
+}
+
+HUN_AS = {
+    color = rgb { 154 160 149 }
+    color_ui = rgb { 154 160 149 }
+}
+
+YUG_AS = {
+    color = rgb { 137 175 183 }
+    color_ui = rgb { 137 175 183 }
+}
+
+ANEG_ENG = {
+	color = rgb { 136 0 29 }
+	color_ui = rgb { 136 0 29 }
+}
+
+SIA_CAM = {
+	color = rgb { 168 199 137 }
+	color_ui = rgb { 207 246 174 }
+}
+
+SIA_MAL = {
+	color = rgb { 166 197 135 }
+	color_ui = rgb { 205 244 172 }
+}
+
+SIA_VIN = {
+	color = rgb { 170 201 139 }
+	color_ui = rgb { 209 248 176 }
+}
+SIA_LAO = {
+	color = rgb { 164 195 133 }
+	color_ui = rgb { 203 241 169 }
+}
+SIA_SEF = {
+	color = rgb { 164 195 133 }
+	color_ui = rgb { 203 241 169 }
+}
+SIA_BRM = {
+	color = rgb { 164 195 133 }
+	color_ui = rgb { 203 241 169 }
+}
+AFG_BLC = {
+	color = rgb { 135 175 117}
+	color_ui = rgb { 135 175 117 }
+}
+AFG_SAP = {
+	color = rgb { 135 175 117}
+	color_ui = rgb { 135 175 117 }
+}
+GER_EST = {
+	color = rgb { 25 42 135}
+	color_ui = rgb { 25 42 135 }
+}
+GER_LAT = {
+	color = rgb { 137 31 31}
+	color_ui = rgb { 137 31 31 }
+}
+GER_LIT = {
+	color = rgb { 63 127 71}
+	color_ui = rgb { 63 127 71 }
+}
+GER_KRL = {
+	color = rgb { 255 216 216}
+	color_ui = rgb { 255 216 216 }
+}
+RAJ_BLF = {
+	color = rgb { 49 61 124}
+	color_ui = rgb { 49 61 124 }
+}
+OST_HEY = {
+	color = rgb { 33 25 25 }
+	color_ui = rgb { 33 25 25 }
+}
+OST_GHR = {
+	color = rgb { 33 25 25 }
+	color_ui = rgb { 33 25 25 }
+}
+ARM_KAR = {
+	color = rgb { 123  100  188 }
+	color_ui = rgb { 123  100  188 }
+}
+INR_BEN = {
+	color = rgb { 58 97 124 }
+	color_ui = rgb { 58 97 124 }
+}
+RSS_UNI = {
+	color = rgb { 119 75 45}
+	color_ui = rgb { 119 75 45 }
+}
+PER_IRK = {
+	color = rgb { 0 84 18}
+	color_ui = rgb { 0 84 18 }
+}
+PER_KRD = {
+	color = rgb { 0 84 18}
+	color_ui = rgb { 0 84 18 }
+}
+PER_SYR = {
+	color = rgb { 0 84 18}
+	color_ui = rgb { 0 84 18 }
+}
+PER_OMN = {
+	color = rgb { 0 84 18}
+	color_ui = rgb { 0 84 18 }
+}
+SOV_OKR = {
+	color = rgb { 13 38 22 }
+	color_ui = rgb { 13 38 22 }
+}
+YUG_COM = {
+	color = rgb { 150 35 0 }
+	color_ui = rgb { 150 35 0 }
+}
+ETH_PUPPET = {
+	color = rgb { 181 156 226 }
+	color_ui = rgb { 211 186 255 }
+}
+LBA_PUPPET = {
+	color = rgb { 134 145 125 }
+	color_ui = rgb { 164 175 155 }
+}

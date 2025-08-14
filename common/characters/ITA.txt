@@ -1,0 +1,51 @@
+characters = {
+	
+
+	ITA_Pietro_Nenni = {
+		name = ITA_Pietro_Nenni
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/ITA_Pietro_Nenni.png"
+			}
+		}
+
+		country_leader = {
+			ideology = social_democrat_subtype
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ITA_Luigi_Einaudi = {
+		name = ITA_Luigi_Einaudi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/ITA_Luigi_Einaudi.png"
+			}
+		}
+
+		country_leader = {
+			ideology = liberal_subtype
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	ITA_Alcide_De_Gasperi = {
+		name = ITA_Alcide_De_Gasperi
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ITA/ITA_Alcide_De_Gasperi.png"
+			}
+		}
+
+		country_leader = {
+			ideology = social_conservative_subtype
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+
+}

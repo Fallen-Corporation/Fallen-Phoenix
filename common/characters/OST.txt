@@ -1,0 +1,14 @@
+characters = {
+	OST_Wilhelm_Solf = {
+		name = OST_Wilhelm_Solf
+		portraits = {
+			civilian = {
+				large = GFX_portrait_OST_Wilhelm_Solf
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = 1936.2.6
+		}
+	}
+}

@@ -1,0 +1,62 @@
+######	######	######	######	##	##	######		######	##	##	######	######	######	####
+##	##	##		##	##	  ##	##	##	##	##		##		##	##	##	##	##	##	##		##	##
+######	######	####	  ##	####	######		######	######	######	####	######	##	##
+##	##	##		##	##	  ##	##	##	##	##			##	##	##	##	##	##	##	##		##	##
+##	##	##		##	##	  ##	##	##	##	##			##	##	##	##	##	##	##	##		##	##
+##	##	##		##	##	######	##	##	##	##		######	##	##	##	##	##	##	######	####
+
+deutsch_afrika_occupation_category = {
+	allowed = {
+		OR = {
+			original_tag = MIT
+			original_tag = OST
+			original_tag = SGA
+			original_tag = WGA
+		}
+	}
+
+	priority = 75
+}
+
+deutsch_afrika_military_imports_category = {
+	allowed = {
+		OR = {
+			original_tag = MIT
+			original_tag = OST
+			original_tag = SGA
+			original_tag = WGA
+		}
+	}
+
+	visible = {
+		has_completed_focus = AFRIKA_small_arms_imports
+	}
+
+	available = {
+		has_completed_focus = AFRIKA_small_arms_imports
+	}
+
+	priority = 40
+}
+
+deutsch_afrika_shared_debug = {
+	allowed = {
+		OR = {
+			original_tag = MIT
+			original_tag = OST
+			original_tag = SGA
+			original_tag = WGA
+		}
+		is_debug = yes
+	}
+
+	available = {
+		is_ai = no
+	}
+
+	visible = {
+		has_global_flag = deutsch_afrika_debug_flag
+	}
+
+	priority = 100
+}

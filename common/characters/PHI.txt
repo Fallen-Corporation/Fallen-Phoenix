@@ -1,0 +1,41 @@
+characters={
+	PHI_Dwight_F_Davis={
+		name = PHI_Dwight_F_Davis
+		portraits={
+			civilian={
+				large=gfx/leaders/PHI/PHI_Dwight_F_Davis.png
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	PHI_Crisanto_Evangelista={
+		name = PHI_Crisanto_Evangelista
+		portraits={
+			civilian={
+				large=gfx/leaders/PHI/PHI_Crisanto_Evangelista.png
+			}
+		}
+		country_leader={
+			ideology=communism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	PHI_Manuel_L_Quezon={
+		name = PHI_Manuel_L_Quezon
+		portraits={
+			civilian={
+				large=gfx/leaders/PHI/PHI_Manuel_L_Quezon.png
+			}
+		}
+		country_leader={
+			ideology=social_conservative_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

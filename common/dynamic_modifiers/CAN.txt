@@ -1,0 +1,11 @@
+CAN_separate_welfare = { 
+	icon = GFX_idea_unknown
+
+	resistance_growth = -0.1
+	compliance_growth = -0.5
+}
+CAN_unified_welfare = { 
+	icon = GFX_idea_unknown
+
+	compliance_growth = 0.25
+}

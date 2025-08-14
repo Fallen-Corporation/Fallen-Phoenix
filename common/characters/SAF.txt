@@ -1,0 +1,15 @@
+characters={
+	SAF_j_b_m_hertzog={
+		name=SAF_j_b_m_hertzog
+		portraits={
+			civilian={
+				large="GFX_SAF_james_hertzog"
+			}
+		}
+		country_leader={
+			ideology=social_conservative_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

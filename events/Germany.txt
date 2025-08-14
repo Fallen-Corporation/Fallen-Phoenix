@@ -1,0 +1,201 @@
+﻿###########################
+# German Events
+###########################
+add_namespace = FP_germany
+add_namespace = germany
+
+country_event = {
+	id = germany.1
+	title = germany.1.t
+	desc = germany.1.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = germany.1.a
+		add_war_support = 0.1
+		declare_war_on = {
+			target = AUS
+			type = annex_everything
+		}
+		set_global_flag = ger_intervention_side_hun
+		ai_chance = {
+			factor = 50
+		}
+	}
+
+	option = {
+		name = germany.1.b
+		add_stability = 0.1
+		add_war_support = 0.05
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = HUN
+				}
+			}
+			add_to_war = {
+				targeted_alliance = AUS
+				enemy = HUN
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = ITA
+				}
+			}
+			add_to_war = {
+				targeted_alliance = AUS
+				enemy = ITA
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = POL
+				}
+			}
+			POL = {
+				white_peace = AUS
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = UKR
+				}
+				UKR = {
+					is_in_faction_with = GER
+				}
+			}
+			UKR = {
+				leave_faction = yes
+			}
+			declare_war_on = {
+				target = UKR
+				type = puppet_wargoal_focus
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = YUG
+				}
+			}
+			add_to_war = {
+				targeted_alliance = AUS
+				enemy = YUG
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = SER
+				}
+			}
+			add_to_war = {
+				targeted_alliance = AUS
+				enemy = SER
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = ROM
+				}
+			}
+			add_to_war = {
+				targeted_alliance = BUL
+				enemy = ROM
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = GRE
+				}
+			}
+			add_to_war = {
+				targeted_alliance = AUS
+				enemy = GRE
+			}
+		}
+		if = {
+			limit = {
+				AUS = {
+					has_war_with = ALB
+				}
+			}
+			add_to_war = {
+				targeted_alliance = AUS
+				enemy = ALB
+			}
+		}
+		set_global_flag = ger_intervention_side_aus
+	}
+}
+
+country_event = {
+	id = germany.4
+	title = germany.4.t
+	desc = germany.4.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+	
+	option = {
+		name = germany.4.a
+	}
+}
+
+country_event = {
+	id = FP_germany.1
+	title = FP_germany.1.t
+	desc = FP_germany.1.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = FP_germany.1.a
+		ai_chance = {
+			factor = 100
+		}
+		ROOT = { add_ideas = german_customs_union_member }
+		hidden_effect = { remove_ideas = french_phoenix_membership
+		remove_ideas = no_customs_union }
+		GER = { add_offsite_building = { type = industrial_complex level = 1 } }
+	}
+	option = {
+		name = FP_germany.1.b
+		
+	}
+	
+}
+
+country_event = {
+	id = FP_germany.2
+	title = FP_germany.2.t
+	desc = FP_germany.2.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+
+	option = {
+		name = FP_germany.2.a
+		ai_chance = {
+			factor = 100
+		}
+		ROOT = { add_ideas = german_customs_union_member }
+		hidden_effect = { remove_ideas = french_phoenix_membership
+		remove_ideas = no_customs_union }
+		set_global_flag = SWE_accepted_ger_trade
+	}
+	option = {
+		name = FP_germany.2.b
+		
+	}
+	
+}

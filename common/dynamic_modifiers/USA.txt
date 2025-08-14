@@ -1,0 +1,13 @@
+USA_outdatedarmy = { 
+
+	icon = GFX_idea_USA_outdated_army
+	
+
+	army_attack_factor = USA_outdatedarmy_army_attack_factor
+	army_defence_factor =	USA_outdatedarmy_army_defence_factor
+	land_doctrine_cost_factor =	USA_outdatedarmy_land_doctrine_cost_factor
+	naval_doctrine_cost_factor =	USA_outdatedarmy_naval_doctrine_cost_factor
+	air_doctrine_cost_factor =	USA_outdatedarmy_air_doctrine_cost_factor
+	army_org_factor = 	USA_outdatedarmy_army_org_factor
+	army_speed_factor = USA_outdatedarmy_army_speed_factor
+}

@@ -1,0 +1,23 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_report_event_persia_king_dead"
+		texturefile = "gfx/event_pictures/report_event_persia_king_dead.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_INR_Unification"
+		texturefile = "gfx/event_pictures/news_event_INR_Unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_RSS_Unification"
+		texturefile = "gfx/event_pictures/news_event_RSS_Unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_CIR_Unification"
+		texturefile = "gfx/event_pictures/news_event_CIR_Unification.dds"
+	}
+	spriteType = {
+		name = "GFX_news_event_CPS_Unification"
+		texturefile = "gfx/event_pictures/news_event_CPS_Unification.dds"
+	}
+}

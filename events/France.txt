@@ -1,0 +1,559 @@
+#Hon Hon
+add_namespace = FP_france_foreign_policy
+add_namespace = FP_france_cosmetic
+add_namespace = FP_france_internal_politics
+add_namespace = FP_France_Industry
+add_namespace = FP_Handling_Communists
+
+country_event = {
+	id = FP_france_cosmetic.1 #
+	title = FP_france_cosmetic.1.t
+	desc = FP_france_cosmetic.1.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_cosmetic.1.a 
+		drop_cosmetic_tag = yes
+	}
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_cosmetic.1.b
+		set_cosmetic_tag = FRA_army_flag_for_every_tag
+	}
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_cosmetic.2.c 
+		set_cosmetic_tag = FRA_different_small_flag
+	}
+}
+
+country_event = {
+	id = FP_france_foreign_policy.1 #
+	title = FP_france_foreign_policy.1.t
+	desc = FP_france_foreign_policy.1.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_foreign_policy.1.a 
+		FRA = {
+			annex_country = {
+				target = MOR
+				transfer_troops = no
+			}
+			country_event = FP_france_foreign_policy.2
+		}
+	}
+	option = {
+		ai_chance = {
+			factor = 0
+		}
+		name = FP_france_foreign_policy.1.b
+		FRA = {
+			declare_war_on = {
+				target = MOR
+				type = annex_everything
+			}
+			country_event = FP_france_foreign_policy.3
+		}
+	}
+}
+
+country_event = {
+	id = FP_france_foreign_policy.2 #
+	title = FP_france_foreign_policy.2.t
+	desc = FP_france_foreign_policy.2.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		
+		name = FP_france_foreign_policy.2.a 
+	}
+}
+country_event = {
+	id = FP_france_foreign_policy.3 #
+	title = FP_france_foreign_policy.3.t
+	desc = FP_france_foreign_policy.3.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		
+		name = FP_france_foreign_policy.3.a 
+	}
+}
+country_event = {
+	id = FP_france_foreign_policy.4 #
+	title = FP_france_foreign_policy.4.t
+	desc = FP_france_foreign_policy.4.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		annex_country = {
+			target = BRT
+			transfer_troops = yes
+		}
+		14 = {
+			remove_claim_by = FRA
+			add_core_of = FRA
+		}
+		BRT = {
+			drop_cosmetic_tag = yes
+		}
+		name = FP_france_foreign_policy.4.a 
+	}
+}
+country_event = {
+	id = FP_france_foreign_policy.5 #seize_spanish_north_africa
+	title = FP_france_foreign_policy.5.t
+	desc = FP_france_foreign_policy.5.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 0
+				tag = MOR
+			}
+		}
+		name = FP_france_foreign_policy.5.a 
+	}
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		if = {
+			limit = {
+				TAG = FRA
+			}
+			FRA = {
+				transfer_state = 290
+				transfer_state = 783
+			}
+			FWA = {
+				transfer_state = 699
+			}
+		}
+		else = {
+			ROOT = {
+				transfer_state = 290
+				transfer_state = 783
+				transfer_state = 699
+			}
+		}
+		name = FP_france_foreign_policy.5.b
+	}
+}
+news_event = {
+	id = FP_france_foreign_policy.6 #Royalists Win
+	title = FP_france_foreign_policy.6.t
+	desc = FP_france_foreign_policy.6.d
+	picture = GFX_french_leader_chosen
+	major = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		
+		name = FP_france_foreign_policy.6.a 
+	}
+}
+news_event = {
+	id = FP_france_foreign_policy.7 #Moderates Win
+	title = FP_france_foreign_policy.7.t
+	desc = FP_france_foreign_policy.7.d
+	picture = GFX_french_leader_chosen_2
+	major = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		
+		name = FP_france_foreign_policy.6.a
+	}
+}
+news_event = {
+	id = FP_france_foreign_policy.8 #Radicalists Win
+	title = FP_france_foreign_policy.8.t
+	desc = FP_france_foreign_policy.8.d
+	picture = GFX_french_leader_chosen_3
+	major = yes
+	is_triggered_only = yes
+
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		
+		name = FP_france_foreign_policy.6.a
+	}
+}
+country_event = {
+	id = FP_Handling_Communists.1 #
+	title = FP_Handling_Communists.1.t
+	desc = FP_Handling_Communists.1.d
+	picture = GFX_report_event_DEN_resistance
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	option = {
+		retire_character = FRA_Georges_Valois
+		add_country_leader_role = {
+			character = FRA_chaos
+			promote_leader = yes
+			country_leader = {
+				ideology = extreme_nationalism_subtype
+				expire = "1965.1.1.1"
+				traits = { FRA_extremely_disorganized FRA_death_of_the_father }
+			}
+		}
+		country_event = {
+			id = FP_france_internal_politics.1
+			days = 10
+			random_hours = 12
+		}
+		set_variable = {
+			var = FRA_AntiCommunistPointGain
+			value = 1
+		}
+		
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_Handling_Communists.1.a 
+		CFR = {
+			transfer_state = 932
+			add_ideas = {
+				communist_international_council
+			}
+		}
+		every_state = {
+			limit = {
+				is_core_of = FRA
+			}
+			add_claim_by = CFR
+		}
+		FRA_Power_Struggle_init = yes
+		add_to_variable = {
+			var = FRA_Power_Struggle_movement_detected
+			value = 1
+		}
+		FRA = {
+			set_country_flag = Comunists_are_gone
+		}
+		ENG = {
+			add_to_faction = CFR
+		}
+	}
+	option = {
+		name = FP_Handling_Communists.1.b
+		ai_chance = {
+			factor = 0
+		}
+		CFR = {
+			change_tag_from = ROOT
+		}
+		hidden_effect = {
+			retire_character = FRA_Georges_Valois
+			add_country_leader_role = {
+				character = FRA_chaos
+				promote_leader = yes
+				country_leader = {
+					ideology = extreme_nationalism_subtype
+					expire = "1965.1.1.1"
+					traits = { FRA_extremely_disorganized FRA_death_of_the_father }
+				}
+			}
+			set_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 1
+			}
+			country_event = {
+				id = FP_france_internal_politics.1
+				days = 10
+				random_hours = 12
+			}
+			
+			
+			FRA_Power_Struggle_init = yes
+			add_to_variable = {
+				var = FRA_Power_Struggle_movement_detected
+				value = 1
+			}
+			
+			
+			CFR = {
+				transfer_state = 932
+				add_ideas = {
+					communist_international_council
+				}
+			}
+			every_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_claim_by = CFR
+			}
+			FRA = {
+				set_country_flag = Comunists_are_gone
+			}
+			ENG = {
+				add_to_faction = CFR
+			}
+		}
+	}
+}
+country_event = {
+	id = FP_france_internal_politics.1 # Who're you advocating for twin
+	title = FP_france_internal_politics.1.t
+	desc = FP_france_internal_politics.1.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	option = {  #support the monarchists
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_internal_politics.1.a 
+		
+	}
+	option = {  #Slide For The Esoteric Nat Synd / Edouard Berth
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_internal_politics.1.b 
+		
+	}
+}
+
+news_event = {
+	id = FP_Handling_Communists.2 #
+	title = FP_Handling_Communists.2.t
+	desc = FP_Handling_Communists.2.d
+	picture = GFX_news_event_spr_spanish_civil_war2
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_Handling_Communists.2.a 
+	}
+	
+}
+country_event = {
+	id = FP_France_Industry.1 #
+	title = FP_France_Industry.1.t
+	desc = FP_France_Industry.1.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_France_Industry.1.a 
+	}
+	
+}
+country_event = {
+	id = FP_France_Industry.2 #
+	title = FP_France_Industry.2.t
+	desc = FP_France_Industry.2.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = { #focus on mils
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_France_Industry.2.a 
+		custom_effect_tooltip = FRA_the_economy_of_france_tt
+		add_to_variable = {
+			var = FRA_sleeping_economy_psaff
+			value = 0.05
+		}
+		add_to_variable = {
+			var = FRA_sleeping_economy_icf
+			value = 0.05
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = FRA
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = FRA
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	option = { #focus on civs
+		ai_chance = {
+			factor = 10
+		}
+		custom_effect_tooltip = FP_France_Industry_b_tt
+		name = FP_France_Industry.2.b
+		add_to_variable = {
+			var = FRA_sleeping_economy_psicf
+			value = 0.05
+		}
+		add_to_variable = {
+			var = FRA_sleeping_economy_gbs
+			value = 1
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = FRA
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = FRA
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}		
+	}
+}
+country_event = {
+	id = FP_France_Industry.3 #
+	title = FP_France_Industry.3.t
+	desc = FP_France_Industry.3.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_France_Industry.3.a 
+	}
+	
+}
+country_event = {
+	id = FP_France_Industry.4 #
+	title = FP_France_Industry.4.t
+	desc = FP_France_Industry.4.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_France_Industry.4.a 
+	}
+	
+}
+

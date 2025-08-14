@@ -1,0 +1,23 @@
+
+state={
+	id=1147
+	name="STATE_1147"
+
+	history={
+		owner = SWE
+		buildings = {
+			infrastructure = 1
+
+		}
+		add_core_of = SWE
+
+	}
+
+	provinces={
+		118 182 3113 11067 6132 9220 11201 9143 6083 9108 6165 6125 9147
+	}
+	manpower=115793
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

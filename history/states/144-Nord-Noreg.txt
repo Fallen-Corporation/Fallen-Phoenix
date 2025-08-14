@@ -1,0 +1,28 @@
+
+state = {
+	id = 144
+	name = "STATE_144" # Nordland
+	manpower = 142100 # 355251
+	
+	state_category = rural
+	impassable = yes
+	resources = {
+		steel = 6
+	}
+
+	history = {
+		
+		owner = NOR
+		add_core_of = NOR
+		buildings = {
+			infrastructure = 2
+
+		}
+	}
+
+	provinces = {
+		38 192 3034 3132 3145 9126 11157 6214
+	}
+
+	local_supplies = 0.0 
+}

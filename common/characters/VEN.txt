@@ -1,0 +1,30 @@
+characters={
+	VEN_Juan_Bautista_Pérez={
+		name=VEN_Juan_Bautista_Perez
+		portraits={
+			civilian={
+				large="gfx/leaders/VEN/VEN_Juan_Bautista_Pérez.png"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={ }
+			expire="1989.1.1.1"
+			id=700
+		}
+	}
+	VEN_Román_Delgado_Chalbaud={
+		name=VEN_Román_Delgado_Chalbaud
+		portraits={
+			civilian={
+				large="gfx/leaders/VEN/VEN_Román_Delgado_Chalbaud.png"
+			}
+		}
+		country_leader={
+			ideology=liberal_subtype
+			traits={ }
+			expire="1989.1.1.1"
+			id=700
+		}
+	}
+}

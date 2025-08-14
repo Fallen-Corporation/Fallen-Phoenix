@@ -1,0 +1,6167 @@
+﻿focus_tree = {
+	id = french_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 12
+			tag = FRA
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 3700 y = 1000 }
+	
+	focus = {
+		id = FRA_royaliste_victory
+		icon = GFX_
+		x = -5
+		y = 0
+		
+		allow_branch = {
+
+		}
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_royalist_victory_tt
+		}
+	}
+	focus = {
+		id = FRA_destroy_the_rivals
+		icon = GFX_
+		x = 5
+		y = 1
+		
+		prerequisite = { focus = FRA_royaliste_victory }
+		relative_position_id = FRA_royaliste_victory
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_popularity = {
+				ideology = extreme_nationalism
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = national_socialism
+				popularity = -0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_concentrate_berth_domination
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		prerequisite = { focus = FRA_destroy_the_rivals }
+		relative_position_id = FRA_destroy_the_rivals
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_concentrate_berth_domination_tt
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 4
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_destroy_liberal_party
+		icon = GFX_
+		x = -3
+		y = 1
+		
+		prerequisite = { focus = FRA_concentrate_berth_domination }
+		relative_position_id = FRA_concentrate_berth_domination
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_destroy_liberal_party_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_socialism_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_liberal_democracy_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_conservative_democracy_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.1
+			}
+
+			add_popularity = {
+				ideology = liberal_democracy
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = conservative_democracy
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = socialism
+				popularity = -0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_strike_an_alliance_with_the_radicalists
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_concentrate_berth_domination }
+		relative_position_id = FRA_concentrate_berth_domination
+		mutually_exclusive = { focus = FRA_destroy_the_other_factions }
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		 
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_strike_an_alliance_with_the_radicalists_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_rs_drift
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_ns_drift
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.1
+			}
+			custom_effect_tooltip = FRA_radicalists_coalition_tt
+			## COALITION
+			clear_array = CurrentCoalitionMembers   ## NEEDS TO BE CLEARED SO ALL PARTIES BECOME NEUTRAL
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.1  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.2  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.3  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.4  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.5  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.6  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.7  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.8  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.9  - 1 MEANS IN COALITION, 0 NOT
+			add_to_array = { CurrentCoalitionMembers = 1 } ## IDEOLOGY N.10  - 1 MEANS IN COALITION, 0 NOT
+			
+		}
+	}
+	focus = {
+		id = FRA_destroy_the_other_factions
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_concentrate_berth_domination }
+		relative_position_id = FRA_concentrate_berth_domination
+		mutually_exclusive = { focus = FRA_strike_an_alliance_with_the_radicalists }
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_destroy_the_other_factions_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_ex_drift
+				value = -0.05
+			}
+			add_to_variable = {
+				var = FRA_ns_drift
+				value = -0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_spread_our_efforts
+		icon = GFX_
+		x = 3
+		y = 1
+		
+		prerequisite = { focus = FRA_concentrate_berth_domination }
+		relative_position_id = FRA_concentrate_berth_domination
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_spread_our_efforts_tt
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 3
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_radical_socialist_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_communism_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_national_communism_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.1
+			}
+
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = national_communism
+				popularity = -0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_deploy_the_army
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_spread_our_efforts }
+		prerequisite = { focus = FRA_strike_an_alliance_with_the_radicalists focus = FRA_destroy_the_other_factions }
+		relative_position_id = FRA_spread_our_efforts
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_deploy_the_army_tt
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 3
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						or = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_communists }
+					}
+					else_if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_small_commies }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						or = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_communists }
+					}
+					else_if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_small_commies }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						or = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_communists }
+					}
+					else_if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_small_commies }
+					}
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				create_unit = {
+					division = "division_template = \"Gardiens Anti-Revolutionnaire\""
+					owner = FRA
+					count = 2
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				create_unit = {
+					division = "division_template = \"Gardiens Anti-Revolutionnaire\""
+					owner = FRA
+					count = 2
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				create_unit = {
+					division = "division_template = \"Gardiens Anti-Revolutionnaire\""
+					owner = FRA
+					count = 2
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_destroy_marxists
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_destroy_liberal_party }
+		prerequisite = { focus = FRA_strike_an_alliance_with_the_radicalists focus = FRA_destroy_the_other_factions }
+		relative_position_id = FRA_destroy_liberal_party
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_destroy_marxists_tt
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 3
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_radical_socialist_drift
+				value = -0.02
+			}
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = -0.05
+			}
+			custom_effect_tooltip = FRA_adding_comunist_points_10
+			add_to_variable = {
+				var = AntiCommunistPoint
+				value = 10
+			}
+		}
+	}
+	focus = {
+		id = FRA_arrest_the_opposition
+		icon = GFX_
+		x = 3
+		y = 1
+		
+		prerequisite = { focus = FRA_strike_an_alliance_with_the_radicalists focus = FRA_destroy_the_other_factions }
+		relative_position_id = FRA_destroy_liberal_party
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_arrest_the_opposition_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sw
+				value = 0.005
+			}
+			add_to_variable = {
+				var = FRA_new_regime_wsw
+				value = 0.005
+			}
+			hidden_effect = {
+				remove_ideas = FRA_republican_collapse
+			}
+		}
+	}
+	focus = {
+		id = FRA_strike_a_deal_with_moderate_syndicalists
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_arrest_the_opposition }
+		relative_position_id = FRA_arrest_the_opposition
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_strike_a_deal_with_moderate_syndicalists_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_cgf
+				value = -0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_crush_radical_syndicalists
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_arrest_the_opposition }
+		relative_position_id = FRA_arrest_the_opposition
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_crush_radical_syndicalists_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_wsf
+				value = 0.1
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_take_over_the_party
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_crush_radical_syndicalists focus = FRA_strike_a_deal_with_moderate_syndicalists }
+		prerequisite = { focus = FRA_deploy_the_army }
+		relative_position_id = FRA_crush_radical_syndicalists
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_trait = {
+				character = FRA_Edouard_Berth
+				ideology = despotism_subtype
+				trait = FRA_complete_party_control_monarchists
+			}
+		}
+	}
+	focus = {
+		id = FRA_kings_reseatch
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_crush_radical_syndicalists focus = FRA_strike_a_deal_with_moderate_syndicalists }
+		prerequisite = { focus = FRA_destroy_marxists }
+		relative_position_id = FRA_strike_a_deal_with_moderate_syndicalists
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_research_slot = 1
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_integrate_the_legion
+		icon = GFX_
+		x = -3
+		y = 1
+		
+		prerequisite = { focus = FRA_royaliste_victory }
+		relative_position_id = FRA_royaliste_victory
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_integrate_the_legion_tt
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+			add_to_variable = {
+				var = FRA_new_regime_wcws
+				value = 0.006
+			}
+			add_to_variable = {
+				var = FRA_new_regime_idrf
+				value = 0.3
+			}
+		}
+	}
+	focus = {
+		id = FRA_legionary_command
+		icon = GFX_
+		x = -2
+		y = 1
+		mutually_exclusive = { focus = FRA_legionary_units}
+		prerequisite = { focus = FRA_integrate_the_legion }
+		relative_position_id = FRA_integrate_the_legion
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_legionary_command_tt
+		}
+	}
+	focus = {
+		id = FRA_legionary_economy
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_legionary_command }
+		relative_position_id = FRA_legionary_command
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_learn_from_the_legionaries
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_legionary_command }
+		relative_position_id = FRA_legionary_command
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_learn_from_the_legionaries_tt
+			add_to_variable = {
+				var = FRA_new_regime_rsf
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_disband_the_blue_guard
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_learn_from_the_legionaries focus = FRA_legionary_economy }
+		relative_position_id = FRA_legionary_economy
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_disband_the_blue_guard_tt
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = 0.1
+			}
+			add_manpower = 100000
+		}
+	}
+	focus = {
+		id = FRA_legionary_units
+		icon = GFX_
+		x = 2
+		y = 1
+		mutually_exclusive = { focus = FRA_legionary_command}
+		prerequisite = { focus = FRA_integrate_the_legion }
+		relative_position_id = FRA_integrate_the_legion
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_legionary_units_tt
+		}
+	}
+	focus = {
+		id = FRA_royal_equipment
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_legionary_units }
+		relative_position_id = FRA_legionary_units
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_royal_equipment_tt
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.05
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1250
+				producer = FRA
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 750
+				producer = FRA
+			}
+		}
+	}
+	focus = {
+		id = FRA_mainland_defence
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_legionary_units }
+		relative_position_id = FRA_legionary_units
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_recruit_german_divisions
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_mainland_defence focus = FRA_royal_equipment }
+		relative_position_id = FRA_mainland_defence
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_recruit_german_divisions_tt
+			add_to_variable = {
+				var = FRA_new_regime_wsf
+				value = 0.1
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 3500
+				producer = GER
+			}
+		}
+	}
+	focus = {
+		id = FRA_moderate_victory
+		icon = GFX_
+		x = 12
+		y = 0
+		
+		allow_branch = {
+
+		}
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_gather_labor_union_support
+		icon = GFX_
+		x = -3
+		y = 1
+		
+		prerequisite = { focus = FRA_moderate_victory }
+		relative_position_id = FRA_moderate_victory
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_3
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 3
+			}
+		}
+	}
+	focus = {
+		id = FRA_cooperate_with_the_ra
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_gather_labor_union_support }
+		relative_position_id = FRA_gather_labor_union_support
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = { 
+			custom_effect_tooltip = FRA_cooperate_with_the_ra_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_allow_radical_publishing
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		prerequisite = { focus = FRA_cooperate_with_the_ra }
+		relative_position_id = FRA_cooperate_with_the_ra
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_allow_radical_publishing_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_calm_christian_radicals
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		prerequisite = { focus = FRA_allow_radical_publishing }
+		relative_position_id = FRA_allow_radical_publishing
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_strike_a_deal_with_the_ro
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_gather_labor_union_support }
+		relative_position_id = FRA_gather_labor_union_support
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_strike_a_deal_with_the_ro_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_strike_a_deal_with_the_legions
+		icon = GFX_
+		x = 2
+		y = 1
+		
+		prerequisite = { focus = FRA_strike_a_deal_with_the_ro }
+		relative_position_id = FRA_strike_a_deal_with_the_ro
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_strengthen_the_blue_guard
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		prerequisite = { focus = FRA_strike_a_deal_with_the_legions }
+		relative_position_id = FRA_strike_a_deal_with_the_legions
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_1
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 1
+			}
+			
+		}
+	}
+	focus = {
+		id = FRA_destroy_capitalist_parties
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		prerequisite = { focus = FRA_strike_a_deal_with_the_ro }
+		prerequisite = { focus = FRA_cooperate_with_the_ra }
+		relative_position_id = FRA_strike_a_deal_with_the_ro
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_strike_the_marxists
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		prerequisite = { focus = FRA_strike_a_deal_with_the_ro }
+		prerequisite = { focus = FRA_cooperate_with_the_ra }
+		relative_position_id = FRA_strike_a_deal_with_the_ro
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_strike_the_marxists_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_concentrate_jacques_superiority
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_strike_the_marxists }
+		prerequisite = { focus = FRA_destroy_capitalist_parties }
+		relative_position_id = FRA_strike_the_marxists
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_the_son_of_france
+		icon = GFX_
+		x = 2
+		y = 1
+		
+		prerequisite = { focus = FRA_concentrate_jacques_superiority }
+		relative_position_id = FRA_concentrate_jacques_superiority
+		mutually_exclusive = { focus = FRA_empower_the_workers }
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_empower_the_workers
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		prerequisite = { focus = FRA_concentrate_jacques_superiority }
+		relative_position_id = FRA_concentrate_jacques_superiority
+		mutually_exclusive = { focus = FRA_the_son_of_france }
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_new_french_research
+		icon = GFX_
+		x = 1
+		y = 2
+		
+		prerequisite = { focus = FRA_the_son_of_france focus = FRA_empower_the_workers }
+		relative_position_id = FRA_concentrate_jacques_superiority
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_research_slot = 1
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_enstablish_worker_dominance
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_the_son_of_france focus = FRA_empower_the_workers }
+		relative_position_id = FRA_empower_the_workers
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_political_power_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_countinue_valois_work
+		icon = GFX_
+		x = 4
+		y = 1
+		
+		prerequisite = { focus = FRA_moderate_victory }
+		relative_position_id = FRA_moderate_victory
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_3
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 3
+			}
+		}
+	}
+	focus = {
+		id = FRA_english_focus
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_countinue_valois_work }
+		relative_position_id = FRA_countinue_valois_work
+		mutually_exclusive = { focus = FRA_german_focus}
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_german_focus
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_countinue_valois_work }
+		relative_position_id = FRA_countinue_valois_work
+		mutually_exclusive = { focus = FRA_english_focus}
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_improve_dockyard_production
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_english_focus }
+		relative_position_id = FRA_english_focus
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_focus_on_mainland_production
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_english_focus focus = FRA_german_focus }
+		relative_position_id = FRA_german_focus
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_industrial_production
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_english_focus focus = FRA_german_focus }
+		relative_position_id = FRA_german_focus
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_ally_syndicalist_economists
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = FRA_industrial_production }
+		relative_position_id = FRA_industrial_production
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_ally_syndicalist_politicians
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = FRA_industrial_production }
+		relative_position_id = FRA_industrial_production
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_radicalist_victory
+		icon = GFX_
+		x = 29
+		y = 0
+		
+		allow_branch = {
+
+		}
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_get_christian_support
+		icon = GFX_
+		x = -3
+		y = 1
+		prerequisite = { focus = FRA_radicalist_victory }
+		relative_position_id = FRA_radicalist_victory
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_deal_with_the_RO
+		icon = GFX_
+		x = -1
+		y = 1
+		prerequisite = { focus = FRA_get_christian_support }
+		relative_position_id = FRA_get_christian_support
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_1
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_crush_the_moderates
+		icon = GFX_
+		x = 1
+		y = 1
+		prerequisite = { focus = FRA_get_christian_support }
+		relative_position_id = FRA_get_christian_support
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_1
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_god_and_king_militias
+		icon = GFX_
+		x = -1
+		y = 1
+		prerequisite = { focus = FRA_deal_with_the_RO }
+		relative_position_id = FRA_deal_with_the_RO
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_lookout_for_marxists
+		icon = GFX_
+		x = -1
+		y = 1
+		prerequisite = { focus = FRA_god_and_king_militias }
+		relative_position_id = FRA_god_and_king_militias
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_crush_the_blue_guard
+		icon = GFX_
+		x = 1
+		y = 1
+		prerequisite = { focus = FRA_crush_the_moderates }
+		relative_position_id = FRA_crush_the_moderates
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_crush_vanguardists
+		icon = GFX_
+		x = 1
+		y = 1
+		prerequisite = { focus = FRA_deal_with_the_RO }
+		prerequisite = { focus = FRA_crush_the_moderates }
+		relative_position_id = FRA_deal_with_the_RO
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_allow_moderate_conservatives
+		icon = GFX_
+		x = -1
+		y = 1
+		prerequisite = { focus = FRA_crush_vanguardists }
+		relative_position_id = FRA_crush_vanguardists
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_crush_atheist_syndicalism
+		icon = GFX_
+		x = 1
+		y = 1
+		prerequisite = { focus = FRA_crush_vanguardists }
+		relative_position_id = FRA_crush_vanguardists
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_christian_worker_democracy
+		icon = GFX_
+		x = -1
+		y = 1
+		prerequisite = { focus = FRA_crush_atheist_syndicalism }
+		prerequisite = { focus = FRA_allow_moderate_conservatives }
+		relative_position_id = FRA_allow_moderate_conservatives
+		mutually_exclusive = { focus = FRA_church_authoritarianism}
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_church_authoritarianism
+		icon = GFX_
+		x = 1
+		y = 1
+		prerequisite = { focus = FRA_crush_atheist_syndicalism }
+		prerequisite = { focus = FRA_allow_moderate_conservatives }
+		relative_position_id = FRA_crush_atheist_syndicalism
+		mutually_exclusive = { focus = FRA_christian_worker_democracy}
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_the_god_quest
+		icon = GFX_
+		x = 3
+		y = 1
+		prerequisite = { focus = FRA_radicalist_victory }
+		relative_position_id = FRA_radicalist_victory
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_3
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 3
+			}
+		}
+	}
+	focus = {
+		id = FRA_support_the_church
+		icon = GFX_
+		x = 2
+		y = 1
+		prerequisite = { focus = FRA_the_god_quest }
+		relative_position_id = FRA_the_god_quest
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_rebuild_church_authority
+		icon = GFX_
+		x = 1
+		y = 1
+		prerequisite = { focus = FRA_support_the_church }
+		relative_position_id = FRA_support_the_church
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_christianize_the_colonies
+		icon = GFX_
+		x = -1
+		y = 1
+		prerequisite = { focus = FRA_support_the_church }
+		relative_position_id = FRA_support_the_church
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_hands_of_the_lord
+		icon = GFX_
+		x = 1
+		y = 1
+		prerequisite = { focus = FRA_rebuild_church_authority focus = FRA_christianize_the_colonies }
+		relative_position_id = FRA_rebuild_church_authority
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_prioritize_muslim_conversion
+		icon = GFX_
+		x = -1
+		y = 1
+		prerequisite = { focus = FRA_christianize_the_colonies }
+		prerequisite = { focus = FRA_rebuild_church_authority }
+		relative_position_id = FRA_rebuild_church_authority
+		mutually_exclusive = { focus = FRA_integrate_christian_colonies}
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_integrate_christian_colonies
+		icon = GFX_
+		x = -3
+		y = 1
+		prerequisite = { focus = FRA_christianize_the_colonies }
+		prerequisite = { focus = FRA_rebuild_church_authority }
+		relative_position_id = FRA_rebuild_church_authority
+		mutually_exclusive = { focus = FRA_prioritize_muslim_conversion}
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_rewrite_the_law
+		icon = GFX_
+		x = -2
+		y = 1
+		prerequisite = { focus = FRA_the_god_quest }
+		relative_position_id = FRA_the_god_quest
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_catholicize_the_atheist
+		icon = GFX_
+		x = 0
+		y = 1
+		prerequisite = { focus = FRA_rewrite_the_law }
+		relative_position_id = FRA_rewrite_the_law
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+		}
+	}
+	focus = {
+		id = FRA_abandon_the_pope
+		icon = GFX_
+		x = 0
+		y = 1
+		prerequisite = { focus = FRA_catholicize_the_atheist }
+		relative_position_id = FRA_catholicize_the_atheist
+		
+		allow_branch = {
+
+		}
+
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = FRA_the_economy_of_france
+		icon = GFX_
+		x = 30
+		y = 11
+		
+		available = {
+		}
+
+		#prerequisite = { focus = FRA_darnaud}
+		#relative_position_id = FRA_darnaud
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = FP_France_Industry.1
+			custom_effect_tooltip = FRA_the_economy_of_france_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_psaff
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_sleeping_economy_icf
+				value = 0.05
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					OR = {
+						state = 24
+						state = 20
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					OR = {
+						state = 24
+						state = 20
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_foreign_divisions
+		icon = GFX_
+		x = 12
+		y = 7
+		
+		available = {
+		}
+
+		#prerequisite = { focus = FRA_darnaud}
+		#relative_position_id = FRA_darnaud
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = FRA_ForeignLegions
+		}
+	}
+	focus = {
+		id = FRA_the_far_west
+		icon = GFX_
+		x = -10
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_foreign_divisions}
+		relative_position_id = FRA_foreign_divisions
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_help_venezuela
+		icon = GFX_
+		x = -3
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_far_west}
+		relative_position_id = FRA_the_far_west
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_support_brazil
+		icon = GFX_
+		x = -5
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_far_west}
+		relative_position_id = FRA_the_far_west
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_request_concessions
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_support_brazil}
+		relative_position_id = FRA_support_brazil
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_support_the_american_legion
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_far_west}
+		relative_position_id = FRA_the_far_west
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_american_french_trade
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_support_the_american_legion}
+		relative_position_id = FRA_support_the_american_legion
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_canadian_french_assistance
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_far_west}
+		relative_position_id = FRA_the_far_west
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_morocco_invitation
+		icon = GFX_
+		x = -8
+		y = 1
+		
+		available = {
+			
+		}
+		
+		select_effect = { 
+
+		}
+		prerequisite = { focus = FRA_foreign_divisions}
+		relative_position_id = FRA_foreign_divisions
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			MOR = {
+				country_event = FP_france_foreign_policy.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_support_the_spanish_empire
+		icon = GFX_
+		x = -6
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_foreign_divisions}
+		relative_position_id = FRA_foreign_divisions
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_morocco_question
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+			
+		}
+		
+		select_effect = { 
+
+		}
+		prerequisite = { focus = FRA_morocco_invitation}
+		prerequisite = { focus = FRA_support_the_spanish_empire}
+		relative_position_id = FRA_morocco_invitation
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			MOR = {
+				country_event = FP_france_foreign_policy.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_portughese_claim
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_support_the_spanish_empire}
+		relative_position_id = FRA_support_the_spanish_empire
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_equip_the_okhrana
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_foreign_divisions}
+		relative_position_id = FRA_foreign_divisions
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_improve_the_russofrench_deal
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_equip_the_okhrana}
+		relative_position_id = FRA_equip_the_okhrana
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_destroy_the_deal
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_equip_the_okhrana}
+		relative_position_id = FRA_equip_the_okhrana
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_final_battle
+		icon = GFX_
+		x = 1
+		y = 2
+		
+		available = {
+			date > 1934.06.06
+		}
+		
+		select_effect = { 
+			add_ai_strategy = {
+				type = prepare_for_war
+				id = GER
+				value = 1000
+			}
+			GER = {
+				add_ai_strategy = {
+					type = prepare_for_war
+					id = FRA
+					value = 1000
+				}
+			}
+		}
+		prerequisite = { focus = FRA_foreign_divisions}
+		relative_position_id = FRA_foreign_divisions
+
+		allow_branch = { 
+			
+		}
+
+		cost = 10
+		ai_will_do = {
+			factor = 10000
+		}
+
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			declare_war_on = {
+				target = GER
+				type = annex_everything
+			}
+		}
+	}
+	focus = {
+		id = FRA_the_far_east
+		icon = GFX_
+		x = 4
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_foreign_divisions}
+		relative_position_id = FRA_foreign_divisions
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_the_arabian_countries
+		icon = GFX_
+		x = 2
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_far_east}
+		relative_position_id = FRA_the_far_east
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_arabian_oil
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_arabian_countries}
+		relative_position_id = FRA_the_arabian_countries
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_kmt_support
+		icon = GFX_
+		x = 4
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_far_east}
+		relative_position_id = FRA_the_far_east
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_indian_allies
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_the_far_east}
+		relative_position_id = FRA_the_far_east
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_indo_french_deal
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+			
+		}
+		prerequisite = { focus = FRA_indian_allies}
+		relative_position_id = FRA_indian_allies
+		allow_branch = { 
+			
+		}
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = FRA_develop_northern_industries
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_the_economy_of_france}
+		relative_position_id = FRA_the_economy_of_france
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_develop_northern_industries_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_psicf
+				value = 0.05
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					any_state_in = {
+						strategic_region = 208
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					any_state_in = {
+						strategic_region = 19
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					any_state_in = {
+						strategic_region = 19
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_southern_military_factiories
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_the_economy_of_france}
+		relative_position_id = FRA_the_economy_of_france
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_southern_military_factiories_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_icf
+				value = 0.05
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					any_state_in = {
+						strategic_region = 20
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					any_state_in = {
+						strategic_region = 20
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					any_state_in = {
+						strategic_region = 20
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_choose_economic_ministerss
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_southern_military_factiories}
+		prerequisite = { focus = FRA_develop_northern_industries}
+		relative_position_id = FRA_southern_military_factiories
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = FP_France_Industry.2
+		}
+	}
+	focus = {
+		id = FRA_focus_on_developing_civilian_industries
+		icon = GFX_
+		x = 5
+		y = 1
+		
+
+		prerequisite = { focus = FRA_choose_economic_ministerss}
+		relative_position_id = FRA_choose_economic_ministerss
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_focus_on_developing_civilian_industries_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_psicf
+				value = 0.05
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_develop_the_capital_industry
+		icon = GFX_
+		x = 3
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_focus_on_developing_civilian_industries}
+		relative_position_id = FRA_focus_on_developing_civilian_industries
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			16 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_impove_logistics
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_the_capital_industry}
+		relative_position_id = FRA_develop_the_capital_industry
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			21 = {
+				add_building_construction = {
+					type = supply_node
+					level = 1
+					instant_build = yes
+					province = 9736
+				}
+			}
+			17 = {
+				add_building_construction = {
+					type = supply_node
+					level = 1
+					instant_build = yes
+					province = 6698
+				}
+			}
+			build_railway = {
+				level = 1
+				start_province = 3928
+				target_province = 6784
+			}
+		}
+	}
+	focus = {
+		id = FRA_corporatism
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_focus_on_developing_civilian_industries}
+		relative_position_id = FRA_focus_on_developing_civilian_industries
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_corporatism_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_cgf
+				value = -0.1
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_infrastructure
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+			any_owned_state = {
+				is_core_of = ROOT
+				infrastructure < 3
+			}
+		}
+
+		prerequisite = { focus = FRA_corporatism}
+		relative_position_id = FRA_corporatism
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_core_of = ROOT
+					infrastructure < 3
+					state_population_k > 300
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				
+			}
+		}
+	}
+	focus = {
+		id = FRA_man_on_the_work
+		icon = GFX_
+		x = 2
+		y = 2
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_corporatism}
+		relative_position_id = FRA_corporatism
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_war_support = 0.1
+			custom_effect_tooltip = FRA_man_on_the_work_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_icf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_sleeping_economy_cf
+				value = 0.05
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_develop_algeria
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_man_on_the_work }
+		relative_position_id = FRA_man_on_the_work
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = FP_France_Industry.3
+			every_state = {
+				limit ={
+					OR = {
+						state = 459
+						state = 460
+					}
+				}
+				add_core_of = ROOT
+				add_dynamic_modifier = {
+					modifier = FRA_algerian_region
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					OR = {
+						state = 459
+						state = 460
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					OR = {
+						state = 459
+						state = 460
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_allied_investments
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_corporatism }
+		prerequisite = { focus = FRA_the_french_phoenix }
+		relative_position_id = FRA_corporatism
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_allied_investments_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			hidden_effect = {
+				every_allied_country = { 
+					random_owned_controlled_state = {
+						limit = {
+							is_core_of = this
+							state_population > 400000
+							NOT = {
+								is_owned_by = FRA
+							}
+						}
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = industrial_complex
+							level = 2
+							instant_build = yes
+						}
+					}
+					
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_military_industries_focus
+		icon = GFX_
+		x = -5
+		y = 1
+		
+		prerequisite = { focus = FRA_choose_economic_ministerss}
+		relative_position_id = FRA_choose_economic_ministerss
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_military_industries_focus_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_icf
+				value = 0.1
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_state_industries
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+			any_owned_state = {
+				is_core_of = FRA
+				industrial_complex > 1
+			}
+		}
+
+		prerequisite = { focus = FRA_military_industries_focus}
+		relative_position_id = FRA_military_industries_focus
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_state_industries_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_psaff
+				value = 0.1
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					industrial_complex > 1
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+				remove_building = {
+					type = industrial_complex
+					level = 2
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_better_trade_agreement_with_russia
+		icon = GFX_
+		x = 0
+		y = 2
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_state_industries }
+		relative_position_id = FRA_state_industries
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FRA_FRA_RUS_collaboration
+				add_idea = FRA_FRA_RUS_collaboration_better
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_better_industrial_concerns
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_state_industries}
+		relative_position_id = FRA_state_industries
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_better_industrial_concerns_tt
+			if = {
+				limit = {
+					has_idea = famh
+				}
+				add_ideas = famh_improvedd
+			}
+			if = {
+				limit = {
+					has_idea = sfr
+				}
+				add_ideas = sfr_improved
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_an_economy_to_destroy_the_reich
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_state_industries}
+		relative_position_id = FRA_state_industries
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = FP_France_Industry.4
+			custom_effect_tooltip = FRA_an_economy_to_destroy_the_reich_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_cf
+				value = 0.1
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_autarky
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_military_industries_focus}
+		relative_position_id = FRA_military_industries_focus
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_owned_state  = {
+				limit = {
+					is_core_of = FRA
+					steel > 10
+				}
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+			}
+			every_owned_state  = {
+				limit = {
+					is_core_of = FRA
+					aluminium > 10
+				}
+				add_resource = {
+					type = aluminium
+					amount = 5
+				}
+			}
+			capital_scope = { 
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = synthetic_refinery
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_military_allied_industry
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_autarky }
+		prerequisite = { focus = FRA_the_french_phoenix }
+		relative_position_id = FRA_autarky
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_military_allied_industry_tt
+			hidden_effect = {
+				every_country = { 
+					limit = {
+						is_ally_with = FRA
+						NOT = {
+							TAG = FRA
+						}
+					}
+					FRA = {
+						add_offsite_building = { type = arms_factory level = 1 }
+					}
+				}	
+			}
+		}
+	}
+	focus = {
+		id = FRA_the_french_phoenix
+		icon = GFX_
+		x = 0
+		y = 2
+		
+
+		prerequisite = { focus = FRA_choose_economic_ministerss}
+		relative_position_id = FRA_choose_economic_ministerss
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			set_global_flag = TheFrenchPhoenix
+			custom_effect_tooltip = FRA_the_french_phoenix_tt
+			hidden_effect = {
+				add_dynamic_modifier = {
+					modifier = FRA_Phoenix_Dynamic_Modifier
+				}
+				set_variable = {
+					var = FRA_Fallen_Phoenix_Status
+					value = 0
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_help_allied_economies
+		icon = GFX_
+		x = 1
+		y = 1
+		
+
+		prerequisite = { focus = FRA_the_french_phoenix}
+		relative_position_id = FRA_the_french_phoenix
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip =FRA_help_allied_economies_tt
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_psbf
+				value = 0.025
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_cgf
+				value = -0.05
+			}
+
+			add_to_variable = {
+				var = FRA_Fallen_Phoenix_Status
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_allied_advisors
+		icon = GFX_
+		x = -1
+		y = 1
+		
+
+		prerequisite = { focus = FRA_the_french_phoenix}
+		relative_position_id = FRA_the_french_phoenix
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_allied_advisors_tt
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_psbf
+				value = 0.025
+			}
+
+			add_to_variable = {
+				var = FRA_Fallen_Phoenix_Status
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_unified_army_structure
+		icon = GFX_
+		x = -1
+		y = 1
+		
+
+		prerequisite = { focus = FRA_help_allied_economies}
+		prerequisite = { focus = FRA_allied_advisors}
+		relative_position_id = FRA_help_allied_economies
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_unified_army_structure_tt
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_wsf
+				value = 0.1
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_snr
+				value = 0.1
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_aaf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_Fallen_Phoenix_Status
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_common_reserve_currency
+		icon = GFX_
+		x = 1
+		y = 1
+		
+
+		prerequisite = { focus = FRA_help_allied_economies}
+		prerequisite = { focus = FRA_allied_advisors}
+		relative_position_id = FRA_help_allied_economies
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_common_reserve_currency_tt
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_cgf
+				value = -0.025
+			}
+			add_to_variable = {
+				var = FRA_Fallen_Phoenix_Status
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_develop_the_capitals
+		icon = GFX_
+		x = -3
+		y = 1
+		
+
+		prerequisite = { focus = FRA_help_allied_economies}
+		prerequisite = { focus = FRA_allied_advisors}
+		relative_position_id = FRA_help_allied_economies
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_develop_the_capitals_tt
+			hidden_effect = {
+				every_country = {
+					limit = {
+						has_idea = french_phoenix_membership
+					}
+					capital_scope = { 
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+						add_building_construction = {
+							type = industrial_complex
+							level = 2
+							instant_build = yes
+						}
+						add_extra_state_shared_building_slots = 3
+					}
+				}
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_cgf
+				value = -0.025
+			}
+			add_to_variable = {
+				var = FRA_Fallen_Phoenix_Status
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_a_european_struggle
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+			GER = {
+				OR = {
+					is_puppet_of = FRA
+					exists = no
+				}
+			}
+		}
+
+		prerequisite = { focus = FRA_common_reserve_currency}
+		prerequisite = { focus = FRA_develop_the_capitals}
+		prerequisite = { focus = FRA_unified_army_structure}
+		relative_position_id = FRA_unified_army_structure
+
+		allow_branch = { 
+			
+		}
+
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_a_european_struggle_tt
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_psbf
+				value = 0.025
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_aaf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_wsf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_icf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = global.Phoenix_Dynamic_Modifier_cgf
+				value = -0.025
+			}
+			add_to_variable = {
+				var = FRA_Fallen_Phoenix_Status
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_military
+		icon = GFX_
+		x = 4
+		y = 12
+		
+		available = {
+		}
+
+		#prerequisite = { focus = FRA_darnaud}
+		#relative_position_id = FRA_darnaud
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			army_experience = 25
+			navy_experience = 25
+			air_experience = 25
+			17 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	focus = {
+		id = FRA_ground_army
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_military}
+		relative_position_id = FRA_military
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.2
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_tanks_go_brrr
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_ground_army}
+		relative_position_id = FRA_ground_army
+		mutually_exclusive = { focus = FRA_the_men}
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_tanks_go_brrr_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_armor_attack_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_attack_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_breakthrough_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_core_defence_factor
+				value = -0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_the_men
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_ground_army }
+		relative_position_id = FRA_ground_army
+		mutually_exclusive = { focus = FRA_tanks_go_brrr }
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_the_men_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_defence_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_breakthrough_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_core_defence_factor
+				value = -0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_develop_military_strategies
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_tanks_go_brrr focus = FRA_the_men }
+		relative_position_id = FRA_tanks_go_brrr
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_develop_military_strategies_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_max_planning_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_planning_speed
+				value = -0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_experience_gain_army_unit_factor
+				value = -0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_old_ways
+		icon = GFX_
+		x = 6
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_the_men}
+		relative_position_id = FRA_develop_military_strategies
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_old_ways_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_conscription
+				value = 0.015
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_dig_in_speed_factor
+				value = 0.15
+			}
+		}
+	}
+	focus = {
+		id = FRA_better_artillery
+		icon = GFX_
+		x = 2
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_old_ways}
+		relative_position_id = FRA_old_ways
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = FRA_artilleryidea
+		}
+	}
+	focus = {
+		id = FRA_army_of_the_empire
+		icon = GFX_
+		x = 0
+		y = 2
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_better_artillery}
+		relative_position_id = FRA_better_artillery
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_army_of_the_empire_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_attack_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_defence_factor
+				value = 0.025
+			}		 		
+		}
+	}
+	focus = {
+		id = FRA_motorized_artillery
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_better_artillery}
+		relative_position_id = FRA_better_artillery
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			division_template = {
+				name = "Div. d'Artillerie Motorisée"
+				division_names_group = FRA_ARTY_MOT_01
+				priority = 1
+				regiments = {
+					motorized = { x = 0 y = 0 }
+					motorized = { x = 0 y = 1 }
+					motorized = { x = 0 y = 2 }
+					motorized = { x = 1 y = 0 }
+					motorized = { x = 1 y = 1 }
+					motorized = { x = 1 y = 2 }
+					mot_artillery_brigade = { x = 2 y = 0 }
+					mot_artillery_brigade = { x = 2 y = 1 }
+					mot_artillery_brigade = { x = 2 y = 2 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+				}
+			}
+			16 = {
+				create_unit = {
+					division = "division_template = \"Div. d'Artillerie Motorisée\""
+					owner = FRA
+					count = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_air_ground_collaboration
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_better_artillery}
+		relative_position_id = FRA_better_artillery
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_air_ground_collaboration_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_cas_damage_reduction
+				value = 0.075
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_air_cas_efficiency
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_improve_doctrines
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_old_ways}
+		relative_position_id = FRA_old_ways
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FRA_patriotism
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_improve_doctrines}
+		relative_position_id = FRA_improve_doctrines
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_patriotism_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_core_defence_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_conscription
+				value = 0.015
+			}
+		}
+	}
+	focus = {
+		id = FRA_build_guns_faster_and_better
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_patriotism}
+		relative_position_id = FRA_patriotism
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = FRA_americanababy
+		}
+	}
+	focus = {
+		id = FRA_allied_cooperation
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_improve_doctrines}
+		relative_position_id = FRA_improve_doctrines
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_allied_cooperation_tt
+			hidden_effect = {
+				every_country = { 
+					limit = {
+						is_ally_with = FRA
+						NOT = {
+							TAG = FRA
+						}
+					}
+					FRA = {
+						add_to_variable = {
+							var = FRA_the_army_of_the_Third_Empire_max_planning_factor
+							value = 0.02
+						}
+					}
+				}	
+			}
+		}
+	}
+	focus = {
+		id = FRA_focus_on_tank_research
+		icon = GFX_
+		x = -6
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_tanks_go_brrr}
+		relative_position_id = FRA_develop_military_strategies
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = armor
+			}
+		}
+	}
+	focus = {
+		id = FRA_develop_motorized_corps
+		icon = GFX_
+		x = 2
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_focus_on_tank_research}
+		relative_position_id = FRA_focus_on_tank_research
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = FRA_motorizedidea
+		}
+	}
+	focus = {
+		id = FRA_speed_doctrine
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_motorized_corps}
+		relative_position_id = FRA_develop_motorized_corps
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_speed_doctrine_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_breakthrough_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_defence_factor
+				value = -0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_attack_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_speed_factor
+				value = 0.075
+			}
+		}
+	}
+	focus = {
+		id = FRA_strong_mobile_artillery
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_speed_doctrine}
+		relative_position_id = FRA_speed_doctrine
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_strong_mobile_artillery_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_speed_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_artillery_attack_factor
+				value = 0.075
+			}
+		}
+	}
+	focus = {
+		id = FRA_develop_new_models
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_speed_doctrine}
+		relative_position_id = FRA_speed_doctrine
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = cat_mechanized_equipment
+			}
+		}
+	}
+	
+	focus = {
+		id = FRA_invest_in_tank_armories
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_focus_on_tank_research}
+		relative_position_id = FRA_focus_on_tank_research
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_less_doctrine_cost
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_invest_in_tank_armories}
+		relative_position_id = FRA_invest_in_tank_armories
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = cat_mobile_warfare
+			}
+		}
+	}
+	focus = {
+		id = FRA_train_on_the_new_combat
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_invest_in_tank_armories}
+		relative_position_id = FRA_invest_in_tank_armories
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_train_on_the_new_combat_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_speed_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_armor_attack_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_experience_gain_army_unit_factor
+				value = 0.035
+			}
+			
+		}
+	}
+	focus = {
+		id = FRA_develop_french_imos
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_train_on_the_new_combat}
+		relative_position_id = FRA_train_on_the_new_combat
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			IF = {
+				limit = {
+					has_dlc = "Arms Against Tyranny"
+				}
+				mio:FRA_renault_organization ={
+					add_mio_funds = 800
+				}
+				mio:FRA_Societe_Nouvelle_des_Forges_et_Chantiers_de_la_Mediterranee ={
+					add_mio_funds = 800
+				}
+				mio:FRA_mas_organization ={
+					add_mio_funds = 800
+				}
+				mio:FRA_schneider_organization ={
+					add_mio_funds = 800
+				}
+				mio:FRA_panhard_organization ={
+					add_mio_funds = 800
+				}
+				mio:FRA_somua_organization ={
+					add_mio_funds = 800
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_better_coordination
+		icon = GFX_
+		x = 0
+		y = 2
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_military_strategies }
+		relative_position_id = FRA_develop_military_strategies
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_better_coordination_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_experience_gain_army_unit_factor
+				value = -0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_morale_factor
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_better_generals
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_better_coordination }
+		relative_position_id = FRA_better_coordination
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_better_generals_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_defence_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_breakthrough_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_attack_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_leader_start_planning_level
+				value = 1
+			}
+		}
+	}
+	focus = {
+		id = FRA_french_motors
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_military_strategies  }
+		prerequisite = { focus = FRA_tanks_go_brrr  }
+		relative_position_id = FRA_develop_military_strategies
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = cat_mechanized_equipment
+			}
+			custom_effect_tooltip = FRA_french_motors_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_defence_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_attack_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_breakthrough_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_core_defence_factor
+				value = -0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_soldiers_of_france
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_better_coordination }
+		relative_position_id = FRA_better_coordination
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_soldiers_of_france_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_conscription
+				value = 0.015
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_attack_factor
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_breakthrough_factor
+				value = 0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_protectors_of_the_empire
+		icon = GFX_
+		x = 2
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_military_strategies  }
+		prerequisite = { focus = FRA_the_men  }
+		relative_position_id = FRA_develop_military_strategies
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_protectors_of_the_empire_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_conscription
+				value = 0.01
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_attack_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_defence_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_army_core_defence_factor
+				value = -0.05
+			}
+		}
+	}
+	focus = {
+		id = FRA_air_army
+		icon = GFX_
+		x = -12
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_military}
+		relative_position_id = FRA_military
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.2
+				uses = 1
+				category = air_doctrine
+			}
+		}
+	}
+	focus = {
+		id = FRA_develop_areal_industries
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_air_army}
+		relative_position_id = FRA_air_army
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_focus_on_bombers
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_areal_industries}
+		relative_position_id = FRA_develop_areal_industries
+		mutually_exclusive = { focus = FRA_focus_on_fighters}
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_dlc = "By Blood Alone"
+				}
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 1
+					category = heavy_air
+				}
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 1
+					category = medium_air
+				}
+			}
+			
+			else = {
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 1
+					category = tactical_bomber
+				}
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 1
+					category = cat_strategic_bomber
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_focus_on_fighters
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_areal_industries}
+		relative_position_id = FRA_develop_areal_industries
+		mutually_exclusive = { focus = FRA_focus_on_bombers}
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					has_dlc = "By Blood Alone"
+				}
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 1
+					category = light_air
+				}
+			}
+			else = {
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 1
+					category = light_fighter
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_better_aim
+		icon = GFX_
+		x = 0
+		y = 2
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_develop_areal_industries}
+		relative_position_id = FRA_develop_areal_industries
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_better_aim_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_air_cas_efficiency
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_air_superiority_efficiency
+				value = 0.1
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_air_agility_factor
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_new_era_of_warfare
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_air_army}
+		relative_position_id = FRA_air_army
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = air_equipment
+			}
+		}
+	}
+	focus = {
+		id = FRA_air_school
+		icon = GFX_
+		x = 1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_new_era_of_warfare}
+		relative_position_id = FRA_new_era_of_warfare
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_research_slot = 1
+			custom_effect_tooltip = FRA_air_school_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_air_accidents_factor
+				value = -0.1
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_air_range_factor
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_air_defences_on_the_german_border
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_air_school}
+		relative_position_id = FRA_air_school
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			every_state = {
+				limit = {
+					is_core_of = FRA
+					OR = {
+						state = 18
+						state = 17
+						state = 785
+						state = 29
+					}
+				}
+				add_building_construction = {
+					type = anti_air_building
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 3
+				uses = 1
+				category = radar_tech
+			}
+		}
+	}
+	focus = {
+		id = FRA_water_army
+		icon = GFX_
+		x = 12
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_military}
+		relative_position_id = FRA_military
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.2
+				uses = 1
+				category = naval_doctrine
+			}
+			custom_effect_tooltip = FRA_water_army_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_naval_coordination
+				value = 0.1
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_naval_retreat_chance
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_navy_training
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_water_army}
+		relative_position_id = FRA_water_army
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_navy_training_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_naval_retreat_chance
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_navy_org_factor
+				value = 0.05
+			}
+			navy_experience = 15
+		}
+	}
+	focus = {
+		id = FRA_rebuild_pride
+		icon = GFX_
+		x = 1 
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_navy_training}
+		relative_position_id = FRA_navy_training
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_rebuild_pride_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_naval_defense_factor
+				value = 0.15
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_naval_damage_factor
+				value = 0.15
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_industrial_capacity_dockyard
+				value = 0.10
+			}
+			851 = {
+				set_demilitarized_zone = no
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			remove_ideas = FRA_failure_of_marseille
+		}
+	}
+	focus = {
+		id = FRA_la_deluge
+		icon = GFX_
+		x = 0
+		y = 2
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_rebuild_pride}
+		relative_position_id = FRA_rebuild_pride
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			## Builds a big fucking boat which is fucking op n shi yeah
+			create_equipment_variant = {
+				name = "Deluge Class"
+				type = ship_hull_heavy_2
+				parent_version = 0
+				modules = {
+					fixed_ship_battery_slot = ship_heavy_battery_2
+					fixed_ship_anti_air_slot = ship_anti_air_2
+					fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = heavy_ship_engine_2
+					fixed_ship_secondaries_slot = ship_secondaries_2
+					fixed_ship_armor_slot = ship_armor_bc_2
+					front_1_custom_slot = ship_heavy_battery_2
+					mid_1_custom_slot = ship_heavy_battery_2
+					mid_2_custom_slot = ship_heavy_battery_2
+					rear_1_custom_slot = ship_airplane_launcher_1
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_under_the_Sea
+		icon = GFX_
+		x = 1 
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_rebuild_pride}
+		relative_position_id = FRA_rebuild_pride
+		mutually_exclusive = { focus = FRA_eagle_flies}
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_under_the_Sea_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					is_coastal = yes
+					NOT = {	
+						or = {
+							state = 1113
+							state = 806
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_navy_submarine_defence_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_navy_submarine_attack_factor
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_eagle_flies
+		icon = GFX_
+		x = -1
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_rebuild_pride}
+		relative_position_id = FRA_rebuild_pride
+		mutually_exclusive = { focus = FRA_under_the_Sea}
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_eagle_flies_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					is_coastal = yes
+					NOT = {	
+						or = {
+							state = 1113
+							state = 806
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					is_coastal = yes
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_naval_defense_factor
+				value = 0.1
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_naval_damage_factor
+				value = 0.1
+			}
+		}
+	}
+	focus = {
+		id = FRA_marine_corps
+		icon = GFX_
+		x = -2
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_navy_training}
+		relative_position_id = FRA_navy_training
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_marine_corps_tt
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_extra_marine_supply_grace
+				value = 96
+			}
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_special_forces_training_time_factor
+				value = -0.1
+			}
+			if = {
+				limit = {
+					not = {
+						has_tech = marines
+					}
+				}
+				set_technology = {
+					marines = 1
+				}
+			}
+			else = {
+				add_tech_bonus = {
+					bonus = 3
+					uses = 1
+					category = marine_tech
+				}
+			}
+			division_template = {
+				name = "Div. d'Infanterie de Marine"
+				division_names_group = FRA_MAR_01
+				priority = 1
+				regiments = {
+					marine = { x = 0 y = 0 }
+					marine = { x = 0 y = 1 }
+					marine = { x = 0 y = 2 }
+					marine = { x = 0 y = 3 }
+					marine = { x = 1 y = 0 }
+					marine = { x = 1 y = 1 }
+					marine = { x = 1 y = 2 }
+					marine = { x = 1 y = 3 }
+					artillery_brigade = { x = 2 y = 0 }
+					artillery_brigade = { x = 2 y = 1 }
+					artillery_brigade = { x = 2 y = 2 }
+				}
+				support = {
+
+				}
+			}
+			15 = {
+				create_unit = {
+					division = "division_template = \"Div. d'Infanterie de Marine\""
+					owner = FRA
+					count = 2
+				}
+			}
+			851 = {
+				create_unit = {
+					division = "division_template = \"Div. d'Infanterie de Marine\""
+					owner = FRA
+					count = 2
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_normandy_dockyards
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+		}
+
+		prerequisite = { focus = FRA_marine_corps}
+		relative_position_id = FRA_marine_corps
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = FRA_normandy_dockyards_tt
+			15 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = dockyard
+					level = 4
+					instant_build = yes
+				}
+			}
+			
+			add_to_variable = {
+				var = FRA_the_army_of_the_Third_Empire_industrial_capacity_dockyard
+				value = 0.10
+			}
+		}
+	}
+}

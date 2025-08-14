@@ -1,0 +1,48 @@
+﻿focus_tree = {
+	id = american_commmies_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 12
+			tag = AWG
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 50 y = 2000 }
+
+	focus = {
+		id = AWG_Nation_For_Workers
+		icon = GFX_
+		x = 10
+		y = 0
+		
+		available = {
+
+		}
+
+		prerequisite = {
+			
+		}
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+}

@@ -1,0 +1,90 @@
+
+#### russia shit don't touch - glitch
+
+SOV_JUNTASIB_controls_region1 = {
+	AND = {
+	controls_state = 579
+	controls_state = 824
+	controls_state = 516
+	}
+}
+SOV_JUNTASIB_controls_region2 = {
+	AND = {
+	controls_state = 577
+	controls_state = 1041
+	controls_state = 578
+	}
+}
+SOV_JUNTASIB_controls_region3 = {
+	AND = {
+	controls_state = 570
+	controls_state = 40
+	controls_state = 569
+	controls_state = 654
+	}
+}
+SOV_JUNTASIB_controls_region4 = {
+	AND = {
+	controls_state = 568
+	controls_state = 567
+	controls_state = 566
+	controls_state = 564
+	controls_state = 563
+	}
+}
+SOV_JUNTASIB_controls_region5 = {
+	AND = {
+	controls_state = 576
+	controls_state = 575
+	controls_state = 565
+	}
+}
+SOV_JUNTASIB_controls_region6 = {
+	AND = {
+	controls_state = 574
+	controls_state = 562
+	}
+}
+SOV_JUNTASIB_controls_region7 = {
+	AND = {
+	controls_state = 408
+	controls_state = 409
+	controls_state = 560
+	controls_state = 657
+	controls_state = 561
+	}
+}
+SOV_JUNTASIB_controls_region8 = {
+	AND = {
+	controls_state = 878
+	controls_state = 876
+	controls_state = 877
+	}
+}
+
+#SIA
+has_low_state_category = {
+	OR = {
+		has_state_category = wasteland
+		has_state_category = tiny_island
+		has_state_category = enclave
+		has_state_category = pastoral
+		has_state_category = small_island
+	}
+}
+has_med_state_category = {
+	OR = {
+		has_state_category = pastoral
+		has_state_category = rural
+		has_state_category = town
+		has_state_category = large_town
+	}
+}
+has_high_state_category = {
+	OR = {
+		has_state_category = city
+		has_state_category = large_city
+		has_state_category = metropolis
+		has_state_category = megalopolis
+	}
+}

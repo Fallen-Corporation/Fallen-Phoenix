@@ -1,0 +1,15 @@
+scripted_gui = {
+
+	SOV_civil_war_escalation_decision_ui = {
+		context_type = decision_category
+		window_name = "civil_war_escalation_decision_ui_window"
+
+		properties = {
+			cw_esc_progressbar_stage_0 = {
+				frame = SOV.war_escalation_level
+			}
+		}
+	}
+	
+}
+

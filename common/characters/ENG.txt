@@ -1,0 +1,73 @@
+characters={
+	ENG_Albert_Inkpin={
+		name=ENG_Albert_Inkpin
+		portraits={
+			civilian={
+				large="gfx/leaders/ENG/ENG_Albert_Inkpin.png"
+			}
+		}
+		country_leader={
+			ideology=communism_subtype
+			traits={ }
+			expire="1938.1.1.1"
+			id=-1
+		}
+	}
+	
+	ENG_Harry_Pollitt={ 
+		name=ENG_Harry_Pollitt
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_Harry_Pollitt.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_Harry_Pollitt_idea
+			traits = { ENG_Minister_Of_Foreign_Affairs }
+			can_be_fired = no 
+		}
+	}
+	ENG_J_R_Campbell={ 
+		name=ENG_J_R_Campbell
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_J_R_Campbell.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_J_R_Campbell_idea
+			traits = { ENG_Minister_of_Truth }
+			can_be_fired = no 
+		}
+	}
+	ENG_Tom_Mann={ 
+		name=ENG_Tom_Mann
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_Tom_Mann.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_Tom_Mann_idea
+			traits = { ENG_Secretary_of_Education }
+			can_be_fired = no 
+		}
+	}
+	ENG_Willie_Gallacher={ 
+		name=ENG_Willie_Gallacher
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_Willie_Gallacher.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_Willie_Gallacher_idea
+			traits = { ENG_Secretary_of_Labour }
+			can_be_fired = no 
+		}
+	}
+}

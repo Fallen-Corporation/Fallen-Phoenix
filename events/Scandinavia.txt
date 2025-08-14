@@ -1,0 +1,393 @@
+add_namespace = Scandinavia
+add_namespace = Scandinavia_News
+
+country_event = { #Norwegian Revolution
+	id = Scandinavia.1
+	title = Scandinavia.1.t
+	desc = Scandinavia.1.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = Scandinavia.1.e
+		set_war_support = 0.7
+		SWE = {
+			country_event = {
+				id = Scandinavia.2 
+				days = 31
+			}
+			add_ideas = {
+				SWE_monarchist_influence
+			}
+		}
+	}
+}
+
+country_event = { #Swedish Monarchist Coup
+	id = Scandinavia.2
+	title = Scandinavia.2.t
+	desc = Scandinavia.2.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = Scandinavia.2.e
+		set_war_support = 0.7
+		remove_ideas = {
+			SWE_monarchist_influence
+		}
+		set_politics = {
+			ruling_party = despotism
+			elections_allowed = no
+		}
+		add_ideas = {
+			french_phoenix_membership
+			Preparing_The_Northern_War
+		}
+		NOR = {
+			country_event = {
+				id = Scandinavia.3 
+				days = 275
+			}
+			add_ideas = {
+				Preparing_The_Northern_War
+			}
+		}
+		
+		GER = {
+			add_to_faction = DEN
+		}
+	}
+}
+
+country_event = { #Norway attacks Sweden
+	id = Scandinavia.3
+	title = Scandinavia.3.t
+	desc = Scandinavia.3.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		
+	}
+
+	immediate = {
+		SWE = {
+			division_template = {
+				name = "Royal Guard"
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+				}
+			}
+			919 = {
+				create_unit = {
+					division = "name = \"Royal Guard\" division_template = \"Royal Guard\" start_experience_factor = 0.5"
+					owner = SWE
+					count = 12
+				}
+			}
+		}
+		NOR = {
+			division_template = {
+				name = "Scandinavian Revolutionaries"
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+				}
+			}
+			920 = {
+				create_unit = {
+					division = "name = \"Scandinavian Revolutionaries\" division_template = \"Scandinavian Revolutionaries\" start_experience_factor = 0.5"
+					owner = NOR
+					count = 12
+				}
+			}
+		}
+		set_global_flag = Swedish_Norwegian_war
+		declare_war_on = {
+			target = SWE
+			type = annex_everything
+		}
+		remove_ideas = {
+			Preparing_The_Northern_War
+		}
+		add_ideas = {
+			The_Northern_War
+		}
+		SWE = {
+			remove_ideas = {
+				Preparing_The_Northern_War
+			}
+			add_ideas = {
+				The_Northern_War
+			}
+		}
+		FRA = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "SWE"
+				value = 20000
+			}
+		}
+		ENG = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "NOR"
+				value = 20000
+			}
+		}
+		news_event = {
+			id = Scandinavia_News.1
+			days = 4
+			random_hours = 24
+		}
+	}
+	
+	option = {
+		name = Scandinavia.3.e
+		
+	}
+}
+
+news_event = { #Swedish-Norwegian War News Event
+	id = Scandinavia_News.1
+	title = Scandinavia_News.1.t
+	desc = Scandinavia_News.1.d
+	picture = GFX_report_event_german_volunteers
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	trigger = {
+	
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = Scandinavia_News.1.e
+		
+	}
+}
+
+country_event = { #Norwegian PeaceDeal
+	id = Scandinavia.4
+	title = Scandinavia.4.t
+	desc = Scandinavia.4.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = no
+	fire_only_once = yes
+
+	trigger = {
+		TAG = NOR
+		SWE = {
+			surrender_progress > 0.5
+		}
+		has_global_flag = Swedish_Norwegian_war
+	}
+
+	immediate = {
+		clr_global_flag = Swedish_Norwegian_war
+		ENG = {
+			add_to_faction = NOR
+			add_to_faction = SWE
+		}
+		
+		NOR = {
+			puppet = SWE
+			transfer_state = 915
+			transfer_state = 917
+			remove_ideas = {
+				The_Northern_War
+			}
+		}
+		SWE = {
+			remove_ideas = {
+				The_Northern_War
+			}
+			set_politics = {
+				ruling_party = radical_socialist
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = national_communism
+				popularity = 0.25
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.25
+			}
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = 0.30
+			}
+			add_ideas = {
+				communist_international_council
+			}
+		}
+	}
+	
+	option = {
+		name = Scandinavia.4.e
+		
+	}
+}
+
+country_event = { #swedish PeaceDeal
+	id = Scandinavia.5
+	title = Scandinavia.5.t
+	desc = Scandinavia.5.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = no
+	fire_only_once = yes
+
+	trigger = {
+		TAG = SWE
+		NOR = {
+			surrender_progress > 0.5
+		}
+		has_global_flag = Swedish_Norwegian_war
+	}
+
+	immediate = {
+		
+		clr_global_flag = Swedish_Norwegian_war
+		FRA = {
+			add_to_faction = NOR
+			add_to_faction = SWE
+		}
+		SWE = {
+			remove_ideas = {
+				The_Northern_War
+			}
+			puppet = NOR
+			transfer_state = 143
+			transfer_state = 923
+			transfer_state = 144
+			transfer_state = 924
+		}
+		NOR = {
+			remove_ideas = {
+				The_Northern_War
+			}
+			add_ideas = {
+				french_phoenix_membership
+			}
+			remove_ideas = NOR_Socialist_Beacon
+			set_politics = {
+				ruling_party = authoritarian_democracy
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = authoritarian_democracy
+				popularity = 0.23
+			}
+			add_popularity = {
+				ideology = despotism
+				popularity = 0.43
+			}
+			add_popularity = {
+				ideology = extreme_nationalism
+				popularity = 0.23
+			}
+		}
+		FIN = {
+			transfer_state = 925
+		}
+	}
+	
+	option = {
+		name = Scandinavia.4.e
+		
+	}
+}
+
+news_event = { #Swedish-Norwegian War News Event -NORWEGIAN WIN
+	id = Scandinavia_News.2
+	title = Scandinavia_News.2.t
+	desc = Scandinavia_News.2.d
+	picture = GFX_report_event_german_volunteers
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	trigger = {
+	
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = Scandinavia_News.2.e
+		
+	}
+}
+
+news_event = { #Swedish-Norwegian War News Event -SWEDISH WIN
+	id = Scandinavia_News.3
+	title = Scandinavia_News.3.t
+	desc = Scandinavia_News.3.d
+	picture = GFX_report_event_german_volunteers
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	trigger = {
+	
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = Scandinavia_News.3.e
+		
+	}
+}

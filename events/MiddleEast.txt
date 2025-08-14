@@ -1,0 +1,83 @@
+add_namespace = Saudi
+add_namespace = Arabia_News
+
+country_event = { #Najiran conflict
+	id = Saudi.1
+	title = Saudi.1.t
+	desc = Saudi.1.d
+	picture = GFX_news_event_generic_arab_revolt
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+	
+	option = {
+		name = Saudi.1.e
+		random_list = {
+		    50 = {
+			    SAU = {
+				    transfer_state = 858
+				}
+				858 = {
+				    set_demilitarized_zone = no
+				}
+				news_event = {
+		        	id = Arabia_News.2
+			        days = 1
+			        random_hours = 6
+		        }
+			}
+			
+		    50 = {
+			    858 = {
+				    set_demilitarized_zone = no
+				}
+				news_event = {
+		        	id = Arabia_News.1
+			        days = 1
+			        random_hours = 6
+		        }
+			}
+			
+		}
+	}
+}
+news_event = { #Yemen Win
+	id = Arabia_News.1
+	title = Arabia_News.1.t
+	desc = Arabia_News.1.d
+	picture = GFX_news_event_generic_arab_revolt
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+	
+	option = {
+		name = Arabia_News.1.e
+		
+	}
+}
+news_event = { #Saudi Win
+	id = Arabia_News.2
+	title = Arabia_News.2.t
+	desc = Arabia_News.2.d
+	picture = GFX_news_event_generic_arab_revolt
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+	
+	option = {
+		name = Arabia_News.2.e
+		
+	}
+}

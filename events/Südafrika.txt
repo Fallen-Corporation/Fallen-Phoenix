@@ -1,0 +1,1316 @@
+add_namespace = sudafrika
+
+country_event = { # Windhuk Massacre
+	id = sudafrika.1
+	title = sudafrika.1.title
+	desc = sudafrika.1.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	picture = GFX_report_event_generic_schutztruppe_firing
+
+	immediate = {
+		set_global_flag = afrika_windhuk_massacre
+	}
+
+	option = { # Deutscheland is our guiding light!
+		name = sudafrika.1.a
+		complete_national_focus = SGA_continue_trajectory
+		hidden_effect = {
+			news_event = {
+				id = afrika_news.1
+				hours = 12
+				random_hours = 12
+			}
+		} # TODO: Setup ai desire
+	}
+
+	option = { # Perhaps it's time we chart a new course?
+		name = sudafrika.1.b
+		complete_national_focus = SGA_reformist_man
+		hidden_effect = {
+			news_event = {
+				id = afrika_news.1
+				hours = 12
+				random_hours = 12
+			}
+		}
+	}
+}
+
+country_event = { # [SGA.GetName] proposes trade deal
+	id = sudafrika.2
+	title = sudafrika.2.title
+	desc = sudafrika.2.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Rubber for metals? What a steal!
+		name = sudafrika.2.a
+		effect_tooltip = {
+			add_ideas = SGA_BRA_copper_lead_zinc_import
+			FROM = {
+				add_ideas = SGA_rubber_import
+			}
+		}
+		hidden_effect = {
+			FROM = {
+				country_event = sudafrika.3
+			}
+		}
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 50
+				has_opinion = {
+					target = FROM
+					value > 25
+				}
+			}
+		}
+	}
+
+	option = { # We need no such thing.
+		name = sudafrika.2.b
+		hidden_effect = {
+			FROM = {
+				country_event = sudafrika.4
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] accepts rubber deal!
+	id = sudafrika.3
+	title = sudafrika.3.title
+	desc = sudafrika.3.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Fantastic, start up shipments immediately!
+		name = sudafrika.3.a
+		add_ideas = SGA_rubber_import
+		FROM = {
+			add_ideas = SGA_BRA_copper_lead_zinc_import
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] rejects rubber deal.
+	id = sudafrika.4
+	title = sudafrika.4.title
+	desc = sudafrika.4.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # We didn't need that deal anyways.
+		name = sudafrika.4.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = {# [SGA.GetName] proposes trade deal
+	id = sudafrika.5
+	title = sudafrika.5.title
+	desc = sudafrika.5.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Grain for metals? What a steal!
+		name = sudafrika.5.a
+		effect_tooltip = {	
+			add_ideas = SGA_ARG_copper_lead_zinc_import
+			FROM = {
+				add_ideas = SGA_grain_import
+			}
+		}
+		hidden_effect = {
+			FROM = {
+				country_event = sudafrika.6
+			}
+		}
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 50
+				has_opinion = {
+					target = FROM
+					value > 25
+				}
+			}
+		}
+	}
+
+	option = { # We need no such thing.
+		name = sudafrika.5.b
+		hidden_effect = {
+			FROM = {
+				country_event = sudafrika.7
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] accepts grain deal!
+	id = sudafrika.6
+	title = sudafrika.6.title
+	desc = sudafrika.6.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Fantastic, start up shipments immediately!
+		name = sudafrika.6.a
+		add_ideas = SGA_grain_import
+		FROM = {
+			add_ideas = SGA_ARG_copper_lead_zinc_import
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] rejects grain deal.
+	id = sudafrika.7
+	title = sudafrika.7.title
+	desc = sudafrika.7.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # We didn't need that deal anyways.
+		name = sudafrika.7.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] demands Southern Rhodesia!
+	id = sudafrika.8
+	title = sudafrika.8.title
+	desc = sudafrika.8.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Their points are logical, approve the transfer.
+		name = sudafrika.8.a
+		hidden_effect = {
+			FROM = {
+				country_event = sudafrika.9
+			}
+		}
+		545 = {
+			owner = {
+				remove_state_core = PREV
+				save_event_target_as = southern_rhodesia_event_target
+				hidden_effect = {
+					country_event = sudafrika.9
+				}
+			}
+			transfer_state_to = FROM
+			add_core_of = FROM
+		}
+		1156 = {
+			owner = {
+				remove_state_core = PREV
+			}
+			transfer_state_to = FROM
+			add_core_of = FROM
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 5
+				FROM = {
+					has_completed_focus = SGA_continue_trajectory
+				}
+			}
+		}
+	}
+
+	option = { # Don't fix what isn't broken.
+		name = sudafrika.8.b
+		ai_chance = {
+			base = 10
+		}
+		hidden_effect = {
+			FROM = {
+				country_event = sudafrika.10
+			}
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] transfers Southern Rhodesia to [FROM.FROM.GetName]
+	id = sudafrika.9
+	title = sudafrika.9.title
+	desc = sudafrika.9.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Gott will
+		name = sudafrika.9.a
+		trigger = {
+			tag = FROM.FROM
+		}
+		effect_tooltip = {
+			545 = {
+				event_target:southern_rhodesia_event_target = {
+					remove_state_core = PREV
+				}
+				transfer_state_to = FROM.FROM
+				add_core_of = FROM.FROM
+			}
+			1156 = {
+				event_target:southern_rhodesia_event_target = {
+					remove_state_core = PREV
+				}
+				transfer_state_to = FROM.FROM
+				add_core_of = FROM.FROM
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+
+	option = { # Their scheme to dwindle our power.
+		name = sudafrika.9.b
+		trigger = {
+			NOT = {
+				tag = FROM.FROM
+			}
+		}
+		effect_tooltip = {
+			545 = {
+				event_target:southern_rhodesia_event_target = {
+					remove_state_core = PREV
+				}
+				transfer_state_to = FROM.FROM
+				add_core_of = FROM.FROM
+			}
+			1156 = {
+				event_target:southern_rhodesia_event_target = {
+					remove_state_core = PREV
+				}
+				transfer_state_to = FROM.FROM
+				add_core_of = FROM.FROM
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] settles for status quo.
+	id = sudafrika.10
+	title = sudafrika.10.title
+	desc = sudafrika.10.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # One day we will gain our land.
+		name = sudafrika.10.a
+		545 = {
+			possible_core = yes
+		}
+		1156 = {
+			possible_core = yes
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetName] demands integration!
+	id = sudafrika.11
+	title = sudafrika.11.title
+	desc = sudafrika.11.desc
+	is_triggered_only = yes
+
+	option = { # AI Chance shit just for test
+		name = sudafrika.11.a
+		hidden_effect = {
+			clr_country_flag = SGA_integrable_country_flag
+			every_owned_state = {
+				limit = {
+					has_state_flag = possible_core_of@ROOT
+				}
+				FROM = {
+					PREV = {
+						possible_core = yes
+					}
+				}
+			}
+		}
+		every_core_state = {
+			add_core_of = FROM
+		}
+		FROM = {
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = {
+							has_railway_connection = {
+								start_state = var:capital
+								target_state = var:PREV.capital
+							}
+						}
+					}
+					build_railway = {
+						level = 2
+						build_only_on_allied = yes
+						start_state = var:capital
+						target_state = var:PREV.capital
+					}
+				}
+			}
+			annex_country = {
+				target = PREV
+			}
+		}
+		log = "$sudafrika.11.title$: [THIS.GetName] accepted integration."
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 40
+				has_opinion = {
+					target = FROM
+					value > 10
+				}
+			}
+			modifier = {
+				factor = 1.5
+				is_neighbor_of = FROM
+			}
+		}
+	}
+
+	option = {
+		name = sudafrika.11.b
+		hidden_effect = {
+			set_country_flag = SGA_unintegrable_country_flag
+		}
+		FROM = {
+			create_wargoal = {
+				target = PREV
+				type = annex_everything
+			}
+		}
+		log = "$sudafrika.11.title$: [THIS.GetName] denied integration."
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				has_opinion = {
+					target = FROM
+					value > 50
+				}
+			}
+		}
+	}
+}
+
+country_event = { # [FROM.GetOldNameDef] reaches out to the Bushmen
+	id = sudafrika.12
+	title = sudafrika.12.title
+	desc = sudafrika.12.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Reject
+		name = sudafrika.12.a
+		FROM = {
+			country_event = {
+				id = sudafrika.13
+				hours = 12
+				random_hours = 12
+			}
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				has_opinion = {
+					target = FROM
+					value > 50
+				}
+			}
+			modifier = {
+				add = 100
+				has_war_with = FROM
+			}
+		}
+	}
+
+	option = { # Accept
+		name = sudafrika.12.b
+		FROM = {
+			send_equipment = {
+				amount = 1000
+				target = PREV
+				type = infantry_equipment
+				old_prioritised = yes
+			}
+			country_event = {
+				id = sudafrika.14
+				hours = 12
+				random_hours = 12
+			}
+		}
+		if = {
+			limit = {
+				original_tag = BT2
+			}
+			custom_effect_tooltip = CHL_skip_one_line_tt
+			custom_override_tooltip = {
+				tooltip = SGA_integration_warning_tt
+				set_country_flag = SGA_integrable_country_flag
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = {
+						var = SGA.BT1_integrate_check
+						value = 1
+						compare = less_than
+					}
+				}
+				add_to_variable = {
+					var = SGA.BT1_integrate_check
+					value = 1
+				}
+			}
+			else_if = {
+				limit = { 
+					check_variable = {
+						var = SGA.BT1_integrate_check
+						value = 1
+						compare = greater_than_or_equals
+					}
+				}
+				custom_effect_tooltip = CHL_skip_one_line_tt
+				custom_override_tooltip = {
+					tooltip = SGA_integration_warning_tt
+					set_country_flag = SGA_integrable_country_flag
+				}
+			}
+		}
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 10
+				has_equipment = {
+					infantry_equipment < 1000
+				}
+			}
+			modifier = {
+				add = 20
+				has_equipment = {
+					infantry_equipment < 1
+				}
+			}
+			modifier = {
+				add = 10
+				has_opinion = {
+					target = FROM
+					value > 10
+				}
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0
+				has_war_with = FROM
+			}
+		}
+	}
+}
+
+country_event = { # Bushmen reject
+	id = sudafrika.13
+	title = sudafrika.13.title
+	desc = sudafrika.13.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = sudafrika.13.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Bushmen accept
+	id = sudafrika.14
+	title = sudafrika.14.title
+	desc = sudafrika.14.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = sudafrika.14.a
+		effect_tooltip = {
+			send_equipment = {
+				amount = 1000
+				target = FROM
+				type = infantry_equipment
+				old_prioritised = yes
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetOldNameDef] reaches out to the Tswana
+	id = sudafrika.15
+	title = sudafrika.15.title
+	desc = sudafrika.15.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = { # Reject
+		name = sudafrika.15.a
+		FROM = {
+			country_event = {
+				id = sudafrika.16
+				hours = 12
+				random_hours = 12
+			}
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				has_opinion = {
+					target = FROM
+					value > 50
+				}
+			}
+			modifier = {
+				add = 100
+				has_war_with = FROM
+			}
+		}
+	}
+
+	option = { # Accept
+		name = sudafrika.15.b
+		FROM = {
+			send_equipment = {
+				amount = 1000
+				target = PREV
+				type = infantry_equipment
+				old_prioritised = yes
+			}
+			country_event = {
+				id = sudafrika.17
+				hours = 12
+				random_hours = 12
+			}
+		}
+		if = {
+			limit = {
+				BT2 = {
+					exists = no
+				}
+			}
+			custom_effect_tooltip = CHL_skip_one_line_tt
+			custom_override_tooltip = {
+				tooltip = SGA_integration_warning_tt
+				set_country_flag = SGA_integrable_country_flag
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = {
+						var = SGA.BT1_integrate_check
+						value = 1
+						compare = less_than
+					}
+				}
+				add_to_variable = {
+					var = SGA.BT1_integrate_check
+					value = 1
+				}
+			}
+			else_if = {
+				limit = { 
+					check_variable = {
+						var = SGA.BT1_integrate_check
+						value = 1
+						compare = greater_than_or_equals
+					}
+				}
+				custom_effect_tooltip = CHL_skip_one_line_tt
+				custom_override_tooltip = {
+					tooltip = SGA_integration_warning_tt
+					set_country_flag = SGA_integrable_country_flag
+				}
+			}
+		}
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 10
+				has_equipment = {
+					infantry_equipment < 1000
+				}
+			}
+			modifier = {
+				add = 20
+				has_equipment = {
+					infantry_equipment < 1
+				}
+			}
+			modifier = {
+				add = 10
+				has_opinion = {
+					target = FROM
+					value > 10
+				}
+			}
+			modifier = {
+				factor = 2
+				has_war = yes
+			}
+			modifier = {
+				factor = 0
+				has_war_with = FROM
+			}
+		}
+	}
+}
+
+country_event = { # Tswana reject
+	id = sudafrika.16
+	title = sudafrika.16.title
+	desc = sudafrika.16.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = sudafrika.16.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Tswana accept
+	id = sudafrika.17
+	title = sudafrika.17.title
+	desc = sudafrika.17.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = sudafrika.17.a
+		effect_tooltip = {
+			send_equipment = {
+				amount = 1000
+				target = FROM
+				type = infantry_equipment
+				old_prioritised = yes
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # [FROM.GetOldNameDef] petitions for home rule.
+	id = sudafrika.18
+	title = sudafrika.18.title
+	desc = sudafrika.18.desc
+	is_triggered_only = yes
+
+	immediate = {
+		
+	}
+
+	option = { # Deny
+		name = sudafrika.18.a
+		FROM = {
+			country_event = {
+				hours = 12
+				random_hours = 12
+				id = sudafrika.19
+			}
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = 40
+				date < 1932.1.1
+			}
+		}
+	}
+
+	option = { # Accept
+		name = sudafrika.18.b
+		FROM = {
+			country_event = {
+				hours = 12
+				random_hours = 12
+				id = sudafrika.20
+			}
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				add = 10
+				has_opinion = {
+					target = FROM
+					value > 10
+				}
+			}
+			modifier = {
+				add = 30
+				has_opinion = {
+					target = FROM
+					value > 40
+				}
+			}
+			modifier = {
+				add = 10
+				FROM = {
+					has_completed_focus = AFRIKA_die_schutztruppe
+				}
+			}
+			modifier = {
+				add = 10
+				FROM = {
+					has_completed_focus = AFRIKA_focus_scope
+				}
+			}
+			modifier = {
+				add = 10
+				FROM = {
+					has_completed_focus = AFRIKA_fatherland_instructors
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = {
+					has_completed_focus = SGA_confidence_in_berlin
+				}
+			}
+		}
+	}
+}
+
+country_event = { # [FROM.GetOldNameDef] denies home rule.
+	id = sudafrika.19
+	title = sudafrika.19.title
+	desc = sudafrika.19.desc
+	is_triggered_only = yes
+
+	immediate = {
+		set_country_flag = {
+			flag = SGA_recently_petitioned_home_rule
+			days = 60
+			value = 1
+		}
+	}
+
+	option = {
+		name = sudafrika.19.a
+		uncomplete_national_focus = {
+			focus = SGA_petition_home_rule
+		}
+	}
+}
+
+country_event = { # [FROM.GetOldNameDef] grants home rule.
+	id = sudafrika.20
+	title = sudafrika.20.title
+	desc = sudafrika.20.desc
+	is_triggered_only = yes
+
+	immediate = {
+		set_country_flag = {
+			flag = SGA_recently_petitioned_home_rule
+			days = 60
+			value = 1
+		}
+		set_country_flag = SGA_home_rule_granted
+	}
+
+	option = {
+		name = sudafrika.20.a
+	}
+}
+
+country_event = { # Negotiations with the Nama: Reparations
+	id = sudafrika.21
+	title = sudafrika.21.title
+	desc = sudafrika.21.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		add_to_variable = {
+			SGA_NM1_cgf = 0.05
+		}
+	}
+
+	option = {
+		name = sudafrika.21.a # Pay reparations
+		custom_effect_tooltip = SGA_concessions_tt
+		effect_tooltip = {
+			add_dynamic_modifier = {
+				modifier = SGA_NM1_concessions
+				days = 182
+			}
+		}
+		custom_effect_tooltip = CHL_skip_one_line_tt
+		country_event = {
+			id = sudafrika.22
+			hours = 12
+			random_hours = 12
+		}
+	}
+
+	option = {
+		name = sudafrika.21.b # Don't pay reparations
+		country_event = {
+			id = sudafrika.22
+			hours = 12
+			random_hours = 12
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM1_negotiations_check = 1
+			}
+			add_to_variable = {
+				SGA_NM1_cgf = -0.05
+			}
+		}
+	}
+}
+
+country_event = { # Negotiations with the Nama: Work Hours
+	id = sudafrika.22
+	title = sudafrika.22.title
+	desc = sudafrika.22.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		add_to_variable = {
+			SGA_NM1_icf = -0.02
+		}
+	}
+
+	option = {
+		name = sudafrika.22.a # Decrease work hours
+		custom_effect_tooltip = SGA_concessions_tt
+		effect_tooltip = {
+			add_dynamic_modifier = {
+				modifier = SGA_NM1_concessions
+				days = 182
+			}
+		}
+		custom_effect_tooltip = CHL_skip_one_line_tt
+		country_event = {
+			id = sudafrika.23
+			hours = 12
+			random_hours = 12
+		}
+	}
+
+	option = {
+		name = sudafrika.22.b # Don't decrease work hours
+		trigger = {
+			check_variable = {
+				SGA_NM1_negotiations_check = 0
+				compare = less_than_or_equals
+			}
+		}
+		country_event = {
+			id = sudafrika.23
+			hours = 12
+			random_hours = 12
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM1_negotiations_check = 1
+			}
+			add_to_variable = {
+				SGA_NM1_icf = 0.02
+			}
+		}
+	}
+
+	option = {
+		name = sudafrika.22.c # We won't decrease work hours either
+		trigger = {
+			check_variable = {
+				SGA_NM1_negotiations_check = 1
+				compare = equals
+			}
+		}
+		country_event = {
+			id = sudafrika.23
+			hours = 12
+			random_hours = 12
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM1_negotiations_check = 1
+			}
+			add_to_variable = {
+				SGA_NM1_icf = 0.02
+			}
+		}
+	}
+}
+
+country_event = { # Negotiations with the Nama: Army Demobilization
+	id = sudafrika.23
+	title = sudafrika.23.title
+	desc = sudafrika.23.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		add_to_variable = {
+			SGA_NM1_aaf = -0.25
+		}
+		add_to_variable = {
+			SGA_NM1_adf = -0.1
+		}
+		add_to_variable = {
+			SGA_NM1_aof = -0.15
+		}
+	}
+
+	option = {
+		name = sudafrika.23.a # Demobolize the army
+		custom_effect_tooltip = SGA_concessions_tt
+		add_dynamic_modifier = {
+			modifier = SGA_NM1_concessions
+			days = 182
+		}
+	}
+
+	option = {
+		name = sudafrika.23.b # Don't demobolize the army
+		trigger = {
+			check_variable = {
+				SGA_NM1_negotiations_check = 0
+				compare = less_than_or_equals
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM1_aaf = 0.25
+			}
+			add_to_variable = {
+				SGA_NM1_adf = 0.1
+			}
+			add_to_variable = {
+				SGA_NM1_aof = 0.15	
+			}
+			add_dynamic_modifier = {
+				modifier = SGA_NM1_concessions
+				days = 182
+			}
+		}
+	}
+
+	option = {
+		name = sudafrika.23.c # We won't demobolize the army either
+		trigger = {
+			check_variable = {
+				SGA_NM1_negotiations_check = 1
+				compare = equals
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM1_aaf = 0.25
+			}
+			add_to_variable = {
+				SGA_NM1_adf = 0.1
+			}
+			add_to_variable = {
+				SGA_NM1_aof = 0.15	
+			}
+			add_dynamic_modifier = {
+				modifier = SGA_NM1_concessions
+				days = 182
+			}
+		}
+	}
+
+	option = {
+		name = sudafrika.23.d # They don't deserve anything!
+		trigger = {
+			check_variable = {
+				SGA_NM1_negotiations_check = 2
+				compare = greater_than_or_equals
+			}
+		}
+		custom_effect_tooltip = SGA_no_concessions_n_tt
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM1_aaf = 0.25
+			}
+			add_to_variable = {
+				SGA_NM1_adf = 0.1
+			}
+			add_to_variable = {
+				SGA_NM1_aof = 0.15	
+			}
+		}
+	}
+}
+
+country_event = { # Negotiations with the Herero: Reparations
+	id = sudafrika.24
+	title = sudafrika.24.title
+	desc = sudafrika.24.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		add_to_variable = {
+			SGA_NM2_cgf = 0.05
+		}
+	}
+
+	option = {
+		name = sudafrika.24.a # Pay reparations
+		custom_effect_tooltip = SGA_concessions_tt
+		effect_tooltip = {
+			add_dynamic_modifier = {
+				modifier = SGA_NM2_concessions
+				days = 182
+			}
+		}
+		custom_effect_tooltip = CHL_skip_one_line_tt
+		country_event = {
+			id = sudafrika.25
+			hours = 12
+			random_hours = 12
+		}
+	}
+
+	option = {
+		name = sudafrika.24.b # Don't pay reparations
+		country_event = {
+			id = sudafrika.25
+			hours = 12
+			random_hours = 12
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM2_negotiations_check = 1
+			}
+			add_to_variable = {
+				SGA_NM2_cgf = -0.05
+			}
+		}
+	}
+}
+
+country_event = { # Negotiations with the Herero: Work Hours
+	id = sudafrika.25
+	title = sudafrika.25.title
+	desc = sudafrika.25.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		add_to_variable = {
+			SGA_NM2_icf = -0.02
+		}
+	}
+
+	option = {
+		name = sudafrika.25.a # Decrease work hours
+		custom_effect_tooltip = SGA_concessions_tt
+		effect_tooltip = {
+			add_dynamic_modifier = {
+				modifier = SGA_NM2_concessions
+				days = 182
+			}
+		}
+		custom_effect_tooltip = CHL_skip_one_line_tt
+		country_event = {
+			id = sudafrika.26
+			hours = 12
+			random_hours = 12
+		}
+	}
+
+	option = {
+		name = sudafrika.25.b # Don't decrease work hours
+		trigger = {
+			check_variable = {
+				SGA_NM2_negotiations_check = 0
+				compare = less_than_or_equals
+			}
+		}
+		country_event = {
+			id = sudafrika.26
+			hours = 12
+			random_hours = 12
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM2_negotiations_check = 1
+			}
+			add_to_variable = {
+				SGA_NM2_icf = 0.02
+			}
+		}
+	}
+
+	option = {
+		name = sudafrika.25.c # We won't decrease work hours either
+		trigger = {
+			check_variable = {
+				SGA_NM2_negotiations_check = 1
+				compare = equals
+			}
+		}
+		country_event = {
+			id = sudafrika.26
+			hours = 12
+			random_hours = 12
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM2_negotiations_check = 1
+			}
+			add_to_variable = {
+				SGA_NM2_icf = 0.02
+			}
+		}
+	}
+}
+
+country_event = { # Negotiations with the Herero: Army Demobilization
+	id = sudafrika.26
+	title = sudafrika.26.title
+	desc = sudafrika.26.desc
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	immediate = {
+		add_to_variable = {
+			SGA_NM2_aaf = -0.25
+		}
+		add_to_variable = {
+			SGA_NM2_adf = -0.1
+		}
+		add_to_variable = {
+			SGA_NM2_aof = -0.15
+		}
+	}
+
+	option = {
+		name = sudafrika.26.a # Demobolize the army
+		custom_effect_tooltip = SGA_concessions_tt
+		add_dynamic_modifier = {
+			modifier = SGA_NM2_concessions
+			days = 182
+		}
+	}
+
+	option = {
+		name = sudafrika.26.b # Don't demobolize the army
+		trigger = {
+			check_variable = {
+				SGA_NM2_negotiations_check = 0
+				compare = less_than_or_equals
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM2_aaf = 0.25
+			}
+			add_to_variable = {
+				SGA_NM2_adf = 0.1
+			}
+			add_to_variable = {
+				SGA_NM2_aof = 0.15	
+			}
+			add_dynamic_modifier = {
+				modifier = SGA_NM2_concessions
+				days = 182
+			}
+		}
+	}
+
+	option = {
+		name = sudafrika.26.c # We won't demobolize the army either
+		trigger = {
+			check_variable = {
+				SGA_NM2_negotiations_check = 1
+				compare = equals
+			}
+		}
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM2_aaf = 0.25
+			}
+			add_to_variable = {
+				SGA_NM2_adf = 0.1
+			}
+			add_to_variable = {
+				SGA_NM2_aof = 0.15	
+			}
+			add_dynamic_modifier = {
+				modifier = SGA_NM2_concessions
+				days = 182
+			}
+		}
+	}
+
+	option = {
+		name = sudafrika.26.d # They don't deserve anything!
+		trigger = {
+			check_variable = {
+				SGA_NM2_negotiations_check = 2
+				compare = greater_than_or_equals
+			}
+		}
+		custom_effect_tooltip = SGA_no_concessions_h_tt
+		hidden_effect = {
+			add_to_variable = {
+				SGA_NM2_aaf = 0.25
+			}
+			add_to_variable = {
+				SGA_NM2_adf = 0.1
+			}
+			add_to_variable = {
+				SGA_NM2_aof = 0.15	
+			}
+		}
+	}
+}

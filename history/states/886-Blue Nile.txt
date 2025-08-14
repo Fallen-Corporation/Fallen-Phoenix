@@ -1,0 +1,33 @@
+state = {
+	id = 886
+	name = STATE_886
+
+	manpower = 1334564 # Was 661102
+	state_category = pastoral
+
+	history = {
+		owner = EA7
+		add_core_of = EA7
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA7
+		}
+
+		victory_points = {
+			1914 3 # Sennar
+		}
+		victory_points = {
+			12881 2 # Kartoum
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1914 4918 10743 10784 12806 12862 12881 12887 13672 13678 13681 13683 13692 13695 13725 13728 
+	}
+
+	local_supplies = 0.0
+}

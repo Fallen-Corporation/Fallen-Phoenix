@@ -1,0 +1,17 @@
+scripted_gui = {
+	ENG_enemies_of_the_revolution = {
+		context_type = player_context
+		window_name = "ENG_enemies_of_the_revolution"
+		
+		visible = {
+		
+		}
+		triggers = {
+
+		}
+		effects = {
+
+		}		
+	}		
+}		
+

@@ -1,0 +1,35 @@
+scripted_gui = {
+
+	economic_spheres_mapicon = {
+		context_type = country_mapicon
+		window_name = customs_unions_mapicon_window
+		mapmode = GERMAN_eu
+
+		mapicon_targets = {
+			target_array = global.countries
+			target_trigger = {
+				FROM = { 
+					OR = {
+						has_idea = EEC_leader
+						has_idea = german_customs_union_leader
+						has_idea = french_phoenix_leader
+						has_idea = communist_international_council_leader
+						has_idea = east_asia_trade_leader
+					}
+				 }
+			}
+		}
+
+		effects = {
+		
+		}
+		
+		properties = {
+			customs_unions_mapicon_button = {
+				image = "[THIS.GetCustomsUnionIcon]"
+			}
+		}
+
+	}
+}
+

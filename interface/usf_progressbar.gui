@@ -1,0 +1,20 @@
+guiTypes = {
+	containerWindowType = {
+		name = "USF_mormon_bar_gui"
+		size = { width = 482 height = 60 }
+
+		iconType = {
+			name = "USF_morman_progbar"
+			position = { x = 14 y = 3 }
+			spriteType = "GFX_USF_Progressbar_Mormon"
+			pdx_tooltip = coup_percent_tt
+		}
+		
+		iconType = {
+			name = "USF_progbar_container"
+			position = { x = 13 y = 0 }
+			spriteType = "GFX_progbar_container"
+			pdx_tooltip = coup_percent_tt
+		}
+	}
+}

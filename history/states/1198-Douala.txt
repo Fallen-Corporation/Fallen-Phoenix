@@ -1,0 +1,37 @@
+state = {
+	id = 1198
+	name = STATE_1198
+
+	manpower = 1142286
+	state_category = rural
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = CMR
+		set_variable = {
+			var = THIS.revolt_country
+			value = CMR
+		}
+
+		victory_points = {
+			6039 1 # Douala
+		}
+
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+			6039 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		5036 6039
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,906 @@
+﻿add_namespace = ACW
+add_namespace = ACW_Unified
+
+country_event = { #corpos coup
+	id = ACW.1
+	title = ACW.1.t
+	desc = ACW.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = USA
+		check_variable = { coporate_influence = 100 }
+	}
+
+	immediate = {
+		hidden_effect = {
+		360 = {
+			set_demilitarized_zone = no
+		}
+		359 = {
+			set_demilitarized_zone = no
+		}
+		1143 = {
+			set_demilitarized_zone = no
+		}
+		1137 = {
+			set_demilitarized_zone = no
+		}
+		484 = {
+			set_demilitarized_zone = no
+		}
+		clr_country_flag = USA_Coporate_factions_enabled
+		set_party_name = {
+    		ideology = socialism
+    		long_name = USA_Progresstive_party_long
+   		 	name = USA_Progresstive_party
+		}
+		set_party_name = {
+    		ideology = authoritarian_democracy
+    		long_name = USA_army_party_long
+   		 	name = USA_army_party
+		}
+		kill_country_leader = yes
+		promote_character = {
+    		character = USA_Burton_Wheeler
+    		ideology = social_democrat_subtype
+		}
+		remove_advisor_role = {
+  			character = "USA_Burton_Wheeler"
+  			slot = political_advisor
+		}
+		deactivate_advisor = USA_Burton_Wheeler
+		remove_ideas = {
+			USA_coporate_influence
+		}
+		remove_dynamic_modifier = { modifier = USA_outdatedarmy }
+		CAN = {
+			set_faction_leader = yes
+			set_faction_name = CAN_independent_nations
+		}
+		USA = {
+			leave_faction = yes
+		}
+		NUS = {
+			transfer_state = 361
+			transfer_state = 483
+			transfer_state = 816
+			transfer_state = 362
+			transfer_state = 360
+			transfer_state = 359
+			transfer_state = 1143
+			transfer_state = 378
+			transfer_state = 377
+			transfer_state = 379
+			transfer_state = 484
+			transfer_state = 1137
+			transfer_state = 1138
+			transfer_state = 385
+			transfer_state = 1141
+			transfer_state = 369
+			transfer_state = 368
+			transfer_state = 363
+		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = NUS
+		}
+		
+		USA = {
+			country_event = { days = 1 id = ACW.2 } 
+		}
+		}
+	}
+	
+	option = {
+		name = ACW.1.a
+		custom_effect_tooltip = Huey_Long_dead
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #New England Leaves
+	id = ACW.2
+	title = ACW.2.t
+	desc = ACW.2.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	
+	immediate = {
+		hidden_effect = {
+			USA = {
+				end_puppet = US2
+			}
+			US2 = {
+				set_cosmetic_tag = USA_Navy
+				promote_character = {
+    				character = US2_William_Pratt
+    				ideology = authoritarian_democracy_subtype
+				}
+			}
+			NEG = {
+			transfer_state = 358
+			transfer_state = 357
+			transfer_state = 1144
+			transfer_state = 1145
+			set_cosmetic_tag = NEG_canadian_military_dictatorship
+			every_owned_state = {
+				add_core_of = NEG
+			}
+		}
+		CAN = {
+			transfer_state = 386
+			transfer_state = 463
+			transfer_state = 650
+		}
+		JAP = {
+			transfer_state = 632
+			transfer_state = 642
+			transfer_state = 727
+			transfer_state = 630
+			transfer_state = 631
+			transfer_state = 629
+		}
+		every_state = { 
+			limit = {
+				is_owned_by = usa
+				NOT = {
+					is_core_of = USA
+				}
+			}
+			transfer_state_to = US2
+		}
+		PAN = {
+			transfer_state = 685
+		}
+		PHI = { 
+			country_event = { days = 7 id = Philippines.1 } 
+		}
+		CAN = { add_to_faction = NEG }
+		MEX = {
+			country_event = { days = 7 id = ACW.3 } 
+		}
+		USA = {
+			country_event = { days = 1 id = ACW.4 } 
+		}
+		}
+	}
+	option = {
+		name = ACW.2.a
+		
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+ 
+country_event = { #Mexico Takes Lands
+	id = ACW.3
+	title = ACW.3.t
+	desc = ACW.3.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+
+	option = {   #EVERYTHING
+		name = ACW.3.a
+		
+		MEX = {
+			transfer_state = 483
+			transfer_state = 484
+			transfer_state = 1141
+			transfer_state = 1139
+			transfer_state = 1140
+			transfer_state = 474
+		}
+		
+		ai_chance = {
+			factor = 10
+		}
+	}
+	
+	option = { #Old things including the part they bought
+		name = ACW.3.b
+		
+		MEX = {
+			transfer_state = 483
+			transfer_state = 484
+			transfer_state = 1141
+			transfer_state = 474
+		}
+		
+		ai_chance = {
+			factor = 5
+		}
+	}
+	
+	option = {
+		name = ACW.3.c  #only the core states
+		
+		MEX = {
+			transfer_state = 483
+			transfer_state = 484
+			transfer_state = 474
+		}
+		
+		ai_chance = {
+			factor = 2
+		}
+	}
+}
+
+
+country_event = { #American Republic Leaves
+	id = ACW.4
+	title = ACW.4.t
+	desc = ACW.4.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+		AMR = {
+			transfer_state = 375
+			transfer_state = 373
+			transfer_state = 372
+			transfer_state = 371
+			transfer_state = 370
+			transfer_state = 367
+			transfer_state = 365
+			transfer_state = 366
+			transfer_state = 1139
+			transfer_state = 1140
+			transfer_state = 364
+		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = AMR
+		}
+		USA = {
+			country_event = { days = 1 id = ACW.5 } 
+		}
+		}
+	}
+	option = {
+		name = ACW.4.a
+		
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #Commies Revolt
+	id = ACW.5
+	title = ACW.5.t
+	desc = ACW.5.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+
+
+	immediate = {
+		hidden_effect = {
+			AWG = {
+			transfer_state = 261
+			transfer_state = 396
+			transfer_state = 393
+			transfer_state = 394
+			transfer_state = 395
+		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = AWG
+		}
+		USA = {
+			country_event = { days = 1 id = ACW.6 } 
+		}
+		}
+	}
+	option = {
+		name = ACW.5.a
+		
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = {
+	id = ACW.6
+	title = ACW.6.t
+	desc = ACW.6.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = {
+			load_focus_tree = american_collapse_tree
+			
+			set_global_flag = american_civil_war
+			set_global_flag = SE_american_civil_war
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				play_song = "American_Civil_War"
+			}
+		USF = {
+			transfer_state = 385
+			transfer_state = 378
+			transfer_state = 379
+			transfer_state = 387
+			transfer_state = 380
+		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = USF
+		}
+		WNA = {
+			transfer_state = 1137
+			transfer_state = 1138
+			transfer_state = 1141
+			transfer_state = 377
+			transfer_state = 376
+			keep_current_politics = yes
+		}
+		NUS = {
+			puppet = WNA
+		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = WNA
+		}
+		delete_unit = {}
+		destroy_ships = {
+			type = light_cruiser
+			count = all
+		}
+		destroy_ships = {
+			type = ship_hull_carrier
+			count = all
+		}
+		destroy_ships = {
+			type = ship_hull_heavy
+			count = all
+		}
+		destroy_ships = {
+			type = destroyer
+			count = all
+		}
+		destroy_ships = {
+			type = ship_hull_submarine
+			count = all
+		}
+		USA = {
+			add_popularity = {
+				ideology = extreme_nationalism
+				popularity = -1
+			}
+			add_popularity = {
+				ideology = national_socialism
+				popularity = -1
+			}
+			add_popularity = {
+				ideology = national_communism
+				popularity = -1
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -1
+			}
+		}
+		USA = {
+			set_power_balance = {
+    			id = USA_power_balance
+    			left_side = USA_default_left_side
+    			right_side = USA_default_right_side
+			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		USA = {
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+				}
+			}
+			set_variable = {
+				var = owned_controlled_statesS
+				value = USA.owned_controlled_states
+			}
+			multiply_variable = {
+				var = owned_controlled_statesS
+				value = 3
+			}
+			382 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = usa
+					count = 36
+				}
+			}
+			every_owned_state = {
+				set_variable = {
+					var = state_pop_divisions
+					value = THIS.state_population_k
+				}
+				multiply_variable = {
+					var = state_pop_divisions
+					value = 25
+				}
+				divide_variable = {
+					var = state_pop_divisions
+					value = USA.max_manpower_k
+				}
+			}
+		}
+		AMR = {
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+				}
+			}
+			371 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = AMR
+					count = 36
+				}
+			}
+			set_variable = {
+				var = owned_controlled_statesS
+				value = AMR.owned_controlled_states
+			}
+			multiply_variable = {
+				var = owned_controlled_statesS
+				value = 3
+			}
+			every_owned_state = {
+				set_variable = {
+					var = state_pop_divisions
+					value = THIS.state_population_k
+				}
+				multiply_variable = {
+					var = state_pop_divisions
+					value = 25
+				}
+				divide_variable = {
+					var = state_pop_divisions
+					value = AMR.max_manpower_k
+				}
+			}
+		}
+		USF = {
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+				}
+			}
+			385 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = USF
+					count = 36
+				}
+			}
+			set_variable = {
+				var = owned_controlled_statesS
+				value = USF.owned_controlled_states
+			}
+			multiply_variable = {
+				var = owned_controlled_statesS
+				value = 3
+			}
+			every_owned_state = {
+				set_variable = {
+					var = state_pop_divisions
+					value = THIS.state_population_k
+				}
+				multiply_variable = {
+					var = state_pop_divisions
+					value = 25
+				}
+				divide_variable = {
+					var = state_pop_divisions
+					value = USF.max_manpower_k
+				}
+			}
+		}
+		AWG = {
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+				}
+			}
+			395 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = AWG
+					count = 36
+				}
+			}
+			set_variable = {
+				var = owned_controlled_statesS
+				value = AWG.owned_controlled_states
+			}
+			multiply_variable = {
+				var = owned_controlled_statesS
+				value = 3
+			}
+			every_owned_state = {
+				set_variable = {
+					var = state_pop_divisions
+					value = THIS.state_population_k
+				}
+				multiply_variable = {
+					var = state_pop_divisions
+					value = 25
+				}
+				divide_variable = {
+					var = state_pop_divisions
+					value = AWG.max_manpower_k
+				}
+			}
+		}
+		NUS = {
+			division_template = {
+				name = "Corporation Mercenaries"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				1143 = {
+					create_unit = {
+						division = "name = \"Corporation Mercenaries\" division_template = \"Corporation Mercenaries\" "
+						owner = NUS
+						count = 36
+					}
+				}
+				set_variable = {
+					var = owned_controlled_statesS
+					value = NUS.owned_controlled_states
+				}
+				multiply_variable = {
+					var = owned_controlled_statesS
+					value = 3
+				}
+				every_owned_state = {
+					set_variable = {
+						var = state_pop_divisions
+						value = THIS.state_population_k
+					}
+					multiply_variable = {
+						var = state_pop_divisions
+						value = 25
+					}
+					divide_variable = {
+						var = state_pop_divisions
+						value = NUS.max_manpower_k
+					}
+				}
+			}
+		WNA = {
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				1137 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = WNA
+						count = 36
+					}
+				}
+				set_variable = {
+					var = owned_controlled_statesS
+					value = WNA.owned_controlled_states
+				}
+				multiply_variable = {
+					var = owned_controlled_statesS
+					value = 3
+				}
+				every_owned_state = {
+					set_variable = {
+						var = state_pop_divisions
+						value = THIS.state_population_k
+					}
+					multiply_variable = {
+						var = state_pop_divisions
+						value = 25
+					}
+					divide_variable = {
+						var = state_pop_divisions
+						value = WNA.max_manpower_k
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = ACW.6.a
+		
+	}
+	option = {
+		name = ACW.6.b
+		USF = { change_tag_from = USA }
+	}
+	option = {
+		name = ACW.6.c
+		AWG = { change_tag_from = USA }
+	}
+}
+
+###### American Unification Events ######
+
+news_event = { # Socialists Unify America
+	id = ACW_Unified.1
+	title = ACW_Unified.1.t
+	desc = ACW_Unified.1.d
+
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = american_civil_war
+			set_global_flag = SE_AWG_Unification
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				play_song = "American_Socialist_Unification"
+			}
+		}
+	}
+
+	option = {
+		name = ACW_Unified.1.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+news_event = { # American Legion Unify America
+	id = ACW_Unified.2
+	title = ACW_Unified.2.t
+	desc = ACW_Unified.2.d
+
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = american_civil_war
+			set_global_flag = SE_USF_Unification
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				play_song = "Legion_Unification"
+			}
+		}
+	}
+
+	option = {
+		name = ACW_Unified.2.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+news_event = { # Federalists Unify America
+	id = ACW_Unified.3
+	title = ACW_Unified.3.t
+	desc = ACW_Unified.3.d
+
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = american_civil_war
+			set_global_flag = SE_USA_Unification
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				play_song = "Federal_Unification"
+			}
+		}
+	}
+
+	option = {
+		name = ACW_Unified.3.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+news_event = { # Coporatists Unify America
+	id = ACW_Unified.4
+	title = ACW_Unified.4.t
+	desc = ACW_Unified.4.d
+
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = american_civil_war
+			set_global_flag = SE_NUS_Unification
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				play_song = "Federal_Unification"
+			}
+		}
+	}
+
+	option = {
+		name = ACW_Unified.4.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+news_event = { # Army Restores America
+	id = ACW_Unified.5
+	title = ACW_Unified.5.t
+	desc = ACW_Unified.5.d
+
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = american_civil_war
+			set_global_flag = SE_USA_Army_Unification
+		}
+	}
+
+	option = {
+		name = ACW_Unified.5.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+news_event = { # National Communists Unify America
+	id = ACW_Unified.6
+	title = ACW_Unified.6.t
+	desc = ACW_Unified.6.d
+
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = american_civil_war
+			set_global_flag = SE_AWG_natcom_Unification
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				play_song = "American_National_Communists_Unification"
+			}
+		}
+	}
+
+	option = {
+		name = ACW_Unified.6.a
+		ai_will_do = {
+			factor = 50
+		}
+	}
+}
+
+news_event = { # Longists Unite America
+	id = ACW_Unified.7
+	title = ACW_Unified.7.t
+	desc = ACW_Unified.7.d
+
+	major = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = american_civil_war
+			set_global_flag = SE_USA_Longists_Unification
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				play_song = "Longist_Unification"
+			}
+		}
+	}
+
+	option = {
+		name = ACW_Unified.7.a
+		ai_will_do = {
+			factor = 50
+		}
+	}
+}

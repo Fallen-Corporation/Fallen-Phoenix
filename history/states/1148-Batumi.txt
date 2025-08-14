@@ -1,0 +1,23 @@
+state={
+	id=1148
+	name="STATE_1148"
+	provinces={
+		3653 3656 6669 9702 13617 
+	}
+	history = {
+		owner = SOV
+		buildings = {
+			infrastructure = 1
+
+		}
+		victory_points = {
+			3653 3 
+		}
+		add_core_of = SOV
+		add_core_of = GEO
+	}
+	manpower=543474
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+	state_category=large_town
+}

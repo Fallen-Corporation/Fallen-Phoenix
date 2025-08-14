@@ -1,0 +1,16 @@
+characters={
+	MAL_Ibrahim_of_Johor={
+		name=MAL_Ibrahim_of_Johor
+		portraits={
+			civilian={
+				large="gfx/leaders/MAL/MAL_Ibrahim_of_Johor.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={ }
+			expire="1989.1.1.1"
+			id=700
+		}
+	}
+}

@@ -1,0 +1,133 @@
+add_namespace = FP_ostafrika
+add_namespace = FP_ostafrika_heyrdrich
+add_namespace = FP_ostafrika_heyrdrich_collapse
+
+
+# Colonial Report
+country_event = {
+	id = FP_ostafrika.1
+	title = FP_ostafrika.1.t
+	desc = FP_ostafrika.1.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = FP_ostafrika.1.a
+		add_political_power = 50
+    }
+}
+country_event = {
+	id = FP_ostafrika.2
+	title = FP_ostafrika.2.t
+	desc = FP_ostafrika.2.d
+	picture = GFX_report_event_FIN_helsinki_bombed
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = FP_ostafrika.2.a
+		add_stability = -0.05
+    }
+}
+
+country_event = { #blackdawninafrica
+	id = FP_ostafrika_heyrdrich.1
+	title = FP_ostafrika_heyrdrich.1.t
+	desc = FP_ostafrika_heyrdrich.1.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = FP_ostafrika_heyrdrich.1.a
+		add_political_power = 50
+    }
+}
+country_event = { 
+	id = FP_ostafrika_heyrdrich.2
+	title = FP_ostafrika_heyrdrich.2.t
+	desc = FP_ostafrika_heyrdrich.2.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = FP_ostafrika_heyrdrich.2.a
+		add_political_power = 50
+    }
+}
+country_event = { 
+	id = FP_ostafrika_heyrdrich.3
+	title = FP_ostafrika_heyrdrich.3.t
+	desc = FP_ostafrika_heyrdrich.3.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = FP_ostafrika_heyrdrich.3.a
+		add_political_power = 50
+    }
+}
+country_event = { 
+	id = FP_ostafrika_heyrdrich.4
+	title = FP_ostafrika_heyrdrich.4.t
+	desc = FP_ostafrika_heyrdrich.4.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = FP_ostafrika_heyrdrich.4.a
+		add_political_power = 50
+    }
+}
+country_event = {
+	id = FP_ostafrika_heyrdrich_collapse.1
+	title = FP_ostafrika_heyrdrich_collapse.1.t
+	desc = FP_ostafrika_heyrdrich_collapse.1.d
+	picture = GFX_report_event_france_parade
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = OST
+		date>1935.8.4
+		has_country_flag = OST_GHR
+	}
+	
+	option = {
+		name = FP_ostafrika_heyrdrich_collapse.1.a
+		add_political_power = -120
+    }
+}
+country_event = {
+	id = FP_ostafrika_heyrdrich_collapse.2
+	title = FP_ostafrika_heyrdrich_collapse.2.t
+	desc = FP_ostafrika_heyrdrich_collapse.2.d
+	picture = GFX_report_event_france_parade
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = OST
+		date>1935.20.5
+		has_country_flag = OST_GHR
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = heydrich_africa_collapse
+			BT3 = {
+				transfer_state = 545
+				load_oob = "SA_BT1_civil_war"
+			}
+        }
+	}
+	option = {
+		name = FP_ostafrika_heyrdrich_collapse.2.a
+		add_political_power = -120
+         
+    }
+}

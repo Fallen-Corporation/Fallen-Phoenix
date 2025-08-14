@@ -1,0 +1,95 @@
+﻿capital = 4
+
+oob = "AUS_1936"
+create_faction = AUS_triple_monarchy
+add_to_faction = HUN
+add_to_faction = YUG
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		set_air_oob = "AUS_1936_air_bba"
+		set_technology = {
+			aa_lmg = 1
+			engines_1 = 1
+			aircraft_construction = 1
+			iw_small_airframe = 1
+		}
+	else = {
+		set_air_oob = "AUS_1936_air_legacy"
+		set_technology = {
+			early_fighter = 1
+
+		}
+	}
+}
+
+every_state = {
+	limit = {
+		OR = {
+			state = 1034
+			state = 160
+			state = 159
+			state = 52
+			state = 50
+			state = 1033
+			state = 54
+			state = 53
+		    state = 762
+			state = 67
+			state = 66
+			is_core_of = HUN
+			is_core_of = YUG
+		}
+		NOT = {
+		state = 982
+		}
+	}
+	possible_core = yes
+}
+
+set_research_slots = 3
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_engineers = 1
+	tech_support = 1
+	tech_mountaineers = 1
+	tech_trucks = 1
+	basic_train = 1
+}
+add_ideas = {
+	
+}
+recruit_character = AUS_karl
+
+set_politics = {
+	ruling_party = conservative_democracy
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	national_socialism = 0
+	extreme_nationalism = 8
+	despotism = 15
+	authoritarian_democracy = 8
+	conservative_democracy = 19
+	liberal_democracy = 18
+	socialism = 18
+	radical_socialist = 8
+	communism = 6
+	national_communism = 0
+}
+
+set_stability = 0.50
+
+set_autonomy = {
+	target = YUG
+	autonomous_state = autonomy_integrated_puppet
+}
+set_autonomy = {
+	target = HUN
+    autonomous_state = autonomy_integrated_puppet
+}

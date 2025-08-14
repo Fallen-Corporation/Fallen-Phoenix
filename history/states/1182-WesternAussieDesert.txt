@@ -1,0 +1,20 @@
+
+state={
+	id=1182
+	name="STATE_1182"
+
+	history={
+		owner = AST
+		add_core_of = AST
+		set_demilitarized_zone = yes
+	}
+
+	provinces={
+		10473 2186 2177 12904 12912 12926 2133 8134 8155
+	}
+	manpower=5000
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+
+	local_supplies=0.0 
+}

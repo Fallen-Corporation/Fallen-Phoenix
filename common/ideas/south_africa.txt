@@ -1,0 +1,100 @@
+ideas = {
+	# MILITARY
+
+	country = {
+
+		SAF_boer_domination = {
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = SAF_boer_domination_icon
+
+			modifier = {
+				political_power_factor = -0.25
+				stability_factor = -0.05
+				custom_modifier_tooltip = SAF_boer_domination_tt
+			}
+		}
+		SAF_political_breakdown = {
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = SAF_political_breakdown_icon
+
+			modifier = {
+				war_support_factor = -0.2
+				stability_factor = -0.1
+			}
+		}
+		SAF_african_resistance = {
+			allowed = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = SAF_african_resistance_icon
+
+			modifier = {
+				war_support_factor = -0.2
+				stability_factor = -0.1
+				army_attack_factor = -0.4
+			}
+		}
+	}
+
+	tank_manufacturer = {
+		iscor = {
+			
+			picture = generic_tank_manufacturer_3
+
+			allowed = {
+				original_TAG = SAF
+				
+			}
+			
+
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { medium_tank_manufacturer }
+			
+			modifier = {
+			}
+		}
+	}
+
+	industrial_concern = {
+		SAF_south_african_railways = {
+			
+			picture = generic_industrial_concern_3
+
+			allowed = {
+				original_TAG = SAF
+				
+			}
+			
+			available = {
+				has_completed_focus = SAF_south_african_railways
+			}
+			cost = 75
+			research_bonus = {
+				train_tech = 0.15
+			}
+			
+			traits = { railway_company }
+			
+			modifier = {
+			}
+		}
+	}
+
+}

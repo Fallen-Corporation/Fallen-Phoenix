@@ -1,0 +1,26 @@
+state = {
+	id = 1205
+	name = "STATE_1205"
+	manpower = 746494
+	
+	state_category = rural
+
+	history = {
+
+		owner = MEX
+		add_core_of = MEX
+		victory_points = {
+			7921 10
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+		
+	}
+
+	provinces = {
+		8003 10871 10853 4946 7921 12804
+	}
+	local_supplies = 0.0 
+}

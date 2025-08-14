@@ -1,0 +1,31 @@
+state = {
+	id = 1178
+	name = STATE_1178
+
+	manpower = 992160
+	state_category = rural
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = KEN
+		set_variable = {
+			var = THIS.revolt_country
+			value = KEN
+		}
+
+		victory_points = {
+			1939 2 # Nairobi
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1939 6020 10962 13686
+	}
+
+	local_supplies = 0.0
+}

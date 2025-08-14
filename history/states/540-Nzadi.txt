@@ -1,0 +1,33 @@
+state = {
+	id = 540
+	name = STATE_540
+
+	manpower = 974341 # Was 1600000
+	state_category = pastoral
+
+	history = {
+		owner = POR
+		add_core_of = COG
+		set_variable = {
+			var = THIS.revolt_country
+			value = COG
+		}
+
+		victory_points = {
+			8219 1 # Mbanza Kongo
+		}
+
+		buildings = {
+			infrastructure = 1
+			8219 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		8219 12981 13729
+	}
+
+	local_supplies = 0.0
+}

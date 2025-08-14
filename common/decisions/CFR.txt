@@ -1,0 +1,61 @@
+FRA_Managing_communists = {
+    CFR_spread_communist = {
+
+		icon = generic_research
+		state_target = yes
+		target_trigger = {
+			FROM = {
+				is_owned_by = FRA
+				is_core_of = FRA
+				NOT = {
+					OR = {
+						has_dynamic_modifier = {
+							modifier = FRA_small_commies
+						}
+						has_dynamic_modifier = {
+							modifier = FRA_communists
+						}
+						has_dynamic_modifier = {
+							modifier = FRA_entranched_nationalism
+							scope = fra
+						}
+					}
+				}
+				OR = {
+					any_neighbor_state = {
+						has_dynamic_modifier = {
+							modifier = FRA_small_commies
+						}
+					}
+					is_coastal = yes
+				}
+				
+			}
+		}
+		days_remove = 10
+		allowed = {
+			
+		}
+		on_map_mode = map_only
+		cost = 25
+		visible = {	
+			tag = CFR
+		}
+
+		available = {
+			tag = CFR
+			NOT = {
+				has_war_with = FRA
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				add_dynamic_modifier = { modifier = FRA_small_commies }
+			}
+		}
+		ai_will_do = {
+			factor = 300
+		}
+	}
+}

@@ -1,0 +1,14 @@
+ENG_army = { 
+	icon = GFX_idea_NORDIC_army_communist
+
+	experience_gain_army = ENG_experience_gain_army
+	army_org_factor = ENG_army_org_factor
+	breakthrough_factor = ENG_breakthrough_factor
+	army_attack_factor = ENG_army_attack_factor
+	army_defence_factor = ENG_army_defence_factor
+	army_speed_factor = ENG_army_speed_factor
+	max_dig_in_factor = ENG_max_dig_in_factor
+	max_planning = ENG_max_planning
+	experience_loss_factor = ENG_experience_loss_factor
+	industrial_capacity_factory = ENG_industrial_capacity_factory 
+}

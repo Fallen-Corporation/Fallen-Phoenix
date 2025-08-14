@@ -1,0 +1,162 @@
+﻿add_namespace = USA
+add_namespace = USA_Custom
+add_namespace = USA_Coporate
+
+country_event = { # Company Of America Established
+	id = USA.1
+	title = USA.1.t
+	desc = USA.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	
+	trigger = {
+		tag = USA
+		check_variable = { coporate_influence = 30 }
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_party_name = {
+    			ideology = authoritarian_democracy
+    			long_name = USA_american_company_party_long
+    			name = USA_american_company_party
+			}
+		}
+	}
+	
+	option = {
+		name = USA.1.a
+		swap_ideas = {
+    		remove_idea = USA_coporate_influence
+    		add_idea = USA_coporate_influence1
+		}
+		set_country_flag = USA_Company_Of_America
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Coporate Revolt
+	id = USA.2
+	title = USA.2.t
+	desc = USA.2.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	
+	trigger = {
+		tag = USA
+		check_variable = { coporate_influence = 50 }
+	}
+	fire_only_once = yes
+	
+	immediate = {
+		hidden_effect = {
+			1143 = {
+				set_demilitarized_zone = yes
+			}
+			1137 = {
+				set_demilitarized_zone = yes
+			}
+			484 = {
+				set_demilitarized_zone = yes
+			}
+			359 = {
+				set_demilitarized_zone = yes
+			}
+			360 = {
+				set_demilitarized_zone = yes
+			}
+		}
+	}
+	
+	option = {
+		name = USA.2.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Declare Martial Law or Nah
+	id = USA.3
+	title = USA.3.t
+	desc = USA.3.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+
+	immediate = {
+	}
+	
+	option = {
+		name = USA.3.a
+		add_ideas = {
+			USA_martial_law
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # MacArthur's Coup
+	id = USA.4
+	title = USA.4.t
+	desc = USA.4.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+
+	immediate = {
+	}
+	
+	option = {
+		set_politics = {
+    		ruling_party = authoritarian_democracy
+    		elections_allowed = no
+		}
+		name = USA.4.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Macarthur Picture
+	id = USA_Custom.1
+	title = USA_Custom.1.t
+	desc = USA_Custom.1.desc
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+	
+	option = { # Blue
+		name = USA_Custom.1.a
+		set_portraits = {
+            character = USA_Douglas_MacArthur
+            civilian = { large ="gfx/leaders/USA/USA_Douglas_MacArthur_blue.png" }
+        }
+	}
+	option = { # Black
+		name = USA_Custom.1.b
+		set_portraits = {
+            character = USA_Douglas_MacArthur
+            civilian = { large ="gfx/leaders/USA/USA_Douglas_MacArthur_black.png" }
+        }
+	}
+	option = { # Normal Clothes
+		name = USA_Custom.1.c
+		set_portraits = {
+            character = USA_Douglas_MacArthur
+            civilian = { large ="gfx/leaders/USA/USA_Douglas_MacArthur_civillian.png" }
+        }
+	}
+	option = { # Original
+		name = USA_Custom.1.d
+		set_portraits = {
+            character = USA_Douglas_MacArthur
+            civilian = { large ="gfx/leaders/USA/USA_Douglas_MacArthur.png" }
+        }
+	}
+}

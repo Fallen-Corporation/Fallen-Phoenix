@@ -1,0 +1,45 @@
+focus_tree = { # TODO: REMOVE LATER PLEASE DOMT FORGET
+	id = AFRIKA_temp_national_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			OR = {
+				original_tag = WGA
+				original_tag = OST
+				original_tag = MIT
+			}
+		}
+	}
+
+	continuous_focus_position = {
+		x = 140
+		y = 64
+	}
+
+	initial_show_position = {
+		focus = AFRIKA_die_schutztruppe
+	}
+
+	focus = {
+		id = AFRIKA_temp_placeholder
+		icon = GFX_
+		cost = 10
+		x = 0
+		y = 0
+
+		available = {
+			always = no
+		}
+
+		allow_branch = {
+			always = no
+		}
+
+		completion_reward = {}
+	}
+    
+    shared_focus = AFRIKA_die_schutztruppe
+	shared_focus = AFRIKA_fatherland_instructors
+	shared_focus = AFRIKA_the_end_times
+}

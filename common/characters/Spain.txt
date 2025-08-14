@@ -1,0 +1,46 @@
+characters={
+
+	KSP_Miguel_Primo_de_Rivera={
+		name=KSP_Miguel_Primo_de_Rivera
+		portraits={
+			civilian={
+				large="gfx/leaders/SPA/KSP_Miguel_Primo_de_Rivera.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	
+	RSP_Manuel_Azaña={
+		name=RSP_Manuel_Azana
+		portraits={
+			civilian={
+				large="gfx/leaders/SPA/RSP_Manuel_Azaña.png"
+			}
+		}
+		country_leader={
+			ideology=social_democrat_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	CSP_Juan_García_Oliver={
+		name=CSP_Juan_Garcia_Oliver
+		portraits={
+			civilian={
+				large="gfx/leaders/SPA/CSP_Juan_García_Oliver.png"
+			}
+		}
+		country_leader={
+			ideology=communism_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

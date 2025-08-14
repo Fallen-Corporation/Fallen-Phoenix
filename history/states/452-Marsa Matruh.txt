@@ -1,0 +1,35 @@
+
+state = {
+	id = 452
+	name = STATE_452
+
+	manpower = 91148 # Was 52556
+	state_category = pastoral
+
+	history = {
+		owner = LBA
+		add_core_of = LBA
+
+		victory_points = {
+			10061 2 # Mersa Matruh
+		}
+		victory_points = {
+			9989 1 #Sidi Barrani
+		}
+		victory_points = {
+			13676 1 # El-Alamein
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces = {
+		7079 7148 9989 10061 11910 11967 5078 12033 12091 12764 13676
+	}
+
+	local_supplies = 9.0 
+}

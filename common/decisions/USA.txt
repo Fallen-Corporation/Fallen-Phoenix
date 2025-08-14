@@ -1,0 +1,459 @@
+american_coporate_influence = {		
+	increasing_influence = {
+
+		icon = GFX_decision_icon_default		
+		activation = {
+			NOT = {
+				has_global_flag = american_civil_war 
+			}
+			TAG = USA
+		}
+		
+		available = {
+			AND = {
+				has_global_flag = american_civil_war 
+
+				TAG = USA
+			}
+		}
+		days_mission_timeout = 31
+    	complete_effect = {
+       		remove_mission = increasing_influence
+    	}
+		timeout_effect = {
+			add_to_variable = {
+   	 			var = coporate_influence
+    			value = 10
+			}
+			activate_mission = increasing_influence
+		}
+	}
+}
+
+american_civil_war = {		
+	train_militias = {
+
+		icon = GFX_decision_icon_default		
+		
+		targets_dynamic = yes
+		
+		target_array = ROOT.owned_controlled_states
+		state_target = yes
+		
+		available = {
+			has_global_flag = american_civil_war
+			OR = {
+				TAG = USA
+				TAG = AMR
+				TAG = AWG
+				TAG = USF
+			}
+			
+		}
+		
+		target_trigger = {
+			FROM = {
+				state_population > 500000 
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			OR = {
+				TAG = USA
+				TAG = AMR
+				TAG = AWG
+				TAG = USF
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			
+			FROM = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" start_experience_factor = 0.5"
+					owner = ROOT
+					count = state_pop_divisions
+				}
+			}
+		}
+	}
+	
+	
+	declaring_da_wars = {
+
+		icon = GFX_decision_icon_default		
+		activation = {
+			has_global_flag = american_civil_war
+			OR = {
+				TAG = USA
+				TAG = AMR
+				TAG = AWG
+				TAG = NUS
+				TAG = USF
+			}
+		}
+		
+		available = {
+			always = no
+		}
+		
+		fire_only_once = yes 
+		days_mission_timeout = 90
+		visible = {
+			AND = {
+				has_global_flag = american_civil_war
+				TAG = USA
+				TAG = AMR
+				TAG = AWG
+				TAG = NUS
+				TAG = USF
+			}
+		}
+		timeout_effect = {
+			declare_war_on = {
+				target = USA
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = USF
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = AMR
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = AWG
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = NUS
+				type = annex_everything
+			}
+			WNA = {
+				add_to_war = {
+					targeted_alliance = NUS
+					enemy = AWG
+					hostility_reason = asked_to_join
+				}
+				add_to_war = {
+					targeted_alliance = NUS
+					enemy = AMR
+					hostility_reason = asked_to_join
+				}
+				add_to_war = {
+					targeted_alliance = NUS
+					enemy = USF
+					hostility_reason = asked_to_join
+				}
+				add_to_war = {
+					targeted_alliance = NUS
+					enemy = USA
+					hostility_reason = asked_to_join
+				}
+			}
+		}
+	}
+}
+
+american_unification = {
+	
+	ACW_Annex_New_England = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			is_neighbor_of = NEG
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				unified_america_without_NEG = yes
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			OR = {
+				TAG = USA
+				TAG = AMR
+				TAG = AWG
+				TAG = NUS
+				TAG = USF
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		
+		complete_effect = {
+			annex_country = {
+				target = NEG
+				transfer_troops = no
+			}
+			transfer_state = 1141
+		}
+	}
+	
+	AWG_unify_america = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				TAG = AWG
+				unified_america = yes
+				NOT = {
+					AWG = {
+						has_government = national_communism
+					}
+				}
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = AWG
+			NOT = {
+				AWG = {
+					has_government = national_communism
+				}
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			set_cosmetic_tag = AWG_Unified
+			news_event = ACW_Unified.1
+		}
+	}
+	AWG_unify_america_nat_com = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				TAG = AWG
+				unified_america = yes
+				AWG = {
+					has_government = national_communism
+				}
+			}
+			is_subject = no
+			has_war = no
+
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = AWG
+			AWG = {
+				has_government = national_communism
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			set_cosmetic_tag = AWG_Unified_national_communism
+			news_event = ACW_Unified.6
+		}
+	}
+	USF_unify_america = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				TAG = USF
+				unified_america = yes
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = USF
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			set_cosmetic_tag = USF_Unified
+			news_event = ACW_Unified.2
+		}
+	}
+	USA_Army_unify_america = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				TAG = USA
+				unified_america = yes
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = USA
+			has_country_leader = {
+				character = USA_Douglas_MacArthur
+				ruling_only = yes
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			hidden_effect = {
+				load_focus_tree = american_army_unification_focus
+			}
+			set_cosmetic_tag = USA_Army
+			news_event = ACW_Unified.5
+		}
+	}
+	USA_unify_america = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				TAG = USA
+				unified_america = yes
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = USA
+			NOT = {
+				has_country_leader = {
+					character = USA_Douglas_MacArthur
+					ruling_only = yes
+				}
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			news_event = ACW_Unified.3
+		}
+	}
+	USA_Longists_unify_america = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				TAG = USA
+				unified_america = yes
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = USA
+			has_country_leader = {
+				character = USA_Frances_Perkins
+				ruling_only = yes
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			news_event = ACW_Unified.7
+		}
+	}
+	NUS_unify_america = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				TAG = NUS
+				unified_america = yes
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = NUS
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			set_cosmetic_tag = NUS_Unified
+			news_event = ACW_Unified.4
+			hidden_effect = {
+				set_portraits = {
+                	character = USA_American_Salvation_concuil
+                	civilian = { large ="gfx/leaders/USA/USA_American_Salvation_concuil_Unified.png" }
+            	}
+			}
+			annex_country = {
+				target = WNA
+				transfer_troops = no
+			}
+		}
+	}
+}

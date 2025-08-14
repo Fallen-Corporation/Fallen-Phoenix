@@ -1,0 +1,37 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_idea_german_customs_union_member"
+		texturefile = "gfx/interface/ideas/idea_german_customs_union_member.png"
+	}
+	spriteType = {
+		name = "GFX_idea_eurasian_concord"
+		texturefile = "gfx/interface/ideas/EEC.png"
+	}
+	spriteType = {
+		name = "GFX_idea_communist_international_council"
+		texturefile = "gfx/interface/ideas/communist_international_council.png"
+	}
+	spriteType = {
+		name = "GFX_idea_integration"
+		texturefile = "gfx/interface/ideas/Integration.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_islam_religion"
+		texturefile = "gfx/interface/ideas/islam_religion.png"
+	}
+	spriteType = {
+		name = "GFX_idea_heydrich_warriors"
+		texturefile = "gfx/interface/ideas/OST/heydrich_warriors.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_crumbling_state"
+		texturefile = "gfx/interface/ideas/YUG/YUG_crumbling_state.png"
+	}
+
+	spriteType = {
+		name = GFX_idea_generic_politcal_culling
+		texturefile = "gfx/interface/ideas/generic_political_culling.png"
+	}
+}

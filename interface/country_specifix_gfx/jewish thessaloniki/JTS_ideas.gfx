@@ -1,0 +1,15 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_JTS_balkan_zion"
+		texturefile = "gfx/interface/ideas/JTS/balkan_zion.png"
+	}
+	spriteType = {
+		name = "GFX_idea_JTS_pinnacle_of_modern_capitalism"
+		texturefile = "gfx/interface/ideas/JTS/capitalism.png"
+	}
+	
+
+
+}
+

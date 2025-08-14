@@ -1,0 +1,16 @@
+characters={
+	CAM_Sisowath__Monivong={
+		name=CAM_Sisowath__Monivong
+		portraits={
+			civilian={
+				large="gfx/leaders/CAM/CAM_Sisowath__Monivong.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={ }
+			expire="1989.1.1.1"
+			id=700
+		}
+	}
+}

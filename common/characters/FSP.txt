@@ -1,0 +1,42 @@
+characters={
+	FSP_Ramon_Serrano_Suner={
+		name=FSP_Ramon_Serrano_Suner
+		portraits={
+			civilian={
+				large="gfx/leaders/FSP/FSP_Ramon_Serrano_Suner.dds"
+			}
+		}
+		country_leader={
+			ideology=national_socialism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	FSP_Ramiro_Ledesma_Ramos={
+		name=FSP_Ramiro_Ledesma_Ramos
+		portraits={
+			civilian={
+				large="gfx/leaders/FSP/FSP_Ramiro_Ledesma_Ramos.dds"
+			}
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	FSP_jose_antonio_primo_de_rivera={ #Fascist Leader
+		name=FSP_jose_antonio_primo_de_rivera
+		portraits={
+			civilian={
+				large="gfx/leaders/FSP/FSP_jose_antonio_primo_de_rivera.dds"
+			}
+		}
+		#country_leader={
+		#	ideology=extreme_nationalism_subtype
+		#	traits={ }
+		#	expire="1965.1.1.1"
+		#	id=-1
+		#}
+	}
+}

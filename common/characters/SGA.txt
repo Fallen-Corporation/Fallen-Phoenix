@@ -1,0 +1,78 @@
+characters = {
+	SGA_paul_von_lettow_vorbeck = {
+		name = SGA_lettow_vorbeck
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SGA_paul_von_lettow_vorbeck
+			}
+			army = {
+				large = GFX_portrait_SGA_paul_von_lettow_vorbeck
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			desc = SGA_lettow_vorbeck_desc
+			traits = {
+				great_war_hero
+			}
+			expire = 1964.3.9
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+			traits = {
+				old_guard
+			}
+			visible = {
+				NOT = {
+					date > 1964.3.8
+				}
+			}
+		}
+	}
+	SGA_hermann_ehrhardt = {
+		name = SGA_hermann_ehrhardt
+		portraits = {
+			army = {
+				large = GFX_portrait_SGA_hermann_ehrhardt
+				small = GFX_idea_SGA_hermann_ehrhardt
+			}
+		}
+		corps_commander = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			visible = {
+				NOT = { # Died 1971.9.27
+					date > 1971.9.26
+				}
+			}
+		}
+		advisor = {
+			idea_token = SGA_hermann_ehrhardt_idea
+			slot = high_command
+			traits = {
+				marine_enthusiast	
+			}
+			allowed = {
+				original_tag = SGA
+			}
+			available = {
+				has_completed_focus = AFRIKA_war_academy
+			}
+			ai_will_do = {
+				factor = 1
+			}
+			visible = {
+				NOT = {
+					date > 1971.9.26
+				}
+			}
+		}
+	}
+}

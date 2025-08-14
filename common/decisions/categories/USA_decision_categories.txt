@@ -1,0 +1,55 @@
+america_custom_stuff = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		is_ai = no
+	}
+}
+
+american_coporate_influence = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		
+	}
+	visible = {
+		NOT = {
+			has_global_flag = american_civil_war 
+		}
+		TAG = USA
+	}
+	visible_when_empty = no
+}
+
+american_civil_war = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		has_global_flag = american_civil_war
+	}
+}
+
+american_unification = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		has_global_flag = american_civil_war
+	}
+}

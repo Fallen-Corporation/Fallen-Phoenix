@@ -1,0 +1,16 @@
+characters={
+	KAP_Jan_Smuts={
+		name=KAP_Jan_Smuts
+		portraits={
+			civilian={
+				large=GFX_KAP_Jan_Smuts
+			}
+		}
+		country_leader={
+			ideology=social_conservative_subtype
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

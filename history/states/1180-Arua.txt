@@ -1,0 +1,31 @@
+state = {
+	id = 1180
+	name = STATE_1180
+
+	manpower = 671928
+	state_category = pastoral
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TG6
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG6
+		}
+
+		victory_points = {
+			7133 1 # Arua
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		7133 13667
+	}
+
+	local_supplies = 0.0
+}

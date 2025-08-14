@@ -1,0 +1,37 @@
+state = {
+	id = 772
+	name = STATE_772 # Middle Congo (Brazzaville)
+
+	manpower = 226739 # Was 746415
+	state_category = pastoral
+	resources = {
+		rubber = 1 # was: 1
+	}
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = COG
+		set_variable = {
+			var = THIS.revolt_country
+			value = COG
+		}
+
+		victory_points = {
+			8193 2 # Brazzaville
+		}
+
+		buildings = {
+			infrastructure = 2
+			12975 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		8193 12975 
+	}
+
+	local_supplies = 0.0 
+}

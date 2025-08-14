@@ -1,0 +1,23 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_idea_USA_prohibition"
+		texturefile = "gfx/interface/ideas/USA/USA_prohibition.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_USA_martial_law"
+		texturefile = "gfx/interface/ideas/USA/USA_Martial_Law.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_USA_outdated_army"
+		texturefile = "gfx/interface/ideas/USA/USA_Outdated_Army.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_economic_crash"
+		texturefile = "gfx/interface/ideas/USA/Economic_Crash.png"
+	}
+
+}

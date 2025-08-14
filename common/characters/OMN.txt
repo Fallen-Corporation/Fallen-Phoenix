@@ -1,0 +1,15 @@
+characters={
+	OMN_Said_bin_Taimur={
+		name=OMN_Said_bin_Taimur
+		portraits={
+			civilian={
+				large=gfx/leaders/OMN/OMN_Said_bin_Taimur.png
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

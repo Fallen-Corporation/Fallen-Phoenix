@@ -1,0 +1,42 @@
+﻿###########################
+# Test Events
+###########################
+
+add_namespace = test
+
+# Test Event 1
+country_event = {
+	id = test.1
+	title = test.1.t
+	desc = test.1.d
+	trigger = {
+	}
+
+	is_triggered_only = yes
+	
+	option = {
+		name = test.1.a
+		BUL = {
+			343 = {
+				possible_core = yes
+			}
+		}
+	}
+}
+country_event = {
+	id = test.2
+	title = test.1.t
+	desc = test.1.d
+	trigger = {
+	}
+	immediate = {
+		clear_array = ROOT.possiblecores
+	}
+	
+
+	is_triggered_only = yes
+	
+	option = {
+		name = test.1.a
+	}
+}

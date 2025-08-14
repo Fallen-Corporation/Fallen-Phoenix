@@ -1,0 +1,60 @@
+﻿division_template = {
+	name = "Republican Regiment"			# Civilian Partisans
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Native Militia"			# Civilian Partisans
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+
+units = {
+	division = {
+		name = "Pretoria Guard Regiment"
+		location = 10400
+		division_template = "Republican Regiment"
+	}
+	division = {
+		name = "Pretoria Guard Regiment"
+		location = 10400
+		division_template = "Republican Regiment"
+	}
+	division = {
+		name = "Native Rebels"
+		location = 2171
+		division_template = "Native Militia"
+	}
+	division = {
+		name = "Native Rebels"
+		location = 10566
+		division_template = "Native Militia"
+	}
+	division = {
+		name = "Native Rebels"
+		location = 1688
+		division_template = "Native Militia"
+	}
+	division = {
+		name = "Transvaal Regiment"
+		location = 5106
+		division_template = "Republican Regiment"
+	}
+	division = {
+		name = "Transvaal Regiment"
+		location = 10566
+		division_template = "Republican Regiment"
+	}
+}

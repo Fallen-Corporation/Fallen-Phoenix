@@ -1,0 +1,31 @@
+state = {
+	id = 773
+	name = STATE_773 # Cameroon
+
+	manpower = 1261090 # Was 2945782
+	state_category = pastoral
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = CA4
+		set_variable = {
+			var = THIS.revolt_country
+			value = CA4
+		}
+
+		victory_points = {
+			2080 1 # Yaoundé
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2080 9137 13661
+	}
+
+	local_supplies = 0.0 
+}

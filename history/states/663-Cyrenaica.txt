@@ -1,0 +1,27 @@
+state = {
+	id = 663
+	name = STATE_663
+
+	manpower = 44075 # Was 54436 # Was 8808	
+	state_category = pastoral
+
+	history = {
+        owner = LBA
+		add_core_of = LBA
+		add_claim_by = ITA	
+		
+		victory_points = {
+			1060 2 # Jaghbub
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1060 1062 1186 1204 4060 4063 4120 4133 4136 4151 7063 7082 7139 7206 9977 9992 10049 10120 10123 11951 12025 12079 12094 13078
+	}
+
+	local_supplies = 0.0
+}

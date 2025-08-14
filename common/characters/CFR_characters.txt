@@ -1,0 +1,15 @@
+characters={
+	CFR_jean_zay = { 
+		name = CFR_jean_zay
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CFR/CFR_jean_zay.png"
+			}
+		}
+		country_leader = {
+			ideology = radical_socialist_subtype
+			expire = "1960.1.1.1"
+			id = -1
+		}
+	}
+}

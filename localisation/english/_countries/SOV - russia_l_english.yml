@@ -1,0 +1,211 @@
+﻿l_english:
+ #chars
+ SOV_mikhail_drozdovsky:0 "Mikhail Drozdovsky"
+ OKR_alexei_von_lampe:0 "Alexei Von Lampe"
+ GEO_noe_zhordania:0 "Noe Zhordania"
+ BUK_Fayzulla_Xojayev:0 "Fayzulla Xo'jayev"
+ SOV_anton_denikin:0 "Anton Denikin"
+ SOV_pyotr_wrangel:0 "Pyotr Wrangel"
+ SOV_alexei_von_lampe:0 "Alexei Von Lampe"
+ SOV_boris_savinkov:0 "Boris Savinkov"
+ OKR_blackcube:0 "Blackcube"
+ SOV_pepelyayev:0 "Anatoly Pepelyayev"
+ SOV_boldyrev:0 "Vasily Boldyrev"
+ SOV_kutepov:0 "Alexander Kutepov"
+ SOV_martynov:0 "Leonid Martynov"
+
+ ## PARTIES ##
+ SOV_national_socialism_party: "idk"
+ SOV_national_socialism_party_long: "idk"
+ SOV_national_socialism_party_long_banned: "The idk is §ROUTLAWED§!"
+ SOV_extreme_nationalism_party: "idk"
+ SOV_extreme_nationalism_party_long: "idk"
+ SOV_extreme_nationalism_party_long_banned: "The idk is §ROUTLAWED§!"
+ SOV_despotism_party: "Okhrana (Vonlampevite)" 
+ SOV_despotism_party_long: "Okhrannoye Otdeleniye (Storonniki Von Lampe)"
+ SOV_despotism_party_long_banned: "The Okhrana is §ROUTLAWED§!" 
+ SOV_authoritarian_democracy_party: "PNP (Drozdovite)"
+ SOV_authoritarian_democracy_party_long: "Partiya Narodnogo Poryadka"
+ SOV_authoritarian_democracy_party_long_banned: "The PNP is §ROUTLAWED§!"
+ SOV_conservative_democracy_party: "PNP (Wrangelist)"
+ SOV_conservative_democracy_party_long: "Partiya Narodnogo Poryadka"
+ SOV_conservative_democracy_party_long_banned: "The PNP is §ROUTLAWED§!"
+ SOV_liberal_democracy_party: "CPR"
+ SOV_liberal_democracy_party_long: "Centralnaya Partiya Rossii"
+ SOV_liberal_democracy_party_long_banned: "The CPR is §ROUTLAWED§!"
+ SOV_socialism_party: "PSR"
+ SOV_socialism_party_long: "Partiya Socialistov-Revolutsionerov"
+ SOV_socialism_party_long_banned: "The PSR is §ROUTLAWED§!"
+ SOV_radical_socialist_party: "PSR (Radical Wing)"
+ SOV_radical_socialist_party_long: "Partiya Socialistov-Revolutsionerov (Radikalnaya)"
+ SOV_radical_socialist_party_long_banned: "The Radical PSR is §ROUTLAWED§!"
+ SOV_communism_party: "KPR"
+ SOV_communism_party_long: "Kommunisticheskaya Partiya Rossii"
+ SOV_communism_party_long_banned: "The KPR is §ROUTLAWED§!"
+ SOV_national_communism_party: "KPR-N"
+ SOV_national_communism_party_long: "Kommunisticheskaya Partiya Rossii (Natsionalnaya)"
+ SOV_national_communism_party_long_banned: "The KPR-N is §ROUTLAWED§!"
+
+ # Startdate idea larp
+ RUS_transistion:0 "Transition to a Civilian Government"
+ RUS_democracy:0 "Russian Democracy"
+ RUS_stagnant_russification:0 "Russification"
+ RUS_surrounded_by_enemies:0 "Surrounded By Enemies"
+ RUS_okhrana:0 "Okhrana"
+ RUS_victory_in_the_sgtw:0 "Victory in the Second Great Turkish War"
+ 
+
+
+ RUS_transistion_desc:0 "After the coup d'etat of 1915, the Transitional Government with Alexander Kerensky as its head have seized power, promising to soon establish free elections and an elected civilian government. Every year, some crisis, some event, or simply someone in the Government forgetting has postponed this alleged transition. For 15 years, the Transitional Government has done nothing to stop being 'Transitional'. But hope for free and fair elections lingers on. They will eventually happen... right?"
+ RUS_stagnant_russification_desc:0 "Our graceful leader does not believe in any ethnicity other than Russian. Kalmyks, Chechens, Bashkirs, Yakuts, Chukchis, Nentsi, Karelians, Finns, Buryats, Adygeans, Volga Germans are all Russian in his eyes. The nation must rally behind his goal. Every one living in Russia must be Russian, for the integrity of the nation and for the better good of the People. Russia has already been defeated once, we cannot let ethnical tensions tear Russia apart ever again to avoid a war as bloody as the Great War was."
+ RUS_revanchism_desc:0 "Russia has lost lots in the Great War. Not only Western Ukraine, Poland, the Baltics, Finland and Bessarabia, but also its grace and pride. Russia was outright humiliated, so much it had to withdraw from the war with only half of its industrial heartland. Our lost lands don't belong to some Habsburg Princes, some German Generals. Slav Lands are only for Slavs. And Russian lands are only for Russians. The bear will roar again."
+ RUS_surrounded_by_enemies_desc:0 "We are surrounded by enemies. In the west, we have the petty German Puppets, seeking to undermine the already undermined Russian Nation. In the East, the Japanese Regime, taking inspiration from our biggest enemies - the Bolshviks, has grown less and less friendly tot he Transitional Government. In the South, the Persians who already stole Baku will be eager to steal more and the Afghans and the British would happily carve up Central Asia. To survive and contest these powers we have to be strong. Da Zdravstvuyet Rossiya!"
+ RUS_okhrana_desc:0 "Started in 1881 as a Security and Investigation Department in the cities of Petrograd, Moscow and Warsaw, the Okhrana since grew into one of the biggest secret police and counterintelligence networks in the world. After the Romanovs were deposed in 1915, Okhrana was reorganized and its goal was shifted from protecting Imperial ambitions to eliminating political opponents and destroying separatist cells. In the recent times, especially under the leadership fo the newest Head of Okhrana, Boris Savinkov, they have drifted away from the Russian Military, starting a political clash between the two groups. Despite that, the Okhrana continues to be the most effective security body in the Russian Nation, heavily outdoing the Police Forces."
+ RUS_victory_in_the_sgtw_desc:0 "Though the Russian Victory in the Second Great Turkish War of 1925 was a huge success for the morale and the propaganda, the Military have gone increasingly overconfident in themselves. After defeating an already near-dead empire they are hallucinating of being the greatest Military in the world. Perhaps, for our military to properly function we need to remind them that there are stronger foes to prepare against"
+
+ ### Info events
+ RUS_info.1.t:0 "State of the Junta"
+ RUS_info.1.d:0 "Many say that cloudy times are on their way to Russia. Ever since the Drozdovsky's Junta seized nearly full control over the nation's politics, things were shaky. On one hand, the Junta has brought Russia from rampant anarchy, violent protests, an incompetent democracy and starvation to a somewhat stable, somewhat fed and somewhat controllable state, for which everyone is grateful. The Junta were, in fact, the saviours of Russia. But at what cost? The Democratic system, technicall existent, is obsolete. The Junta could pass any law in the Duma, even if that law sentenced the Duma to death. The outside world, which became an extremely distant and foreign concept during the inaugural years of the Junta's reign, has only recently started to show a small glimpse of itself. Yes, the Junta once described their great victory against the Turks in the south, but such was no true story. Even the wives of the soldiers which saw and lived through the bloodshed were left ignorant of how the war actually went.\nAll of this is to the displeasure of those who tasted the fruit of freedom more than others. The Intelligentsia and the rich, sitting on their piles of inflating Rubles, have known the free world. Saw the appease of democracy and are forced to sit in their silent protests to keep their wealth and status. "Those against the Junta are against their own good" - the Junta says to them. But they're still discontent. The Junta cannot appease them, so they are forced to control the upper classes.\nBut as the months go, the Junta loses legitimacy faster and faster. The ordinary people forgot the hunger, anarchy and barbarism of the Kerensky Era, and start to express their discontent against the dictator wanna-be's.\nOnly time will tell if the Junta will persevere."
+ RUS_info.1.a:0 "Interesting."
+ 
+ RUS_info.2.t:0 "Those on the extremes."
+ RUS_info.2.d:0 "The end of Kerensky did not mark the end of those who think outside the usual norms. The underground Communists, be that those who seek a unified world revolution, the rule of the workers and total unification of the world or those who seek a strong vanguard state with a strong figure as the leader of the Red World, are still present and still wreck havoc in acts of terror. But the recent developments in Europe have resulted in an ideology which, though thought about, was never formulated. Modern conservatism, with a strong figure, focused around revanchism and hate towards those who wronged the ideology's nation. Movements similar to the Parti du Renouveau sparked all over Russia, even appearing as clubs among some elites. Its anti-semitic offshoot has also been gaining popularity since the publication of the Protocols of the Elders of Zion, sparking a wave of hatred against Jews in faraway corners of the nation. Though more tolerable to the Junta than the Left, the extreme Right still poses a large threat to the Junta's position.\nThe Extremes are in their full swing and have to be guarded and watched. Perhaps they will be the death of Drozdovsky's Junta."
+ RUS_info.2.a:0 "Perhaps... perhaps."
+
+ RUS_info.3.t:0 "The Okhrana"
+ RUS_info.3.d:0 "The Okhrana is the spectral backbone of the state. Created all the way back in the previous century, they've been growing in power ever since, but their biggest shift came during the Kerensky Era. To attempt to quell the unpopularity and protest caused by his early surrender, he increased the responsibilities, and subsequently power of this department, turning it from a civilian protection service to an extremely powerful force for elimination of terrorists, political opponents and extremists. The evolved Okhrana has outlived its creator, getting even more power. Okhrana and the Junta collaborated during the early Junta times, but have grown further and further apart. The Okhrana became a safe refuge with a stable income and a great social status for supporters of liberalism, socialism or ultranationalism. Though divided in ideology, the Okhrana is united in one key principle: that principle being the sheer incompetence of the Junta. The Junta shall be brought down and replaced with a better state. A better state with a better ideology."
+ RUS_info.3.a:0 "Lunatic madmen."
+
+ ### Intro focus tree
+ SOV_sunrise_over_moscow:0 "Sunrise Over Moscow"
+ SOV_sunrise_over_moscow_desc:0 "As the Sun rises over Moscow, it becomes obvious: something must be changed. Our country is in a severe political and economic situation. And now is the perfect moment to do so."
+ SOV_fixing_the_nation:0 "Fixing Our Nation"
+ SOV_fixing_the_nation_desc:0 "We must fix our nation. The Sun must be at its zenit."
+ SOV_empower_the_okhrana:0 "Empower the Okhrana"
+ SOV_empower_the_okhrana_desc:0 "We will focus on our elite division, at the expense of our regular army."
+ SOV_empower_the_armiya:0 "Empower the Armiya"
+ SOV_empower_the_armiya_desc:0 "We will improve our army, at the expense of the elite divisions of Okhrana."
+ SOV_from_the_fields_into_the_factories:0 "From the Fields and into the Factories"
+ SOV_from_the_fields_into_the_factories_desc:0 "As we approach a new government, we must finally industrialize our country, since we are far behind major powers in Europe."
+ SOV_industrializing_the_west:0 "Industrializing the West"
+ SOV_industrializing_the_west_desc:0 "We should focus on the urban side of our country to develop places where it's easy to do so."
+ SOV_industrializing_the_east:0 "Industrializing the East"
+ SOV_industrializing_the_east_desc:0 "We should priorotize the less developed regions so our industry is balanced in all ways."
+ SOV_great_minds_of_russia:0 "The Great Minds of Russia"
+ SOV_great_minds_of_russia_desc:0 "We must invest into our education program to raise new scientists. We need more mathematitians and physicians for the new industries."
+ SOV_securing_the_state:0 "Securing the State"
+ SOV_securing_the_state_desc:0 ""
+ SOV_further_integration_of_puppets:0 "Further Integration of Puppets"
+ SOV_further_integration_of_puppets_desc:0 ""
+ SOV_fight_against_extremism:0 "Fight Against Extremism"
+ SOV_fight_against_extremism_desc:0 "You mean the extremist LGBT organization?"
+ SOV_silent_screeches_against_the_shadows:0 "Silent Screeches against the Shadows"
+ SOV_nothing_but_routine:0 "Nothing but Routine..."
+ SOV_just_another_law_to_pass:0 "Just another law to pass."
+ SOV_extinguish_enemies:0 "Suppress the Opposition"
+ SOV_extinguish_enemies_desc:0 "Navalny?? Is that you???"
+ SOV_guardians_of_orthodoxy:0 "Guardians of Orthodoxy"
+ SOV_guardians_of_orthodoxy_desc:0 ""
+ SOV_protector_of_the_southern_slavs:0 "Protector of the Southern Slavs"
+ SOV_protector_of_the_southern_slavs_desc:0 ""
+ SOV_call_of_the_motherland:0 "Call of the Motherland"
+ SOV_call_of_the_motherland_desc:0 ""
+ SOV_continue_russification:0 "Continue Russification"
+ SOV_continue_russification_desc:0 ""
+ SOV_1930_constitutient_assembly:0 "1930 Constitutient Assembly"
+ SOV_1930_constitutient_assembly_desc:0 "The Assembly must be organized in order to revise our Constitution. We want to step into a new era for our contry, and this is the last step.\n\nAnd when the Assembly ends, the Sun should be setting down and the Night should be rising, as we transition to a new day...\n\nHopefully, the Thunderstorm doesn't start..."
+
+ ### Pre-CW Events
+ RUS_precw.1.t:0 "Simply another law to pass."
+ RUS_precw.1.d:0 "The Junta is preparing to pass another miscellaneous law, giving more rights to armed force organisations and increasing national protection without hurting the economy or the life of an average citizen, through the Duma. It is highly likely they will succeed, due to the fact that more than 80% of the State Council always votes in their favor, and even if the State Council doesn't vote in favor of the law it would pass anyway due to the Junta's long bureaucratic tentacles. But it's nothing too out of the ordinary."
+ RUS_precw.1.a:0 "Nice?"
+
+ RUS_precw.2.t:0 "Controversy"
+ RUS_precw.2.d:0 "Breaking News: Today on 'Novoye Vremya': The law recently put on Duma discussions, or 'National Protection Act' in common tongue, has been exposed by Okhrana political, bureaucratic and legal experts to have a loophole which severely mitigates the power of the Okhrana and increase the power of the Junta to make the Duma and the State Council fully obsolete. This has caused public and Okhrana uproar, toppling the reputation of the Junta. Protests against the Act erupted in Petrograd, Moscow and Volgograd, but were quickly destroyed by the military. Alexei von Lampe, the Director of the Okhrana, has publically spoken against the law and expressed that if the law would pass he and his organisation would refuse their loyalty to the Junta's government."
+ RUS_precw.2.a:0 "This law is madness! We can't let Junta get more powerful."
+ RUS_precw.2.b:0 "Ignore them. The Junta does best for Russia"
+
+ RUS_precw.3.t:0 "Okhrana Opposition"
+ RUS_precw.3.d:0 "This Act is a joke. There is no way we can allow the power-hungary Drozdovskites to get even more power and mitigate us even more. It is OUR job to pretect the people, to get rid of dangerous terrorists and extremists. But it is now clear who are the real terrorists. All this time, the real enemy of the people was the Junta itself. THEY are the political opponent which must be neutralised. THEY are the terrorists which must be pacified. It is for the best for us. It is best for the people and the people's wants and needs. It is paramount to liquidate the Junta. For Okhrana."
+ RUS_precw.3.a:0 "To destroy the Junta!"
+
+ RUS_precw.4.t:0 "Pacifiying the Okhrana"
+ RUS_precw.4.d:0 "The spillover is a total disaster. Now that the Okhrana is informed of our plans they will go to desperate measures. We have to convince them that all of this does not mean a direct declaration against them, or they, with public support, will surely defeat and crumble us. The Junta must remain, for the sake of stability. Peace is the only thing we strive for, excluding power, of course. To achieve an agreement we have to do something really fast... but do we need an agreement? After this law is in power, the Okhrana would be powerless. Perhaps it is smarter to pass it than to wage a useless and pointless diplomatic conflict against those who don't share our ideals. The Act shall continue."
+ RUS_precw.4.a:0 "For peace."
+
+ RUS_precw.7.t:0 "France agrees to send us support."
+ 
+ RUS_precw.8.t:0 "France declines."
+
+ # Precw Okhrana Path
+
+ SOV_influencing_pups_category:0 "Influencing our Subjects"
+ SOV_influencing_pups_category_desc:0 "We must rally our eastern subjects against the maniacal power hunger of the Junta. We will have to appease the Khanate, the Host and Manchuria to help us out against our enemies.\n\n\n[RTU.GetFlag]§Y[RTU.GetAdjective]§! support for the Okhrana: [?RTU.okhrana_support]\n[MON.GetFlag]§R[MON.GetAdjective]§! support for the Okhrana: [?MON.okhrana_support]\n[MAN.GetFlag]§t[MAN.GetAdjective]§! support for the Okhrana: [?MAN.okhrana_support]."
+
+ SOV_influence_sinkiang:0 "Influence [RTU.GetFlag]§Y[RTU.GetNameDef]§!."
+ SOV_train_sinkiang_okhrana:0 "Empower [RTU.GetFlag]§Y[RTU.GetAdjective]§! Okhrana Office."
+ SOV_influence_mongolia:0 "Influence [MON.GetFlag]§R[MON.GetNameDef]§!."
+ SOV_train_mongolian_okhrana:0 "Empower [MON.GetFlag]§t[MON.GetAdjective]§! Okhrana Office."
+ SOV_influence_manchuria:0 "Influence [MAN.GetFlag]§t[MAN.GetNameDef]§!."
+ SOV_train_manchurian_okhrana:0 "Empower [MAN.GetFlag]§t[MAN.GetAdjective]§! Okhrana Office."
+
+ l_RTU_okhrana_support_increase_1:0 "The [RTU.GetFlag]§Y[RTU.GetAdjective]§! opinion of the Okhrana £GFX_BoP_right_texticon §Cincreases§! by §Y1§!."
+ l_RTU_okhrana_support_increase_2:0 "The [RTU.GetFlag]§Y[RTU.GetAdjective]§! opinion of the Okhrana £GFX_BoP_right_texticon §Cincreases§! by §O2§!."
+ l_MON_okhrana_support_increase_1:0 "The [MON.GetFlag]§Y[MON.GetAdjective]§! opinion of the Okhrana £GFX_BoP_right_texticon §Cincreases§! by §Y1§!."
+ l_MON_okhrana_support_increase_2:0 "The [MON.GetFlag]§Y[MON.GetAdjective]§! opinion of the Okhrana £GFX_BoP_right_texticon §Cincreases§! by §O2§!."
+ l_MAN_okhrana_support_increase_1:0 "The [MAN.GetFlag]§Y[MAN.GetAdjective]§! opinion of the Okhrana £GFX_BoP_right_texticon §Cincreases§! by §Y1§!."
+ l_MAN_okhrana_support_increase_2:0 "The [MAN.GetFlag]§Y[MAN.GetAdjective]§! opinion of the Okhrana £GFX_BoP_right_texticon §Cincreases§! by §O2§!."
+
+ SOV_OKR_FRA_support_category:0 "Support from France"
+ SOV_OKR_FRA_support_category_desc:0 "For sure we can win against the Junta on a one-to-one battle. But it's better to be safe and prepared, which is why we asked our fellow revanchist nation of France to help us. May the Phoenix be with us.\n\nSome brave and meritable French have decided to help our efforts not under the flag of France, but of ours. §YThere are currently £GFX_manpower_texticon [?SOV.french_volunteers_standby] untrained regiments from§! §B[FRA.GetFlag][FRA.GetNameDef]§! §Yready to be trained.§!"
+
+ SOV_decision_cost_french_vol_batch_and_inf_900:0 "£GFX_manpower_texticon §Y1§!, £GFX_infantry_equipment_text_icon §Y900§!"
+ SOV_decision_cost_french_vol_batch_and_inf_900_blocked:0 "£GFX_manpower_texticon §R1§!, £GFX_infantry_equipment_text_icon §R900§!"
+ SOV_decision_cost_french_vol_batch_and_inf_900_tooltip:0 "It costs£GFX_manpower_texticon §Y1§! and £GFX_infantry_equipment_text_icon §Y900§! to take the decision."
+
+ SOV_buy_guns_from_FRA:0 "Buy Guns from [FRA.GetFlag]§B[FRA.GetNameDef]§!"
+ SOV_buy_artillery_from_FRA:0 "Buy Artillery from [FRA.GetFlag]§B[FRA.GetNameDef]§!"
+ SOV_french_volunteer_training:0 "Train §B[FRA.GetAdjective]§! volunteers"
+ SOV_stir_pro_okhrana_sentiment:0 "Bolster §B[FRA.GetAdjective]§! sentiments towards the Okhrana"
+
+ # CW general
+ civil_war_escalation_text:0 "Current War Escalation:£GFX_pol_violence §R[?SOV.war_escalation_level]§!"
+ TKS_KOKAND:0 "Khanate of Kokand"
+ TKS_KOKAND_DEF:0 "the Khanate of Kokand"
+ TKS_KOKAND_ADJ:0 "Khoqandi"
+
+ KAZ:0 "Alash Orda"
+ KAZ_DEF:0 "the Alash Orda"
+ KAZ_ADJ:0 "Alash"
+ 
+ TKS:0 "Republic of Turkestan"
+ TKS_DEF:0 "Turkestan"
+ TKS_ADJ:0 "Turkestani"
+
+ TRS:0 "Transcaspia"
+ TRS_DEF:0 "the Transcaspian Government"
+ TRS_ADJ:0 "Transcaspian"
+
+ KHI:0 "Khiva"
+ KHI_DEF:0 "the Khanate of Khiva"
+ KHI_ADJ:0 "Khiva"
+
+ SIB:0 "Siberia"
+ SIB_DEF:0 "Siberia"
+ SIB_AJG:0 "Siberian"
+
+ SOV_civil_war_category:0 "The Civil War"
+ SOV_civil_war_category_desc:0 "Here it is. Russians take arms to shoot fellow Russians in the name of ideology. But what's done cannot be undone and we shall cope with the current reality. Though Russia isn't as indivisible as it seems to be. Several independence movements have always been present in Central Asia and they will surely take this opportunity to establish their own independent states. To prevent this, we must end the war as quickly as possible.\n\nTo win the war as the §gOkhrana§!, you must occupy §YPetrograd§! and §YVolgograd§! and the £GFX_pol_violence §RWar Escalation§! must be equal or higher to §O2§!.\n\nAs the §YJunta§! you must occupy §YMoscow§! and the £GFX_pol_violence §RWar Escalation§! must be greater or equal to §t3§!."
+
+ 
+
+ #Okhrana CW
+ RUS_OKR_spasiteli:0 "Spasiteli"
+ RUS_OKR_spasiteli_desc:0 "The Russian people, much like us, have had enough of the Junta. Their oppressive rule angered villagers, but they could not resist the regime. It is our duty to save the Russian People, the Russian Nation and the Russian Identity. §YWe are the saviours!§!"
+
+
+
+
+ #Okhrana PostCW
+ SOV_OKR_COO:0 "Eurasian Axis"
+

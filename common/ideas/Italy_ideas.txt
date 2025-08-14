@@ -1,0 +1,69 @@
+ideas = {
+    country = {
+	    ITA_life_of_misery = {
+		    allowed = { original_tag = ITA }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+			    political_power_gain = -0.15
+				stability_factor = -0.20
+				war_support_factor = -0.25
+				conscription_factor = -0.1
+			}
+		}
+	    ITA_socialist_power_grab = {
+		    allowed = { original_tag = ITA }
+		    picture = GFX_idea_ITA_socialist_power_grab
+			modifier = {
+			    political_power_gain = -0.05
+				radical_socialist_drift = 0.01
+				socialism_drift = 0.02
+			}
+		}
+	    ITA_extremism = {
+		    allowed = { original_tag = ITA }
+		    picture = generic_pp_unity_bonus
+			modifier = {
+				stability_weekly = -0.001
+				communism_drift = 0.02
+				extreme_nationalism_drift = 0.02
+			}
+		}
+		ITA_treaty_of_whoknows = {
+			allowed = { original_tag = ITA }
+			picture = generic_pp_unity_bonus
+			modifier = {
+				stability_weekly = -0.1
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.15
+				consumer_goods_factor = 0.25
+			}
+		}
+
+		# Fake ideas
+		ITA_undeveloped_fake = {
+			allowed = { original_tag = ITA }
+			picture = generic_pp_unity_bonus
+			modifier = {
+				consumer_goods_factor = 0.25
+				research_speed_factor = -0.1
+				production_speed_buildings_factor = -0.2
+				production_factory_efficiency_gain_factor = -0.1
+				production_factory_max_efficiency_factor = -0.15
+				supply_factor = -0.1
+				industrial_capacity_dockyard = -0.25
+				industrial_capacity_factory = -0.25
+			}
+		}
+		ITA_backwards_army_fake = {
+			allowed = { original_tag = ITA }
+			picture = ITA_backwards_army
+			modifier = {
+				army_attack_factor = -0.2
+				army_defence_factor = -0.2
+				max_dig_in_factor = -0.25
+				army_speed_factor = -0.1
+				army_org_factor = -0.2
+			}
+		}
+	}
+}

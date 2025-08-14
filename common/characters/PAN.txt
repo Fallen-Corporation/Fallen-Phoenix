@@ -1,0 +1,34 @@
+characters={
+
+	PAN_Manuel_Mora_Valverde={
+		name = PAN_Manuel_Mora_Valverde
+		portraits = {
+			civilian={
+				large = "gfx/leaders/PAN/PAN_Manuel_Mora_Valverde.png"
+			}
+		}
+		country_leader={
+			ideology=radical_socialist_subtype
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		
+	}
+	
+		PAN_Jorge_Ubico_Castaneda={
+		name = PAN_Jorge_Ubico_Castaneda
+		portraits = {
+			civilian={
+				large = "gfx/leaders/PAN/PAN_Jorge_Ubico_Castaneda.png"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		
+	}
+}

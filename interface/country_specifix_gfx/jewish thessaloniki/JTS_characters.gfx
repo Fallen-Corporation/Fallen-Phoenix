@@ -1,0 +1,7 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_portrait_jts_solomon_florentin"
+		texturefile = "gfx/leaders/JTS/JTS_Solomon_Florentin.png"
+	}
+}

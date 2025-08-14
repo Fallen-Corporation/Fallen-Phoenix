@@ -1,0 +1,34 @@
+state=
+{
+	id=597
+	name="STATE_597"
+	manpower = 37773200
+	state_category = town
+	
+	
+	history=
+	{
+		owner = PRC
+		add_core_of = PRC
+		victory_points = {
+			1069 3 
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 3
+			12093 = {
+				naval_base = 2
+				coastal_bunker = 1
+				bunker = 1
+			}
+		}
+
+	}
+	provinces={
+		9956 7025 7129 4010 7085 11973 1121 7200 1069 1124  1084 4037 4071 4181 7055 7160 7189 9971 9987 10043 10072 10102 11933 11962 12015 12045 12069 12093 12055
+	}
+
+	local_supplies=4.0 
+}

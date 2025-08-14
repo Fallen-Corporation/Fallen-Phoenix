@@ -1,0 +1,24 @@
+state={
+	id=1170
+	name="STATE_1170"
+
+	history={
+		owner = GOL
+		add_core_of = GOL
+		buildings = {
+			infrastructure = 2
+            arms_factory = 1
+			industrial_complex = 1
+		}
+
+	}
+
+	provinces={
+		1882 10817 12815 4536 10903 7988
+	}
+	manpower=178191
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+
+	local_supplies=0.0 
+}

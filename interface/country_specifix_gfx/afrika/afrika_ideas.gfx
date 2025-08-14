@@ -1,0 +1,38 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_afrika_schutztruppe"
+		textureFile = "gfx/interface/ideas/idea_afrika_schutztruppe.png"
+	}
+	spriteType = {
+		name = GFX_idea_AFRIKA_deutsch_afrika
+		textureFile = "gfx/interface/ideas/GFX_idea_AFRIKA_deutsch_afrika.png"
+	}
+	spriteType = {
+		name = GFX_idea_AFRIKA_deutsch_afrika_leader
+		textureFile = "gfx/interface/ideas/GFX_idea_AFRIKA_deutsch_afrika_leader.png"
+	}
+
+	# MIT #
+	spriteType = {
+		name = GFX_idea_MIT_fathers_favorite
+		textureFile = "gfx/interface/ideas/MIT/idea_MIT_fathers_favorite.png"
+	}
+
+	# SGA #
+	spriteType = {
+		name = GFX_idea_SGA_sidestepped_colony
+		textureFile = "gfx/interface/ideas/SGA/idea_SGA_sidestepped_colony.png"
+	}
+	spriteType = {
+		name = GFX_idea_SGA_non_industrial_economy_arrow
+		textureFile = "gfx/interface/ideas/SGA/idea_SGA_non_industrial_economy_arrow.png"
+	}
+	spriteType = {
+		name = GFX_idea_SGA_colonial_scars
+		textureFile = "gfx/interface/ideas/SGA/idea_SGA_colonial_scars.png"
+	}
+	spriteType = {
+		name = SGA_lucrative_diamond_trade_idea
+		textureFile = "gfx/interface/ideas/SGA/idea_SGA_lucrative_diamond_trade_idea.png"
+	}
+}

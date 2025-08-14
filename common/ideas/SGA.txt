@@ -1,0 +1,194 @@
+ideas = {
+	country = {
+		SGA_sidestepped_colony = {
+			removal_cost = -1
+
+			cancel = {
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = active_full_afrikan_uprising
+						}
+					}
+					NOT = {
+						is_puppet_of = GER
+					}
+				}
+				else = {
+					always = no
+				}
+			}
+
+			allowed = {
+				original_tag = SGA
+			}
+
+			picture = SGA_sidestepped_colony
+
+			modifier = {
+				political_power_cost = 0.2
+				stability_factor = -0.05
+				trade_opinion_factor = -0.5
+			}
+		}
+		SGA_non_industrial_economy = {
+			removal_cost = -1
+
+			allowed = {
+				original_tag = SGA
+			}
+
+			picture = SGA_non_industrial_economy_arrow
+
+			modifier = {
+				consumer_goods_factor = 0.1
+				production_speed_industrial_complex_factor = -0.5
+				production_speed_arms_factory_factor = -0.5
+			}
+		}
+		SGA_colonial_scars = {
+			removal_cost = -1
+
+			allowed = {
+				original_tag = SGA
+			}
+
+			picture = SGA_colonial_scars
+
+			modifier = {
+				stability_factor = -0.25
+				war_support_factor = -0.2
+				political_power_cost = 0.2
+				conscription_factor = -0.8
+			}
+		}
+		SGA_cull_bad_actors_idea = {
+			removal_cost = -1
+
+			allowed = {
+				original_tag = SGA
+			}
+
+			picture = generic_politcal_culling
+
+			modifier = {
+				stability_weekly = 0.005
+				national_socialism_drift = -0.01
+				extreme_nationalism_drift = -0.01
+			}
+		}
+		SGA_lucrative_diamond_trade_idea = {
+			removal_cost = -1
+
+			allowed = {
+				original_tag = SGA
+			}
+
+			picture = SGA_lucrative_diamond_trade_idea
+
+			modifier = {
+				consumer_goods_factor = -0.1
+			}
+		}
+		SGA_rubber_import = {
+			removal_cost = -1
+
+			cancel = {
+				OR = {
+					BRA = {
+						NOT = {
+							has_idea = SGA_BRA_copper_lead_zinc_import
+						}
+					}
+					DBR = {
+						NOT = {
+							has_idea = SGA_BRA_copper_lead_zinc_import
+						}
+					}
+					FBR = {
+						NOT = {
+							has_idea = SGA_BRA_copper_lead_zinc_import
+						}
+					}
+				}
+			}
+
+			allowed = {
+				original_tag = SGA
+			}
+
+			picture = GFX_
+
+			modifier = {
+				country_resource_rubber = 10
+				consumer_goods_factor = 0.1
+			}
+		}
+		SGA_BRA_copper_lead_zinc_import = {
+			removal_cost = -1
+
+			cancel = {
+				NOT = {
+					SGA = {
+						has_idea = SGA_rubber_import
+					}
+				}
+			}
+
+			allowed = {
+				original_tag = BRA
+				original_tag = DBR
+				original_tag = FBR
+			}
+
+			picture = GFX_
+
+			modifier = {
+				consumer_goods_factor = -0.1
+				country_resource_rubber = -10
+			}
+		}
+		SGA_grain_import = {
+			removal_cost = -1
+
+			cancel = {
+				NOT = {
+					ARG = {
+						has_idea = SGA_ARG_copper_lead_zinc_import
+					}
+				}
+			}
+
+			picture = GFX_
+
+			modifier = {
+				attrition = -0.25
+				supply_factor = 0.1
+				consumer_goods_factor = 0.2
+			}
+		}
+		SGA_ARG_copper_lead_zinc_import = {
+			name = SGA_BRA_copper_lead_zinc_import
+
+			removal_cost = -1
+
+			cancel = {
+				NOT = {
+					SGA = {
+						has_idea = SGA_grain_import
+					}
+				}
+			}
+
+			allowed = {
+				original_tag = ARG
+			}
+
+			picture = GFX_
+
+			modifier = {
+				consumer_goods_factor = -0.2
+			}
+		}
+	}
+}

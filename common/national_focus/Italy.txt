@@ -1,0 +1,1129 @@
+focus_tree = {
+	id = italy_initial_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = ITA
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 50 y = 1250 }
+
+	focus = {
+		id = ITA_state_in_crisis
+		icon = x
+		x = 12
+		y = 0
+		
+		prerequisite = { focus = }
+		relative_position_id = 
+
+		cost = 0.45
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = -25
+			add_stability = -2.5
+		}
+	}
+	focus = {
+		id = ITA_red_beast
+		icon = x
+		x = -1
+		y = 1
+		
+		prerequisite = { focus = ITA_state_in_crisis }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_popularity = {
+			    ideology = socialism
+				popularity = 0.02
+			}
+		}
+	}
+	focus = {
+		id = ITA_shield_of_the_blackshirts
+		icon = x
+		x = 1
+		y = 1
+		
+		prerequisite = { focus = ITA_state_in_crisis }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_popularity = {
+			    ideology = extreme_nationalism
+				popularity = 0.02
+			}
+		}
+	}
+	focus = {
+		id = ITA_toe_the_tight_rope
+		icon = x
+		x = 0
+		y = 2
+		
+		prerequisite = { focus = ITA_red_beast }
+		prerequisite = { focus = ITA_shield_of_the_blackshirts }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		mutually_exclusive = { focus = ITA_plan_general_strike }
+		mutually_exclusive = { focus = ITA_cave_to_the_fascists }
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_cave_to_the_fascists
+		icon = x
+		x = 8
+		y = 2
+		
+		prerequisite = { focus = ITA_red_beast }
+		prerequisite = { focus = ITA_shield_of_the_blackshirts }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		mutually_exclusive = { focus = ITA_toe_the_tight_rope }
+		mutually_exclusive = { focus = ITA_plan_general_strike }
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_plan_general_strike
+		icon = x
+		x = -8
+		y = 2
+		
+		prerequisite = { focus = ITA_red_beast }
+		prerequisite = { focus = ITA_shield_of_the_blackshirts }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		
+		mutually_exclusive = { focus = ITA_toe_the_tight_rope }
+		mutually_exclusive = { focus = ITA_cave_to_the_fascists }
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_minor_concessions_to_workers
+		icon = x
+		x = 0
+		y = 3
+		
+		prerequisite = { focus = ITA_toe_the_tight_rope }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_reduce_blackshirt_reliance
+		icon = x
+		x = -2
+		y = 3
+		
+		prerequisite = { focus = ITA_toe_the_tight_rope }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_center_must_hold
+		icon = x
+		x = 2
+		y = 4
+		
+		prerequisite = { focus = ITA_toe_the_tight_rope }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_increase_police_funding
+		icon = x
+		x = -1
+		y = 4
+		
+		prerequisite = { focus = ITA_minor_concessions_to_workers }
+		prerequisite = { focus = ITA_reduce_blackshirt_reliance }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_tax_increase
+		icon = x
+		x = -3
+		y = 4
+		
+		prerequisite = { focus = ITA_minor_concessions_to_workers }
+		prerequisite = { focus = ITA_reduce_blackshirt_reliance }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_working_with_partito_liberale
+		icon = x
+		x = 1
+		y = 5
+		
+		prerequisite = { focus = ITA_center_must_hold }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_ally_monarchists
+		icon = x
+		x = 3
+		y = 5
+		
+		prerequisite = { focus = ITA_center_must_hold }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 0.5
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_talk_with_the_king
+		icon = x
+		x = 3
+		y = 6
+		
+		prerequisite = { focus = ITA_ally_monarchists }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_crackdown_on_curruption
+		icon = x
+		x = -1
+		y = 5
+		
+		prerequisite = { focus = ITA_increase_police_funding focus = ITA_tax_increase }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_clash_with_fascists
+		icon = x
+		x = -3
+		y = 5
+		
+		prerequisite = { focus = ITA_increase_police_funding focus = ITA_tax_increase }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_just_in_time
+		icon = x
+		x = -2
+		y = 6
+		
+		prerequisite = { focus = ITA_clash_with_fascists }
+		prerequisite = { focus = ITA_crackdown_on_curruption }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_much_needed_reform
+		icon = x
+		x = 0
+		y = 6
+		
+		prerequisite = { focus = ITA_working_with_partito_liberale }
+		prerequisite = { focus = ITA_crackdown_on_curruption }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_stable_election
+		icon = x
+		x = -1
+		y = 7
+		
+		prerequisite = { focus = ITA_just_in_time }
+		prerequisite = { focus = ITA_much_needed_reform }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_rely_on_blackshirts
+		icon = x
+		x = 8
+		y = 3
+		
+		prerequisite = { focus = ITA_cave_to_the_fascists }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_promote_italian_myth
+		icon = x
+		x = 6
+		y = 3
+		
+		prerequisite = { focus = ITA_cave_to_the_fascists }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_kill_woke_marxists
+		icon = x
+		x = 10
+		y = 3
+		
+		prerequisite = { focus = ITA_cave_to_the_fascists }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_decrease_police_funding
+		icon = x
+		x = 5
+		y = 4
+		
+		prerequisite = { focus = ITA_promote_italian_myth }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_deals_with_king
+		icon = x
+		x = 7
+		y = 4
+		
+		prerequisite = { focus = ITA_promote_italian_myth }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_promise_glory
+		icon = x
+		x = 6
+		y = 5
+		
+		prerequisite = { focus = ITA_decrease_police_funding }
+		prerequisite = { focus = ITA_deals_with_king }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_any_means_necessary
+		icon = x
+		x = 9
+		y = 4
+		
+		prerequisite = { focus = ITA_rely_on_blackshirts }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_remember_rome
+		icon = x
+		x = 11
+		y = 4
+		
+		prerequisite = { focus = ITA_kill_woke_marxists }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_demonise_red_hounds
+		icon = x
+		x = 9
+		y = 5
+		
+		prerequisite = { focus = ITA_any_means_necessary }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_what_was_lost
+		icon = x
+		x = 11
+		y = 5
+		
+		prerequisite = { focus = ITA_remember_rome }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_embolden_blackshirts
+		icon = x
+		x = 7
+		y = 6
+		
+		prerequisite = { focus = ITA_promise_glory }
+		prerequisite = { focus = ITA_demonise_red_hounds }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_hiding_our_ambitions
+		icon = x
+		x = 10
+		y = 6
+		
+		prerequisite = { focus = ITA_promise_glory }
+		prerequisite = { focus = ITA_demonise_red_hounds }
+		prerequisite = { focus = ITA_what_was_lost }
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_protect_elections
+		icon = x
+		x = 9
+		y = 7
+		
+		prerequisite = { focus = ITA_hiding_our_ambitions }
+		prerequisite = { focus = ITA_embolden_blackshirts }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+	}
+	focus = {
+		id = ITA_reach_of_the_communists
+		icon = x
+		x = -9
+		y = 3
+		
+		prerequisite = { focus = ITA_plan_general_strike }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_influence_of_trade_unions
+		icon = x
+		x = -7
+		y = 3
+		
+		prerequisite = { focus = ITA_plan_general_strike }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_launch_the_strike
+		icon = x
+		x = -8
+		y = 4
+		
+		prerequisite = { focus = ITA_reach_of_the_communists }
+		prerequisite = { focus = ITA_influence_of_trade_unions }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_are_you_doing_all_you_can
+		icon = x
+		x = -10
+		y = 4
+		
+		prerequisite = { focus = ITA_reach_of_the_communists }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_red_guard_underground
+		icon = x
+		x = -12
+		y = 5
+		
+		prerequisite = { focus = ITA_are_you_doing_all_you_can }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_assasinate_monarchists
+		icon = x
+		x = -10
+		y = 5
+		
+		prerequisite = { focus = ITA_are_you_doing_all_you_can }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_communist_rhetoric
+		icon = x
+		x = -10
+		y = 6
+		
+		prerequisite = { focus = ITA_assasinate_monarchists }
+		prerequisite = { focus = ITA_red_guard_underground }
+		prerequisite = { focus = ITA_bargain_with_elites }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_bargain_with_elites
+		icon = x
+		x = -8
+		y = 5
+		
+		prerequisite = { focus = ITA_launch_the_strike }
+		prerequisite = { focus = ITA_sway_local_politicans }
+		prerequisite = { focus = ITA_are_you_doing_all_you_can }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_sway_local_politicans
+		icon = x
+		x = -6
+		y = 4
+		
+		prerequisite = { focus = ITA_influence_of_trade_unions }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_empower_left_ppi
+		icon = x
+		x = -6
+		y = 5
+		
+		prerequisite = { focus = ITA_sway_local_politicans }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_grand_left_alliance
+		icon = x
+		x = -8
+		y = 6
+		
+		prerequisite = { focus = ITA_bargain_with_elites }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_fight_for_a_fair_italia
+		icon = x
+		x = -6
+		y = 6
+		
+		prerequisite = { focus = ITA_empower_left_ppi }
+		prerequisite = { focus = ITA_bargain_with_elites }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ITA_prepare_for_elections
+		icon = x
+		x = -8
+		y = 7
+		
+		prerequisite = { focus = ITA_communist_rhetoric }
+		prerequisite = { focus = ITA_grand_left_alliance }
+		prerequisite = { focus = ITA_fight_for_a_fair_italia }
+
+		relative_position_id = ITA_state_in_crisis
+		
+		
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			
+		}
+	}

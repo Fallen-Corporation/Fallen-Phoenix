@@ -1,0 +1,27 @@
+state = {
+	id = 1186
+	name = "STATE_1186"
+	manpower = 195000
+	
+	state_category = city
+
+	history = {
+		victory_points = {
+			4111 20
+		}
+		owner = SYR
+		add_core_of = SYR
+		
+		buildings = {
+			infrastructure = 5
+			4111 = {
+			    bunker = 10
+			}
+		}
+	}
+
+	provinces = {
+		4111
+	}
+	local_supplies = 0.0 
+}

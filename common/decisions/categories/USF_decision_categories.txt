@@ -1,0 +1,37 @@
+america_custom_stuff = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		always = yes
+	}
+	visible = {
+		is_ai = no
+	}
+}
+
+USF_mormon_resistance_category = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	visible = {
+		TAG = USF
+	}
+	allowed = {
+		always = yes
+	}
+    visible_when_empty = yes
+    scripted_gui = USF_mormon_bar_gui
+}
+
+USF_balance_of_power_category = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		always = yes
+	}
+}

@@ -1,0 +1,32 @@
+
+state={
+	id=1023
+	name="STATE_1023"
+	manpower = 415628
+	
+	state_category = town
+	
+	resources = {
+		rubber = 3
+		tungsten = 5
+	}
+
+	history={
+		add_core_of = MAL
+		add_core_of = SIA
+		owner = SIA
+		add_core_of = INS
+		victory_points = {
+			7329 1 
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		12144 1291
+	}
+
+	local_supplies=0.55 
+}

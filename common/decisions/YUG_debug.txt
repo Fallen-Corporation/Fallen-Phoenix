@@ -1,0 +1,37 @@
+yugoslavia_debug_category =  { 
+	YUG_load_main_tree = {
+		icon = GFX_empty
+		priority = 91
+		visible = {
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			#load_focus_tree = YUG_main_focus
+		}
+	}
+	YUG_communist_cosmetic = {
+		icon = GFX_empty
+		priority = 90
+		visible = {
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			set_cosmetic_tag = YUG_COM
+		}
+	}
+	YUG_BOP = {
+		icon = GFX_empty
+		priority = 89
+		visible = {
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			set_power_balance = {
+				id = YUG_power_balance
+			}
+		}
+	}
+}

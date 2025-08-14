@@ -1,0 +1,17 @@
+leader_traits = {
+
+	USA_the_kingfish = {
+	    random = no		
+		political_power_gain = 0.1
+	    stability_factor = 0.08
+		party_popularity_stability_factor = 0.2
+	}
+
+	### Stuff for polititcal advisors
+
+	workers_rights_advocate = {
+	    random = no		
+		political_power_gain = 0.02
+	    stability_factor = 0.04
+	}
+}

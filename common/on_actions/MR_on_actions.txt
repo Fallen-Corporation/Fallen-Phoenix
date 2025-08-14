@@ -1,0 +1,17 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { has_stability < 0 }
+				set_country_flag = FP_negative_stability
+			}
+			if = {
+				limit = { 
+					has_stability > 0.1
+					has_country_flag = FP_negative_stability
+				}
+				clr_country_flag = FP_negative_stability
+			}
+		}
+	}
+}

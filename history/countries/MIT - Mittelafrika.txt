@@ -1,0 +1,59 @@
+capital = 295
+
+set_cosmetic_tag = GER_MIT
+
+add_to_array = {
+	array = global.german_afrika
+	value = THIS.id
+}
+
+set_variable = {
+	schutztruppe_manpower = 250
+}
+set_variable = {
+	schutztruppe_core_attack = 0
+}
+set_variable = {
+	schutztruppe_core_defense = 0
+}
+set_variable = {
+	schutztruppe_experience_gain_army = 0
+}
+
+OOB = "MIT"
+
+set_research_slots = 2
+set_stability = 0.35
+set_war_support = 0.06
+
+set_convoys = 20
+
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	tech_support = 1
+	tech_recon = 1
+}
+
+add_ideas = {	
+	OST_natives_resistance
+	MIT_fathers_favorite
+	AFRIKA_schutztruppe_MIT_fake
+	german_customs_union_member
+}
+
+add_dynamic_modifier = {
+	modifier = AFRIKA_schutztruppe
+}
+
+recruit_character = MIT_ernst_junger
+
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1930.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	authoritarian_democracy = 100
+}

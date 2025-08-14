@@ -1,0 +1,361 @@
+#South Africa
+add_namespace = kt_south_africa
+
+country_event = {
+	id = kt_south_africa.1
+	title = kt_south_africa.1.t
+	desc = kt_south_africa.1.d
+	picture = GFX_report_event_second_vienna_award_pact
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = SAF
+		date > 1930.8.4
+		has_idea = SAF_boer_domination
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_global_flag = south_african_collapse_flag
+			BT1 = {
+				transfer_state = 542
+				transfer_state = 1155
+				add_state_core = 1155
+				load_oob = "SA_BT1_civil_war"
+			}
+			KAP = {
+				transfer_state = 681
+				load_oob = "SA_KAP_civil_war"
+			}
+			681 = {
+				add_core_of = KAP
+			}
+			1134 = {
+				add_core_of = KAP
+			}
+			1135 = {
+				add_core_of = KAP
+			}
+			declare_war_on = {
+				target = BT1
+				type = civil_war
+			}
+			KAP = {
+				declare_war_on = {
+					target = SAF
+					type = civil_war
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = kt_south_africa.1.a
+	}
+
+	option = {
+		name = kt_south_africa.1.a
+		BT1 = { change_tag_from = SAF }
+	}
+	option = {
+		name = kt_south_africa.1.b
+		KAP = { change_tag_from = SAF }
+	}
+	
+}
+news_event = {
+	id = kt_south_africa.2
+	title = "The Rebels Advance"
+	desc = kt_south_africa.2.d
+	picture = GFX_report_event_persia_king_dead
+	
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			AND = {
+				1135 = { is_owned_by = SAF is_controlled_by = KAP }
+				1136 = { is_owned_by = SAF is_controlled_by = KAP }
+			}
+			OR = {
+				1120 = { is_owned_by = SAF is_controlled_by = BT1 }
+				1121 = { is_owned_by = SAF is_controlled_by = BT1 }
+			}
+			SAF = {
+				surrender_progress > 0.5
+			}
+		}
+	}
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					275 = { is_controlled_by = SAF }
+				}
+				SAR = {
+					transfer_state = 275
+					load_oob = "SA_SAR_civil_war"
+				}
+				275 = {
+					add_core_of = SAR
+				}
+				1121 = {
+					add_core_of = SAR
+				}
+				1122 = {
+					add_core_of = SAR
+				}
+				1120 = {
+					add_core_of = SAR
+				}
+				1134 = {
+					add_core_of = SAR
+				}
+				1135 = {
+					add_core_of = SAR
+				}
+				681 = {
+					add_core_of = SAR
+				}
+				if = {
+					limit = {
+						1121 = { is_controlled_by = SAF }
+					}
+					SAR = {
+						transfer_state = 1121
+					}
+				}
+			}
+			
+			SAF = {
+				declare_war_on = {
+					target = SAR
+					type = civil_war
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = kt_south_africa.2.a
+	}
+	option = {
+		name = kt_south_africa.2.b
+		trigger = {
+			original_tag = SAF
+		}
+		SAR = { change_tag_from = SAF }
+
+	}
+}
+news_event = {
+	id = kt_south_africa.3
+	title = "End of the Bloemfontein Government"
+	desc = kt_south_africa.3.d
+	picture = GFX_report_event_persia_king_dead
+	
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			1122 = { is_owned_by = SAF NOT = { is_controlled_by = SAF } }
+			SAF = {
+				surrender_progress > 0.85
+			}
+		}
+	}
+	immediate = {
+		hidden_effect = {
+			set_global_flag = south_african_collapse_over_flag
+			if = {
+				limit = {
+					country_exists = BT1
+				}
+				BT1 = {
+					transfer_state = 1120
+					1120 = {
+						possible_core = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					country_exists = KAP
+				}
+				KAP = {
+					transfer_state = 1134
+					transfer_state = 1135
+				}
+			}
+			if = {
+				limit = {
+					country_exists = SAR
+				}
+				SAR = {
+					transfer_state = 1121
+					transfer_state = 1122
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = kt_south_africa.3.a
+		hidden_effect = {
+			news_event = {
+				id = kt_south_africa.4
+				days = 10
+				random_hours = 12
+				random_days = 10
+			}
+		}
+	}
+}
+news_event = {
+	id = kt_south_africa.4
+	title = "Natives rebel in Natal"
+	desc = kt_south_africa.4.d
+	picture = GFX_report_event_persia_king_dead
+	
+	major = yes
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			LST = {
+				transfer_state = 1136
+				load_oob = "SA_LST_civil_war"
+			}
+			SWZ = {
+				transfer_state = 974
+				load_oob = "SA_SWZ_civil_war"
+			}
+			
+			LST = {
+				declare_war_on = {
+					target = NAT
+					type = civil_war
+				}
+			}
+			SWZ = {
+				declare_war_on = {
+					target = NAT
+					type = civil_war
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = kt_south_africa.4.a
+	}
+	option = {
+		name = kt_south_africa.4.b
+		trigger = {
+			original_tag = NAT
+		}
+		SWZ = { change_tag_from = NAT }
+	}
+	option = {
+		name = kt_south_africa.4.c
+		trigger = {
+			original_tag = NAT
+		}
+		LST = { change_tag_from = NAT }
+	}
+}
+news_event = {
+	id = kt_south_africa.5
+	title = "Invasion of Natal"
+	desc = kt_south_africa.5.d
+	picture = GFX_report_event_persia_king_dead
+	
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			1133 = { is_owned_by = NAT is_controlled_by = SWZ }
+			NAT = {
+				surrender_progress > 0.5
+			}
+		}
+	}
+	immediate = {
+		hidden_effect = {
+			KAP = {
+				declare_war_on = {
+					target = NAT
+					type = annex_everything
+				}
+			}
+			SAR = {
+				declare_war_on = {
+					target = NAT
+					type = annex_everything
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = kt_south_africa.5.a
+	}
+}
+news_event = {
+	id = kt_south_africa.6
+	title = "End of Natal"
+	desc = kt_south_africa.6.d
+	picture = GFX_report_event_persia_king_dead
+	
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			NAT = {
+				surrender_progress > 0.8
+			}
+		}
+	}
+	immediate = {
+		hidden_effect = {
+			LST = {
+				transfer_state = 1136
+				white_peace = CAN
+				white_peace = usa
+			}
+			SWZ = {
+				transfer_state = 974
+				transfer_state = 1133
+				white_peace = CAN
+				white_peace = usa
+			}
+			SAR = {
+				white_peace = CAN
+				white_peace = usa
+			}
+			KAP = {
+				white_peace = CAN
+				white_peace = usa
+			}
+			719 = {
+				if = {
+					limit = { NOT = { OR = { is_controlled_by = NAT is_controlled_by = LST is_controlled_by = SWZ } } }
+					controller = {
+						transfer_state = 719
+					}
+				}
+				else = {
+					SAR = {
+						transfer_state = 719
+					}
+				}
+			}
+		}
+	}
+	
+	option = {
+		name = kt_south_africa.6.a
+	}
+}
+

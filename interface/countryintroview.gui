@@ -1,0 +1,160 @@
+guiTypes = {
+	containerWindowType = {
+		name = "intro_gui_button_container"
+		position = { x = 1789 y = 62 }
+		Orientation = UPPER_LEFT
+
+		buttonType = {
+			name = "intro_gui_button_enable"
+			quadTextureSprite = "GFX_book_button"
+			buttonText = ""
+			buttonFont = "Main_14_black"
+			clicksound = click_ok
+			oversound = ui_menu_over
+			Orientation = "UPPER_RIGHT"
+		}
+	}
+
+	containerWindowType = {
+		name = "intro_gui_container"
+		position = { x = 0 y = 0 }
+		size = { width = 800 height = 400 }
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		moveable = yes
+		orientation = CENTER
+		origo = center
+		clipping = no
+
+		background = {
+			name="bg_intro"
+			quadTextureSprite = "GFX_tiled_plain_bg"
+			
+
+		}
+
+		
+		iconType = {
+			name = "no_content_countries_screen"
+			quadTextureSprite ="GFX_other_countries_image"
+			position = { x = 531 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "france_screen"
+			quadTextureSprite ="GFX_french_image"
+			position = { x = 531 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "german_screen"
+			quadTextureSprite ="GFX_german_image"
+			position = { x = 531 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "american_screen"
+			quadTextureSprite ="GFX_american_image"
+			position = { x = 531 y = 0 }
+			alwaystransparent = yes
+		}
+
+		instantTextboxType = {
+			name = "intro_lore_tb"
+			text = "intro_lore"
+			position = { x = 20 y = 75 }
+			font = "hoi_18b"
+			maxWidth = 460
+			maxHeight = 428
+		}
+		
+		buttonType = {
+			name = "LoreButton"
+			position = { x = 7 y = 25 }
+			quadTextureSprite ="GFX_button_261x34"
+			buttonText = "Lore"
+			buttonFont = "standard_22"
+			clicksound = click_ok
+			oversound = ui_menu_over
+			shortcut = "."
+		}
+		buttonType = {
+			name = "GuidesButton"
+			position = { x = 272 y = 25 }
+			quadTextureSprite ="GFX_button_261x34"
+			buttonText = "Guides"
+			buttonFont = "standard_22"
+			clicksound = click_ok
+			oversound = ui_menu_over
+			shortcut = ","
+			
+		}
+
+		buttonType = {
+			name = "intro_gui_button_exit"
+			position = { x = 355 y = 350 }
+			quadTextureSprite ="GFX_button_123x34"
+			buttonText = "Exit"
+			buttonFont = "standard_22"
+			clicksound = click_ok
+			oversound = ui_menu_over
+			shortcut = "ESCAPE"
+		}
+		iconType = {
+			name = "FP_logo"
+			quadTextureSprite ="GFX_logo_kt_intro"
+			position = { x = 555 y = -165 }
+			
+		}
+	}
+
+	containerWindowType = {
+		name = "intro_gui_settings_container"
+		position = { x = 360 y = -100 }
+		size = { width = 220 height = 300 }
+		show_animation_type = decelerated
+		hide_animation_type = accelerated
+		moveable = yes
+		orientation = CENTER
+		origo = center
+		clipping = no
+
+		background = {
+			name="bg_intro"
+			quadTextureSprite = "GFX_tiled_plain_bg"
+		}
+
+		buttonType = {
+			name = "intro_gui_button_settigns_exit"
+			position = { x = 50 y = 260 }
+			quadTextureSprite ="GFX_button_123x34"
+			buttonText = "Exit"
+			buttonFont = "standard_22"
+			clicksound = click_ok
+			oversound = ui_menu_over
+			shortcut = "ESCAPE"
+		}
+
+		buttonType = {
+			name = "intro_gui_button_settigns_one"
+			position = { x = 15 y = 15 }
+			quadTextureSprite = "GFX_button_intro"
+			buttonText = "State Names"
+			buttonFont = "standard_22"
+			clicksound = decisions_ui_button
+			oversound = ui_menu_over
+			pdx_tooltip = intro_gui_button_one_nein_tt
+		}
+
+		buttonType = {
+			name = "intro_gui_button_settigns_two"
+			position = { x = 15 y = 50 }
+			quadTextureSprite = "GFX_button_intro"
+			buttonText = "Scripted Deals"
+			buttonFont = "standard_22"
+			clicksound = decisions_ui_button
+			oversound = ui_menu_over
+			pdx_tooltip = intro_gui_button_two_tt
+		}
+	}
+}

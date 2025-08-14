@@ -1,0 +1,1524 @@
+handling_annexed_territories = {
+
+	dealing_with_ireland = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = IRE
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = IRE
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = IRE
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = IRE
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.1
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_italy = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				not = {
+					or = {
+						state = 39
+						state = 850
+						state = 736
+						state = 853
+						state = 852
+					}
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = ITA
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = ITA
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				not = {
+					or = {
+						state = 39
+						state = 850
+						state = 736
+						state = 853
+						state = 852
+					}
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = ITA
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = ITA
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.2
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_england = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				not = {
+					state = 119
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = ENG
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = ENG
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				not = {
+					state = 119
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = ENG
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = ENG
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.3
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_northern_ireland = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				state = 119
+				or = {
+					country_exists = ENG
+					country_exists = IRE
+				}
+				119 = {
+					not = {
+						is_in_array = {
+							array = ROOT.possiblecores  #required 
+							value = THIS.id
+						}
+						is_core_of = ROOT
+						is_claimed_by = ROOT
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				state = 119
+				or = {
+					country_exists = ENG
+					country_exists = IRE
+				}
+				119 = {
+					not = {
+						is_in_array = {
+							array = ROOT.possiblecores  #required 
+							value = THIS.id
+						}
+						is_core_of = ROOT
+						is_claimed_by = ROOT
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.4
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_spain = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					is_core_of = KSP
+					is_core_of = FSP
+					is_core_of = CSP
+					is_core_of = RSP
+				}
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = KSP
+					country_exists = FSP
+					country_exists = CSP
+					country_exists = RSP
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					is_core_of = KSP
+					is_core_of = FSP
+					is_core_of = CSP
+					is_core_of = RSP
+				}
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = KSP
+					country_exists = FSP
+					country_exists = CSP
+					country_exists = RSP
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.5
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_portugal = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = POR
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = POR
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = POR
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = POR
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.6
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_switzerland = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = SWI
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = SWI
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = SWI
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = SWI
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.7
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_netherlands = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = BEL
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = BEL
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = BEL
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = BEL
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.8
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_france = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = FRA
+				state_population > 1000000
+				NOT = {	
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = FRA
+					root = {
+						TAG = CFR
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = FRA
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = FRA
+					root = {
+						TAG = CFR
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.9
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_austria = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					state = 848
+					state = 153
+					state = 1035
+					state = 152
+					state = 4
+					state = 982
+					state = 70
+				}
+				state_population > 1000000
+				NOT = {	
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = AUS
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					state = 848
+					state = 153
+					state = 1035
+					state = 152
+					state = 4
+					state = 982
+					state = 70
+				}
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = AUS
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.10
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	dealing_with_trentino = {
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				or = {
+					state = 39
+					state = 850
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					country_exists = ITA
+					country_exists = AUS
+				}
+				OR = {
+					39 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+					}
+					850 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					state = 39
+					state = 850
+				}
+				or = {
+					country_exists = ITA
+					country_exists = AUS
+				}
+				OR = {
+					39 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+					}
+					850 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.11
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_slovenia = {
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				or = {
+					state = 102
+					state = 853
+					state = 852
+					state = 736
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					country_exists = ITA
+					country_exists = AUS
+					country_exists = YUG
+				}
+				OR = {
+					102 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					853 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					852 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					736 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					state = 102
+					state = 853
+					state = 852
+					state = 736
+				}
+				or = {
+					country_exists = ITA
+					country_exists = AUS
+					country_exists = YUG
+				}
+				OR = {
+					102 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					853 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					852 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					736 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.12
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_czechia = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = CZE
+				state_population > 1000000
+				NOT = {	
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = CZE
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = CZE
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = CZE
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.13
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	dealing_with_yugoslavia = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = YUG
+				state_population > 1000000
+				NOT = {	
+					state = 853
+					state = 852
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = YUG
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = YUG
+				region = 24
+				state_population > 1000000
+				NOT = {
+					state = 853
+					state = 852
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = YUG
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.14
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	dealing_with_bulgaria = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = BUL
+				state_population > 1000000
+				NOT = {	
+					state = 1054
+					state = 106
+					state = 803
+					state = 184
+					state = 981
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = BUL
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = BUL
+				region = 26
+				state_population > 1000000
+				NOT = {
+					state = 1054
+					state = 106
+					state = 803
+					state = 184
+					state = 981
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = BUL
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.15
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	dealing_with_macedonia = {
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				or = {
+					state = 1054
+					state = 106
+					state = 803
+					state = 731
+				}
+				state_population > 1000000
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					country_exists = BUL
+					country_exists = YUG
+				}
+				OR = {
+					1054 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					731 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					106 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					803 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				or = {
+					state = 1054
+					state = 106
+					state = 803
+					state = 731
+				}
+				state_population > 1000000
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				or = {
+					country_exists = BUL
+					country_exists = YUG
+				}
+				OR = {
+					1054 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					731 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					106 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					803 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.16
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	dealing_with_thessaloniki = {
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				state = 1146
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				731 = {
+					not = {
+						is_owned_by = ROOT
+						# is_controlled_by = ROOT
+					}
+				}
+				OR = {
+					1146 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				or = {
+					state = 1146
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				country_exists = BUL
+				country_exists = YUG
+				731 = {
+					not = {
+						is_owned_by = ROOT
+						# is_controlled_by = ROOT
+					}
+				}
+				OR = {
+					1146 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.17
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_greece = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = GRE
+				region = 25
+				state_population > 1000000
+				NOT = {	
+					state = 1146
+					state = 731
+					state = 805
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = GRE
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = GRE
+				region = 25
+				state_population > 1000000
+				NOT = {
+					state = 1146
+					state = 731
+					state = 805
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = GRE
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.18
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_albania = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = ALB
+				state_population > 200000
+				NOT = {	
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = ALB
+					root = {
+						or = {
+							TAG = ITA
+							TAG = YUG
+						}
+					}
+				} 
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = ALB
+				state_population > 200000
+				NOT = {	
+					state = 805
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = ALB
+					root = {
+						or = {
+							TAG = ITA
+							TAG = YUG
+						}
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.19
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_northern_epirus = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				state = 805
+				or = {
+					country_exists = GRE
+					country_exists = ALB
+				}
+				805 = {
+					not = {
+						is_in_array = {
+							array = ROOT.possiblecores  #required 
+							value = THIS.id
+						}
+						is_core_of = ROOT
+						is_claimed_by = ROOT
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				state = 805
+				or = {
+					country_exists = GRE
+					country_exists = ALB
+				}
+				805 = {
+					not = {
+						is_in_array = {
+							array = ROOT.possiblecores  #required 
+							value = THIS.id
+						}
+						is_core_of = ROOT
+						is_claimed_by = ROOT
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.20
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+	
+	dealing_with_thrace = {
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			any_controlled_state = {
+				or = {
+					state = 184
+					state = 341
+					state = 981
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				731 = {
+					not = {
+						is_owned_by = ROOT
+					}
+				}
+				OR = {
+					184 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					341 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					981 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		visible = {
+			any_controlled_state = {
+				or = {
+					state = 184
+					state = 341
+					state = 981
+				}
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				731 = {
+					not = {
+						is_owned_by = ROOT
+					}
+				}
+				OR = {
+					184 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					341 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+					981 = {
+						not = {
+							is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							is_core_of = ROOT
+							is_claimed_by = ROOT
+						}
+						is_owned_by = ROOT
+					}
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.21
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+
+	dealing_with_scotland = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			country_exists = OBR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = SCO
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = SCO
+				}
+			}
+		}
+		visible = {
+			country_exists = OBR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = SCO
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = SCO
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.22
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+
+	dealing_with_wales = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			country_exists = OBR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = WLS
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = WLS
+				}
+			}
+		}
+		visible = {
+			country_exists = OBR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = WLS
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = WLS
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.23
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+
+	dealing_with_cornwall = {
+
+		icon = GFX_decision_generic_operation
+		priority = 100
+		available = {
+			country_exists = OBR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = CWL
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = CWL
+				}
+			}
+		}
+		visible = {
+			country_exists = OBR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				# is_controlled_by = ROOT
+				is_core_of = CWL
+				state_population > 1000000
+				NOT = {
+					has_state_flag = possible_core_of@ROOT
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					country_exists = CWL
+				}
+			}
+		}
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = annexation.24
+		}
+
+		ai_will_do = {
+			base = 10000
+		}
+	}
+}
+

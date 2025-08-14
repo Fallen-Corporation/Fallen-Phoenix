@@ -1,0 +1,302 @@
+venezuelan_colombian_unionism = {
+    COL_Boost_Unionism = {
+
+		icon = generic_naval 
+
+		available = {
+			TAG = COL
+			check_variable = {
+				global.Venezuelan_Colombian_unionism < 100
+			}
+		}
+
+		visible = {
+			TAG = COL
+		}
+		cost = 5
+		complete_effect = {
+			add_to_variable = {
+				var = global.Venezuelan_Colombian_unionism
+				value = 10
+			}     
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 300
+				has_global_flag = AI_COLOMBIA_INTEGRATE_VENEZUELA
+			}
+		}
+	}
+	VEN_Lower_Unionism = {
+
+		icon = generic_naval 
+
+		available = {
+			TAG = VEN
+			check_variable = {
+				global.Venezuelan_Colombian_unionism > -100
+			}
+		}
+
+		visible = {
+			TAG = VEN
+		}
+		cost = 5
+		complete_effect = {
+			add_to_variable = {
+				var = global.Venezuelan_Colombian_unionism
+				value = -10
+			}     
+		}
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 300
+				has_global_flag = AI_VENEZUELA_RESIST_INTEGRATION
+			}
+		}
+	}
+	ending_result = {
+		icon = generic_naval
+		
+		visible = {
+			OR = {
+				TAG = COL
+				TAG = VEN
+			}
+		}
+		fire_only_once = yes
+		
+		days_mission_timeout = 120
+		available = {
+			always = no
+		}
+		activation = {
+			VEN = {
+				is_ally_with = COL
+			}
+		}
+		timeout_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						global.Venezuelan_Colombian_unionism > 0
+					}
+				}
+				COL = {
+					annex_country = {
+						target = VEN
+						transfer_troops = yes
+					}
+					every_state = {
+						limit = {
+							is_core_of = VEN
+						}
+						add_core_of = COL
+					}
+					COL = {
+						every_state = {
+							limit = {
+								is_core_of = ECU
+							}
+							possible_core = yes
+						}
+					}
+					COL = {
+						491 = {
+							possible_core = yes
+						}
+					}
+					COL = {
+						every_state = {
+							limit = {
+								is_in_array = {
+									array = VEN.possiblecores
+									value = THIS.id
+								}
+							}
+							possible_core = yes
+						}
+					}
+					
+					set_cosmetic_tag = New_Gran_Colombia
+				}
+			}
+			else_if = {
+				limit = {
+					check_variable = {
+						global.Venezuelan_Colombian_unionism < 0
+					}
+				}
+				VEN = {
+					add_political_power = 100 
+					add_stability = 0.1
+				}
+				COL = {
+					add_stability = -0.1
+				}
+			}
+		}
+	}
+
+}
+
+COL_remil = {
+	COL_remilitarise_493 = {
+		ai_will_do = {
+			base = 1000
+		}
+		visible = {
+			493 = { is_demilitarized_zone = yes }
+		}
+		available = {
+			493 = {
+				is_demilitarized_zone = yes
+			}
+			493 = {
+				any_neighbor_state = {
+					is_owned_and_controlled_by = COL
+					is_demilitarized_zone = no
+				}
+			}
+		}
+		days_remove = 30
+		cost = 50
+		remove_effect = {
+			493 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	COL_remilitarise_1165 = {
+		ai_will_do = {
+			base = 1000
+		}
+		visible = {
+			1165 = { is_demilitarized_zone = yes }
+		}
+		available = {
+			1165 = {
+				is_demilitarized_zone = yes
+			}
+			1165 = {
+				any_neighbor_state = {
+					is_owned_and_controlled_by = COL
+					is_demilitarized_zone = no
+				}
+			}
+		}
+		days_remove = 30
+		cost = 50
+		remove_effect = {
+			1165 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	COL_remilitarise_1164 = {
+		ai_will_do = {
+			base = 1000
+		}
+		visible = {
+			1164 = { is_demilitarized_zone = yes }
+		}
+		available = {
+			1164 = {
+				is_demilitarized_zone = yes
+			}
+			1164 = {
+				any_neighbor_state = {
+					is_owned_and_controlled_by = COL
+					is_demilitarized_zone = no
+				}
+			}
+		}
+		days_remove = 30
+		cost = 50
+		remove_effect = {
+			1164 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	COL_remilitarise_306 = {
+		ai_will_do = {
+			base = 1000
+		}
+		visible = {
+			306 = { is_demilitarized_zone = yes }
+		}
+		available = {
+			306 = {
+				is_demilitarized_zone = yes
+			}
+			306 = {
+				any_neighbor_state = {
+					is_owned_and_controlled_by = COL
+					is_demilitarized_zone = no
+				}
+			}
+		}
+		days_remove = 30
+		cost = 50
+		remove_effect = {
+			306 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	COL_remilitarise_486 = {
+		ai_will_do = {
+			base = 1000
+		}
+		visible = {
+			486 = { is_demilitarized_zone = yes }
+		}
+		available = {
+			486 = {
+				is_demilitarized_zone = yes
+			}
+			486 = {
+				any_neighbor_state = {
+					is_owned_and_controlled_by = COL
+					is_demilitarized_zone = no
+				}
+			}
+		}
+		days_remove = 30
+		cost = 50
+		remove_effect = {
+			486 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+	COL_remilitarise_1163 = {
+		ai_will_do = {
+			base = 1000
+		}
+		visible = {
+			1163 = { is_demilitarized_zone = yes }
+		}
+		available = {
+			1163 = {
+				is_demilitarized_zone = yes
+			}
+			1163 = {
+				any_neighbor_state = {
+					is_owned_and_controlled_by = COL
+					is_demilitarized_zone = no
+				}
+			}
+		}
+		days_remove = 30
+		cost = 50
+		remove_effect = {
+			1163 = {
+				set_demilitarized_zone = no
+			}
+		}
+	}
+}

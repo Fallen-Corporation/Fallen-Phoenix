@@ -1,0 +1,1214 @@
+focus_tree = {
+	id = Ireland_Starting
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = IRE
+		}
+	}
+	default = no
+
+	continuous_focus_position = { x = 50 y = 2000 }
+
+	shared_focus = IRE_Loyality_To_Our_British_Comrades
+	shared_focus = IRE_We_Will_Never_Bows_To_Britain
+}
+focus_tree = {
+	id = Ireland_extreme_nationalism_Tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = IRE
+		}
+	}
+	default = no
+
+	continuous_focus_position = { x = 50 y = 6000 }
+
+	shared_focus = IRE_Glory_To_extreme_nationalism
+}
+shared_focus = {
+	id = IRE_Loyality_To_Our_British_Comrades
+	icon = GFX_goal_generic_support_communism
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_We_Will_Never_Bows_To_Britain }
+	x = 10
+	y = 0
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Fix_The_Issues
+	icon = GFX_goal_generic_soviet_construction
+	cost = 3.00
+	prerequisite = { focus = IRE_Loyality_To_Our_British_Comrades }
+	x = 10
+	y = 1
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+shared_focus = {
+	id = IRE_The_Matter_of_Economy
+	icon = GFX_goal_generic_construction2
+	cost = 3.00
+	prerequisite = { focus = IRE_Fix_The_Issues }
+	x = 10
+	y = 2
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_A_New_Start
+	icon = GFX_goal_generic_construction
+	cost = 3.00
+	prerequisite = { focus = IRE_The_Matter_of_Economy }
+	x = 10
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_4_Year_Plan
+	icon = GFX_goal_generic_construct_civ_factory
+	cost = 3.00
+	prerequisite = { focus = IRE_A_New_Start }
+	x = 9
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Learn_From_The_Britishs
+	icon = GFX_focus_chi_british_cooperation
+	cost = 3.00
+	prerequisite = { focus = IRE_A_New_Start }
+	x = 11
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_A_Irish_Industrial_Revolution
+	icon = GFX_focus_generic_communist_industry
+	cost = 3.00
+	prerequisite = { focus = IRE_Learn_From_The_Britishs }
+	prerequisite = { focus = IRE_4_Year_Plan }
+	x = 10
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Attract_British_Investisors
+	icon = GFX_focus_eng_the_sun_never_sets
+	cost = 3.00
+	prerequisite = { focus = IRE_A_Irish_Industrial_Revolution }
+	x = 10
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_ideas = IRE_british_investment
+	}
+}
+shared_focus = {
+	id = IRE_The_Benefit_Of_Britain
+	icon = GFX_focus_generic_british_trade
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_Economic_Independance_from_The_Britishs }
+	prerequisite = { focus = IRE_Attract_British_Investisors }
+	x = 10
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_A_Look_Outside
+	icon = GFX_focus_eng_global_defense
+	cost = 3.00
+	prerequisite = { focus = IRE_A_Irish_Industrial_Revolution }
+	x = 12
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_ideas = IRE_multiple_investors
+	}
+}
+shared_focus = {
+	id = IRE_Economic_Independance_from_The_Britishs
+	icon = GFX_focus_ARG_cut_ties_with_britain
+	cost = 3.00
+    mutually_exclusive = { focus = IRE_The_Benefit_Of_Britain }
+	prerequisite = { focus = IRE_A_Look_Outside }
+	x = 12
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Improve_Our_Arsenals
+	icon = GFX_focus_generic_military_industry
+	cost = 3.00
+	prerequisite = { focus = IRE_A_Irish_Industrial_Revolution }
+	x = 8
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Improve_Our_Guns_Depot
+	icon = GFX_goal_generic_military_sphere
+	cost = 3.00
+	prerequisite = { focus = IRE_Improve_Our_Arsenals }
+	x = 8
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_The_Matter_of_Religion
+	icon = GFX_goal_generic_national_unity
+	cost = 3.00
+	prerequisite = { focus = IRE_Fix_The_Issues }
+	x = 5
+	y = 2
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 100
+	}
+}
+shared_focus = {
+	id = IRE_Catholic_Protestant_Union
+	icon = GFX_focus_prc_agrarian_socialism
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_Atheist_State }
+	prerequisite = { focus = IRE_The_Matter_of_Religion }
+	x = 4
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_war_support = 0.1
+	}
+}
+shared_focus = {
+	id = IRE_Stop_Meaningless_Conflict
+	icon = GFX_focus_generic_diplomatic_treaty
+	cost = 3.00
+	prerequisite = { focus = IRE_Catholic_Protestant_Union }
+	x = 4
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_stability = 0.1
+	}
+}
+shared_focus = {
+	id = IRE_Secularism_No_Atheism
+	icon = GFX_focus_generic_support_the_left_right
+	cost = 3.00
+	prerequisite = { focus = IRE_Stop_Meaningless_Conflict }
+	x = 4
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		remove_ideas = IRE_Religious_Tensions
+	}
+}
+shared_focus = {
+	id = IRE_Atheist_State
+	icon = GFX_focus_mex_triumph_over_the_cristeros
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_Catholic_Protestant_Union }
+	prerequisite = { focus = IRE_The_Matter_of_Religion }
+	x = 6
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 200
+		add_stability = -0.1
+	}
+}
+shared_focus = {
+	id = IRE_Tears_Down_Temple
+	icon = GFX_focus_mex_restore_the_army_of_christ
+	cost = 3.00
+	prerequisite = { focus = IRE_Atheist_State }
+	x = 6
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+	add_stability = -0.2
+			113 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			119 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		135 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+			}
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Socialism_Triumph_Over_God
+	icon = GFX_goal_tfv_burn_the_royal_portraits
+	cost = 3.00
+	prerequisite = { focus = IRE_Tears_Down_Temple }
+	x = 6
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = -60
+		remove_ideas = IRE_Religious_Tensions
+	}
+}
+shared_focus = {
+	id = IRE_United_Nation
+	icon = GFX_goal_generic_major_alliance
+	cost = 3.00
+	prerequisite = { focus = IRE_Secularism_No_Atheism focus = IRE_Socialism_Triumph_Over_God }
+    x = 5
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 160
+	}
+}
+shared_focus = {
+	id = IRE_The_Issue_Fixed
+	icon = GFX_focus_generic_diplomatic_treaty
+	cost = 3.00
+	prerequisite = { focus = IRE_Secularism_No_Atheism focus = IRE_Socialism_Triumph_Over_God }
+    x = 5
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = communism
+			 popularity = 0.1
+		}
+	}
+}
+shared_focus = {
+	id = IRE_The_Matter_Inside
+	icon = GFX_goal_generic_war_with_comintern
+	cost = 3.00
+	prerequisite = { focus = IRE_Fix_The_Issues }
+	x = 16
+	y = 2
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Meeting_At_The_Councils
+	icon = GFX_focus_generic_soviet_politics
+	cost = 3.00
+	prerequisite = { focus = IRE_The_Matter_Inside }
+	x = 16
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 100
+	}
+}
+shared_focus = {
+	id = IRE_Choose_Our_Paths
+	icon = GFX_focus_generic_self_management
+	cost = 3.00
+	prerequisite = { focus = IRE_Meeting_At_The_Councils }
+	x = 16
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_The_Same_Way
+	icon = GFX_focus_generic_red_flags
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_It_Time_For_Reforms }
+	mutually_exclusive = { focus = IRE_Embrace_Authoritarism }
+	prerequisite = { focus = IRE_Choose_Our_Paths }
+	x = 16
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = communism
+			 popularity = 0.3
+		}
+	}
+}
+shared_focus = {
+	id = IRE_It_Time_For_Reforms
+	icon = GFX_focus_generic_social_democracy
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_The_Same_Way }
+	mutually_exclusive = { focus = IRE_Embrace_Authoritarism }
+	prerequisite = { focus = IRE_Choose_Our_Paths }
+	x = 14
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = radical_socialist
+			 popularity = 0.3
+		}
+		add_popularity = {
+			 ideology = socialism
+			 popularity = 0.3
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Embrace_Authoritarism
+	icon = GFX_goal_generic_support_communism
+	cost = 3.00
+    mutually_exclusive = { focus = IRE_The_Same_Way }
+    mutually_exclusive = { focus = IRE_It_Time_For_Reforms }
+	prerequisite = { focus = IRE_Choose_Our_Paths }
+	x = 18
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = national_communism
+			 popularity = 0.3
+		}
+	}
+}
+shared_focus = {
+	id = IRE_A_Red_Dawn
+	icon = GFX_focus_AUS_danubian_socialist_communes
+	cost = 3.00
+	prerequisite = { focus = IRE_The_Same_Way focus = IRE_It_Time_For_Reforms focus = IRE_Embrace_Authoritarism  }
+	x = 16
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Communism_Prevail
+	icon = GFX_focus_SOV_builder_of_the_red_army
+	cost = 3.00
+	prerequisite = { focus = IRE_A_Red_Dawn }
+	x = 16
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_stability = 0.1
+	}
+}
+shared_focus = {
+	id = IRE_The_Last_Steps
+	icon = GFX_focus_generic_strike_at_democracy1
+	cost = 3.00
+	prerequisite = { focus = IRE_Communism_Prevail }
+	prerequisite = { focus = IRE_The_Benefit_Of_Britain focus = IRE_Economic_Independance_from_The_Britishs }
+	prerequisite = { focus = IRE_The_Issue_Fixed }
+	x = 10
+	y = 8
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 100
+	}
+}
+shared_focus = {
+	id = IRE_Rally_The_People
+	icon = GFX_focus_GER_the_peoples_victory
+	cost = 3.00
+	prerequisite = { focus = IRE_The_Last_Steps }
+	x = 9
+	y = 9
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_war_support = 0.05
+		add_stability = 0.05
+	}
+}
+shared_focus = {
+	id = IRE_Anti_Fascist_Crusade
+	icon = GFX_focus_generic_communism_anti_extreme_nationalism
+	cost = 3.00
+	prerequisite = { focus = IRE_The_Last_Steps }
+	x = 11
+	y = 9
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = extreme_nationalism
+			 popularity = -0.1
+		}
+		add_popularity = {
+			 ideology = national_socialism
+			 popularity = -0.1
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Brace_For_the_Worst
+	icon = GFX_focus_generic_total_war
+	cost = 3.00
+	prerequisite = { focus = IRE_Rally_The_People }
+	prerequisite = { focus = IRE_Anti_Fascist_Crusade }
+	x = 10
+	y = 10
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Save_The_Socialist_Republic
+	icon = GFX_SWE_refuge_for_revolutionaries
+	cost = 3.00
+	prerequisite = { focus = IRE_Brace_For_the_Worst }
+	x = 10
+	y = 11
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		remove_ideas = IRE_Growing_Extremism
+	}
+}
+
+##Irish Revolt##
+shared_focus = {
+	id = IRE_We_Will_Never_Bows_To_Britain
+	icon = GFX_focus_attack_britain
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_Loyality_To_Our_British_Comrades }
+	x = 30
+	y = 0
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 160
+	}
+}
+shared_focus = {
+	id = IRE_Prepare_And_Bite
+	icon = GFX_focus_generic_conspiracy
+	cost = 3.00
+	prerequisite = { focus = IRE_We_Will_Never_Bows_To_Britain }
+	x = 30
+	y = 1
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_war_support = -0.05
+		add_stability = -0.05
+	}
+}
+shared_focus = {
+	id = IRE_Under_Their_Noses
+	icon = GFX_focus_generic_conspiracy
+	cost = 3.00
+	prerequisite = { focus = IRE_Prepare_And_Bite }
+	x = 30
+	y = 2
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = national_communism
+			 popularity = -0.1
+		}
+		add_popularity = {
+			 ideology = communism
+			 popularity = -0.1
+		}
+		add_popularity = {
+			 ideology = radical_socialist
+			 popularity = -0.1
+		}
+		add_popularity = {
+			 ideology = socialism
+			 popularity = -0.1
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Underground_tunnels
+	icon = GFX_goal_generic_construction2
+	cost = 3.00
+	prerequisite = { focus = IRE_Under_Their_Noses }
+	x = 30
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Raid_Weapons_Depot
+	icon = GFX_goal_generic_small_arms
+	cost = 3.00
+	prerequisite = { focus = IRE_Under_Their_Noses }
+	x = 28
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_equipment_to_stockpile = { 
+			type = infantry_equipment
+			amount = -500
+			producer = IRE
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Sabotage_The_Factory
+	icon = GFX_goal_continuous_non_factory_construct
+	cost = 3.00
+	prerequisite = { focus = IRE_Under_Their_Noses }
+	x = 32
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		damage_building = {
+          type = infrastructure
+          damage = 1
+       }
+	}
+}
+shared_focus = {
+	id = IRE_The_Underground_State
+    icon = GFX_goal_generic_construct_civ_factory
+	cost = 3.00
+	prerequisite = { focus = IRE_Underground_tunnels }
+	prerequisite = { focus = IRE_Raid_Weapons_Depot }
+	prerequisite = { focus = IRE_Sabotage_The_Factory }
+    x = 30
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Into_The_Villages
+    icon = GFX_goal_generic_position_armies
+	cost = 3.00
+	prerequisite = { focus = IRE_The_Underground_State }
+    x = 29
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = liberal_democracy
+			 popularity = 0.1
+		}
+		add_popularity = {
+			 ideology = conservative_democracy
+			 popularity = 0.1
+		}
+		add_popularity = {
+			 ideology = authoritarian_democracy
+			 popularity = 0.1
+		}
+		add_popularity = {
+			 ideology = extreme_nationalism
+			 popularity = 0.1
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Confuse_Their_Minds
+    icon = GFX_goal_anti_comintern_pact
+	cost = 3.00
+	prerequisite = { focus = IRE_The_Underground_State }
+    x = 31
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			 ideology = national_communism
+			 popularity = -0.1
+		}
+		add_popularity = {
+			 ideology = communism
+			 popularity = -0.1
+		}
+		add_popularity = {
+			 ideology = radical_socialist
+			 popularity = -0.1
+		}
+		add_popularity = {
+			 ideology = socialism
+			 popularity = -0.1
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Corrupt_The_Police
+    icon = GFX_goal_generic_dangerous_deal
+	cost = 3.00
+	prerequisite = { focus = IRE_Into_The_Villages }
+	prerequisite = { focus = IRE_Confuse_Their_Minds }
+    x = 30
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_war_support = -0.05
+	}
+}
+shared_focus = {
+	id = IRE_A_Silence_Revolution
+    icon = GFX_focus_generic_strike_at_democracy2
+	cost = 3.00
+	prerequisite = { focus = IRE_Corrupt_The_Police }
+    x = 30
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 100
+	}
+}
+shared_focus = {
+	id = IRE_An_Army_For_The_Liberation
+	icon = GFX_focus_generic_little_entente
+	cost = 3.00
+	prerequisite = { focus = IRE_Prepare_And_Bite }
+	x = 35
+	y = 2
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_manpower = 200
+		add_equipment_to_stockpile = { 
+			type = infantry_equipment
+			amount = -200
+			producer = IRE
+		}
+	}
+}
+shared_focus = {
+	id = IRE_The_IRA
+	icon = GFX_focus_generic_manpower
+	cost = 3.00
+	prerequisite = { focus = IRE_An_Army_For_The_Liberation }
+	x = 35
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_ideas = IRE_IRA_Presence
+	}
+}
+shared_focus = {
+	id = IRE_Recruit_The_Patriots
+	icon = GFX_focus_generic_military_mission
+	cost = 3.00
+	prerequisite = { focus = IRE_The_IRA }
+	x = 34
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+       add_manpower = 500
+	}
+}
+shared_focus = {
+	id = IRE_Contact_In_The_Black_Market
+	icon = GFX_goal_generic_improve_relations
+	cost = 3.00
+	prerequisite = { focus = IRE_The_IRA }
+	x = 36
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_equipment_to_stockpile = { 
+			type = infantry_equipment
+			amount = 200
+			producer = FRA
+		}
+		add_equipment_to_stockpile = { 
+			type = infantry_equipment
+			amount = 200
+			producer = GER
+		}
+		add_equipment_to_stockpile = { 
+			type = infantry_equipment
+			amount = 200
+			producer = ENG
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Foreign_Contact
+	icon = GFX_goal_generic_radar
+	cost = 3.00
+	prerequisite = { focus = IRE_Recruit_The_Patriots }
+	prerequisite = { focus = IRE_Contact_In_The_Black_Market }
+	x = 35
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Call_The_French
+	icon = GFX_focus_generic_vichy_france_triumphant
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_A_Visit_To_Berlin }
+	mutually_exclusive = { focus = IRE_Help_From_USA }
+	prerequisite = { focus = IRE_Foreign_Contact }
+	x = 35
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_ideas = IRE_french_investment
+	}
+}
+shared_focus = {
+	id = IRE_Deal_With_The_Devil
+	icon = GFX_focus_ARG_fascist_researchers
+	cost = 3.00
+	prerequisite = { focus = IRE_Call_The_French }
+	x = 35
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_A_Visit_To_Berlin
+	icon = GFX_focus_ger_return_of_the_kaiser
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_Call_The_French }
+	mutually_exclusive = { focus = IRE_Help_From_USA }
+	prerequisite = { focus = IRE_Foreign_Contact }
+	x = 33
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_ideas = IRE_german_investment
+	}
+}
+shared_focus = {
+	id = IRE_Isolate_Communism
+	icon = GFX_goal_generic_war_with_comintern
+	cost = 3.00
+	prerequisite = { focus = IRE_A_Visit_To_Berlin }
+	x = 33
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Help_From_USA
+	icon = GFX_focus_generic_befriend_usa
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_A_Visit_To_Berlin }
+	mutually_exclusive = { focus = IRE_Call_The_French }
+	prerequisite = { focus = IRE_Foreign_Contact }
+	x = 37
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_ideas = IRE_irish_ground_support
+	}
+}
+shared_focus = {
+	id = IRE_In_The_Land_of_the_Free
+	icon = GFX_goal_generic_support_democracy
+	cost = 3.00
+	prerequisite = { focus = IRE_Help_From_USA }
+	x = 37
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Unite_The_Resistance
+	icon = GFX_goal_generic_national_unity
+	cost = 3.00
+	prerequisite = { focus = IRE_Prepare_And_Bite }
+	x = 25
+	y = 2
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_stability = 0.05
+	}
+}
+shared_focus = {
+	id = IRE_The_Dilemma_for_the_future
+	icon = GFX_focus_generic_strike_at_democracy2
+	cost = 3.00
+	prerequisite = { focus = IRE_Unite_The_Resistance }
+	x = 25
+	y = 3
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Blue_Shift
+	icon = GFX_goal_generic_support_democracy
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_Brown_Shift }
+	prerequisite = { focus = IRE_The_Dilemma_for_the_future }
+	x = 24
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			ideology = authoritarian_democracy
+			popularity = 0.05
+		}
+		add_popularity = {
+			ideology = conservative_democracy
+			popularity = 0.05
+		}
+		add_popularity = {
+			ideology = liberal_democracy
+			popularity = 0.05
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Promote_Liberty_Ideas
+	icon = GFX_goal_generic_propaganda
+	cost = 3.00
+	prerequisite = { focus = IRE_Blue_Shift }
+	x = 24
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Not_Another_Dictatorship
+	icon = GFX_goal_generic_forceful_treaty
+	cost = 3.00
+	prerequisite = { focus = IRE_Promote_Liberty_Ideas }
+	x = 24
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+	    remove_ideas = IRE_Growing_Extremism
+		add_stability = 0.1
+	}
+}
+shared_focus = {
+	id = IRE_Brown_Shift
+	icon = GFX_goal_support_extreme_nationalism
+	cost = 3.00
+	mutually_exclusive = { focus = IRE_Blue_Shift }
+	prerequisite = { focus = IRE_The_Dilemma_for_the_future }
+	x = 26
+	y = 4
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Toward_Greater_Ireland
+	icon = GFX_goal_generic_major_war
+	cost = 3.00
+	prerequisite = { focus = IRE_Brown_Shift }
+	x = 26
+	y = 5
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_popularity = {
+			ideology = extreme_nationalism
+			popularity = 0.05
+		}
+		add_popularity = {
+			ideology = national_socialism
+			popularity = 0.05
+		}
+	}
+}
+shared_focus = {
+	id = IRE_Crusade_Against_Communism
+	icon = GFX_goal_generic_war_with_comintern
+	cost = 3.00
+	prerequisite = { focus = IRE_Toward_Greater_Ireland }
+	x = 26
+	y = 6
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_Unitied_Against_The_Common_Ennemy
+	icon = GFX_goal_generic_dangerous_deal
+	cost = 3.00
+	prerequisite = { focus = IRE_Crusade_Against_Communism focus = IRE_Not_Another_Dictatorship }
+	x = 25
+	y = 7
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+	    remove_ideas = IRE_Growing_Extremism
+		add_stability = 0.05
+		add_war_support = 0.05
+	}
+}
+shared_focus = {
+	id = IRE_Salt_the_Wounds
+	icon = GFX_goal_generic_military_deal
+	cost = 3.00
+	prerequisite = { focus = IRE_Unitied_Against_The_Common_Ennemy }
+	prerequisite = { focus = IRE_Isolate_Communism focus = IRE_Deal_With_The_Devil focus = IRE_In_The_Land_of_the_Free }
+	prerequisite = { focus = IRE_A_Silence_Revolution }
+	x = 30
+	y = 8
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}
+shared_focus = {
+	id = IRE_They_Took_Our_Family
+	icon = GFX_goal_generic_secret_weapon
+	cost = 3.00
+	prerequisite = { focus = IRE_Salt_the_Wounds }
+	x = 29
+	y = 9
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_war_support = 0.05
+	}
+}
+shared_focus = {
+	id = IRE_They_Took_Our_Country
+	icon = GFX_focus_eng_move_to_secure_the_dominions
+	cost = 3.00
+	prerequisite = { focus = IRE_Salt_the_Wounds }
+	x = 31
+	y = 9
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_war_support = 0.05
+	}
+}
+shared_focus = {
+	id = IRE_But_Not_Our_Wills
+	icon = GFX_goal_generic_demand_territory
+	cost = 3.00
+	prerequisite = { focus = IRE_They_Took_Our_Country }
+	prerequisite = { focus = IRE_They_Took_Our_Family }
+	x = 30
+	y = 10
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_war_support = 0.1
+	}
+}
+shared_focus = {
+	id = IRE_End_The_Occupation
+	icon = GFX_goal_generic_more_territorial_claims
+	cost = 3.00
+	prerequisite = { focus = IRE_But_Not_Our_Wills }
+	x = 30
+	y = 11
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+		country_event = {
+			id = IRE.4
+		}
+	}
+}
+
+##extreme_nationalism TREE##
+shared_focus = {
+	id = IRE_Glory_To_extreme_nationalism
+	icon = GFX_goal_support_extreme_nationalism
+	cost = 3.00
+	x = 10
+	y = 0
+	ai_will_do = {
+		factor = 80
+	}
+	completion_reward = {
+		add_political_power = 60
+	}
+}

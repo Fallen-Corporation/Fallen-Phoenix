@@ -1,0 +1,247 @@
+ideas = { 
+	country = {
+	
+		GRE_aristotle_onassis = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		special_project_consumer_costs_high = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		special_project_consumer_costs_medium = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		special_project_consumer_costs_low = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		GER_eben_emael_partial_success_ns = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		GER_eben_emael_success_ns = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		GRE_megali_idea_partial_restoration = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		GRE_megali_idea_full_restoration = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		GRE_integrade_muslims_majorities = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		GRE_megali_idea_mac = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		islam_religion = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		DON_don_cossacs = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		JAP_political_violence = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		JAP_army_factionalism = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		JAP_kodoha_influence = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		JAP_abandoned_by_comintern = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		UKR_country_lore = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		PER_army_1_focus = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		PER_monarchist_resistance = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		PER_radical_science_idea = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		JTS_balkan_zion = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+		JTS_pinnacle_of_modern_capitalism = {
+		
+			allowed = { always = no }
+			available = {}	
+			allowed_civil_war = {}
+			removal_cost = -1
+			
+			#picture = SPR_anti_fascist_crusade
+			
+			modifier = {}
+		}
+	}
+}

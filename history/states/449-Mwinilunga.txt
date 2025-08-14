@@ -1,0 +1,31 @@
+state = {
+	id = 449
+	name = STATE_449
+
+	manpower = 79706	
+	state_category = wasteland
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = MA1
+		set_variable = {
+			var = THIS.revolt_country
+			value = MA1
+		}
+
+		victory_points = {
+			12677 1 # Mwinilunga
+		}
+
+		buildings = {
+			infrastructure = 1
+		}		
+	}
+
+	provinces = {
+		1968 12677
+	}
+
+	local_supplies = 0.0
+}

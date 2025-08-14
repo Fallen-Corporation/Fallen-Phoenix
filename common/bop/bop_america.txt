@@ -1,0 +1,92 @@
+
+USA_power_balance = {
+	initial_value = 0
+	left_side = USA_default_left_side
+	right_side =USA_default_right_side
+	decision_category = USA_balance_of_power_category
+	range = {
+		id = USA_mid_range
+		min = -0.1
+		max = 0.1
+		modifier = {
+		stability_factor = 0.01
+		}
+	}
+	side = {
+		id = USA_default_left_side
+		icon = GFX_idea_ARG_american_allyship
+		range = {
+			id = USA_Low_Democrat_Control
+			min = -0.2
+			max = -0.1
+			modifier = {
+
+			}
+		}
+		range = {
+			id = USA_Middle_Democrat_Control
+			min = -0.45
+			max = -0.2
+			modifier = {
+
+			}
+		}
+		range = {
+			id = USA_High_Democrat_Control
+			min = -0.70
+			max = -0.45
+			modifier = {
+
+			}	
+		}
+		range = {
+			id = USA_Full_Democrat_Control
+			min = -1
+			max = -0.70
+			modifier = {
+
+			}
+
+					
+		}
+	}
+
+	side = {
+		id = USA_default_right_side
+		icon = GFX_idea_ARG_military_government
+		range = {
+			id = USA_Low_Military_Control
+			min = 0.1
+			max = 0.2
+			modifier = {
+
+			}
+		}
+		range = {
+			id = USA_Middle_Military_Control
+			min = 0.2
+			max = 0.45
+			modifier = {
+
+			}
+		}
+		range = {
+			id = USA_High_Military_Control
+			min = 0.45
+			max = 0.7
+			modifier = {
+
+			}
+		}
+		range = {
+			id = USA_Full_Military_Control
+			min = 0.7
+			max = 1
+			modifier = {
+
+			}
+		}
+	}
+	
+}
+

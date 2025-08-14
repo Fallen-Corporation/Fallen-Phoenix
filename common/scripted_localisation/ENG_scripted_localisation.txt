@@ -1,0 +1,70 @@
+defined_text = { 
+	name = ENG_experience_gain_army_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_experience_gain_army_temp = 0 } } }
+		localization_key = ENG_experience_gain_army_tt
+	}
+}
+defined_text = { 
+	name = ENG_army_org_factor_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_army_org_factor_temp = 0 } } }
+		localization_key = ENG_army_org_factor_tt
+	}
+}
+defined_text = { 
+	name = ENG_breakthrough_factor_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_breakthrough_factor_temp = 0 } } }
+		localization_key = ENG_breakthrough_factor_tt
+	}
+}
+defined_text = { 
+	name = ENG_army_attack_factor_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_army_attack_factor_temp = 0 } } }
+		localization_key = ENG_army_attack_factor_tt
+	}
+}
+defined_text = { 
+	name = ENG_army_defence_factor_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_army_defence_factor_temp = 0 } } }
+		localization_key = ENG_army_defence_factor_tt
+	}
+}
+defined_text = { 
+	name = ENG_army_speed_factor_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_army_speed_factor_temp = 0 } } }
+		localization_key = ENG_army_speed_factor_tt
+	}
+}
+defined_text = { 
+	name = ENG_max_dig_in_factor_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_max_dig_in_factor_temp = 0 } } }
+		localization_key = ENG_max_dig_in_factor_tt
+	}
+}
+defined_text = { 
+	name = ENG_max_planning_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_max_planning_temp = 0 } } }
+		localization_key = ENG_max_planning_tt
+	}
+}
+defined_text = { 
+	name = ENG_experience_loss_factor_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_experience_loss_factor_temp = 0 } } }
+		localization_key = ENG_experience_loss_factor_tt
+	}
+}
+defined_text = { 
+	name = ENG_industrial_capacity_factory_check
+	text = {
+		trigger = { NOT = { check_variable = { ENG_industrial_capacity_factory_temp = 0 } } }
+		localization_key = ENG_industrial_capacity_factory_tt
+	}
+}

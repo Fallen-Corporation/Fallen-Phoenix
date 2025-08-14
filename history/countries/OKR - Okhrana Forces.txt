@@ -1,0 +1,99 @@
+capital = 1
+
+oob = "OKR_1930"
+
+set_research_slots = 3
+
+recruit_character = OKR_alexei_von_lampe
+recruit_character = OKR_blackcube
+
+add_ideas = {	
+	RUS_OKR_spasiteli
+	RUS_okhrana
+}
+
+
+set_technology = {
+	tech_support = 1		
+	tech_engineers = 1
+	tech_mountaineers = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_trucks = 1
+	interwar_antitank = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	superior_firepower = 1
+	basic_train = 1
+}
+if = {
+	limit = {
+		NOT = { has_dlc = "By Blood Alone" }
+	}
+	set_technology = {
+		early_fighter = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+	}
+}
+
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+
+
+set_politics = {
+	ruling_party = despotism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_country_flag = banned_radical_socialist_flag
+set_party_name = {
+	ideology = radical_socialist
+	long_name = SOV_radical_socialist_party_long_banned
+	name = outlawed_party
+}
+set_country_flag = banned_communism_flag
+set_party_name = {
+	ideology = communism
+	long_name = SOV_communism_party_long_banned
+	name = outlawed_party
+}
+set_country_flag = banned_national_communism_flag
+set_party_name = {
+	ideology = national_communism
+	long_name = SOV_national_communism_party_long_banned
+	name = outlawed_party
+}
+clear_array = CurrentCoalitionMembers   ## NEEDS TO BE CLEARED SO ALL PARTIES BECOME NEUTRAL
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.1  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.2  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.3  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 1 } ## IDEOLOGY N.4  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.5  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.6  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.7  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.8  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 1 } ## IDEOLOGY N.9  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.10  - 1 MEANS IN COALITION, 0 NOT
+
+set_convoys = 100
+
+set_popularities = {
+	despotism = 70
+	national_communism = 10
+	communism = 10
+	radical_socialist = 10
+}

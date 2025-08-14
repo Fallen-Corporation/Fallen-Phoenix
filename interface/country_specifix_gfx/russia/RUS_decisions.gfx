@@ -1,0 +1,11 @@
+spriteTypes = {
+	spriteType = {
+        name = "GFX_SOV_decisions_war_escalation"
+        texturefile = "gfx/interface/decisions/SOV/progressbaranimated.png"
+        noOfFrames = 8
+    }
+    spriteType = {
+        name = "GFX_SOV_decisions_manchu_cat"
+        texturefile = "gfx/interface/decisions/SOV/manchurian_cat.png"
+    }
+}

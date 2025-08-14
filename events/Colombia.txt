@@ -1,0 +1,91 @@
+add_namespace = COL
+add_namespace = COL_news
+
+# Noche de los Condenados
+news_event = {
+	id = COL_news.1
+	title = COL_news.1.t
+	desc = COL_news.1.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = COL_news.1.a
+    }
+}
+
+# Laureano Leadership
+news_event = {
+	id = COL_news.2
+	title = COL_news.2.t
+	desc = COL_news.2.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = COL_news.2.a
+    }
+}
+
+# Carreno Victorious
+news_event = {
+	id = COL_news.3
+	title = COL_news.3.t
+	desc = COL_news.3.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = COL_news.3.a
+    }
+}
+
+# Leadership
+country_event = {
+	id = COL.1
+	title = COL.1.t
+	desc = COL.1.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	
+	option = { # Laureano
+		name = COL.1.a
+		complete_national_focus = COL_laureano
+    }
+
+	option = { # Deadlock
+		name = COL.1.b
+		country_event = {
+			id = COL.2
+			hours = 36
+		}
+		complete_national_focus = COL_deadlock
+    }
+
+	option = { # Carreno
+		name = COL.1.c
+		complete_national_focus = COL_carreno
+    }
+}
+
+# Military Takes Leadership
+country_event = {
+	id = COL.2
+	title = COL.2.t
+	desc = COL.2.d
+	picture = GFX_report_event_france_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = COL.2.a
+		complete_national_focus = COL_military_coup
+    }
+}

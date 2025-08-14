@@ -1,0 +1,28 @@
+characters={
+	KGM_Franz_Halder={
+		name=KGM_Franz_Halder
+		portraits={
+			civilian={
+				large="GFX_portrait_KGM_Franz_Halder"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	KGM_Ferdinand_Schorner ={
+		name=KGM_Ferdinand_Schorner
+		portraits={
+			civilian={
+				large="GFX_portrait_KGM_Ferdinand_Schorner"
+			}
+		}
+		country_leader={
+			ideology=national_socialism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

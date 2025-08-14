@@ -1,0 +1,18 @@
+state={
+	id=783
+	name="STATE_783"
+	provinces={
+		1102 5046 7203 12857 
+	}
+	history={
+		owner = KSP
+		add_core_of = MOR
+		buildings = {
+			infrastructure = 0
+		}
+	}
+	manpower=11043
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

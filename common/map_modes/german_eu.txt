@@ -1,0 +1,182 @@
+scripted_map_modes = {
+	GERMAN_eu = {
+		top = {
+		type = state
+		color = {
+			FROM = {
+				if = {
+					limit = { 
+						owner = { has_idea = german_customs_union_leader } 
+					}
+					set_temp_variable = { red = 0.1 }
+					set_temp_variable = { green = 0.1 }
+					set_temp_variable = { blue = 0.1 }
+				}
+			}
+			set_temp_variable = { alpha = 1.0 }
+			set_temp_variable = { thickness = 10.0 }
+		}
+		color = {
+			FROM = {
+				if = {
+					limit = { 
+						owner = {has_idea = german_customs_union_member} 
+					}
+					set_temp_variable = { red = 0.3 }
+					set_temp_variable = { green = 0.3 }
+					set_temp_variable = { blue = 0.3 }
+				}
+			}
+			set_temp_variable = { alpha = 1.0 }
+			set_temp_variable = { thickness = 10.0 }
+		}
+		color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = {has_idea = french_phoenix_membership} 
+						}
+						set_temp_variable = { red = 0.3 }
+						set_temp_variable = { green = 0.3 }
+						set_temp_variable = { blue = 0.80 }
+					}
+					else_if = {
+						limit = { 
+							owner = {
+								has_idea = french_phoenix_leader 
+							}
+						}
+						set_temp_variable = { red = 0.5 }
+						set_temp_variable = { green = 0.5 }
+						set_temp_variable = { blue = 0.80 }
+					}
+				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
+			}
+		color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = { has_idea = communist_international_council } 
+						}
+						set_temp_variable = { red = 0.7 }
+						set_temp_variable = { green = 0.3 }
+						set_temp_variable = { blue = 0.3 }
+					}
+					
+				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
+			}
+			color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = { has_idea = communist_international_council_leader } 
+						}
+						set_temp_variable = { red = 0.7 }
+						set_temp_variable = { green = 0.1 }
+						set_temp_variable = { blue = 0.1 }
+					}
+					
+				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
+			}
+		color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = { has_idea = EEC_leader } 
+						}
+						set_temp_variable = { red = 0.1 }
+						set_temp_variable = { green = 0.7 }
+						set_temp_variable = { blue = 0.1 }
+					}
+					
+				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
+			}
+		color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = { has_idea = EEC_member } 
+						}
+						set_temp_variable = { red = 0.1 }
+						set_temp_variable = { green = 0.8 }
+						set_temp_variable = { blue = 0.3 }
+					}
+					
+				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
+			}
+		color = {
+				FROM = {
+					if = {
+						limit = {
+							owner={has_idea = east_asia_trade_leader}
+						}
+						set_temp_variable = { red = 0.7 }
+						set_temp_variable = { green = 0.7 }
+						set_temp_variable = { blue = 0.7 }
+						set_temp_variable = { alpha = 1.0 }
+					}
+					else_if = {
+						limit = { 
+							owner = {
+							has_idea = east_asia_trade_membership 
+							}
+						}
+						set_temp_variable = { red = 0.6 }
+						set_temp_variable = { green = 0.6 }
+						set_temp_variable = { blue = 0.6 }
+						set_temp_variable = { alpha = 1.0 }
+					}
+					else_if = { 
+						limit = {
+							owner = {
+							OR = {
+								NOT = { 
+										has_idea = french_phoenix_leader
+										has_idea = french_phoenix_membership
+										has_idea = german_customs_union_member
+										has_idea = east_asia_trade_leader
+										has_idea = east_asia_trade_membership
+										has_idea = german_customs_union_leader
+										has_idea = communist_international_council
+										has_idea = communist_international_council_leader
+										has_idea = EEC_leader
+										has_idea = EEC_member
+									} 
+								}
+							}
+							set_temp_variable = { red = 1 }
+							set_temp_variable = { green = 1 }
+							set_temp_variable = { blue = 1 }
+							set_temp_variable = { alpha = 0.25 }
+						}
+					}
+				}
+				
+			}
+		}
+		bottom = {
+			type = country
+			color = {
+				set_temp_variable = { red = 0 }
+				set_temp_variable = { green = 0 }
+				set_temp_variable = { blue = 0 }
+				set_temp_variable = { alpha = 0 }
+			}
+		}
+
+		far_text = country
+		near_text = none
+
+		update_daily = no
+	}
+}

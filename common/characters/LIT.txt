@@ -1,0 +1,17 @@
+characters={
+	LIT_antanas_smetona={ #Starting leader
+		name=LIT_antanas_smetona
+		portraits={
+			civilian={
+				large=gfx/leaders/LIT/portrait_lit_antanas_smetona.dds
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+}

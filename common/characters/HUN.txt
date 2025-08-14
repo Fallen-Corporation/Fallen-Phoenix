@@ -1,0 +1,29 @@
+characters={
+	HUN_Karoly_Wolff={
+			name=HUN_Karoly_Wolff
+			portraits={
+				civilian={
+					large="gfx/leaders/AUS/HUN_KARoly_Wolff.png"
+				}
+			}
+			country_leader={
+				ideology=social_conservative_subtype
+				expire="1965.1.1.1"
+				id=500
+			}
+		}
+		
+	HUN_provisional_governament={
+			name=HUN_provisional_governament
+			portraits={
+				civilian={
+					large="gfx/leaders/AUS/HUN_provisional_governament.png"
+				}
+			}
+			country_leader={
+				ideology=authoritarian_democracy_subtype
+				expire="1965.1.1.1"
+				id=500
+			}
+		}	
+}

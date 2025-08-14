@@ -1,0 +1,149 @@
+#Hungay hippy
+
+add_namespace = Hungary
+
+country_event = {
+	id = hungary.1
+	title = hungary.1.t
+	desc = hungary.1.d
+	picture = GFX_report_event_second_vienna_award_pact
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = hungary.1.a
+		trigger = {
+		
+		}
+		1042 = {
+			set_demilitarized_zone = yes
+			remove_core_of = HUN
+				force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = SLO
+				}
+			start_resistance = SLO
+			add_compliance = 10
+			add_resistance = 25
+		}
+		1074 = {
+			set_demilitarized_zone = yes
+			remove_core_of = HUN
+				force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = SLO
+				}
+			start_resistance = SLO
+			add_compliance = 10
+			add_resistance = 25
+		}
+		71 = {
+			set_demilitarized_zone = yes
+			remove_core_of = HUN
+				force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = SLO
+				}
+			start_resistance = SLO
+			add_compliance = 10
+			add_resistance = 25
+		}
+		1043 = {
+			set_demilitarized_zone = yes
+			remove_core_of = HUN
+				force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = SLO
+				}
+			start_resistance = SLO
+			add_compliance = 10
+			add_resistance = 25
+		}
+		73 = {
+			set_demilitarized_zone = yes
+			remove_core_of = HUN
+				force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = SLO
+				}
+			start_resistance = SLO
+			add_compliance = 10
+			add_resistance = 25
+		}
+		country_event = { days = 31 id = hungary.2 }
+	}
+}
+country_event = {
+	id = hungary.2
+	title = hungary.2.t
+	desc = hungary.2.d
+	picture = GFX_report_event_second_vienna_award_pact
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = hungary.2.a
+		trigger = {
+		
+		}
+		ROM = {
+			country_event = romania.1
+		}
+		82 = {
+			remove_core_of = HUN
+			remove_claim_by = ROM
+			add_core_of = ROM
+			force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = ROM
+				}
+			start_resistance = ROM
+			add_compliance = 35
+			add_resistance = 35
+		}
+		83 = {
+			remove_core_of = HUN
+			remove_claim_by = ROM
+			add_core_of = ROM
+			force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = ROM
+				}
+			start_resistance = ROM
+			add_compliance = 35
+			add_resistance = 35
+		}
+		84 = {
+			remove_core_of = HUN
+			remove_claim_by = ROM
+			add_core_of = ROM
+			force_enable_resistance = { 
+					clear = no
+					occupier = HUN
+					occupied = ROM
+				}
+			start_resistance = ROM
+			add_compliance = 35
+			add_resistance = 35
+		}
+		997 = {
+			remove_claim_by = ROM
+			add_core_of = ROM
+		}
+		76 = {
+			remove_claim_by = ROM
+			add_core_of = ROM
+		}
+		998 = {
+			remove_claim_by = ROM
+			add_core_of = ROM
+		}
+	}
+}

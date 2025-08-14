@@ -1,0 +1,8 @@
+spriteTypes = {	
+
+ #  IDEAS
+	spriteType = {
+		name = "GFX_idea_FWA_Colonial_Economy"
+		texturefile = "gfx/interface/ideas/FRA/FWA_Colonial_Economy.png"
+	}
+}

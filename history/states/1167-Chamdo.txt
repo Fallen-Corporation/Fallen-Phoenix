@@ -1,0 +1,29 @@
+state = {
+	id = 1167
+	name = STATE_1167
+
+	manpower = 912210
+
+	state_category  = town
+
+	history = {
+		owner = CHA
+		add_core_of = TIB
+		add_core_of = CHA
+
+		buildings = {
+			infrastructure = 3
+			arms_factory = 3
+			industrial_complex = 3
+		}
+		victory_points = {
+			10856 5 
+		}
+	}
+
+	provinces = {
+		10856 8104 12837 12724
+	}
+
+	local_supplies = 0.0
+}

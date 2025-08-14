@@ -1,0 +1,61 @@
+scripted_gui = {
+	cooliocommiefrenchpic = {
+		context_type = player_context
+		window_name = "cooliocommiefrenchpic"
+		dirty = AntiCommunistPoint
+		
+		visible = {
+		
+		}
+		triggers = {
+
+		}
+		effects = {
+
+		}		
+	}		
+}
+scripted_gui = {
+	FrenchPhoenixFactionpic = {
+		context_type = player_context
+		window_name = "FrenchPhoenixFactionpic"
+		
+		visible = {
+		
+		}
+		triggers = {
+
+		}
+		effects = {
+
+		}		
+	}		
+}
+scripted_gui = {
+	FrenchPropagandaMecchanicpic = {
+		context_type = player_context
+		window_name = "FrenchPropagandaMecchanicpic"
+		dirty = PROPAGANDADIRTYVAR
+		
+		visible = {
+		
+		}
+		triggers = {
+
+		}
+		effects = {
+
+		}
+		properties = {
+			French_Propaganda_slot_1 = {
+				image = "[FRA_Current_Propaganda_slot_1]"
+			}
+			French_Propaganda_slot_2 = {
+				image = "[FRA_Current_Propaganda_slot_2]"
+			}
+			French_Propaganda_slot_3 = {
+				image = "[FRA_Current_Propaganda_slot_3]"
+			}
+		}
+	}		
+}

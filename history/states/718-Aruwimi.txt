@@ -1,0 +1,34 @@
+state = {
+	id = 718
+	name = "STATE_718"
+
+	manpower = 951344 # Was 1539745 # Was 1656749
+	state_category = pastoral
+	resources = {
+		rubber = 3
+	}
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG8
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG8
+		}
+
+		victory_points = {
+			6027 1 # Isiro
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1950 6027 12783 12808 12847
+	}
+
+	local_supplies = 0.0
+}

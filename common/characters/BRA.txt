@@ -1,0 +1,18 @@
+characters={
+	
+	BRA_washington_luis = {
+		name = BRA_washington_luis
+		portraits = {
+			civilian = {
+				large = gfx/leaders/BRA/BRA_washington_luis.png
+			}
+		}
+		country_leader = {
+			expire = "1954.8.24"
+			ideology = liberal_subtype
+			id=-1
+			traits = {
+			}
+		}
+	}
+}

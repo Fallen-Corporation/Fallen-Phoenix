@@ -1,0 +1,37 @@
+state = {
+	id = 1176
+	name = STATE_1176
+
+	manpower = 572105 # was 436425
+	state_category = rural # was pastoral
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TG2
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG2
+		}
+
+		victory_points = { # Although I'm pretty sure Arusha was larger than Dodoma at this point in time, Dodoma lies on the rail line
+			2206 1 # Arusha
+		}
+		victory_points = {
+			12911 2 # Dodoma
+		}
+		victory_points = {
+			10860 1 # Narok
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2206 5196 10860 11017 12911
+	}
+
+	local_supplies = 0.0
+}

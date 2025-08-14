@@ -1,0 +1,103 @@
+capital = 541
+
+set_cosmetic_tag = GER_SGA
+
+add_to_array = {
+	array = global.german_afrika
+	value = THIS.id
+}
+
+set_variable = {
+	schutztruppe_manpower = 62.5
+}
+set_variable = {
+	schutztruppe_core_attack = 0
+}
+set_variable = {
+	schutztruppe_core_defense = 0
+}
+set_variable = {
+	schutztruppe_experience_gain_army = 0
+}
+
+OOB = "SGA"
+
+set_research_slots = 2
+set_stability = 0.52
+set_war_support = 0.31
+
+set_convoys = 20
+
+add_ideas = {	
+	SGA_sidestepped_colony
+	SGA_non_industrial_economy
+	SGA_colonial_scars
+	AFRIKA_schutztruppe_SGA_fake
+
+	# Economy Law
+	export_focus
+	civilian_economy
+	limited_conscription
+	german_customs_union_member
+}
+
+add_dynamic_modifier = {
+	modifier = AFRIKA_schutztruppe
+}
+
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	tech_support = 1
+	tech_recon = 1
+}
+
+recruit_character = SGA_paul_von_lettow_vorbeck
+recruit_character = SGA_hermann_ehrhardt
+
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1930.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	authoritarian_democracy = 100
+}
+
+set_country_flag = banned_conservative_democracy_flag
+set_party_name = {
+	ideology = conservative_democracy
+	long_name = SGA_conservative_democracy_party_long_banned
+	name = outlawed_party
+}
+set_country_flag = banned_liberal_democracy_flag
+set_party_name = {
+	ideology = liberal_democracy
+	long_name = SGA_liberal_democracy_party_long_banned
+	name = outlawed_party
+}
+set_country_flag = banned_socialism_flag
+set_party_name = {
+	ideology = socialism
+	long_name = SGA_socialism_party_long_banned
+	name = outlawed_party
+}
+set_country_flag = banned_radical_socialist_flag
+set_party_name = {
+	ideology = radical_socialist
+	long_name = SGA_radical_socialist_party_long_banned
+	name = outlawed_party
+}
+set_country_flag = banned_communism_flag
+set_party_name = {
+	ideology = communism
+	long_name = SGA_communism_party_long_banned
+	name = outlawed_party
+}
+set_country_flag = banned_national_communism_flag
+set_party_name = {
+	ideology = national_communism
+	long_name = SGA_national_communism_party_long_banned
+	name = outlawed_party
+}

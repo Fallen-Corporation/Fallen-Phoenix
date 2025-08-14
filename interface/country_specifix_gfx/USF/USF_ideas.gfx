@@ -1,0 +1,18 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_idea_USF_Mormon_Resistance"
+		texturefile = "gfx/interface/ideas/USF/USF_Mormon_Resistance.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_USF_Omar_Bradley"
+		texturefile = "gfx/interface/ideas/USF/USF_Omar_Bradley.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_USF_MacArthur"
+		texturefile = "gfx/interface/ideas/USF/USF_MacArthur.png"
+	}
+
+}

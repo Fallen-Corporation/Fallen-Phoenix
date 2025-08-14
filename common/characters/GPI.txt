@@ -1,0 +1,15 @@
+characters={
+	GPI_Hermann_Göring={
+		name=GPI_Hermann_Goring
+		portraits={
+			civilian={
+				large="gfx/leaders/GPI/GPI_Hermann_Göring.png"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

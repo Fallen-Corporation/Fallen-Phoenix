@@ -1,0 +1,120 @@
+division_template = {
+	name = "Utah National Guard"
+	division_names_group = DES_INF_01
+									# Militia-level training and equipment
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Mormon National Militias"
+	division_names_group = DES_GAR_01
+									# Militia-level training and equipment
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	priority = 0
+}
+
+
+##### OOB #####
+units = {
+	division = {
+		name = "Utah National Guard"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 4625
+		division_template = "Utah National Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Utah National Guard"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 4625
+		division_template = "Utah National Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Utah National Guard"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 4625
+		division_template = "Utah National Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Utah National Guard"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 4625
+		division_template = "Utah National Guard"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Mormon National Militias"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 12573
+		division_template = "Mormon National Militias"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Mormon National Militias"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 1663
+		division_template = "Mormon National Militias"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+	division = {
+		name = "Mormon National Militias"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 3
+		}
+		location = 4742
+		division_template = "Mormon National Militias"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.9
+	}
+}
+
+
+########## STARTING PRODUCTION ##########
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_0
+			creator = "DES"
+		}
+		requested_factories = 1
+		progress = 0.52
+		efficiency = 100
+	}
+}

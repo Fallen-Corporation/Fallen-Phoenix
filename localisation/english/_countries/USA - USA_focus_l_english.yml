@@ -1,0 +1,230 @@
+﻿l_english:
+ ### Ideas
+ USA_coporate_influence: "Coporate Influence"
+ USA_coporate_influence_desc: "\n\n\n\n£GFX_USA_Coporate_Influence_Banner\n\n\n\n\n\nman idk what to put here"
+ USA_coporate_influence1: "Coporate Influence"
+ USA_coporate_influence1_desc: "\n\n\n\n£GFX_USA_Coporate_Influence_Banner\n\n\n\n\n\nman idk what to put here"
+ USA_prohibition: "Prohibition"
+ USA_outdatedarmy: "Outdated Army"
+ USA_outdatedarmy_mockup: "Outdated Army"
+
+ Economic_Crash: "Economic Crash"
+ Economic_Crash_desc: "\n\n\n\n£GFX_USA_Economic_Crash_Banner\n\n\n\n\n\nAmerica has lost in the great War. Not militarily or politicaly though, but economically. From 1915 to 1917, we were sending lend leases to the Entente using taxpayer money in hopes to turn the tides in the Weltkreig yet, that didn't happen. Now, the consequenses of our economic actions has come back to destory us and as the days go by, the public is growing mad, and demaning their money back."
+
+ ### Political Parties
+ USA_extreme_nationalism_party: "KKK"
+ USA_extreme_nationalism_party_long: "Ku Klux Klan"
+ USA_despotism_party: "KKK(P)"
+ USA_despotism_party_long: "Ku Klux Klan (Populist)"
+ USA_authoritarian_democracy_party: "Coporate Oligarchs"
+ USA_authoritarian_democracy_party_long: "Coporate Oligarchs"
+ USA_conservative_democracy_party: "Republican Party"
+ USA_conservative_democracy_party_long: "Republican Party"
+ USA_liberal_democracy_party: "Democratic Party"
+ USA_liberal_democracy_party_long: "Democratic Party"
+ USA_socialism_party: "Longists"
+ USA_socialism_party_long: "Longists"
+ USA_radical_socialist_party: "SPA / SPUSA"
+ USA_radical_socialist_party_long: "Socialist Party of America / Socialist Party of the United States of America"
+ USA_communism_party: "IWW"
+ USA_communism_party_long: "Industrial Workers of the World"
+ USA_national_communism_party: "CPUSA"
+ USA_national_communism_party_long: "Communist Party USA"
+
+ USA_american_company_party: "Company Of America"
+ USA_american_company_party_long: "United Company Of American Salvation"
+ USA_army_party: "USA"
+ USA_army_party_long: "United States Army"
+
+ USA_Progresstive_party: "Progressive Party"
+ USA_Progresstive_party_long: "Progressive Party"
+
+ ### Leader Names
+ USA_Herber_Hoover: "Herbert Hoover"
+ USA_American_Western_Command: "West Command Force"
+ USA_American_Salvation_concuil: "United States Salvation Council"
+
+ ### Super Events
+ SE_ACW_T: "Collapse Of The United States"
+ SE_ACW_Q: ""A house divided against itself cannot stand."\n-Abraham Lincon"
+ SE_ACW_A: "The Mighty Eagle Has Fallen."
+
+ SE_USF_T: "America Under A New Banner"
+ SE_USF_Q: ""It is better to live one day as a lion than 100 years as a sheep."\n-Benito Mussolini"
+ SE_USF_A: "The Birth Of Something New"
+
+ SE_USA_T: "Federalists Unite America"
+ SE_USA_Q: ""Give me liberty, or give me death"\n-Patrick Henry"
+ SE_USA_A: "American Rebrth"
+
+ SE_USA_Army_T: "Douglas Macarthur Restores America"
+ SE_USA_Army_Q: ""In war, you win or lose, live or die – and the difference is just an eyelash"\n-Douglas MacArthur"
+ SE_USA_Army_A: "Embrace The Stratocracy"
+
+ SE_NUS_T: "A New America"
+ SE_NUS_Q: ""Good management consists in showing average people how to do the work of superior people."\n-John D. Rockefeller Jr"
+ SE_NUS_A: "The Power Of The Dollar"
+
+ SE_USA_Longists_T: "Longists Reunite America"
+ SE_USA_Longists_Q: ""I have so many things to do and not enough time to do them. I may not live long enough to do everything I want to do."\n-Huey Long"
+ SE_USA_Longists_A: "Every Man A King!"
+
+ American_Civil_War: "Which Side Are You On"
+ American_Socialist_Unification: "Song Of The United Front (English)"
+ Legion_Unification: "Battle Hymn Of The Republic"
+ Federal_Unification: "Hail To The Cheif"
+
+ ### Events
+ 
+ USA.1.t: "Establishment Of The Company Of America"
+ USA.1.a: "Let's See How Long This Lasts."
+
+ USA.2.t: "The Coporate Revolt"
+ USA.2.a: "This Can Only Result In Faliure"
+
+ USA_Custom.1.t: "Portrait Of Douglas Macarthur"
+ USA_Custom.1.a: "I feel like a good blue suits me."
+ USA_Custom.1.b: "I prefer black."
+ USA_Custom.1.c: "Ditch The Army Clothes, put me in something more comfortable."
+ USA_Custom.1.d: "Keep The Green."
+
+ ## ACW Events
+
+ ACW_Unified.1.t: "A Red Banner Over America"
+ ACW_Unified.1.a: "A Truly Red America"
+
+ ACW_Unified.2.t: "The American Legion Unifies America"
+ ACW_Unified.2.a: "For The Legion."
+
+ ACW_Unified.3.t: "Federalists Reclaim America"
+ ACW_Unified.3.a: "Order Returns To America"
+
+ ACW_Unified.4.t: "Coporatists Declare A New America"
+ ACW_Unified.4.a: "The Money Keeps On Printing"
+
+ ACW_Unified.5.t: "America Under the Army"
+ ACW_Unified.5.a: "This We'll Defend"
+
+ ACW_Unified.6.t: "National Communists Unite America"
+ ACW_Unified.6.a: "Paint The Red Banner With Blood."
+
+ ACW_Unified.7.t: "Longists Restore America"
+ ACW_Unified.7.a: "Share The Wealth!"
+
+ ACW.1.t: "Coporate Oligarchs Break Free From The Government!"
+ ACW.1.a: "This Can Only Lead America To Faliure..."
+
+ ACW.2.t: "Fall Of The New England Front"
+ ACW.2.a: "Let's Hope Our Northern Neighbours Treat Them Well"
+
+ ACW.3.t: "Mexico Reclaimes It Territories"
+ ACW.3.c: "That's Not Too Bad"
+
+ ACW.4.t: "Southern States Succede"
+ ACW.4.a: "An Homage To 1861?"
+
+ ACW.5.t: "Fall Of The Great Lakes"
+ ACW.5.a: "Those Damn Commies."
+
+ ACW.6.t: "Collapse Of The West"
+ ACW.6.a: "As If It Couldn't Get Any Worse."
+ ACW.6.b: "Fight For The Legion! (Play As The American Legion)"
+ ACW.6.c: "We Shall Fight For The Workers! (Play As The American Workers Congress)"
+
+ ### Country Names
+ USA_Navy: "United States Navy"
+ USA_Navy_DEF: "the United States Navy"
+ USA_Navy_ADJ: "American"
+
+ US1: "Military Government of Sonora"
+ US1_DEF: "the Military Government of Sonora"
+ US1_ADJ: "Sonoran"
+
+ US2: "Military Government of Veracruz" 
+ US2_DEF: "the Military Government of Veracruz" 
+ US2_ADJ: "Veracruz"
+
+ NUS_Unified: "United States Of America"
+ NUS_Unified_DEF: "the United States Of America"
+ NUS_Unified_ADJ: "American"
+
+ NUS_extreme_nationalism: "Fordist Company Of America"
+ NUS_extreme_nationalism_DEF: "the Fordist Company Of America"
+ NUS_extreme_nationalism_ADJ: "Fordist"
+  
+ PHI_Insular_Government: "Philippine Insular Government"
+ PHI_Insular_Government_DEF: "the Insular Government of the Philippine Islands"
+ PHI_Insular_Government_ADJ: "Filipino"
+
+ ### Political Parties (Other Countries)
+
+ NUS_conservative_democracy_party: "Mellon Financial Corporation"
+ NUS_conservative_democracy_party_long: "Mellon Financial Corporation"
+ NUS_authoritarian_democracy_party: "Company Of America"
+ NUS_authoritarian_democracy_party_long: "United Company Of American Salvation"
+ NUS_despotism_party: "Company Of America (Paramilitary)"
+ NUS_despotism_party_long: "United Company Of American Salvation (Paramilitary Faction)"
+ NUS_extreme_nationalism_party: "Ford Motors Company"
+ NUS_extreme_nationalism_party_long: "Ford Motors Company"
+
+ DES_communism_party: "ULF"
+ DES_communism_party_long: "Utah Labour Front"
+ DES_liberal_democracy_party: "Mormon Church (L)"
+ DES_liberal_democracy_party_long: "The Church of Jesus Christ of Latter-day Saints (Liberal)"
+ DES_conservative_democracy_party: "Mormon Church (R)"
+ DES_conservative_democracy_party_long: "The Church of Jesus Christ of Latter-day Saints (Republican)"
+ DES_authoritarian_democracy_party: "Mormon Church"
+ DES_authoritarian_democracy_party_long: "The Church of Jesus Christ of Latter-day Saints"
+ DES_national_socialism_party: "Mormon Church (Lf)"
+ DES_national_socialism_party_long: "The Church of Jesus Christ of Latter-day Saints (Leigonary Front)"
+
+ AMR_communism_party: "LSfNR"
+ AMR_communism_party_long: "League of Struggle for Negro Rights"
+ AMR_radical_socialist_party: "SPA"
+ AMR_radical_socialist_party_long: "Socialist Party of America"
+ AMR_socialism_party: "Southern Longists"
+ AMR_socialism_party_long: "Southern Longists"
+ AMR_authoritarian_democracy_party: "Southern National Gaurd"
+ AMR_authoritarian_democracy_party_long: "Southern National Gaurd"
+ AMR_despotism_party: "SCV"
+ AMR_despotism_party_long: "Sons of Confederate Veterans"
+ AMR_extreme_nationalism_party: "KKK"
+ AMR_extreme_nationalism_party_long: "Ku Klux Klan"
+ AMR_national_socialism_party: "KKK(S)"
+ AMR_national_socialism_party_long: "Ku Klux Klan (Simmons Clique)"
+
+ ### Focus Tree
+ USA_Hoover_Presidency: "The Huey Long Presidency"
+
+ USA_The_Fall_Of_America: "The Fall Of America"
+ USA_Calm_The_Populus: "Calm The Populus"
+ USA_Fate_Of_State: "The Martial Law Question"
+
+ USA_Better_Dead_Than_Red: "Better Dead Than Red"
+
+ ### Decisions
+ american_coporate_influence: "Coporate Influence"
+ american_coporate_influence_desc: "Coporate Influence In Government: §g[?coporate_influence|%%0]§!\n\nIf coporate influence reaches 100% there could be §RDIRE§! consequences.\n[USA_coporate_factions_scripted_loc]\n§Y[USA_company_of_america_scripted_loc]§!\n[USA_dole_faction_scripted_loc]\n[USA_ford_faction_scripted_loc]\n[USA_general_electric_faction_scripted_loc]"
+ ## Scripted Loc (Decisions)
+ USA_coporate_minor_factions_localization_key: "\n ------------- §YCoporate Factions§! -------------"
+ USA_dole_faction_localization_key: "-  Dole Food Company"
+ USA_ford_faction_localization_key: "-  Ford Motors Company"
+ USA_general_electric_faction_localization_key: "-  General Electric"
+ USA_company_of_america_localization_key: "-  Company Of America"
+ nothing_localization_key: ""
+
+ ### Leader Traits
+ USA_the_kingfish: "The Kingfish\n§L"Every Man A King!"§!"
+
+ workers_rights_advocate: "Workers-Rights Advocate"
+
+ ### Other
+ Huey_Long_dead: "§RHuey Long has been deposed and is found dead outside the White House.§!"
+
+ ### Tooltips
+ USA_defence_army_tt: "Modify §YOutdated Army§! by \n - Division Defence: §G+5.0%§!§!"
+ USA_attack_army_tt: "Modify §YOutdated Army§! by \n - Division Attack: §G+5.0%§!§!"
+
+ ### BOP
+ USA_default_right_side: "Pro Military"
+ USA_default_left_side: "Pro [USA.GetRulingIdeology]"

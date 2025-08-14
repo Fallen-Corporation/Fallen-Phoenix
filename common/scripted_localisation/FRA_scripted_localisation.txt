@@ -1,0 +1,346 @@
+defined_text = { 
+	name = FRA_French_Phoenix_Current_Status
+
+	
+	text = {
+		trigger = {
+			FRA = {
+				OR = {
+					check_variable = {
+						var = FRA_Fallen_Phoenix_Status
+						value = 0
+						compare = equals
+					}
+				}
+			}
+		}
+		localization_key = FRA_French_Phoenix_Current_Status_Horrible
+	}
+	text = {
+		trigger = {
+			FRA = {
+				OR = {
+					check_variable = {
+						var = FRA_Fallen_Phoenix_Status
+						value = 1
+						compare = equals
+					}
+					check_variable = {
+						var = FRA_Fallen_Phoenix_Status
+						value = 2
+						compare = equals
+					}
+				}
+			}
+		}
+		localization_key = FRA_French_Phoenix_Current_Status_Avarage
+	}
+	text = {
+		trigger = {
+			FRA = {
+				OR = {
+					check_variable = {
+						var = FRA_Fallen_Phoenix_Status
+						value = 3
+						compare = equals
+					}
+					check_variable = {
+						var = FRA_Fallen_Phoenix_Status
+						value = 4
+						compare = equals
+					}
+					check_variable = {
+						var = FRA_Fallen_Phoenix_Status
+						value = 5
+						compare = equals
+					}
+				}
+			}
+		}
+		localization_key = FRA_French_Phoenix_Current_Status_Very_Organized
+	}
+	text = {
+		trigger = {
+			FRA = {
+				OR = {
+					check_variable = {
+						var = FRA_Fallen_Phoenix_Status
+						value = 6
+						compare = equals
+					}
+				}
+			}
+		}
+		localization_key = FRA_French_Phoenix_Current_Status_Very_Globally_Acclaimed
+	}
+	text = {
+		localization_key = FRA_French_Phoenix_Current_Status_Unknown
+	}
+}
+
+defined_text = { 
+	name = FRA_Current_Propaganda_slot_1
+
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 0
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_no_propaganda_active
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_anewera
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_breaktheunions
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 3
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_epcalls
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_mechanized_production
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_a_greater_effort
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 6
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_usethecolonies
+	}
+}
+
+defined_text = { 
+	name = FRA_Current_Propaganda_slot_2
+
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 0
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_no_propaganda_active
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_anewera
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_breaktheunions
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 3
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_epcalls
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_mechanized_production
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_a_greater_effort
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 6
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_usethecolonies
+	}
+}
+
+defined_text = { 
+	name = FRA_Current_Propaganda_slot_3
+
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 0
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_no_propaganda_active
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 1
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_anewera
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 2
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_breaktheunions
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 3
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_epcalls
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 4
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_mechanized_production
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 5
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_a_greater_effort
+	}
+	text = {
+		trigger = {
+			FRA = {
+				check_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 6
+					compare = equals
+				}
+			}
+		}
+		localization_key = GFX_PROP_FRA_usethecolonies
+	}
+}

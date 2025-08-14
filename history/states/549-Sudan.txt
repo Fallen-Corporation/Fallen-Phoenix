@@ -1,0 +1,32 @@
+state = {
+	id = 549
+	name = STATE_549
+	
+	manpower = 639240 # Was 1802132
+	state_category = rural
+
+	history = {
+		owner = EGY
+		add_core_of = EGY
+		add_core_of = SUD
+		add_core_of = SUD
+		set_variable = {
+			var = THIS.revolt_country
+			value = SUD
+		}
+
+		victory_points = {
+			10827 1 # Al-Fulah
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		2016 7925 8084 10795 10827 13682 13684 13726 13727 
+	}
+
+	local_supplies = 0.0
+}

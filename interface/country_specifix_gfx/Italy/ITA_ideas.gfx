@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_ITA_socialist_power_grab"
+		textureFile = "gfx/interface/ideas/ITA/ITA_socialist_power_grab.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_ITA_backwards_army"
+		textureFile = "gfx/interface/ideas/ITA/ITA_backwards_army.dds"
+	}
+}

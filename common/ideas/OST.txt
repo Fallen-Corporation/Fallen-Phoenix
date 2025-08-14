@@ -1,0 +1,80 @@
+ideas = {
+	country = {
+		OST_natives_resistance = {
+			removal_cost = -1
+
+			allowed = {
+				OR = {
+					original_tag = OST
+					original_tag = MIT
+					original_tag = WGA
+					original_tag = SGA
+				}
+			}
+
+			picture = ROM_war_songs
+
+			modifier = {
+				conscription_factor = -0.8
+			}
+		}
+		OST_colonial_rivality = {
+			removal_cost = -1
+
+			allowed = {
+				original_tag = OST
+			}
+
+			picture = ROM_people_angry
+
+			modifier = {
+				war_support_factor = 0.03
+			}
+		}
+
+		OST_heydrich_warriors = {
+			removal_cost = -1
+
+			allowed = {
+				original_tag = OST
+			}
+
+			picture = heydrich_warriors.dds
+
+			modifier = {
+				extreme_nationalism_drift = 0.10
+				land_reinforce_rate = 0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				experience_gain_army_unit_factor = 0.15
+			}
+		}
+		OST_eternal_eye = {
+			removal_cost = -1
+
+			allowed = {
+				original_tag = OST
+			}
+
+			picture = heydrich_warriors.dds
+
+			modifier = {
+				extreme_nationalism_drift = 0.10
+				land_reinforce_rate = 0.1
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				experience_gain_army_unit_factor = 0.15
+			}
+		}
+		OST_oppression_of_abrahamic_faiths = {
+			removal_cost = -1
+
+			picture = heydrich_warriors.dds
+
+			modifier = {
+				extreme_nationalism_drift = 0.10
+				stability_factor = -0.2
+			}
+		}
+	}
+}

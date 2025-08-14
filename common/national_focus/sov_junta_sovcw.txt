@@ -1,0 +1,181 @@
+#!gfx:interface\country_specifix_gfx\russia\RUS_goals.gfx
+#!gfx:interface\country_specifix_gfx\russia\RUS_goals_shine.gfx
+focus_tree = {
+	id = junta_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			AND = {
+				tag = SOV
+				has_global_flag = SOV_CW
+			}
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1500 }
+
+	focus = {
+		id = SOV_the_west_junt
+		icon = GFX_goal_RUS_junta_west
+		x = 3
+		y = 0
+		cost = 2
+
+		available = {
+
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_command_power_and_stab
+		icon = GFX_goal_RUS_junta_west
+		x = -1
+		y = 1
+		cost = 6
+		prerequisite = {
+			focus = SOV_the_west_junt
+		}
+		relative_position_id = SOV_the_west_junt
+
+		available = {
+
+		}
+
+		completion_reward = {
+			add_command_power = 75
+			add_stability = 0.45
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_emergency_railway_commission
+		icon = GFX_goal_RUS_junta_west
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = SOV_the_west_junt
+		}
+		relative_position_id = SOV_the_west_junt
+
+		available = {
+
+		}
+
+		completion_reward = {
+			add_ideas = RUS_CW_junta_emergency_railway_commission
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_vologda_to_nizhny
+		icon = GFX_goal_RUS_junta_railway_vologda_nn
+		x = -1
+		y = 1
+		cost = 2
+		prerequisite = {
+			focus = SOV_emergency_railway_commission
+		}
+		relative_position_id = SOV_emergency_railway_commission
+		available = {
+			252 = { is_controlled_by = SOV }
+			351 = { is_controlled_by = SOV }
+		}
+		cancel = {
+			NOT = {
+				AND = {
+					252 = { is_controlled_by = SOV }
+					351 = { is_controlled_by = SOV }
+				}
+			}
+		}
+
+		completion_reward = {
+			build_railway = {
+				level = 1
+				build_only_on_allied = yes
+				fallback = yes
+				path = { 11375 9368 270 3245 12 135 11027 6180 3135 }
+				start_province = 11375
+				target_province = 3135
+			}
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_yekaterinodar_to_volgograd
+		icon = GFX_goal_RUS_junta_railway_yekaterinodar_volgograd
+		x = 1
+		y = 1
+		cost = 4
+		prerequisite = {
+			focus = SOV_emergency_railway_commission
+		}
+		relative_position_id = SOV_emergency_railway_commission
+		available = {
+			234 = { is_controlled_by = SOV }
+			238 = { is_controlled_by = SOV }
+			217 = { is_controlled_by = SOV }
+		}
+		cancel = {
+			NOT = {
+				AND = {
+					217 = { is_controlled_by = SOV }
+					238 = { is_controlled_by = SOV }
+					234 = { is_controlled_by = SOV }
+				}
+			}
+		}
+
+		completion_reward = {
+			build_railway = {
+				level = 1
+				build_only_on_allied = yes
+				fallback = yes
+				path = { 3587 6417 3417 3443 11400 9459 11447 498 3529 }
+				start_province = 3587
+				target_province = 3529
+			}
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_the_east_junt
+		icon = GFX_goal_RUS_junta_east
+		x = 8
+		y = 0
+		cost = 2
+
+		available = {
+
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+}

@@ -1,0 +1,31 @@
+state = {
+	id = 1162
+	name = STATE_1162
+
+	manpower = 594454
+	state_category = pastoral
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG3
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG3
+		}
+
+		victory_points = {
+			7716 1 # Ilebo
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		7716 8016 12775 12896
+	}
+
+	local_supplies = 0.0
+}

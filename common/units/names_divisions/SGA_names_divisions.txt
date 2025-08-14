@@ -1,0 +1,297 @@
+SGA_INF_01 = {
+	name = "Infantry Divisions"
+
+	for_countries = { SGA }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%d. Infanterie-Division"
+
+	ordered = {
+		1 = { "%d. Infanterie-Division" }
+		2 = { "%d. Infanterie-Division" }
+		3 = { "%d. Infanterie-Division" }
+		4 = { "%d. Infanterie-Division" }
+		5 = { "%d. Infanterie-Division" }
+		6 = { "%d. Infanterie-Division" }
+		7 = { "%d. Infanterie-Division" }
+		8 = { "%d. Infanterie-Division" }
+		9 = { "%d. Infanterie-Division" }
+		10 = { "%d. Infanterie-Division" }
+		11 = { "%d. Infanterie-Division" }
+		12 = { "%d. Infanterie-Division" }
+		13 = { "%d. Infanterie-Division" }
+		14 = { "%d. Infanterie-Division" }
+		15 = { "%d. Infanterie-Division" }
+		16 = { "%d. Infanterie-Division" }
+		17 = { "%d. Infanterie-Division" }
+		18 = { "%d. Infanterie-Division" }
+		19 = { "%d. Infanterie-Division" }
+		20 = { "%d. Infanterie-Division" }
+		21 = { "%d. Infanterie-Division" }
+		22 = { "%d. Infanterie-Division" }
+		23 = { "%d. Infanterie-Division" }
+		24 = { "%d. Infanterie-Division" }
+		25 = { "%d. Infanterie-Division" }
+		26 = { "%d. Infanterie-Division" }
+		27 = { "%d. Infanterie-Division" }
+		28 = { "%d. Infanterie-Division" }
+		29 = { "%d. Infanterie-Division" }
+		30 = { "%d. Infanterie-Division" }
+		31 = { "%d. Infanterie-Division" }
+		32 = { "%d. Infanterie-Division" }
+		33 = { "%d. Infanterie-Division" }
+		34 = { "%d. Infanterie-Division" }
+		35 = { "%d. Infanterie-Division" }
+		36 = { "%d. Infanterie-Division" }
+		37 = { "%d. Infanterie-Division" }
+		38 = { "%d. Infanterie-Division" }
+		39 = { "%d. Infanterie-Division" }
+		40 = { "%d. Infanterie-Division" }
+		100 = { "%d. leichte Infanterie-Division" }
+		101 = { "%d. leichte Infanterie-Division" }
+		120 = { "%d. leichte Infanterie-Division" }
+		122 = { "%d. leichte Infanterie-Division" }
+		130 = { "%d. leichte Infanterie-Division" }
+		134 = { "%d. leichte Infanterie-Division" }
+		160 = { "%d. leichte Infanterie-Division" }
+		165 = { "%d. leichte Infanterie-Division" }
+		41 = { "%d. Infanterie-Division" }
+		42 = { "%d. Infanterie-Division" }
+		43 = { "%d. Infanterie-Division" }
+		44 = { "%d. Infanterie-Division" }
+		45 = { "%d. Infanterie-Division" }
+		46 = { "%d. Infanterie-Division" }
+		47 = { "%d. Infanterie-Division" }
+		48 = { "%d. Infanterie-Division" }
+		49 = { "%d. Infanterie-Division" }
+		50 = { "%d. Infanterie-Division" }
+		51 = { "%d. leichte Infanterie-Division" }
+		52 = { "%d. Infanterie-Division" }
+		53 = { "%d. Infanterie-Division" }
+		54 = { "%d. Infanterie-Division" }
+		55 = { "%d. Infanterie-Division" }
+		56 = { "%d. Infanterie-Division" }
+		57 = { "%d. Infanterie-Division" }
+		58 = { "%d. Infanterie-Division" }
+		59 = { "%d. Infanterie-Division" }
+		60 = { "%d. Infanterie-Division" }
+		61 = { "%d. Infanterie-Division" }
+		62 = { "%d. leichte Infanterie-Division" }
+		63 = { "%d. Infanterie-Division" }
+		64 = { "%d. Infanterie-Division" }
+		65 = { "%d. leichte Infanterie-Division" }
+		66 = { "%d. Infanterie-Division" }
+		67 = { "%d. Infanterie-Division" }
+		68 = { "%d. Infanterie-Division" }
+		69 = { "%d. Infanterie-Division" }
+		70 = { "%d. Infanterie-Division" }
+		71 = { "%d. Infanterie-Division" }
+		72 = { "%d. Infanterie-Division" }
+		73 = { "%d. leichte Infanterie-Division" }
+		74 = { "%d. Infanterie-Division" }
+		75 = { "%d. Infanterie-Division" }
+		76 = { "%d. Infanterie-Division" }
+		77 = { "%d. Infanterie-Division" }
+		78 = { "%d. Infanterie-Division" }
+		79 = { "%d. Infanterie-Division" }
+		80 = { "%d. Infanterie-Division" }
+		81 = { "%d. Infanterie-Division" }
+		82 = { "%d. Infanterie-Division" }
+		83 = { "%d. Infanterie-Division" }
+		84 = { "%d. leichte Infanterie-Division" }
+		85 = { "%d. leichte Infanterie-Division" }
+		86 = { "%d. Infanterie-Division" }
+		87 = { "%d. Infanterie-Division" }
+		88 = { "%d. Infanterie-Division" }
+		89 = { "%d. Infanterie-Division" }
+		90 = { "%d. Infanterie-Division" }
+		91 = { "%d. Infanterie-Division" }
+		92 = { "%d. leichte Infanterie-Division" }
+		93 = { "%d. Infanterie-Division" }
+		94 = { "%d. Infanterie-Division" }
+		95 = { "%d. Infanterie-Division" }
+		96 = { "%d. Infanterie-Division" }
+		97 = { "%d. Infanterie-Division" }
+		98 = { "%d. Infanterie-Division" }
+		99 = { "%d. leichte Infanterie-Division" }
+	}
+}
+
+SGA_SCH_01 = {
+	name = "Schutztruppe"
+
+	for_countries = { SGA }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%d. Abteilung Schutztruppe"
+
+	link_numbering_with = { SGA_INF_01 }
+
+	ordered = { # Not many unique names as of now, too lazy to think of much
+		1 = { "%d. Abteilung Schutztruppe" }
+		2 = { "%d. Abteilung Schutztruppe" }
+		3 = { "%d. Abteilung Schutztruppe" }
+		4 = { "%d. Abteilung Schutztruppe" }
+		5 = { "%d. Abteilung Schutztruppe" }
+		6 = { "%d. Abteilung Schutztruppe" }
+		7 = { "%d. Abteilung Schutztruppe" }
+		8 = { "%d. Abteilung Schutztruppe" }
+		9 = { "%d. Abteilung Schutztruppe" }
+		10 = { "%d. Abteilung Schutztruppe" }
+		11 = { "%d. Abteilung Schutztruppe" }
+		12 = { "%d. Abteilung Schutztruppe" }
+		13 = { "%d. Abteilung Schutztruppe" }
+		14 = { "%d. Abteilung Schutztruppe" }
+		15 = { "%d. Abteilung Schutztruppe" }
+		16 = { "%d. Abteilung Schutztruppe" }
+		17 = { "%d. Abteilung Schutztruppe" }
+		18 = { "%d. Abteilung Schutztruppe" }
+		19 = { "%d. Abteilung Schutztruppe" }
+		20 = { "%d. Abteilung Schutztruppe" }
+	}
+}
+
+SGA_CAV_01 = {
+	name = "Cavalry Division"
+
+	for_countries = { SGA }
+
+	can_use = { always = yes }
+
+	division_types = { "cavalry" }
+
+	fallback_name = "%d. Berittene Infanterie-Division"
+
+	ordered = {
+		1 = { "%d. Berittene Infanterie-Division" }
+		2 = { "%d. Berittene Infanterie-Division" }
+		3 = { "%d. Berittene Infanterie-Division" }
+		4 = { "%d. Berittene Infanterie-Division" }
+		5 = { "%d. Berittene Infanterie-Division" }
+		6 = { "%d. Berittene Infanterie-Division" }
+		7 = { "%d. Berittene Infanterie-Division" }
+		8 = { "%d. Berittene Infanterie-Division" }
+		9 = { "%d. Berittene Infanterie-Division" }
+		10 = { "%d. Berittene Infanterie-Division" }
+		11 = { "%d. Berittene Infanterie-Division" }
+		12 = { "%d. Berittene Infanterie-Division" }
+		13 = { "%d. Berittene Infanterie-Division" }
+		14 = { "%d. Berittene Infanterie-Division" }
+		15 = { "%d. Berittene Infanterie-Division" }
+		16 = { "%d. Berittene Infanterie-Division" }
+		17 = { "%d. Berittene Infanterie-Division" }
+		18 = { "%d. Berittene Infanterie-Division" }
+		19 = { "%d. Berittene Infanterie-Division" }
+		20 = { "%d. Berittene Infanterie-Division" }
+	}
+}
+
+SGA_MOT_01 = {
+	name = "Motorized Division"
+
+	for_countries = { SGA }
+
+	can_use = {
+		OR = {
+			has_tech = tech_trucks
+			has_tech = motorised_infantry
+		}
+	}
+
+	division_types = { "motorized" }
+
+	fallback_name = "%d. Motorisierte Infanterie-Division"
+
+	link_numbering_with = {
+		SGA_INF_01
+	}
+
+	ordered = {
+		1 = { "%d. Motorisierte Infanterie-Division" }
+		2 = { "%d. Motorisierte Infanterie-Division" }
+		3 = { "%d. Motorisierte Infanterie-Division" }
+		4 = { "%d. Motorisierte Infanterie-Division" }
+		5 = { "%d. Motorisierte Infanterie-Division" }
+		6 = { "%d. Motorisierte Infanterie-Division" }
+		7 = { "%d. Motorisierte Infanterie-Division" }
+		8 = { "%d. Motorisierte Infanterie-Division" }
+		9 = { "%d. Motorisierte Infanterie-Division" }
+		10 = { "%d. Motorisierte Infanterie-Division" }
+		11 = { "%d. Motorisierte Infanterie-Division" }
+		12 = { "%d. Motorisierte Infanterie-Division" }
+		13 = { "%d. Motorisierte Infanterie-Division" }
+		14 = { "%d. Motorisierte Infanterie-Division" }
+		15 = { "%d. Motorisierte Infanterie-Division" }
+		16 = { "%d. Motorisierte Infanterie-Division" }
+		17 = { "%d. Motorisierte Infanterie-Division" }
+		18 = { "%d. Motorisierte Infanterie-Division" }
+		19 = { "%d. Motorisierte Infanterie-Division" }
+		20 = { "%d. Motorisierte Infanterie-Division" }
+		25 = { "%d. Motorisierter Grenadier-Division" }
+		30 = { "%d. Motorisierter Grenadier-Division" }
+		32 = { "%d. Motorisierter Grenadier-Division" }
+		43 = { "%d. Motorisierter Grenadier-Division" }
+		44 = { "%d. Motorisierter Grenadier-Division" }
+		45 = { "%d. Motorisierter Grenadier-Division" }
+		65 = { "%d. Motorisierter Grenadier-Division" }
+		66 = { "%d. Motorisierter Grenadier-Division" }
+		67 = { "%d. Motorisierter Grenadier-Division" }
+		68 = { "%d. Motorisierter Grenadier-Division" }
+		81 = { "%d. Motorisierter Grenadier-Division" }
+		82 = { "%d. Motorisierter Grenadier-Division" }
+		83 = { "%d. Motorisierter Grenadier-Division" }
+		84 = { "%d. Motorisierter Grenadier-Division" }
+		85 = { "%d. Motorisierter Grenadier-Division" }
+	}
+}
+
+SGA_MEC_01 = {
+	name = "Mechanized Division"
+
+	for_countries = { SGA }
+
+	can_use = {
+		OR = {
+			has_tech = mechanised_infantry
+			has_tech = mechanised_infantry2
+			has_tech = mechanised_infantry3
+		}
+	}
+
+	division_types = { "mechanized" }
+
+	fallback_name = "%d. Panzergrenadier-Division"
+
+	link_numbering_with = {
+		SGA_INF_01
+	}
+
+	ordered = {
+		1 = { "%d. Panzergrenadier-Division" }
+		2 = { "%d. Panzergrenadier-Division" }
+		3 = { "%d. Panzergrenadier-Division" }
+		4 = { "%d. Panzergrenadier-Division" }
+		5 = { "%d. Panzergrenadier-Division" }
+		6 = { "%d. Panzergrenadier-Division" }
+		7 = { "%d. Panzergrenadier-Division" }
+		8 = { "%d. Panzergrenadier-Division" }
+		9 = { "%d. Panzergrenadier-Division" }
+		10 = { "%d. Panzergrenadier-Division" }
+		11 = { "%d. Panzergrenadier-Division" }
+		12 = { "%d. Panzergrenadier-Division" }
+		13 = { "%d. Panzergrenadier-Division" }
+		14 = { "%d. Panzergrenadier-Division" }
+		15 = { "%d. Panzergrenadier-Division" }
+		16 = { "%d. Panzergrenadier-Division" }
+		17 = { "%d. Panzergrenadier-Division" }
+		18 = { "%d. Panzergrenadier-Division" }
+		19 = { "%d. Panzergrenadier-Division" }
+		20 = { "%d. Panzergrenadier-Division" }
+	}
+}

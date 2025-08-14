@@ -1,0 +1,43 @@
+state = {
+	id = 450
+	name = STATE_450
+
+	manpower = 150091 # Was 82535
+	state_category = enclave
+
+	history = {
+		owner = ITA
+		add_claim_by = ITA
+		add_core_of = LBA
+
+		victory_points = {
+			11954 5 # Benghazi
+		}
+		victory_points = {
+			1130 3 # Tobruk
+		}
+		victory_points = {
+			9980 1 # Misrata
+		}
+
+		buildings = {
+			infrastructure = 2
+			air_base = 4
+			11954 = {
+				naval_base = 1
+			}
+			9980 = {
+				naval_base = 1
+			}
+			1130 = {
+				naval_base = 6
+			}
+		}
+	}
+
+	provinces = {
+		1130 9980 11954 
+	}
+
+	local_supplies = 0.0 
+}

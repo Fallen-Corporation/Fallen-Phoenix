@@ -1,0 +1,1705 @@
+add_namespace = RUS_info
+add_namespace = RUS_precw
+add_namespace = RUS_summit
+add_namespace = RUS_cw
+add_namespace = RUS_misc
+add_namespace = mountain_war
+add_namespace = RUS_CW_CA_bw
+
+####### Information
+
+### General
+
+country_event = {
+	id = RUS_info.1
+	title = RUS_info.1.t
+	desc = RUS_info.1.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_info.1.a
+	}
+}
+
+### Fight against the Extremes
+country_event = {
+	id = RUS_info.2
+	title = RUS_info.2.t
+	desc = RUS_info.2.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_info.2.a
+	}
+}
+
+### The Silent Contenders (Okhrana info event)
+country_event = {
+	id = RUS_info.3
+	title = RUS_info.3.t
+	desc = RUS_info.3.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_info.3.a
+	}
+}
+
+# Siberia
+country_event = {
+	id = RUS_summit.1
+	title = RUS_summit.1.t
+	desc = RUS_summit.1.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_summit.1.a
+	}
+}
+
+# Jews
+country_event = {
+	id = RUS_summit.2
+	title = RUS_summit.2.t
+	desc = RUS_summit.2.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_summit.2.a
+		swap_ideas = {
+			remove_idea = RUS_jewish_question
+			add_idea = RUS_jewish_question_stab
+		}
+		hidden_effect = {
+			set_country_flag = RUS_jewquestion_stab
+		}
+		ai_chance = {
+			base = 1000
+		}
+	}
+	option = {
+		name = RUS_summit.2.a
+		swap_ideas = {
+			remove_idea = RUS_jewish_question
+			add_idea = RUS_jewish_question_econ
+		}
+		hidden_effect = {
+			set_country_flag = RUS_jewquestion_econ
+		}
+	}
+}
+
+# Allies
+country_event = {
+	id = RUS_summit.3
+	title = RUS_summit.3.t
+	desc = RUS_summit.3.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_summit.3.a
+	}
+}
+
+##### Start of the Crisis
+
+country_event = {
+	id = RUS_precw.1
+	title = RUS_precw.1.t
+	desc = RUS_precw.1.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.1.a
+		SOV.SOV_anatoly_pepelyaev = {
+			retire = yes
+		}
+		hidden_effect = {
+			country_event = {
+			id = RUS_precw.2
+			hours = 12
+			random_hours = 12
+			}
+		}
+	}
+}
+
+### Discovery of the fraud
+
+country_event = {
+	id = RUS_precw.2
+	title = RUS_precw.2.t
+	desc = RUS_precw.2.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.2.a # This is ridiculous!
+		add_stability = -0.1
+		add_war_support = -0.2
+		custom_effect_tooltip = SOV_play_as_okhrana
+		hidden_effect = {
+			country_event = {
+			id = RUS_precw.3
+			hours = 36
+			random_hours = 12
+			}
+			set_country_flag = SOV_okhrana_path
+		}
+		ai_chance = {
+			base = 1000
+		}
+
+	}
+	option = {
+		name = RUS_precw.2.b # The Junta tries to cover it up...
+		add_stability = -0.2
+		add_war_support = -0.1
+		custom_effect_tooltip = SOV_play_as_junta
+		hidden_effect = {
+			country_event = {
+			id = RUS_precw.4
+			hours = 36
+			random_hours = 12
+			}
+			set_country_flag = SOV_junta_path
+		}
+		ai_chance = {
+			base = 0
+		}
+
+	}
+}
+
+### Okhrana protests!
+
+country_event = {
+	id = RUS_precw.3
+	title = RUS_precw.3.t
+	desc = RUS_precw.3.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.3.a 
+		add_stability = -0.1
+		hidden_effect = {
+			country_event = {
+			id = RUS_precw.5
+			hours = 36
+			random_hours = 12
+			}
+		}
+	}
+}
+
+### Junta tries pacifying Okhrana
+
+country_event = {
+	id = RUS_precw.4
+	title = RUS_precw.4.t
+	desc = RUS_precw.4.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.4.a 
+		add_stability = -0.1
+		hidden_effect = {
+			country_event = {
+			id = RUS_precw.5
+			hours = 36
+			random_hours = 12
+			}
+		}
+
+	}
+}
+
+# the law has passed...
+
+country_event = {
+	id = RUS_precw.5
+	title = RUS_precw.5.t
+	desc = RUS_precw.5.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.5.a 
+		SOV = {
+			add_stability = -0.1
+			country_event = {
+				id = RUS_cw.1
+				hours = 36
+				random_hours = 12
+			}
+		}
+	}
+}
+
+country_event = { # ask for french suppert
+	id = RUS_precw.6
+	title = RUS_precw.6.t
+	desc = RUS_precw.6.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.6.a 
+		set_country_flag = helping_OKR
+		hidden_effect = {
+			country_event = {
+				id = RUS_precw.7
+				hours = 12
+				random_hours = 12
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	option = {
+		name = RUS_precw.6.b
+		hidden_effect = {
+			country_event = {
+				id = RUS_precw.8
+				hours = 12
+				random_hours = 12
+			}
+		}
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+country_event = {
+	id = RUS_precw.7
+	title = RUS_precw.7.t
+	desc = RUS_precw.7.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.7.a
+	}
+}
+country_event = {
+	id = RUS_precw.8
+	title = RUS_precw.8.t
+	desc = RUS_precw.8.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_precw.8.a
+	}
+}
+
+# france volunteer event yada yada
+
+country_event = {
+	id = RUS_misc.1
+	title = RUS_misc.1.t
+	desc = RUS_misc.1.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_misc.1.a
+		add_to_variable = {SOV.french_volunteers_standby = 1}
+	}
+}
+
+# CIVIL WOOR
+
+
+news_event = {
+	id = RUS_cw.1
+	title = RUS_cw.1.t
+	desc = RUS_cw.1.d
+	
+	picture = GFX_report_event_generic_parliament
+
+	major = yes
+	
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			set_global_flag = SE_russian_collapse
+			set_global_flag = SOV_CW
+			SOV = {
+				every_core_state = {
+					add_core_of = OKR
+				}
+				if = {
+					limit = {
+						check_variable = { RTU.okhrana_support > 0 }
+					}
+					end_puppet = RTU
+				}
+				if = {
+					limit = {
+						check_variable = { MON.okhrana_support > 0 }
+					}
+					end_puppet = MON
+				}
+				if = {
+					limit = {
+						check_variable = { MAN.okhrana_support > 0 }
+					}
+					end_puppet = MAN
+				}
+			}
+			OKR = {
+				transfer_state = 218
+				transfer_state = 227
+				transfer_state = 228
+				transfer_state = 245
+				transfer_state = 1017
+				transfer_state = 265
+				transfer_state = 239
+				transfer_state = 255
+				transfer_state = 254
+				transfer_state = 219
+				transfer_state = 253
+				transfer_state = 248
+				transfer_state = 247
+				transfer_state = 241
+				transfer_state = 246
+				transfer_state = 1064 #y/n
+				transfer_state = 1014
+				transfer_state = 1013
+				transfer_state = 1010
+				transfer_state = 1015
+				transfer_state = 1021
+				transfer_state = 207
+				transfer_state = 1019
+				transfer_state = 1018
+				transfer_state = 240
+				transfer_state = 220
+				transfer_state = 1009
+				transfer_state = 224
+				transfer_state = 243
+				transfer_state = 242
+				transfer_state = 205
+				transfer_state = 222
+				transfer_state = 223
+				transfer_state = 258
+				transfer_state = 260
+				transfer_state = 257
+				transfer_state = 561
+				transfer_state = 657
+				transfer_state = 408
+				transfer_state = 409
+				transfer_state = 560
+				transfer_state = 562
+				transfer_state = 655
+				transfer_state = 210
+				inherit_technology = SOV
+				add_ideas = RUS_CW_war_of_speed
+				if = {
+					limit = { SOV = { has_country_flag = RUS_jewquestion_stab } }
+					add_ideas = RUS_jewish_question_stab
+				}
+				if = {
+					limit = { SOV = { has_country_flag = RUS_jewquestion_econ } }
+					add_ideas = RUS_jewish_question_econ
+				}
+				SOV = {
+					add_ideas = RUS_CW_war_of_speed
+					end_puppet = RTU
+					end_puppet = MON
+				}
+				if = {
+					limit = {
+						check_variable = { MAN.okhrana_support > 0 }
+					}
+					puppet = MAN
+				}
+				if = {
+					limit = {
+						NOT = { has_template = "Civil Militia" }
+					}
+					division_template = {
+						name = "Civil Militia"
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+						}
+					}
+				}
+				set_division_template_lock = {
+					division_template = "Civil Militia"
+					is_locked = yes
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				random_owned_state = {
+					prioritize = { 227 218 1017 265 239 255 254 253 248 247 246 210 }
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = OKR
+					}
+				}
+				declare_war_on = {
+					target = SOV
+					type = annex_everything
+				}
+
+
+			}
+			MON = {
+				transfer_state = 329
+			}
+			SOV = {
+				remove_ideas = RUS_okhrana
+				set_province_controller = 9417
+				218 = {
+					add_building_construction = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 9417
+					}
+				}
+				set_nationality = {
+					target_country = OKR
+    				character = SOV_vasily_boldyrev
+				}
+				transfer_units_fraction = {
+					target = OKR
+					size = 0.5
+					stockpile_ratio = 0.5
+					army_ratio = 0.5
+					navy_ratio = 0.3
+					air_ratio = 0.6
+				}
+				if = {
+					limit = {
+						AND = {
+							has_country_flag = SOV_okhrana_path
+							is_ai=no
+						}
+					}
+					OKR = {
+						change_tag_from = SOV
+					}
+					SOV = {
+						add_ideas = RUS_CW_ai_buff
+					}
+				}
+				else_if = {
+					limit = {
+						AND = {
+							NOT = { has_country_flag = SOV_okhrana_path }
+							is_ai=no
+						}
+						OKR = {
+							add_ideas = RUS_CW_ai_buff
+						}
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_template = "Civil Militia" }
+					}
+					division_template = {
+						name = "Civil Militia"
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+						}
+					}
+				}
+				set_division_template_lock = {
+					division_template = "Civil Militia"
+					is_locked = yes
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				random_owned_state = {
+					prioritize = { 234 238 217 829 401 250 252 351 264 263 209 1012}
+					create_unit = {
+						division = "name = \"Militia\" division_template = \"Civil Militia\" start_experience_factor = 0.1"
+						owner = SOV
+					}
+				}
+				load_focus_tree = junta_focus
+			}
+			GEO = {
+				transfer_state = 826
+				transfer_state = 231
+				transfer_state = 1148
+				transfer_state = 1149
+				load_oob = "GEO_RUSCW"
+			}
+			ARM = {
+				transfer_state = 1150
+				transfer_state = 230
+				transfer_state = 1151
+				transfer_state = 980
+				load_oob = "ARM_RUSCW"
+			}
+			news_event = {
+				id = mountain_war.1
+				days = 31
+				random_days = 31
+				hours = 12
+			}
+		}
+	}
+
+	option = {
+		name = RUS_precw.5.a 
+	}
+}
+
+news_event = {
+	id = RUS_cw.2
+	title = RUS_cw.2.t
+	desc = RUS_cw.2.d
+	
+	picture = GFX_report_event_generic_parliament
+
+	trigger = {
+			195 = { is_controlled_by = OKR }
+			check_variable = { SOV.okr_petrograd_control_days > 40 }
+			217 = { is_controlled_by = OKR }
+			check_variable = { SOV.okr_volgograd_control_days > 40 }
+			has_global_flag = SOV_CW
+	}
+	
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = SOV_CW
+			set_global_flag = SOV_CW_END
+			OKR = {
+				white_peace = SOV
+			}
+			OKR = {
+				if = {
+					limit = {
+						is_ai=no
+					}
+					SOV = {
+						change_tag_from = OKR
+					}
+				}
+
+			}
+			SOV = {
+				set_cosmetic_tag = SOV_OKR
+				load_focus_tree = russian_okhrana_postcw_focus
+				if = {
+					limit = {
+						RTU = { is_puppet_of = OKR }
+					}
+					puppet = RTU
+				}
+				if = {
+					limit = {
+						MON = { is_puppet_of = OKR }
+					}
+					puppet = MON
+				}
+				if = {
+					limit = {
+						MAN = { is_puppet_of = OKR }
+					}
+					puppet = MAN
+				}
+				set_politics = {
+					ruling_party = despotism
+					elections_allowed = no
+				}
+				OKR = {
+					transfer_units_fraction = {
+						target = SOV
+						size = 1
+						stockpile_ratio = 1
+						army_ratio = 1
+						navy_ratio = 1
+						air_ratio = 1
+					}
+					every_owned_state = {
+						transfer_state_to = SOV
+					}
+				}
+				
+
+			}
+		}
+	}
+
+	option = {
+		name = RUS_precw.5.a 
+	}
+}
+news_event = {
+	id = RUS_cw.3
+	title = RUS_cw.3.t
+	desc = RUS_cw.3.d
+	
+	picture = GFX_report_event_generic_parliament
+
+	trigger = {
+		219 = { is_controlled_by = SOV }
+		check_variable = { SOV.sov_moscow_control_days = 40 }
+		has_global_flag = SOV_CW
+	}
+	
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	immediate = {
+		hidden_effect = {
+			clr_global_flag = SOV_CW
+			set_global_flag = SOV_CW_END
+			SOV = {
+				white_peace = OKR
+			}
+			OKR = {
+				every_owned_state = {
+					transfer_state_to = SOV
+				}
+			}
+			SOV = {
+				if = {
+					limit = {
+						RTU = { is_puppet_of = OKR }
+					}
+					puppet = RTU
+				}
+				if = {
+					limit = {
+						MON = { is_puppet_of = OKR }
+					}
+					puppet = MON
+				}
+				if = {
+					limit = {
+						MAN = { is_puppet_of = OKR }
+					}
+					puppet = MAN
+				}
+			}
+		}
+	}
+
+	option = {
+		name = RUS_precw.5.a 
+	}
+}
+news_event = {
+	id = RUS_cw.4
+	title = "Bukharan Revolt"
+	desc = RUS_cw.4.d
+	
+	picture = GFX_news_event_battle_for_the_bosporus
+	
+	is_triggered_only = yes
+	major = yes
+	immediate = {
+		hidden_effect = {
+			BUK = {
+				transfer_state = 830
+				transfer_state = 1069
+				transfer_state = 742
+				load_oob = "BUK_RUSCW"
+			}
+		}
+	}
+
+	option = {
+		name = RUS_cw.4.a
+	}
+}
+
+news_event = {
+	id = RUS_cw.5
+	title = "Transcaspian Revolt"
+	desc = RUS_cw.5.d
+	
+	picture = GFX_news_event_battle_for_the_bosporus
+	
+	is_triggered_only = yes
+	major = yes
+	immediate = {
+		hidden_effect = {
+			TRS = {
+				transfer_state = 832
+				transfer_state = 823
+				transfer_state = 584
+				load_oob = "TRS_RUSCW"
+			}
+		}
+	}
+
+	option = {
+		name = RUS_cw.5.a
+	}
+}
+news_event = {
+	id = RUS_cw.6
+	title = "Khivan Revolt"
+	desc = RUS_cw.5.d
+	
+	picture = GFX_news_event_battle_for_the_bosporus
+	
+	is_triggered_only = yes
+	major = yes
+	immediate = {
+		hidden_effect = {
+			KHI = {
+				transfer_state = 831
+				transfer_state = 1154
+				load_oob = "KHI_RUSCW"
+			}
+		}
+	}
+
+	option = {
+		name = RUS_cw.6.a
+	}
+}
+news_event = {
+	id = RUS_cw.7
+	title = "Turkestani Revolt"
+	desc = RUS_cw.7.d
+	
+	picture = GFX_news_event_battle_for_the_bosporus
+	
+	is_triggered_only = yes
+	major = yes
+	immediate = {
+		hidden_effect = {
+			TKS = {
+				transfer_state = 405
+				transfer_state = 585
+				transfer_state = 404
+				transfer_state = 732
+				transfer_state = 1153
+				transfer_state = 1070
+				transfer_state = 586
+				load_oob = "TKS_RUSCW"
+			}
+			news_event = {
+				id = RUS_cw.8
+				days = 32
+				random_days = 32
+			}
+		}
+	}
+
+	option = {
+		name = RUS_cw.7.a
+	}
+}
+news_event = {
+	id = RUS_cw.8
+	title = "War in Central Asia"
+	desc = RUS_cw.8.d
+	
+	picture = GFX_news_event_battle_for_the_bosporus
+	
+	is_triggered_only = yes
+	major = yes
+	immediate = {
+		hidden_effect = {
+			KHI = {
+				declare_war_on = {
+					target = TKS
+					type = annex_everything
+				}
+			}
+			set_global_flag = khiva_turkestan_war
+		}
+	}
+
+	option = {
+		name = RUS_cw.8.a
+	}
+}
+
+news_event = {
+	id = RUS_cw.9
+	title = "Khivan Victory over Turkestan"
+	desc = RUS_cw.9.d
+	picture = GFX_news_event_battle_for_the_bosporus
+	major = yes
+	trigger = {
+		has_global_flag = khiva_turkestan_war
+		405 = { is_owned_by = TKS is_controlled_by = KHI }
+	}
+	mean_time_to_happen = {
+		days = 10
+	}
+	
+	immediate = {
+		hidden_effect = {
+			KHI = {
+				transfer_state = 1154
+				transfer_state = 585
+				transfer_state = 1070
+				white_peace = TKS
+				puppet = TKS
+			}
+			TKS = {
+				set_cosmetic_tag = TKS_KOKAND
+			}
+			clr_global_flag = khiva_turkestan_war
+			
+		}
+	}
+	option = {
+		name = RUS_cw.9.a
+		
+	}
+}
+
+news_event = {
+	id = RUS_cw.10
+	title = "Turkestani Victory over Khiva"
+	desc = RUS_cw.10.d
+	picture = GFX_news_event_battle_for_the_bosporus
+	major = yes
+	trigger = {
+		405 = { is_owned_by = TKS is_controlled_by = KHI }
+	}
+	mean_time_to_happen = {
+		days = 10
+	}
+	immediate = {
+		hidden_effect = {
+			TKS = {
+				transfer_state = 1154
+				transfer_state = 831
+				white_peace = KHI
+			}
+			clr_global_flag = khiva_turkestan_war
+			
+		}
+	}
+	option = {
+		name = RUS_cw.10.a
+		
+	}
+}
+
+news_event = {
+	id = RUS_cw.11
+	title = "The Orda's Revolt"
+	desc = RUS_cw.7.d
+	
+	picture = GFX_news_event_battle_for_the_bosporus
+	
+	is_triggered_only = yes
+	major = yes
+	immediate = {
+		hidden_effect = {
+			SOV = {
+				every_owned_state = {
+					if = {
+						limit = {
+							is_core_of = KAZ
+						}
+						transfer_state_to = KAZ
+					}
+				}
+			}
+			KAZ = {
+				load_oob = "KAZ_RUSCW"
+			}
+		}
+	}
+
+	option = {
+		name = RUS_cw.11.a
+	}
+}
+
+news_event = {
+	id = mountain_war.1
+	title = "The Mountain War"
+	desc = mountain_war.1.d
+	picture = GFX_news_event_battle_for_the_bosporus
+	major = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			GEO = {
+				declare_war_on = {
+					target = ARM
+					type = annex_everything
+				}
+			}
+		}
+	}
+	option = {
+		name = mountain_war.1.a
+	}
+	
+}
+
+news_event = {
+	id = mountain_war.2
+	title = "Georgia Wins the Mountain War"
+	desc = mountain_war.2.d
+	picture = GFX_news_event_battle_for_the_bosporus
+	major = yes
+	trigger = {
+		230 = { is_owned_by = ARM is_controlled_by = GEO }
+	}
+	mean_time_to_happen = {
+		days = 10
+	}
+	immediate = {
+		hidden_effect = {
+			ARM = {
+				transfer_state = 230
+				transfer_state = 980
+			}
+			GEO = {
+				transfer_state = 231
+				transfer_state = 826
+				transfer_state = 1148
+				transfer_state = 1149
+				transfer_state = 1150
+				transfer_state = 1151
+				white_peace = ARM
+			}
+		}
+	}
+	option = {
+		name = mountain_war.2.a
+		
+	}
+	option = {
+		name = mountain_war.2.b
+		trigger = {
+			tag = GEO
+		}
+		ai_chance = {
+			base = 1000000
+		}
+		TUR = {
+			transfer_state = 980
+		}
+	}
+	
+}
+
+news_event = {
+	id = mountain_war.3
+	title = "Armenia Wins the Mountain War"
+	desc = mountain_war.3.d
+	picture = GFX_news_event_battle_for_the_bosporus
+	major = yes
+	trigger = {
+		231 = { is_owned_by = GEO is_controlled_by = ARM }
+	}
+	mean_time_to_happen = {
+		days = 10
+	}
+	immediate = {
+		hidden_effect = {
+			ARM = {
+				transfer_state = 230
+				transfer_state = 980
+				transfer_state = 1150
+				transfer_state = 1151
+				transfer_state = 1148
+				white_peace = GEO
+			}
+			GEO = {
+				transfer_state = 231
+				transfer_state = 826
+				transfer_state = 1149
+			}
+		}
+	}
+	option = {
+		name = mountain_war.3.a
+		
+	}
+	option = {
+		name = mountain_war.3.b
+		trigger = {
+			tag = ARM
+		}
+		ai_chance = {
+			base = 10
+		}
+		229 = {
+			controller = { 
+				transfer_state = 1149
+			}
+		}
+	}
+	option = {
+		name = mountain_war.3.c
+		trigger = {
+			tag = ARM 
+			233 = { is_controlled_by = SOV } 
+			1060 = { is_controlled_by = SOV }
+		}
+		ai_chance = {
+			base = 1000000
+		}
+		229 = {
+			controller = { 
+				transfer_state = 1149
+			}
+		}
+		SOV = {
+			transfer_state = 826
+		}
+	}
+	
+}
+
+country_event = {
+	id = RUS_CW_CA_bw.1
+	title = RUS_CW_CA_bw.1.t
+	desc = RUS_CW_CA_bw.1.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = RUS_CW_CA_bw.1.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 2000
+		}
+		army_experience = 35
+		clr_country_flag = sovcw_is_in_border_war
+	}
+}
+country_event = {
+	id = RUS_CW_CA_bw.2
+	title = RUS_CW_CA_bw.2.t
+	desc = RUS_CW_CA_bw.2.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_CW_CA_bw.1.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -2000
+		}
+		army_experience = 35
+		add_timed_idea = { 
+			idea = RUS_CW_CA_bw_lost
+			days = 140
+		}
+		clr_country_flag = sovcw_is_in_border_war
+	}
+}
+country_event = {
+	id = RUS_CW_CA_bw.3
+	title = RUS_CW_CA_bw.3.t
+	desc = RUS_CW_CA_bw.3.d
+	
+	picture = GFX_report_event_generic_parliament
+	
+	is_triggered_only = yes
+
+	option = {
+		name = RUS_CW_CA_bw.3.a
+		clr_country_flag = sovcw_is_in_border_war
+	}
+}

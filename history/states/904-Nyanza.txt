@@ -1,0 +1,37 @@
+state = {
+	id = 904
+	name = STATE_904
+
+	manpower = 1963022 # Was 898880 # Was 678400
+	state_category = rural # was pastoral
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TG7
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG7
+		}
+
+		victory_points = {
+			5160 2 # Kisumu
+		}
+		victory_points = {
+			8223 1 # Gulu
+		}
+		victory_points = {
+			13638 1 # Juba
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2096 5079 5160 8223 11145 13635 13638
+	}
+
+	local_supplies = 0.0
+}

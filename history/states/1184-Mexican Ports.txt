@@ -1,0 +1,42 @@
+state = {
+	id = 1184
+	name = "STATE_1184"
+	manpower = 176589
+	
+	state_category = city
+
+	history = {
+
+		owner = US2
+		add_core_of = MEX
+
+		buildings = {
+			infrastructure = 3
+			dockyard = 2
+			14031 = {
+				naval_base = 2
+			}
+			14032 = {
+				naval_base = 3
+			}
+			14033 = {
+				naval_base = 1
+			}
+		}
+		
+		victory_points = {
+			14031 4
+		}
+		victory_points = {
+			14032 6
+		}
+		victory_points = {
+			14033 3
+		}
+	}
+
+	provinces = {
+		14031 14032 14033
+	}
+	local_supplies = 0.0 
+}

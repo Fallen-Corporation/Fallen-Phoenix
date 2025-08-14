@@ -1,0 +1,22 @@
+on_actions = {
+	on_war_relation_added = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = AST
+					has_civil_war = yes
+					#is_my_canada = yes #TODO find out what this condition is
+					CAN = { has_completed_focus = CAN_reconfirm_BIN_commitments }
+				}
+				CAN = {
+					add_to_war = {
+						targeted_alliance = ROOT
+						enemy = FROM
+						hostility_reason = asked_to_join
+					}
+				}
+				FROM = { country_event = canada_event.8 }
+			}
+		}
+	}
+}

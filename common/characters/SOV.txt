@@ -1,0 +1,235 @@
+characters = {
+	SOV_mikhail_drozdovsky = {
+		name = SOV_mikhail_drozdovsky
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/SOV_drozdovsky.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			traits = {  }
+			id = -1
+		}
+	}
+	OKR_alexei_von_lampe = {
+		name = OKR_alexei_von_lampe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/SOV_vonlampe.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism_subtype
+			expire = "1953.3.1.1"
+			traits = {  }
+			id = -1
+		}
+	}
+	GEO_noe_zhordania = {
+		name = GEO_noe_zhordania
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/GEO/GEO_Noe_Zhordania.png"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat_subtype
+			expire = "1953.3.1.1"
+			traits = {  }
+			id = -1
+		}
+	}
+
+	BUK_Fayzulla_Xojayev = {
+		name = BUK_Fayzulla_Xojayev
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/BUK/BUK_Fayzulla_Xojayev.png"
+			}
+		}
+		country_leader = {
+			ideology = national_communism_subtype
+			expire = "1953.3.1.1"
+			traits = {  }
+			id = -1
+		}
+	}
+
+	SOV_aleksandr_kerensky = {
+		name = SOV_alexander_kelensky
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SOV_alexander_kelensky
+			}
+		}
+		country_leader = {
+			ideology = social_democrat_subtype
+			expire = "1953.3.1.1"
+			desc = SOV_alex_kerensky_desc
+			traits = { RUS_advocate_of_national_unity RUS_freemason }
+			id = -1
+		}
+	}
+	SOV_anton_denikin = {
+		name = SOV_anton_denikin
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/SOV/RUS_advisor_denikin.png"
+			}
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = SOV_denikin_idea
+            ledger = civilian
+            allowed = { original_tag = SOV }
+            available = {
+                always = yes
+            }
+            traits = { RUS_eyes_of_junta }
+        }
+	}
+	SOV_pyotr_wrangel = {
+		name = SOV_pyotr_wrangel
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/SOV/RUS_advisor_wrangel.png"
+			}
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = SOV_wrangel_idea
+            ledger = civilian
+            allowed = { original_tag = SOV }
+            available = {
+                always = yes
+            }
+            traits = { RUS_fist_of_junta }
+        }
+	}
+	SOV_alexei_von_lampe = {
+		name = SOV_alexei_von_lampe
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/SOV_vonlampe.png"
+				small = "gfx/interface/ideas/SOV/RUS_advisor_vonlampe.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism_subtype
+			expire = "1953.3.1.1"
+			traits = {  }
+			id = -1
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = SOV_vonlampe_idea
+            ledger = civilian
+            allowed = { original_tag = SOV }
+            available = {
+                always = yes
+            }
+            traits = { RUS_okhrana_director }
+        }
+	}
+	SOV_boris_savinkov = {
+		name = SOV_boris_savinkov
+		portraits = {
+			civilian = {
+				small = "gfx/interface/ideas/SOV/RUS_advisor_savinkov.png"
+			}
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = SOV_savinkov_idea
+            ledger = civilian
+            allowed = { original_tag = SOV }
+            available = {
+                always = yes
+            }
+            traits = { RUS_okhrana_vicedirector }
+        }
+	}
+	OKR_blackcube = {
+		name = OKR_blackcube
+		portraits = {
+			army = {
+				large = "gfx/leaders/SOV/RUS_blackcube.png"
+			}
+		}
+		corps_commander = {
+			skill = 5
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 4
+			traits = { trickster guerilla_fighter brilliant_strategist war_hero }
+		}
+	}
+
+	SOV_anatoly_pepelyaev = {
+		name = SOV_pepelyayev
+		portraits = {
+			army = {
+				large = "gfx/leaders/SOV/SOV_pepelyaev.png"
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 5
+			traits = { trickster organizer }
+		}
+	}
+
+	SOV_vasily_boldyrev = {
+		name = SOV_boldyrev
+		portraits = {
+			army = {
+				large = "gfx/leaders/SOV/SOV_boldyrev.png"
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+			traits = { war_hero ambusher }
+		}
+	}
+
+	SOV_alexander_kutepov = {
+		name = SOV_kutepov
+		portraits = {
+			army = {
+				large = "gfx/leaders/SOV/SOV_kutepov.png"
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+			traits = { infantry_expert war_hero }
+		}
+	}
+	SOV_leonid_martynov = {
+		name = SOV_martynov
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SOV/SOV_martynov.png"
+			}
+		}
+		country_leader = {
+			ideology = liberal_subtype
+			expire = "1953.3.1.1"
+			traits = {  }
+			id = -1
+		}
+	}
+}

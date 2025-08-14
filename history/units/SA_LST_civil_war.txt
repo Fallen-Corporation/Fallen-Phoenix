@@ -1,0 +1,22 @@
+﻿division_template = {
+	name = "Sehlopha sa balebeli"
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+	}
+}
+
+units = {
+	division = {
+		name = "Balebeli ba Morena"
+		location = 4556
+		division_template = "Sehlopha sa balebeli"
+	}
+	division = {
+		name = "Balebeli ba Morena"
+		location = 4556
+		division_template = "Sehlopha sa balebeli"
+	}
+}

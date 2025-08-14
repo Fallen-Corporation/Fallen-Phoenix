@@ -1,0 +1,13 @@
+﻿l_english:
+ YUG_mid_range:0 "Split authority"
+ YUG_right_side_range:0 "Small Goverment authority"
+ YUG_middle_right_side_range:0 "Medium Goverment authority"
+ YUG_far_right_side_range:0 "High Goverment authority"
+ YUG_further_right_side_range:0 "Complete Goverment authority"
+ YUG_left_side_range:0 "Small Revolutionaries authority"
+ YUG_middle_left_side_range:0 "Medium Revolutionaries authority"
+ YUG_far_left_side_range:0 "High Revolutionaries authority"
+ YUG_further_left_side_range:0 "Complete Revolutionary authority"
+ YUG_power_balance:0 "The Authority Struggle"
+ YUG_default_left_side:0 "Communists"
+ YUG_default_right_side:0 "Goverment"

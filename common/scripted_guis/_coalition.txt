@@ -1,0 +1,33 @@
+scripted_gui = {
+	coalition_manager = {
+	
+		context_type = player_context
+		
+		window_name = "coalition_icon_window"
+		parent_window_name = coalition_explanation 
+		visible = {
+			
+		}
+
+		dynamic_lists = {
+			GridBoxCoalition = {
+				array = CurrentCoalitionMembers
+				value = v
+				index = i
+				change_scope = no
+				entry_container = "coalition_icon_list"
+			}
+		}
+		effects = {
+			
+		}
+		triggers = {
+			leading_pol_party_bg_visible = {
+				check_variable = { v = 1 }
+			}
+		}
+		properties = {
+
+		}
+	}	
+}

@@ -1,0 +1,33 @@
+
+state={
+	id=679
+	name="STATE_679"
+
+	history={
+		owner = HEJ
+		add_core_of = HEJ
+		
+		victory_points = {
+			12883 10 
+		}
+		buildings = {
+			infrastructure = 2
+			arms_factory = 2
+			industrial_complex = 2
+			dockyard=1
+			12883 = {
+				naval_base = 5
+
+			}
+		}
+
+	}
+
+	provinces={
+		12883 13794 13801 13802 13811 13812
+	}
+	manpower=361000
+	buildings_max_level_factor=2.000
+	state_category=town
+	local_supplies=0.000
+}

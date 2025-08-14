@@ -1,0 +1,81 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "civil_war_escalation_decision_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height= 120 } 
+		instantTextBoxType = { 
+			name ="cw_header_text"
+			position = { x = 100 y = 16 }
+			font = "hoi_22bs"
+			text = "civil_war_escalation_text"
+			format = center
+			maxHeight = 36
+			pdx_tooltip = civil_war_escalation_level_tt
+		}
+
+		iconType = {
+			name ="cw_esc_progressbar_stage_0"
+			spriteType = "GFX_SOV_decisions_war_escalation"
+			position = { x = 50 y = 30 }
+			pdx_tooltip = SOV_civil_war_escalation_tt
+		}
+		#iconType = {
+		#	name ="cw_esc_progressbar_stage_1"
+		#	spriteType = "GFX_SOV_decisions_war_escalation"
+		#	frame = 2
+		#	position = { x = 10 y = 68 }
+		#	pdx_tooltip = SOV_civil_war_escalation_1_tt
+		#}
+		#iconType = {
+		#	name ="cw_esc_progressbar_stage_2"
+		#	spriteType = "GFX_SOV_decisions_war_escalation"
+		#	frame = 3
+		#	position = { x = 10 y = 68 }
+		#	pdx_tooltip = SOV_civil_war_escalation_2_tt
+		#}
+		#iconType = {
+		#	name ="cw_esc_progressbar_stage_3"
+		#	spriteType = "GFX_SOV_decisions_war_escalation"
+		#	frame = 4
+		#	position = { x = 10 y = 68 }
+		#	pdx_tooltip = SOV_civil_war_escalation_3_tt
+		#}
+		#iconType = {
+		#	name ="cw_esc_progressbar_stage_4"
+		#	spriteType = "GFX_SOV_decisions_war_escalation"
+		#	frame = 5
+		#	position = { x = 10 y = 68 }
+		#	pdx_tooltip = SOV_civil_war_escalation_4_tt
+		#}
+		#iconType = {
+		#	name ="cw_esc_progressbar_stage_5"
+		#	spriteType = "GFX_SOV_decisions_war_escalation"
+		#	frame = 6
+		#	position = { x = 10 y = 68 }
+		#	pdx_tooltip = SOV_civil_war_escalation_5_tt
+		#}
+		#iconType = {
+		#	name ="cw_esc_progressbar_stage_6"
+		#	spriteType = "GFX_SOV_decisions_war_escalation"
+		#	frame = 7
+		#	position = { x = 10 y = 68 }
+		#	pdx_tooltip = SOV_civil_war_escalation_6_tt
+		#}
+		#iconType = {
+		#	name ="cw_esc_progressbar_stage_7"
+		#	spriteType = "GFX_SOV_decisions_war_escalation"
+		#	frame = 8
+		#	position = { x = 10 y = 68 }
+		#	pdx_tooltip = SOV_civil_war_escalation_7_tt
+		#}
+
+		
+
+		
+
+
+
+
+	}
+}

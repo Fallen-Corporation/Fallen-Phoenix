@@ -1,0 +1,30 @@
+
+state={
+	id=306
+	name="STATE_306" # Cundinamarca
+	manpower = 4953049
+	
+	state_category = city
+	
+	history={
+		owner = COL
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 2
+			air_base = 2
+		}
+		add_core_of = COL
+		victory_points = {
+			10747 10
+		}
+		set_demilitarized_zone = yes
+
+	}
+
+	provinces={
+		13553 10747 13497 13526 13506 10790 13516
+	}
+
+	local_supplies=4.0 
+}

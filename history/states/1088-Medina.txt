@@ -1,0 +1,27 @@
+
+state={
+	id=1088
+	name="STATE_1088"
+
+	history={
+		owner = HEJ
+		add_core_of = HEJ
+		
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 1
+		}
+		victory_points = {
+			13847 10 
+		}
+	}
+
+	provinces={
+		2033 4981 10835 13836 13837 13847 13889 
+	}
+	manpower=150000
+	state_category=rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

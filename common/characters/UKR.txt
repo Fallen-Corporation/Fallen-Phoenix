@@ -1,0 +1,37 @@
+
+###COUNTRY LEADERS###
+
+
+characters = {
+	UKR_pavlo_skoropadskyi={
+		name=UKR_pavlo_skoropadskyi
+		portraits={
+			army={
+				large="gfx/leaders/UKR/Portrait_UKR_Skoropadskyi_Hetman.png"
+			}
+	
+		}
+		field_marshal={
+			traits={ defensive_doctrine old_guard }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 5
+			planning_skill = 3
+			logistics_skill = 2
+			legacy_id=655
+		}
+	}
+	UKR_Vasyl_Vyshyvanyi ={
+		name=UKR_Vasyl_Vyshyvanyi 
+		portraits={
+			army={
+				large="gfx/leaders/UKR/Portrait_UKR_Vasyl_Vyshyvanyi.png"
+			}
+	
+		}
+		country_leader={
+			expire = "1965.1.1.1"
+			ideology = authoritarian_democracy_subtype
+		}
+	}
+}

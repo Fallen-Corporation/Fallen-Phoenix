@@ -1,0 +1,8 @@
+spriteTypes = {	
+
+ #  IDEAS
+	spriteType = {
+		name = "GFX_idea_HOL_colonial_holdings"
+		texturefile = "gfx/interface/ideas/HOL/HOL_colonial_holdings.png"
+	}
+}

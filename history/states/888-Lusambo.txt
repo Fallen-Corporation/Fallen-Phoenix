@@ -1,0 +1,31 @@
+state = {
+	id = 888
+	name = STATE_888
+
+	manpower = 594454 # Was 885237
+	state_category = pastoral 
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG2
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG2
+		}
+
+		victory_points = {
+			2024 1 # Kananga
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1516 1731 1929 2024 10858 13703
+	}
+
+	local_supplies = 0.0
+}

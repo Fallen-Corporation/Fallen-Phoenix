@@ -1,0 +1,21 @@
+state={
+	id=1038
+	name="STATE_1038"
+
+	history={
+		owner = PAN
+		buildings = {
+			infrastructure = 2
+
+		}
+		add_core_of = PAN
+	}
+
+	provinces={
+		10482 7630 13489 13529 13517 13473 13518
+	}
+	manpower=200000
+	state_category=town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,31 @@
+state = {
+	id = 905
+	name = STATE_905
+
+	manpower = 528046
+	state_category = pastoral
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = TG6
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG6
+		}
+
+		victory_points = {
+			13691 1 # Bunia
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2154 13643 13691
+	}
+
+	local_supplies = 0.0
+}

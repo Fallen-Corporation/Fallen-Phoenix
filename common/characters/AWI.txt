@@ -1,0 +1,19 @@
+characters={
+	
+	AWI_holland_smith = {
+		name = AWI_holland_smith
+		portraits = {
+			civilian = {
+				large = gfx/leaders/AWI/AWI_holland_smith.png
+			}
+		}
+		country_leader = {
+			expire = "1954.8.24"
+			ideology = authoritarian_democracy_subtype
+			id=-1
+			traits = {
+			    
+			}
+		}
+	}
+}

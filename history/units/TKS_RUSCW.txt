@@ -1,0 +1,90 @@
+division_template = {
+	name = "Turkestani Militia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+	}
+}
+division_template = {
+	name = "National Guard"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+}
+
+units = {
+	division= {
+		name = "Uzbek Militia"
+		division_template = "Turkestani Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 1459
+	}
+	division= {
+		name = "Uzbek Militia"
+		division_template = "Turkestani Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 1459
+	}
+	division= {
+		name = "Uzbek Militia"
+		division_template = "Turkestani Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 10470
+	}
+	division= {
+		name = "Kyrgyz Militia"
+		division_template = "Turkestani Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12583
+	}
+	division= {
+		name = "Kyrgyz Militia"
+		division_template = "Turkestani Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12583
+	}
+	division= {
+		name = "Uzbek Militia"
+		division_template = "Turkestani Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12397
+	}
+	division= {
+		name = "Uzbek Militia"
+		division_template = "Turkestani Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12397
+	}
+	division= {
+		name = "Alma-Ata Brigade"
+		division_template = "National Guard"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 1591
+	}
+	division= {
+		name = "Alma-Ata Brigade"
+		division_template = "National Guard"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 1591
+	}
+}

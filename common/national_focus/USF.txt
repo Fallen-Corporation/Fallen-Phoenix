@@ -1,0 +1,382 @@
+﻿focus_tree = {
+	id = american_legion_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 12
+			tag = USF
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 50 y = 2000 }
+
+	focus = {
+		id = USF_American_Struggle
+		icon = GFX_
+		x = 10
+		y = 0
+		
+		available = {
+
+		}
+
+		prerequisite = {
+			
+		}
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USF_Discourage_Ani_Americanism
+		icon = GFX_
+		x = 0
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_American_Struggle}
+		relative_position_id = USF_American_Struggle
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USF_Americas_Only_Saviours
+		icon = GFX_USF_American_Saviours_shine
+		x = 0
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Discourage_Ani_Americanism}
+		relative_position_id = USF_Discourage_Ani_Americanism
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USF_Everything_For_The_army
+		icon = GFX_
+		x = 3
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Americas_Only_Saviours}
+		relative_position_id = USF_Americas_Only_Saviours
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USF_Traitors_Must_Perish
+		icon = GFX_USF_No_Traitors
+		x = 1
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Everything_For_The_army}
+		relative_position_id = USF_Everything_For_The_army
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USF_Better_Dead_Than_Red
+		icon = GFX_USF_Better_Dead_Than_Red
+		x = -1
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Everything_For_The_army}
+		relative_position_id = USF_Everything_For_The_army
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+
+	focus = {
+		id = USF_The_American_Triumvirate
+		icon = GFX_USF_American_Triumvirate
+		x = -3
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Americas_Only_Saviours}
+		relative_position_id = USF_Americas_Only_Saviours
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+
+	### Mormon War
+	focus = {
+		id = USF_The_Mormon_war
+		icon = GFX_USF_Mormon_War
+		x = 17
+		y = 0
+		
+		available = {
+			always = no
+		}
+
+		prerequisite = {
+			
+		}
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+}
+
+focus_tree = {
+	id = american_legion_power_stuggle_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 12
+			tag = USF
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 50 y = 2000 }
+
+	focus = {
+		id = USF_Death_Of_Leader
+		icon = GFX_USF_Death_Of_Leader
+		x = 10
+		y = 0
+		
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		prerequisite = {
+			
+		}
+
+		allow_branch = { 
+			
+		}
+
+		cost = 0
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+
+	focus = {
+		id = USF_Side_Macarthur
+		x = -3
+		y = 1
+		
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		mutually_exclusive = { focus = USF_Side_Crommelin }
+		prerequisite = {focus = USF_Death_Of_Leader}
+		relative_position_id = USF_Death_Of_Leader
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+
+	focus = {
+		id = USF_Side_Crommelin
+		x = 3
+		y = 1
+		
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+
+		mutually_exclusive = { focus = USF_Side_Macarthur }
+		prerequisite = {focus = USF_Death_Of_Leader}
+		relative_position_id = USF_Death_Of_Leader
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+}

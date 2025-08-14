@@ -1,0 +1,120 @@
+characters={
+	USA_Douglas_MacArthur={
+		name = "Douglas MacArthur"
+		portraits={
+			civilian={
+				large="gfx/leaders/USA/USA_Douglas_MacArthur.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={ USF_American_Ceaser }
+			expire="1936.1.3.1"
+			id=-1
+		}
+		corps_commander = {
+			traits = { infantry_officer }
+			skill = 5
+			
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+	USA_Patton={
+		name=USA_Patton
+		portraits={
+			civilian={
+				large="gfx/leaders/USA/USA_Patton.png"
+			}
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+		field_marshal = {
+			traits = { infantry_officer }
+			skill = 5
+			
+			attack_skill = 6
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 4
+		}
+	}
+	USF_John_Crommelin ={
+		name="John G. Crommelin"
+		country_leader={
+			ideology=despotism_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+	}
+	USA_Omar_Bradley={
+		name= "Omar Bradley"
+		portraits={
+			civilian={
+				large="gfx/leaders/USF/USF_Omar_Bradley.png"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+		corps_commander = {
+			traits = { }
+			skill = 4
+			
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+	USF_Power_Vaccum ={
+		name="Power Vaccum"
+		portraits={
+			civilian={
+				large="gfx/leaders/USF/USF_Power_Vaccum.png"
+			}
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+	}
+	USF_Military_Government ={
+		name="Legion Armed Forces"
+		portraits={
+			civilian={
+				large="gfx/leaders/USF/USF_Military_Government.png"
+			}
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+	}
+}

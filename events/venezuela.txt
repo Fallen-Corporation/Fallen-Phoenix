@@ -1,0 +1,154 @@
+add_namespace = venezuela_political_event
+
+news_event = {
+	id = venezuela_political_event.1
+	title = venezuela_political_event.1.t
+	desc = venezuela_political_event.1.d
+	picture = GFX_news_event_001
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = venezuela_political_event.1.a
+	}
+}
+
+country_event = {
+    id = venezuela_political_event.2
+	title = venezuela_political_event.2.t
+	desc = venezuela_political_event.2.d
+	picture = GFX_report_event_generic_read_write
+	
+	trigger = {
+		date > 1930.10.27
+		tag = VEN
+	}
+	
+	fire_only_once = yes
+	
+	option = {
+	    name = venezuela_political_event.2.a
+		VEN = {
+			start_civil_war = {
+				ideology = liberal_democracy
+				size = 0.5
+				capital = 489
+				states = {
+					489 1107 1112
+				}
+				
+				set_province_controller = 4942
+				set_province_controller = 4892
+				set_province_controller = 5056
+				set_province_controller = 7915
+				set_province_controller = 10849
+				set_province_controller = 13362
+				set_province_controller = 5317
+				set_province_controller = 8050
+				set_province_controller = 5000
+				set_province_controller = 1997
+				set_province_controller = 2052
+				set_province_controller = 13989
+				set_province_controller = 13991
+				set_province_controller = 13984
+				set_province_controller = 13983
+				set_province_controller = 13979
+				load_oob = VEN_1930_antifascist
+				set_country_flag = DEMOCRATIC_VENEZUELA
+				set_cosmetic_tag = DEMOCRATIC_VENEZUELA
+				GER = {
+					add_ai_strategy= {
+						type = send_volunteers_desire
+						id = "DVE"
+						value = 20000
+					}
+				}
+			}
+			set_cosmetic_tag = FASCIST_VENEZUELA
+			delete_units = {
+				division_template = "División de Caballería"
+				disband = no
+			}
+			delete_units = {
+				division_template = "División de Infanteria"
+				disband = no
+			}
+			
+			set_global_flag = venezuelan_civil_war
+			load_oob = VEN_1930_pro_fascist_coup
+			news_event = venezuela_political_event.1
+		}
+		FRA = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "VEN"
+				value = 20000
+			}
+		}
+	}
+	
+	
+}
+
+country_event = {
+    id = venezuela_political_event.3
+	title = venezuela_political_event.3.t
+	desc = venezuela_political_event.3.d
+	picture = GFX_report_event_generic_read_write
+	
+	trigger = {
+		has_global_flag = venezuelan_civil_war
+		1109 = {
+			owner = { 
+				has_government = liberal_democracy
+			}
+		}
+	}
+	
+	fire_only_once = yes
+	
+	option = {
+	    name = venezuela_political_event.3.a
+		GER = { 
+			add_to_faction = DVE 
+		}
+		DVE = {
+			add_ideas = german_customs_union_member
+		}
+		COL = {
+			transfer_state = 489
+			transfer_state = 1107
+			add_threat = 3
+		}
+	}
+}
+country_event = {
+    id = venezuela_political_event.4
+	title = venezuela_political_event.4.t
+	desc = venezuela_political_event.4.d
+	picture = GFX_report_event_generic_read_write
+	
+	trigger = {
+		has_global_flag = venezuelan_civil_war
+		489 = {
+			owner = { 
+				has_government = despotism
+			}
+		}
+	}
+	
+	fire_only_once = yes
+	
+	option = {
+		FRA = { 
+			add_to_faction = VEN
+		}
+		VEN = {
+			add_ideas = french_phoenix_membership
+		}
+	    name = venezuela_political_event.4.a
+		add_threat = 3
+	}
+}

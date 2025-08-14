@@ -1,0 +1,17 @@
+characters={
+	KRL_karlis_ulmanis={ #Starting leader
+		name=KRL_karlis_ulmanis
+		portraits={
+			civilian={
+				large=gfx/leaders/KRL/portrait_krl_karlis_ulmanis.dds
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+}

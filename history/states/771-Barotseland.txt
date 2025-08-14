@@ -1,0 +1,38 @@
+state = {
+	id = 771
+	name = STATE_771
+
+	manpower = 717350 # Was 797056
+	state_category = rural
+	resources = {
+		chromium = 31 # Was 59
+		tungsten = 2 # Was 12
+	}
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = MA1
+		set_variable = {
+			var = THIS.revolt_country
+			value = MA1
+		}
+
+		victory_points = {
+			697 2 # Mongu
+		}
+		victory_points = {
+			5199 1 # Lusaka
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = {
+		697 5199 7872 10538 12504
+	}
+
+	local_supplies = 0.0
+}

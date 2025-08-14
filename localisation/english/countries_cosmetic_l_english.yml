@@ -1,0 +1,120 @@
+﻿l_english:
+ SIA_LAO:0 "Kingdom of Laos"
+ SIA_VIN:0 "Kingdom of Vietnam"
+ SIA_MAL:0 "Kingdom of Malay"
+ SIA_CAM:0 "Kingdom of Khmer"
+ SIA_BRM:0 "Republic of Burma"
+ HUN_AUS:0 "Kingdom of Hungary"
+ AUS_collapse:0 "Archduchy Of Austria"
+ 
+ NEG_canadian_military_dictatorship:0 "New England Canadian Occupation Zone"
+ NEG_canadian_military_dictatorship_DEF:0 "The New England Canadian Occupation Zone"
+ NEG_canadian_military_dictatorship_ADJ:0 "New Englander"
+ 
+ New_Gran_Colombia:0 "Nueva Republica Of Gran Colombia"
+ New_Gran_Colombia_DEF:0 "the New Republic Of Gran Colombia"
+ New_Gran_Colombia_ADJ:0 "Colombian"
+ 
+ Oceania:0 "Oceania"
+ Oceania_DEF:0 "Oceanian Socialist Republic"
+ Oceania_ADJ:0 "Oceanian"
+ 
+ SIA_SEF:0 "Burma Republic"
+ SIA_SEF_DEF:0 "the Provisional Government of Burma"
+ SIA_SEF_ADJ:0 "Burmese"
+
+ IRE_UK:0 "Union of Ireland"
+ IRE_UK_DEF:0 "The Socialist Union of Ireland"
+ IRE_UK_ADJ:0 "Irish"
+
+ AFG_BLC:0 "Khanat of Kalat"
+ AFG_BLC_DEF:0 "The Khanat of Kalat"
+ AFG_BLC_ADJ:0 "Indian"
+
+ AFG_SAP:0 "Sindh Free Republic"
+ AFG_SAP_DEF:0 "The Republic of Sindh"
+ AFG_SAP_ADJ:0 "Indian"
+
+ ### Baltic ###
+
+ GER_EST:0 "Kingdom of Estonia"
+ GER_EST_DEF:0 "The Kingdom of Estonia"
+ GER_EST_ADJ:0 "Estonian"
+
+ GER_LAT:0 "Livonia"
+ GER_LAT_DEF:0 "The Livionian Order"
+ GER_LAT_ADJ:0 "Livonian"
+
+ GER_LIT:0 "Duchy of Lithuania-Belarus"
+ GER_LIT_DEF:0 "The Duchy of Lithuania-Belarus"
+ GER_LIT_ADJ:0 "Lithuanian-Belarussian"
+
+ GER_KRL:0 "Duchy of Kurland"
+ GER_KRL_DEF:0 "The Duchy of Kurland"
+ GER_KRL_ADJ:0 "Lettonian"
+
+ GER_BLR:0 "Republic of White Ruthenia"
+ GER_BLR_DEF:0 "The Federal Republic of Ruthenia"
+ GER_BLR_ADJ:0 "Belarussian"
+
+ RAJ_BLF:0 "H.M.L.F"
+ RAJ_BLF_DEF:0 "His Majesty's Loyalist Force"
+ RAJ_BLF_ADJ:0 "Indian"
+
+ # GER_MIT:0 "Koloniale Verwaltung von Mittelafrika" # Just commented out since not sure if I like the new one yet or not
+ # GER_MIT_DEF:0 "Koloniale Verwaltung von Mittelafrika"
+ # GER_MIT_ADJ:0 "Mittelafrikan"
+
+ # GER_OST:0 "Koloniale Verwaltung von Ostafrika"
+ # GER_OST_DEF:0 "Koloniale Verwaltung von Ostafrika"
+ # GER_OSR_ADJ:0 "Ostafrikan"
+
+ # GER_WGA:0 "Koloniale Verwaltung von Westafrika"
+ # GER_WGA_DEF:0 "Koloniale Verwaltung von Westafrika"
+ # GER_WGA_ADJ:0 "Westafrikan"
+
+ # GER_SGA:0 "Koloniale Verwaltung von Südafrika"
+ # GER_SGA_DEF:0 "Koloniale Verwaltung von Südafrika"
+ # GER_SGA_ADJ:0 "Südafrikan"
+
+ OST_HEY:0 "Afrikanisches Reich"
+ OST_HEY_DEF:0 "Erhaben Afrikanisches Reich"
+ OST_HEY_ADJ:0 "German"
+
+ OST_GHR:0 "Großesafrikanisches Reich"
+ OST_GHR_DEF:0 "Das Großesafrikanisches Reich"
+ OST_GHR_ADJ:0 "German"
+
+ ARM_KAR:0 "Kars Special Zone"
+ ARM_KAR_DEF:0 "Kars Integrated Zone"
+ ARM_KAR_ADJ:0 "Armenian"
+
+ INR_BEN:0 "Bengal Authority Zone"
+ INR_BEN_DEF:0 "The Bengal Authority Zone"
+ INR_BEN_ADJ: "Indian"
+
+ PER_IRK: "Iraqi Republic"
+ PER_IRK_DEF: "the Iraqi Republic"
+ PER_IRK_ADJ: "Iraqi"
+
+ PER_KRD: "Kurdish State"
+ PER_KRD_DEF: "the Kurdish State"
+ PER_KRD_ADJ: "Kurd"
+ 
+ PER_OMN:0 "Imamate of Oman"
+ PER_OMN_DEF:0 "The Imamate of Oman"
+ PER_OMN_ADJ:0 "Omani"
+ 
+ PER_SYR:0 "Syrian Republic"
+ PER_SYR_DEF:0 "The Syrian Republic"
+ PER_SYR_ADJ:0 "Syria"
+
+ SOV_OKR:0 "Russian State"
+ SOV_OKR_DEF:0 "The Russian State"
+ YUG_COM:0 "Communist Balkan Federation"
+ 
+ # Autonomy
+ COUNTRY_GER_autonomy_reichskolonie: "$autonomy_reichskolonie$ von $NONIDEOLOGY$"
+ COUNTRY_GER_autonomy_reichskolonie_DEF: "the $autonomy_reichskolonie$ von $NONIDEOLOGY$"
+ GPI_GER_autonomy_reichskolonie: "$autonomy_reichskolonie$ von Ostindien"
+ GPI_GER_autonomy_reichskolonie_DEF: "the $autonomy_reichskolonie$ von Ostindien"

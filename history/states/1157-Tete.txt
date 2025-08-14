@@ -1,0 +1,30 @@
+state = {
+	id = 1157
+	name = STATE_1157
+
+	manpower = 420750
+	state_category = pastoral
+
+	history = {
+		owner = POR
+		add_core_of = EA4
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA4
+		}
+
+		victory_points = {
+			12950 1 # Tete
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		12950
+	}
+
+	local_supplies = 0.0
+}

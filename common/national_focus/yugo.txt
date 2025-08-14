@@ -1,0 +1,410 @@
+focus_tree = {
+	id = pre_war_tree
+	country = {
+		base = 0
+		modifier = {
+			add = 10
+			tag = YUG			
+		}
+	}
+	focus = {
+		id = YUG_the_Illiryan_goverment
+		icon = z
+		cost = 1
+		x = 0
+		y = 0
+		completion_reward = {
+		      country_event = YUG_revolution.2
+		 }
+	}
+	focus = {
+		id = YUG_the_austrian_control_over_industry
+		icon = z
+		cost = 1
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = YUG_the_Illiryan_goverment
+		}
+		completion_reward = {
+			add_stability = -0.05
+		 }
+	}
+	focus = {
+		id = YUG_our_weak_army
+		icon = z
+		cost = 1
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = YUG_the_Illiryan_goverment
+		}
+		completion_reward = {
+               
+		 }
+	}
+	focus = {
+		id = YUG_the_galician_crisis
+		icon = z
+		cost = 1
+		x = 1
+		y = 2
+		prerequisite = {
+			focus = YUG_our_weak_army }
+		available = {
+			# AUS = { what
+				# country_event = austria.2
+			# }
+		}
+		completion_reward = {
+			add_political_power = 1
+		 }
+	}
+	focus = {
+		id = YUG_the_croation_militia
+		icon = z
+		cost = 1
+		x = 1
+		y = 3
+		prerequisite = { focus = YUG_the_galician_crisis }
+		completion_reward = {
+			division_template = {
+				name = "Croatian millitia"
+				priority = 2
+				division_names_group = YUG_INF_01
+				template_counter = 101
+				regiments = {
+					militia = { x = 0 y = 0 }
+					militia = { x = 0 y = 1 }
+					militia = { x = 0 y = 2 }
+				
+					militia = { x = 1 y = 0 }
+					militia = { x = 1 y = 1 }
+					militia = { x = 1 y = 2 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					mot_recon = { x = 0 y = 2 }
+				}
+				override_model = infantry_2_entity
+			}
+		 }
+	}
+	focus = {
+		id = YUG_the_partisans
+		icon = z
+		cost = 1
+		x = -1
+		y = 2
+		prerequisite = {
+			focus = YUG_the_austrian_control_over_industry
+		}
+		completion_reward = {
+			add_ideas = Partisan_activity
+		 }
+	}
+	
+
+	focus = {
+		id = YUG_the_rijeka_scandal
+		icon = z
+		cost = 1
+		x = -1
+		y = 3
+		prerequisite = { focus = YUG_the_partisans }
+		completion_reward = { }
+	}
+
+	focus = {
+		id = YUG_our_revolution
+		icon = z
+		cost = 1
+		x = 0
+		y = 4
+		available = {
+			always = no
+		}
+		prerequisite = { 
+			focus = YUG_the_rijeka_scandal
+		    focus = YUG_the_croation_militia
+		}	
+		completion_reward = {
+			custom_effect_tooltip = YUG_tooltip
+		}
+	}
+	focus = {
+		id = YUG_a_new_era
+		icon = z
+		cost = 1
+		x = 13
+		y = 0
+		available = {
+			not = { is_puppet_of = AUS }
+			has_war = no
+			always = no
+		}
+		completion_reward = {
+			
+			set_power_balance = {
+				id = YUG_power_balance
+			}
+		}
+	}
+	focus = {
+		id = YUG_remove_austrian_influence
+		icon = z
+		cost = 5
+		x = 1
+		y = 1
+		relative_position_id = YUG_a_new_era
+		prerequisite = {
+			focus = YUG_a_new_era
+		}
+		completion_reward = {
+			add_stability = 0.05
+		 }
+	}
+	focus = {
+		id = YUG_reconstruct_the_state
+		icon = z
+		cost = 5
+		x = -1
+		y = 1
+		relative_position_id = YUG_a_new_era
+		prerequisite = {
+			focus = YUG_a_new_era
+		}
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = YUG
+					any_state_in = {
+						strategic_region = 24
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = var:YUG_var_cd
+					any_state_in = {
+						strategic_region = 24
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+		 }
+	}
+	focus = {
+		id = YUG_back_in_business
+		icon = z
+		cost = 2
+		x = 0
+		y = 2
+		prerequisite = { focus = YUG_reconstruct_the_state }
+		prerequisite = { focus = YUG_remove_austrian_influence }
+		relative_position_id = YUG_a_new_era
+		completion_reward = {
+			add_stability = 0.05
+		 }
+	}
+	focus = {
+		id = YUG_communism
+		icon = z
+		cost = 1
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = YUG_back_in_business
+		}
+		mutually_exclusive = {
+			focus = YUG_radical/fascist
+		}
+		available = {
+			always = no
+		}
+		relative_position_id = YUG_back_in_business
+		completion_reward = {
+			#really important things (their not important)
+		 }
+	}
+	focus = {
+		id = YUG_radical/fascist
+		icon = z
+		cost = 1
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = YUG_back_in_business
+		}
+		mutually_exclusive = {
+			focus = YUG_communism
+		}
+		available = {
+			always = no
+		}
+		relative_position_id = YUG_back_in_business
+		completion_reward = {
+			#really important things (their not important)
+		 }
+	}
+	focus = {
+		id = YUG_third_balkan_war
+		icon = z
+		cost = 1
+		x = 21.3
+		y = 0
+		allow_branch = {
+			has_war_with = BUL
+		}
+		completion_reward = {
+			#nothing
+		 }
+	}
+	focus = {
+		id = YUG_fast_finishing
+		icon = x
+		cost = 2
+		x = 20
+		y = 1
+		prerequisite = {
+			focus = YUG_third_balkan_war
+		}
+		mutually_exclusive = {
+			focus = YUG_slow_battle
+		}
+		completion_reward = {
+			add_ideas = fast_finishing
+		 }
+	}
+	focus = {
+		id = YUG_slow_battle
+		icon = z
+		cost = 2
+		x = 22.5
+		y = 1
+		prerequisite = {
+			focus = YUG_third_balkan_war
+		}
+		mutually_exclusive = {
+			focus = YUG_fast_finishing
+		}
+		completion_reward = {
+			add_ideas = slow_battle
+		 }
+	}
+	focus = {
+		id = YUG_secure_the_front
+		icon = z
+		cost = 5
+		x = 21.3
+		y = 1.5
+		prerequisite = {
+			focus = YUG_third_balkan_war
+		}
+		completion_reward = {
+			division_template = {
+				name = "Border defenses"
+				priority = 5
+				division_names_group = YUG_INF_01
+				template_counter = 101
+				regiments = {
+					militia = { x = 0 y = 0 }
+					militia = { x = 0 y = 1 }
+					militia = { x = 0 y = 2 }
+				
+					militia = { x = 1 y = 0 }
+					militia = { x = 1 y = 1 }
+					militia = { x = 1 y = 2 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+					mot_recon = { x = 0 y = 2 }
+				}
+				override_model = infantry_2_entity
+			}
+		 }
+	}
+	focus = {
+		id = YUG_sabotage_bulgarian_factories
+		icon = z
+		cost = 2
+		x = 22.5
+		y = 2
+		prerequisite = {
+			focus = YUG_slow_battle
+		}
+		completion_reward = {
+			damage_building = {
+				type = arms_factory
+				state = 48
+				damage = 2
+			  }
+			  damage_building = {
+				type = industrial_complex
+				state = 212
+				damage = 1
+			  }
+		 }
+	}
+	focus = {
+		id = YUG_not_another_humiliation
+		icon = z
+		cost = 2
+		x = 20
+		y = 2
+		prerequisite = {
+			focus = YUG_fast_finishing
+		}
+		completion_reward = {
+			add_war_support = 0.1
+		 }
+	}
+	focus = {
+		id = YUG_victory_assured
+		icon = z
+		cost = 1
+		x = 20.5
+		y = 3
+		mutually_exclusive = {
+			focus = YUG_hold_the_front
+		}
+		prerequisite = {
+			focus = YUG_secure_the_front
+			focus = YUG_not_another_humiliation
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+		 }
+	}
+	focus = {
+		id = YUG_hold_the_front
+		icon = z
+		cost = 1
+		x = 22
+		y = 3
+		prerequisite = {
+			focus = YUG_sabotage_bulgarian_factories
+			focus = YUG_secure_the_front
+		}
+		mutually_exclusive = {
+			focus = YUG_victory_assured
+		}
+		completion_reward = { }
+	}
+	
+}
+

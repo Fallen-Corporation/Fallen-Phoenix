@@ -1,0 +1,37 @@
+
+state={
+	id=766
+	name="STATE_766"
+
+	history={
+		victory_points = {
+			6727 1 
+		}
+		victory_points = {
+			13371 1 
+		}
+		add_core_of = UKR
+		owner = UKR
+		buildings = {
+			infrastructure = 2
+			dockyard = 1
+			6727 = {
+				naval_base = 3
+
+			}
+			arms_factory = 1
+			industrial_complex = 1
+
+		}
+		add_core_of = ROM
+
+	}
+
+	provinces={
+		3701 3704 6727 6743 
+	}
+	manpower=566600
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

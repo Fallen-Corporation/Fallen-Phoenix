@@ -1,0 +1,35 @@
+
+state={
+	id=1146
+	name="STATE_1146"
+
+	history={
+		owner = GRE
+		victory_points = {
+			11818 10 
+		}
+		buildings = {
+			infrastructure = 2
+			11818 = {
+				naval_base = 6
+
+			}
+			895 = {
+				naval_base = 1
+
+			}
+
+		}
+		add_core_of = GRE
+		add_core_of = JTS
+
+	}
+
+	provinces={
+		 895 11818 13568 
+	}
+	manpower=415793
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

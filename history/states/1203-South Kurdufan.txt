@@ -1,0 +1,26 @@
+state = {
+	id = 1203
+	name = STATE_1203
+
+	manpower = 598860
+	state_category = wasteland
+
+	history = {
+		owner = SUD
+		add_core_of = SUD
+		set_variable = {
+			var = THIS.revolt_country
+			value = SUD
+		}
+
+		victory_points = {
+			13674 1 # Kadugli
+		}
+	}
+
+	provinces = {
+		4033 10851 12744 13659 13662 13666 13669 13674 13675 13677 13679
+	}
+
+	local_supplies = 0.0
+}

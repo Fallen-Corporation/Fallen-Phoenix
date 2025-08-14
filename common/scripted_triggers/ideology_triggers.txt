@@ -1,0 +1,26 @@
+is_communist = {
+	OR = {
+		has_government = national_communism
+		has_government = communism
+		has_government = radical_socialist
+	}
+}
+is_democratic = {
+	OR = {
+		has_government = socialism
+		has_government = liberal_democracy
+		has_government = conservative_democracy
+	}
+}
+is_neutrality = {
+	OR = {
+		has_government = authoritarian_democracy
+		has_government = despotism
+	}
+}
+is_fascist = {
+	OR = {
+		has_government = extreme_nationalism
+		has_government = national_socialism
+	}
+}

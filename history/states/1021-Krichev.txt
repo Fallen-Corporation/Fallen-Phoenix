@@ -1,0 +1,27 @@
+state={
+	id=1021
+	name="STATE_1021"
+
+	history={
+		owner = SOV
+		victory_points = {
+			11230 1 
+		}
+		buildings = {
+			infrastructure = 3
+
+		}
+		
+		add_core_of = BLR
+		add_core_of = SOV
+
+	}
+
+	provinces={
+		289 6233  6354 9247 9371   11271   
+	}
+	manpower=141513
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

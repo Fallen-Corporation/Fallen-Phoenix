@@ -1,0 +1,61 @@
+division_template = {
+	name = "Milicijai xalkj"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+
+units = {
+	division= {
+		name = "Milicijai xalkii ozodj va umed"	
+		division_template = "Milicijai xalkj"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 1573
+	}
+	division= {
+		name = "Milicijai xalkii partijaviju dilovarj"	
+		division_template = "Milicijai xalkj"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 1919
+	}
+	division= {
+		name = "Milicijai xalkii sultoni xoksoru abadii xalk"	
+		division_template = "Milicijai xalkj"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 13745
+	}
+	division= {
+		name = "Milicijai xalkii dar joi tilloii xajot xargiz namerezad"	
+		division_template = "Milicijai xalkj"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 2430
+	}
+	division= {
+		name = "Milicijai xalkii şaxri Bixişti abadi Buxoro"	
+		division_template = "Milicijai xalkj"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 2058
+	}
+	division= {
+		name = "Milicijai xalkii xalk"	
+		division_template = "Milicijai xalkj"
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 4467
+	}
+	division= {
+		name = "Milicijai xalkii zanonu bacagon"	
+		division_template = "Milicijai xalkj"
+		start_experience_factor = 0.2
+		start_equipment_factor = 0.5
+		location = 12581
+	}
+}

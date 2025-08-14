@@ -1,0 +1,46 @@
+﻿l_english:
+ ### Ideas
+
+
+ ### Political Parties
+ USF_authoritarian_democracy_party: "American Legion - M"
+ USF_authoritarian_democracy_party_long: "The American Legion - MacArthur"
+ USF_despotism_party: "American Legion - C"
+ USF_despotism_party_long: "The American Legion - Crommelin"
+ USF_extreme_nationalism_party: "American Legion - P"
+ USF_extreme_nationalism_party_long: "The American Legion - Patton"
+ USF_collapse_party: "-"
+ USF_collapse_party_long: "-"
+ USF_Anti_Legion_party: "§RANTI-LEGION FACTIONS§!"
+
+ ### Leader Names/Traits
+ USF_American_Ceaser: "The American Caesar"
+
+ ### Events
+ USF_Collapse.1.d: "man idk what to put here"
+ USF_Collapse.1.a: "The End Of Pattons Story."
+
+ USF_Collapse.2.d: "Patton never chose a succesor, as the Nation was commanded by the Turmirivate, which collapsed after Pattons death.\n\nNow, this has become an issue, as the nation is now divided by MacArthur and Crommelin, causing a power struggle in the nation."
+
+ ### Country Names
+ USF_Unified: "United Leigons Of America"
+ USF_Unified_DEF: "the United Leigons Of America"
+ USF_Unified_ADJ: "American"
+ 
+
+ ### Focus Tree
+ USF_American_Struggle: "The American Struggle"
+ USF_Discourage_Ani_Americanism: "Discourage Anti-Americanism"
+ USF_Americas_Only_Saviours: "We Are Americas Only Saviours!"
+ USF_Everything_For_The_army: "Everything For The Army!"
+ USF_Better_Dead_Than_Red: "Better §RDEAD§! than RED"
+ USF_Traitors_Must_Perish: "Traitors Must Perish"
+ USF_The_American_Triumvirate: "The American Triumvirate"
+ USF_The_Mormon_war: "The Mormon War"
+
+ ### Decisions
+ USF_mormon_resistance_category: "Mormon Resistance"
+ USF_mormon_resistance_category_desc: "Mormon Resistance: §2[?mormon_percent_var|%%0]§!\n"
+
+ USF_balance_of_power_category: "The Power Struggle"
+ america_custom_stuff: "Custom Additions"

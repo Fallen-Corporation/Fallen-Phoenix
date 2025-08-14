@@ -1,0 +1,16 @@
+characters={
+	NEG_canadian_military_authority = {
+		name = NEG_canadian_military_authority
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/NEG/NEG_canadian_military_authority.png"
+			}
+		}
+		country_leader = {
+			ideology = despotism_subtype
+			expire = "1953.3.1.1"
+			traits={ }
+			id = -1
+		}
+	}
+}

@@ -1,0 +1,30 @@
+characters={
+	NOR_Haakon_VII={
+		name=NOR_Haakon_VII
+		portraits={
+			civilian={
+				large=gfx/leaders/NOR/NOR_Haakon_VII.png
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	NOR_Alf_Mjoen={
+		name=NOR_Alf_Mjoen
+		portraits={
+			civilian={
+				large=gfx/leaders/NOR/NOR_Alf_Mjoen.png
+			}
+		}
+		country_leader={
+			ideology=radical_socialist_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

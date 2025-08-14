@@ -1,0 +1,169 @@
+spriteTypes = {
+
+	# SpriteType = {
+		# name = "GFX_goal_FRA_solidify_neosocialism"
+		# texturefile = "gfx/interface/goals/FRA/FRA_solidify_neosocialism.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_goal_FRA_invest_in_colonies"
+		# texturefile = "gfx/interface/goals/FRA/FRA_invest_in_colonies.png"
+	# }
+	
+	# SpriteType = {
+		# name = "GFX_goal_FRA_invest_in_mainland"
+		# texturefile = "gfx/interface/goals/FRA/FRA_invest_in_mainland.png"
+	# }
+
+	# SpriteType = {
+		# name = "GFX_goal_FRA_flag_nationalist"
+		# texturefile = "gfx/interface/goals/FRA/FRA_flag_nationalist.png"
+	# }
+
+	# SpriteType = {
+		# name = "GFX_goal_FRA_nationalist_industry"
+		# texturefile = "gfx/interface/goals/FRA/FRA_nationalist_industry.png"
+	# }
+
+	SpriteType = {
+		name = "GFX_goal_GEN_arabia"
+		texturefile = "gfx/interface/goals/GEN_arabia.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_peace"
+		texturefile = "gfx/interface/goals/GEN_peace.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_goal_GEN_public_services"
+		texturefile = "gfx/interface/goals/GEN_public_services.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_attack_russia"
+		texturefile = "gfx/interface/goals/GEN_attack_russia.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_attack_afghanistan"
+		texturefile = "gfx/interface/goals/GEN_attack_afghanistan.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_attack_kaiserreich"
+		texturefile = "gfx/interface/goals/GEN_attack_kaiserreich.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_textile_industry"
+		texturefile = "gfx/interface/goals/GEN_textile_industry.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_workers_army"
+		texturefile = "gfx/interface/goals/GEN_workers_army.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_economy_improvements"
+		texturefile = "gfx/interface/goals/GEN_economy_improvements.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_education"
+		texturefile = "gfx/interface/goals/GEN_education.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_attack_arabia"
+		texturefile = "gfx/interface/goals/GEN_attack_arabia.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_goal_GEN_befriend_papacy"
+		texturefile = "gfx/interface/goals/GEN_befriend_papacy.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_goal_GEN_communist_africa"
+		texturefile = "gfx/interface/goals/GEN_communist_africa.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_jesus"
+		texturefile = "gfx/interface/goals/GEN_jesus.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_tobacco"
+		texturefile = "gfx/interface/goals/GEN_tobacco.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_grave"
+		texturefile = "gfx/interface/goals/GEN_grave.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_anti_france"
+		texturefile = "gfx/interface/goals/GEN_anti_france.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_anti_germany"
+		texturefile = "gfx/interface/goals/GEN_anti_germany.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_anti_italy"
+		texturefile = "gfx/interface/goals/GEN_anti_italy.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_GEN_anti_russia"
+		texturefile = "gfx/interface/goals/GEN_anti_russia.png"
+	}
+
+	SpriteType = {
+		name = "GFX_goal_zzz_WIP"
+		texturefile = "gfx/interface/goals/zzz_WIP.png"
+	}
+	# SpriteType = {
+		# name = "GFX_goal_burning_house"
+		# texturefile = "gfx/interface/goals/GEN_Burning_House.dds"
+	# }
+	SpriteType = {
+		name = "GFX_FPS_Falangism"
+		texturefile = "gfx/interface/goals/FSP/GFX_FPS_Falangism.dds"
+	}
+	SpriteType = {
+		name = "GFX_FSP_The_Suner_Coup"
+		texturefile = "gfx/interface/goals/FSP/GFX_FSP_The_Suner_Coup.dds"
+	}
+	SpriteType = {
+		name = "GFX_FSP_Blue_Army"
+		texturefile = "gfx/interface/goals/FSP/GFX_FSP_Blue_Army.dds"
+	}
+	SpriteType = {
+		name = "GFX_FSP_For_God_and_Spain"
+		texturefile = "gfx/interface/goals/FSP/GFX_FSP_For_God_and_Spain.dds"
+	}
+	SpriteType = {
+		name = "GFX_FSP_Only_Spanish_Policy"
+		texturefile = "gfx/interface/goals/FSP/GFX_FSP_Only_Spanish_Policy.dds"
+	}
+	SpriteType = {
+		name = "GFX_FSP_Sideline_the_Falangist"
+		texturefile = "gfx/interface/goals/FSP/GFX_FSP_Sideline_the_Falangist.dds"
+	}
+	SpriteType = {
+		name = "GFX_FSP_State_Catholitism"
+		texturefile = "gfx/interface/goals/FSP/GFX_FSP_State_Catholitism.dds"
+	}
+	SpriteType = {
+		name = "GFX_FSP_National_Feast"
+		texturefile = "gfx/interface/goals/FSP/GFX_FSP_National_Feast.dds"
+	}
+}
+

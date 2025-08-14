@@ -1,0 +1,92 @@
+american_civil_war = {		
+	hire_mercenaries = {
+
+		icon = GFX_decision_icon_default		
+		
+		targets_dynamic = yes
+		
+		target_array = ROOT.owned_controlled_states
+		state_target = yes
+		
+		available = {
+			has_global_flag = american_civil_war
+			TAG = NUS
+		}
+		
+		target_trigger = {
+			FROM = {
+				state_population > 500000 
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = NUS
+		}		
+		ai_will_do = {
+			base = 90000
+			modifier = {
+				check_variable = {
+					var = NUS_hired_mercenaries_cgf
+					value = 0.25
+					compare = greater_than_or_equals
+				}
+				add = -90000
+			}
+		}
+		
+		complete_effect = {
+			
+			add_to_variable = {
+				var = NUS_hired_mercenaries_cgf
+				value = 0.15
+				tooltip = NUS_hired_mercenaries_cgf_tt
+			}
+			FROM = {
+				create_unit = {
+					division = "name = \"Corporation Mercenaries\" division_template = \"Corporation Mercenaries\" start_experience_factor = 0.5"
+					owner = ROOT
+					count = state_pop_divisions
+				}
+			}
+		}
+	}
+	
+	
+	prices_going_down = {
+
+		icon = GFX_decision_icon_default		
+		activation = {
+			has_global_flag = american_civil_war
+			TAG = NUS
+			check_variable = {
+				var = NUS_hired_mercenaries_cgf
+				value = 1
+				compare = less_than
+			}
+			check_variable = {
+				var = NUS_hired_mercenaries_cgf
+				value = -0.2
+				compare = greater_than_or_equals
+			}
+		}
+		
+		available = {
+			always = no
+		}
+		
+		days_mission_timeout = 45
+		visible = {
+			TAG = NUS
+		}
+		timeout_effect = {
+			add_to_variable = {
+				var = NUS_hired_mercenaries_cgf
+				value = -0.1
+				tooltip = NUS_prices_going_down_tt
+			}
+		}
+	}
+}

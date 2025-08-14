@@ -1,0 +1,18 @@
+characters={
+
+	ROM_Corneliu_Zelea_Codreanu={
+		name = ROM_Corneliu_Zelea_Codreanu
+		portraits = {
+			civilian={
+				large = "gfx/leaders/ROM/ROM_Corneliu_Zelea_Codreanu.png"
+			}
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		
+	}
+}

@@ -1,0 +1,80 @@
+﻿division_template = {
+	name = "Hetevakayin Divizia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "Hetselazorayin Divizia"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 1 y = 1 }
+		cavalry = { x = 1 y = 2 }
+		cavalry = { x = 2 y = 0 }
+		cavalry = { x = 2 y = 1 }
+		cavalry = { x = 2 y = 2 }
+	}
+}
+
+units = {
+	division= {
+		division_template = "Hetevakayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 11708
+	}
+	division= {
+		division_template = "Hetevakayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12380
+	}
+	division= {
+		division_template = "Hetevakayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12441
+	}
+	division= {
+		division_template = "Hetevakayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12320
+	}
+	division= {
+		division_template = "Hetselazorayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12320
+	}
+	division= {
+		division_template = "Hetevakayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12320
+	}
+	division= {
+		division_template = "Hetselazorayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 10472
+	}
+	division= {
+		division_template = "Hetevakayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 13614
+	}
+	division= {
+		division_template = "Hetevakayin Divizia"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 13614
+	}
+}

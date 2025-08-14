@@ -1,0 +1,31 @@
+state = {
+	id = 1195
+	name = STATE_1195
+
+	manpower = 747738
+	state_category = wasteland
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = NG3
+		set_variable = {
+			var = THIS.revolt_country
+			value = NG3
+		}
+
+		victory_points = {
+			7963 1 # Maroua
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1993 7963 7978 11194
+	}
+
+	local_supplies = 0.0
+}

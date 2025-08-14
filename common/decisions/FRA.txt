@@ -1,0 +1,1744 @@
+political_actions = {
+	FRA_change_the_flag = {
+
+		icon = GFX_decision_generic_form_nation
+		
+		allowed = {
+			 
+		}
+		
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+		}
+		complete_effect = {
+			country_event = FP_france_cosmetic.1
+		}
+		remove_effect = {
+		
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+FRA_Managing_communists = {
+    FRA_Dealing_With_Commies = {
+
+		icon = GFX_decision_generic_civil_support
+		state_target = yes
+		target_trigger = {
+			FROM = {
+				OR = {
+					has_dynamic_modifier = {
+						modifier = FRA_small_commies
+					}
+					has_dynamic_modifier = {
+						modifier = FRA_communists
+					}
+				}
+			}
+		}
+		days_remove = 10
+		allowed = {
+			 
+		}
+		
+		
+		custom_cost_trigger = {
+			check_variable = {
+				var = AntiCommunistPoint
+				value = AntiCommunistPointCost
+				compare = greater_than_or_equals
+			}
+		}
+		custom_cost_text = AntiCommunistPoint_COST_CUSTOM
+		
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+		}
+		on_map_mode = map_only  
+		complete_effect = {
+			ROOT = {
+				subtract_from_variable = {
+					var = AntiCommunistPoint
+					value = AntiCommunistPointCost
+				}
+			}
+		}
+		remove_effect = {
+			FROM = {
+				if = {
+					limit = {
+						has_dynamic_modifier = {
+							modifier = FRA_communists
+						}
+					}
+					remove_dynamic_modifier = { modifier = FRA_communists }
+				}
+				else_if = {
+					limit = {
+						has_dynamic_modifier = {
+							modifier = FRA_small_commies
+						}
+					}
+					remove_dynamic_modifier = { modifier = FRA_small_commies }
+				}
+			}
+			
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+	FRA_increasing_socialist_activity = {
+
+		icon = GFX_decision_SOV_secure_the_administration
+		allowed = {
+			
+		}
+		visible = {
+			tag = fra
+		}
+		
+		days_mission_timeout = 60
+		available = {
+			always = no
+		}
+		activation = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+		}
+		timeout_effect = {
+			add_to_variable = {
+				var = AntiCommunistPointCost
+				value = 1
+			}
+			custom_effect_tooltip = FRA_increasing_socialist_activity_tt
+		}	
+	}
+	FRA_entrenching_nationalism = {
+
+		icon = GFX_decision_ITA_italian_east_africa
+		state_target = yes
+		target_trigger = {
+			FROM = {
+				OR = {
+					AND = {
+						is_owned_by = FRA
+						is_core_of = FRA
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = FRA_entranched_nationalism
+								scope = FRA
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+						any_neighbor_state = {
+							has_dynamic_modifier = {
+								modifier = FRA_entranched_nationalism
+								scope = FRA
+							}
+						}
+					}
+					AND = {
+						state = 16
+						NOT = {
+							has_dynamic_modifier = {
+								modifier = FRA_entranched_nationalism
+								scope = FRA
+							}
+						}
+					}
+				}
+			}
+		}
+		days_remove = 10
+		allowed = {
+			 
+		}
+		
+		
+		custom_cost_trigger = {
+			check_variable = {
+				AntiCommunistPoint > 19
+			}
+		} 
+		custom_cost_text = AntiCommunistPoint_COST_20
+		
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+		}
+		on_map_mode = map_only  
+		complete_effect = {
+			ROOT = {
+				subtract_from_variable = {
+					var = AntiCommunistPoint
+					value = 20
+				}
+			}
+		}
+		remove_effect = {
+			FROM = {
+				add_dynamic_modifier = {
+                    modifier = FRA_entranched_nationalism
+                    scope = FRA
+                }
+			}
+			
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+	FRA_train_anti_communist_guards = {
+
+		icon = GFX_decision_eng_blackshirt_march
+		days_remove = 10
+		allowed = {
+			 
+		}
+		
+		
+		custom_cost_trigger = {
+			check_variable = {
+				AntiCommunistPoint > 9
+			}
+		} 
+		custom_cost_text = AntiCommunistPoint_COST_10
+		
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+		}
+		complete_effect = {
+			ROOT = {
+				add_to_variable = {
+					var = AntiCommunistPoint
+					value = -10
+				}
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 625
+					producer = FRA
+				}
+			}			
+		}
+		ai_will_do = {
+			factor = 35
+		}
+	}
+	FRA_recruit_loyals = {
+
+		icon = GFX_decision_generic_military
+		days_remove = 10
+		allowed = {
+			 
+		}
+		
+		
+		custom_cost_trigger = {
+			check_variable = {
+				AntiCommunistPoint > 9
+			}
+		} 
+		custom_cost_text = AntiCommunistPoint_COST_10
+		
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+		}
+		complete_effect = {
+			ROOT = {
+				add_to_variable = {
+					var = AntiCommunistPoint
+					value = -10
+				}
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 125
+					producer = FRA
+				}
+				add_manpower = 1500
+				custom_effect_tooltip = FRA_recruit_loyals_tt
+				add_to_variable = {
+					var = FRA_the_army_of_the_Third_Empire_conscription
+					value = 0.01
+				}
+			}			
+		}
+		ai_will_do = {
+			factor = 35
+		}
+	}
+	FRA_better_inspections = {
+
+		icon = GFX_decision_send_the_EP
+		days_remove = 15
+		allowed = {
+			 
+		}
+		
+		
+		custom_cost_trigger = {
+			check_variable = {
+				AntiCommunistPoint > 5
+			}
+		} 
+		custom_cost_text = AntiCommunistPoint_COST_6
+		
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+			check_variable = {
+				AntiCommunistPointCost > 5
+			}
+		}
+		complete_effect = {
+			ROOT = {
+				add_to_variable = {
+					var = AntiCommunistPoint
+					value = -6
+				}
+			}
+		}
+		remove_effect = {
+			ROOT = {
+				add_to_variable = {
+					var = AntiCommunistPointCost
+					value = -1
+				}
+			}	
+			custom_effect_tooltip = FRA_better_inspections_tt			
+		}
+		ai_will_do = {
+			factor = 365
+		}
+	}
+	FRA_Commie_Coup_Incoming = {
+
+		icon = GFX_decision_generic_assassination
+		allowed = {
+			
+		}
+		state_target = yes
+		target_trigger = {
+			FROM = {
+				state = 16
+			}
+		}
+		visible = {
+			tag = fra
+		}
+		fire_only_once = yes
+		
+		days_mission_timeout = 60
+		available = {
+			always = no
+		}
+		activation = {
+			tag = fra
+		}
+		timeout_effect = {
+			country_event = FP_Handling_Communists.1
+			hidden_effect = {
+				every_country = { 
+					limit = {
+						not = {
+							tag = fra
+						}
+					}
+					news_event = FP_Handling_Communists.2
+				}
+			}
+		}	
+	}
+}
+FRA_balanceofpower = {
+	FRA_reset_ps_pos_corner_center = {
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+		}
+		visible = { 
+			tag = fra
+			is_debug = yes
+		}
+		available = { 
+			tag = fra
+			is_debug = yes
+		}
+		
+		complete_effect = {
+			ROOT = {
+				FRA_Power_Struggle_init = yes
+				add_to_variable = {
+					var = FRA_Power_Struggle_movement_detected
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_reset_ps_request_church_authority = {
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+		}
+		visible = { 
+			tag = fra
+		}
+		available = { 
+			tag = fra
+			not = {
+				has_country_flag = FRA_power_struggle_decision_ongoing
+			}
+		}
+		days_remove = 15
+		complete_effect = {
+			ROOT = {
+				set_temp_variable = { temp_amount = 15 }
+				FRA_Power_Struggle_add_x = yes
+				set_temp_variable = { temp_amount = -10 }
+				FRA_Power_Struggle_add_y = yes
+				add_to_variable = {
+					var = FRA_Power_Struggle_movement_detected
+					value = 1
+				}
+			}
+			set_country_flag = FRA_power_struggle_decision_ongoing
+		}
+		remove_effect = {
+			clr_country_flag  = FRA_power_struggle_decision_ongoing
+		}
+		ai_will_do = {
+			factor = 1000
+		}
+	}
+	FRA_reset_ps_request_worker_support = {
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+		}
+		visible = { 
+			tag = fra
+		}
+		available = { 
+			tag = fra
+			not = {
+				has_country_flag = FRA_power_struggle_decision_ongoing
+			}
+		}
+		days_remove = 15
+		complete_effect = {
+			ROOT = {
+				set_temp_variable = { temp_amount = -15 }
+				FRA_Power_Struggle_add_x = yes
+				set_temp_variable = { temp_amount = -10 }
+				FRA_Power_Struggle_add_y = yes
+				add_to_variable = {
+					var = FRA_Power_Struggle_movement_detected
+					value = 1
+				}
+			}
+			set_country_flag = FRA_power_struggle_decision_ongoing
+		}
+		remove_effect = {
+			clr_country_flag  = FRA_power_struggle_decision_ongoing
+		}
+		ai_will_do = {
+			factor = 1000
+		}
+	}
+	FRA_reset_ps_gather_scientist_support = {
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+		}
+		visible = { 
+			tag = fra
+		}
+		available = { 
+			tag = fra
+			not = {
+				has_country_flag = FRA_power_struggle_decision_ongoing
+			}
+		}
+		days_remove = 15
+		complete_effect = {
+			ROOT = {
+				set_temp_variable = { temp_amount = -15 }
+				FRA_Power_Struggle_add_x = yes
+				set_temp_variable = { temp_amount = 10 }
+				FRA_Power_Struggle_add_y = yes
+				add_to_variable = {
+					var = FRA_Power_Struggle_movement_detected
+					value = 1
+				}
+			}
+			set_country_flag = FRA_power_struggle_decision_ongoing
+		}
+		remove_effect = {
+			clr_country_flag  = FRA_power_struggle_decision_ongoing
+		}
+		ai_will_do = {
+			factor = 1000
+		}
+	}
+	FRA_reset_ps_gather_christian_support = {
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+		}
+		visible = { 
+			tag = fra
+		}
+		available = { 
+			tag = fra
+			not = {
+				has_country_flag = FRA_power_struggle_decision_ongoing
+			}
+		}
+		days_remove = 15
+		complete_effect = {
+			ROOT = {
+				set_temp_variable = { temp_amount = 15 }
+				FRA_Power_Struggle_add_x = yes
+				set_temp_variable = { temp_amount = 10 }
+				FRA_Power_Struggle_add_y = yes
+				add_to_variable = {
+					var = FRA_Power_Struggle_movement_detected
+					value = 1
+				}
+			}
+			set_country_flag = FRA_power_struggle_decision_ongoing
+		}
+		remove_effect = {
+			clr_country_flag  = FRA_power_struggle_decision_ongoing
+		}
+		ai_will_do = {
+			factor = 1000
+		}
+	}
+	FRA_power_struggle_Ends = {
+
+		icon = GFX_decision_generic_decision
+		allowed = {
+			
+		}
+		visible = {
+			tag = fra
+		}
+		
+		days_mission_timeout = 300
+		available = {
+			always = no
+		}
+		fire_only_once = yes
+		activation = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+			NOT = {
+				has_country_flag = LeaderChosen
+			}
+		}
+		timeout_effect = {
+			set_country_flag = LeaderChosen
+			retire_character = FRA_chaos
+			## COALITION
+			clear_array = CurrentCoalitionMembers   ## NEEDS TO BE CLEARED SO ALL PARTIES BECOME NEUTRAL
+			if = {
+				limit = {
+					is_ai = no
+				}	
+				if = {
+					limit = {
+						has_country_flag = FRA_PS_top_winning
+					}
+					news_event = {
+						id = FP_france_foreign_policy.6
+						days = 1
+						random_hours = 48
+					}
+					complete_national_focus = FRA_royaliste_victory
+					set_politics = {
+						ruling_party = despotism
+						elections_allowed = no
+						last_election = "1931.1.1"
+						election_frequency = 48
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = FRA_PS_right_winning
+					}
+					news_event = {
+						id = FP_france_foreign_policy.8
+						days = 1
+						random_hours = 48
+					}
+					complete_national_focus = FRA_radicalist_victory
+					set_politics = {
+						ruling_party = national_socialism
+						elections_allowed = no
+						last_election = "1931.1.1"
+						election_frequency = 48
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = FRA_PS_left_winning
+					}
+					news_event = {
+						id = FP_france_foreign_policy.7
+						days = 1
+						random_hours = 48
+					}
+					complete_national_focus = FRA_moderate_victory
+					set_politics = {
+						ruling_party = extreme_nationalism
+						elections_allowed = no
+						last_election = "1931.1.1"
+						election_frequency = 48
+					}
+				}
+			}
+			else = {
+				random_list = {
+					10 = {
+						complete_national_focus = FRA_royaliste_victory
+						news_event = {
+							id = FP_france_foreign_policy.6
+							days = 1
+							random_hours = 48
+						}
+						set_politics = {
+							ruling_party = despotism
+							elections_allowed = no
+							last_election = "1931.1.1"
+							election_frequency = 48
+						}
+					}
+					10 = {
+						news_event = {
+							id = FP_france_foreign_policy.8
+							days = 1
+							random_hours = 48
+						}
+						complete_national_focus = FRA_radicalist_victory
+						set_politics = {
+							ruling_party = national_socialism
+							elections_allowed = no
+							last_election = "1931.1.1"
+							election_frequency = 48
+						}
+					}
+					10 = {
+						complete_national_focus = FRA_moderate_victory
+						news_event = {
+							id = FP_france_foreign_policy.7
+							days = 1
+							random_hours = 48
+						}
+						set_politics = {
+							ruling_party = extreme_nationalism
+							elections_allowed = no
+							last_election = "1931.1.1"
+							election_frequency = 48
+						}
+					}
+				}
+			}
+		}	
+	}
+	FRA_reset_ps_move_y = {
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+		}
+		visible = { 
+			tag = fra
+			is_debug = yes
+		}
+		available = { 
+			tag = fra
+			is_debug = yes
+		}
+		complete_effect = {
+			ROOT = {
+				set_temp_variable = { temp_amount = -45 }
+				FRA_Power_Struggle_add_y = yes
+				add_to_variable = {
+					var = FRA_Power_Struggle_movement_detected
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+FRA_debug_decisions = {
+	
+	
+	FRA_test_thing = {
+
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+			 
+		}
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = { 
+			tag = fra
+			is_debug = yes
+		}
+		complete_effect = {
+			ROOT = {
+				clear_array = CurrentCoalitionMembers
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 1 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 1 }
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_commiepointdebug = {
+
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+			 
+		}
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = { 
+			tag = fra
+			is_debug = yes
+		}
+		complete_effect = {
+			ROOT = {
+				add_to_variable = {
+					var = AntiCommunistPoint
+					value = 100000
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_loadbop = {
+
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+			 
+		}
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			is_debug = yes
+		}
+		complete_effect = {
+			set_power_balance = {
+				id = FRA_struggle_of_power
+				left_side = FRA_Jacques_Arthuys_support
+				right_side = FRA_Edouard_Berth_support
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_instasetcountryflag = {
+
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+			 
+		}
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			is_debug = yes
+		}
+		complete_effect = {
+			set_country_flag = Comunists_are_gone
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_reset_cooldowns = {
+
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+			 
+		}
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			is_debug = yes
+		}
+		complete_effect = {
+			set_country_flag = {
+				flag = slot1used
+				value = 0
+			}
+			set_country_flag = {
+				flag = slot2used
+				value = 0
+			}
+			set_country_flag = {
+				flag = slot3used
+				value = 0
+			}
+			set_variable = {
+				var = FRA_propaganda_num_slot_1
+				value = 0
+			}
+			set_variable = {
+				var = FRA_propaganda_num_slot_2
+				value = 0
+			}
+			set_variable = {
+				var = FRA_propaganda_num_slot_3
+				value = 0
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}
+
+FRA_national_propaganda = {
+	FRA_slot_1_propaganda = {
+
+		icon = GFX_decision_generic_decision
+		allowed = {
+			
+		}
+		visible = {
+			tag = fra
+		}
+		
+		days_mission_timeout = 120
+		available = {
+			always = no
+		}
+		activation = {
+			tag = fra
+			check_variable = {
+				var = FRA_propaganda_num_slot_1
+				value = 0
+				compare = greater_than
+			}
+		}
+		timeout_effect = {
+			set_variable = {
+				var = FRA_propaganda_num_slot_1
+				value = 0
+			}
+			set_country_flag = {
+				flag = slot1used
+				value = 0
+			}
+			add_to_variable = {
+				var = PROPAGANDADIRTYVAR
+				value = -1
+			}
+		}	
+	}
+	FRA_slot_2_propaganda = {
+
+		icon = GFX_decision_generic_decision
+		allowed = {
+			
+		}
+		visible = {
+			tag = fra
+		}
+		
+		days_mission_timeout = 120
+		available = {
+			always = no
+		}
+		activation = {
+			tag = fra
+			check_variable = {
+				var = FRA_propaganda_num_slot_2
+				value = 0
+				compare = greater_than
+			}
+		}
+		timeout_effect = {
+			set_variable = {
+				var = FRA_propaganda_num_slot_2
+				value = 0
+			}
+			set_country_flag = {
+				flag = slot2used
+				value = 0
+			}
+			add_to_variable = {
+				var = PROPAGANDADIRTYVAR
+				value = -1
+			}
+		}	
+	}
+	FRA_slot_3_propaganda = {
+
+		icon = GFX_decision_generic_decision
+		allowed = {
+			
+		}
+		visible = {
+			tag = fra
+		}
+		
+		days_mission_timeout = 120
+		available = {
+			always = no
+		}
+		activation = {
+			tag = fra
+			check_variable = {
+				var = FRA_propaganda_num_slot_3
+				value = 0
+				compare = greater_than
+			}
+		}
+		timeout_effect = {
+			set_variable = {
+				var = FRA_propaganda_num_slot_3
+				value = 0
+			}
+			set_country_flag = {
+				flag = slot3used
+				value = 0
+			}
+			add_to_variable = {
+				var = PROPAGANDADIRTYVAR
+				value = -1
+			}
+		}	
+	}
+    FRA_a_new_era = { 
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			
+		}
+		cost = 10
+		visible = { 
+			tag = fra
+		}
+		available = {
+			tag = fra
+			if = {
+				not = {
+					and = {
+						has_country_flag = slot1used
+						has_country_flag = slot2used
+						has_country_flag = slot3used
+					}
+					has_idea = FRA_a_new_era_idea
+				}
+			}
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = FRA_a_new_era_idea
+				days = 120
+			}
+			if = {
+				limit = {
+					not = {
+						has_country_flag = slot1used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 1
+				}
+				set_country_flag = {
+					flag = slot1used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot2used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 1
+				}
+				set_country_flag = {
+					flag = slot2used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot3used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 1
+				}
+				set_country_flag = {
+					flag = slot3used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+	FRA_break_the_unions = { 
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			
+		}
+		cost = 10
+		visible = { 
+			tag = fra
+		}
+		available = {
+			tag = fra
+			if = {
+				not = {
+					and = {
+						has_country_flag = slot1used
+						has_country_flag = slot2used
+						has_country_flag = slot3used
+					}
+					has_idea = FRA_break_the_unions_idea
+				}
+			}
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = FRA_break_the_unions_idea
+				days = 120
+			}
+			if = {
+				limit = {
+					not = {
+						has_country_flag = slot1used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 2
+				}
+				set_country_flag = {
+					flag = slot1used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot2used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 2
+				}
+				set_country_flag = {
+					flag = slot2used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot3used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 2
+				}
+				set_country_flag = {
+					flag = slot3used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+	FRA_ep_calls = { 
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			
+		}
+		cost = 10
+		visible = { 
+			tag = fra
+		}
+		available = {
+			tag = fra
+			if = {
+				not = {
+					and = {
+						has_country_flag = slot1used
+						has_country_flag = slot2used
+						has_country_flag = slot3used
+					}
+					has_idea = FRA_ep_calls_idea
+				}
+			}
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = FRA_ep_calls_idea
+				days = 120
+			}
+			if = {
+				limit = {
+					not = {
+						has_country_flag = slot1used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 3
+				}
+				set_country_flag = {
+					flag = slot1used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot2used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 3
+				}
+				set_country_flag = {
+					flag = slot2used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot3used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 3
+				}
+				set_country_flag = {
+					flag = slot3used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+	FRA_mechanized_production = { 
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			
+		}
+		cost = 10
+		visible = { 
+			tag = fra
+		}
+		available = {
+			tag = fra
+			if = {
+				not = {
+					and = {
+						has_country_flag = slot1used
+						has_country_flag = slot2used
+						has_country_flag = slot3used
+					}
+					has_idea = FRA_mechanized_production_idea
+				}
+			}
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = FRA_mechanized_production_idea
+				days = 120
+			}
+			if = {
+				limit = {
+					not = {
+						has_country_flag = slot1used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 4
+				}
+				set_country_flag = {
+					flag = slot1used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot2used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 4
+				}
+				set_country_flag = {
+					flag = slot2used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot3used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 4
+				}
+				set_country_flag = {
+					flag = slot3used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+	FRA_a_greater_effort = { 
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			
+		}
+		cost = 10
+		visible = { 
+			tag = fra
+		}
+		available = {
+			tag = fra
+			if = {
+				not = {
+					and = {
+						has_country_flag = slot1used
+						has_country_flag = slot2used
+						has_country_flag = slot3used
+					}
+					has_idea = FRA_a_greater_effort_idea
+				}
+			}
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = FRA_a_greater_effort_idea
+				days = 120
+			}
+			if = {
+				limit = {
+					not = {
+						has_country_flag = slot1used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 5
+				}
+				set_country_flag = {
+					flag = slot1used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot2used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 5
+				}
+				set_country_flag = {
+					flag = slot2used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot3used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 5
+				}
+				set_country_flag = {
+					flag = slot3used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+	FRA_usethecolonies = { 
+		icon = GFX_decision_generic_civil_support
+		allowed = {
+			
+		}
+		cost = 10
+		visible = { 
+			tag = fra
+		}
+		available = {
+			tag = fra
+			if = {
+				not = {
+					and = {
+						has_country_flag = slot1used
+						has_country_flag = slot2used
+						has_country_flag = slot3used
+					}
+					has_idea = FRA_usethecolonies_idea
+				}
+			}
+		}
+		complete_effect = {
+			add_timed_idea = {
+				idea = FRA_usethecolonies_idea
+				days = 120
+			}
+			if = {
+				limit = {
+					not = {
+						has_country_flag = slot1used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_1
+					value = 6
+				}
+				set_country_flag = {
+					flag = slot1used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot2used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_2
+					value = 6
+				}
+				set_country_flag = {
+					flag = slot2used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+			else_if = {
+				limit = {
+					not = {
+						has_country_flag = slot3used
+					}
+				}
+				set_variable = {
+					var = FRA_propaganda_num_slot_3
+					value = 6
+				}
+				set_country_flag = {
+					flag = slot3used
+					days = 120
+					value = 1
+				}
+				add_to_variable = {
+					var = PROPAGANDADIRTYVAR
+					value = 1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 350
+		}
+	}
+}
+
+FRA_French_Eagle_decisions = {
+	FRA_investing_in_allies = {
+
+		icon = GFX_decision_help_allies_enomies
+		cost = 70
+		allowed = {
+		
+		}
+		target_trigger = { 
+			FROM = {
+				has_dynamic_modifier = { 
+					modifier = FRA_Phoenix_Dynamic_Modifier 
+				}
+			}
+		}
+		targets_dynamic = yes
+		visible = { 
+			has_completed_focus = FRA_the_french_phoenix
+			
+		}
+		days_remove = 5
+		available = {
+			has_completed_focus = FRA_the_french_phoenix
+			not = {
+				ROOT = {
+					has_country_flag = recently_invested_in_an_ally
+				}
+				FROM = {
+					has_idea = FRA_french_investement_idea
+				}
+			}
+		} 
+		complete_effect = {
+			ROOT = {
+				set_country_flag = {
+                    flag = recently_invested_in_an_ally
+                    days = 65
+                    value = 1
+                }
+			}
+		}
+		remove_effect = {
+			FROM = {
+				random_owned_controlled_state = {
+					limit = {
+						state_population > 100000 
+						NOT = {
+							OR = {
+								has_state_category = wasteland
+								has_state_category = enclave
+								has_state_category = tiny_island
+							}
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			FROM = {
+				add_timed_idea = {
+					idea = FRA_french_investement_idea
+					days = 120
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_encorauge_french_turists = {
+
+		icon = GFX_decision_help_allies_enomies
+		cost = 15
+		allowed = {
+		
+		}
+		target_trigger = { 
+			FROM = {
+				has_dynamic_modifier = { 
+					modifier = FRA_Phoenix_Dynamic_Modifier 
+				}
+			}
+		}
+		targets_dynamic = yes
+		visible = { 
+			has_completed_focus = FRA_the_french_phoenix
+			
+		}
+		days_remove = 5
+		available = {
+			has_completed_focus = FRA_help_allied_economies
+			not = {
+				ROOT = {
+					has_country_flag = recently_encorauged_french_turists
+				}
+				FROM = {
+					has_idea = FRA_french_turists 
+				}
+			}
+		} 
+		complete_effect = {
+			ROOT = {
+				set_country_flag = {
+                    flag = recently_encorauged_french_turists
+                    days = 65
+                    value = 1
+                }
+			}
+		}
+		remove_effect = {
+			FROM = {
+				add_timed_idea = {
+					idea = FRA_french_turists
+					days = 120
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_help_allied_armies = {
+
+		icon = GFX_decision_help_allies_enomies
+		cost = 70
+		allowed = {
+		
+		}
+		target_trigger = { 
+			FROM = {
+				has_dynamic_modifier = { 
+					modifier = FRA_Phoenix_Dynamic_Modifier 
+				}
+			}
+		}
+		targets_dynamic = yes
+		visible = { 
+			has_completed_focus = FRA_the_french_phoenix
+			
+		}
+		days_remove = 5
+		available = {
+			has_completed_focus = FRA_unified_army_structure
+			not = {
+				ROOT = {
+					has_country_flag = recently_sent_mlitary_aid
+				}
+				from = {
+					has_idea = FRA_sent_mlitary_aid
+				}
+			}
+		} 
+		complete_effect = {
+			ROOT = {
+				set_country_flag = {
+                    flag = recently_sent_mlitary_aid
+                    days = 65
+                    value = 1
+                }
+			}
+		}
+		remove_effect = {
+			FROM = {
+				random_owned_controlled_state = {
+					limit = {
+						state_population > 100000 
+						NOT = {
+							OR = {
+								has_state_category = wasteland
+								has_state_category = enclave
+								has_state_category = tiny_island
+							}
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			FROM = {
+				add_timed_idea = { 
+					idea = FRA_sent_mlitary_aid
+					days = 120
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

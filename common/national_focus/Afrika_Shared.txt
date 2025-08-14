@@ -1,0 +1,640 @@
+#	shared_focus = {
+#		id = AFRIKA_
+#		icon = GFX_
+#		prerequisite = { focus = }
+#		mutually_exclusive = { focus =  }
+#		x = -3
+#		y = 0
+#		relative_position_id = 
+#
+#		cost = 10
+#
+#		ai_will_do = {
+#			factor = 1
+#		}
+#
+#		available = {
+#
+#		}
+#		
+#		bypass = {
+#
+#		}
+#
+#		cancel_if_invalid = yes
+#		continue_if_invalid = no
+#		available_if_capitulated = no
+#
+#		complete_tooltip = {
+#
+#		}
+#
+#		completion_reward = {
+#
+#		}
+#	}
+
+
+
+#                 ______
+#           ./¯¯¯¯      |
+#          /            '¯¯---¯¯----¯\
+#        ./                           \
+#      ./                              \
+#      \                                \
+#      /                                 \
+#      |                                  ¯\   __.
+#       `\_                                 ¯¯¯ /
+#          \_---¯¯¯¯\__WGA                    _/
+#                      |                   .-¯
+#                      \                  /
+#                       `\    MIT    OST |
+#                         |              '\
+#                        /                |   /|
+#                       |              /¯¯ꜚ /' /
+#                        \            \     |  |
+#                         \SGA       /      \_/
+#                          \        /
+#                           \______/
+
+
+
+##########	######	##		######	######	######	######	##	##
+##	##	##	  ##	##		  ##	  ##	##	##	##	##	##	##
+##	##	##	  ##	##		  ##	  ##	######	####	######
+##	##	##	  ##	##		  ##	  ##	##	##	##	##	  ##
+##	##	##	  ##	##		  ##	  ##	##	##	##	##	  ##
+##	##	##	######	######	######	  ##	##	##	##	##	  ##
+
+shared_focus = {
+	id = AFRIKA_die_schutztruppe
+	icon = GFX_focus_AFRIKA_die_schutztruppe
+	cost = 5
+	x = 2
+	y = 0
+
+
+	# ↓ Offsets for each tree ↓
+	##### ### ###
+	# # #  #   #
+	# # #  #   #
+	# # #  #   #
+	# # # ###  #
+	# offset = {
+	# 	x = 10
+	# 	trigger = {
+	# 		original_tag = MIT
+	# 	}
+	# }
+
+	###	###	###
+	# #	#	 #
+	# #	 #	 #
+	# #	  #	 #
+	###	###	 #
+	# offset = {
+	# 	trigger = {
+			
+	# 	}
+	# }
+	# ↑ OFfsets for each tree ↑ #Z
+
+
+	# TODO: Temp
+	offset = {
+		y = 4
+		trigger = {
+			OR = {
+				original_tag = MIT
+				original_tag = OST
+				original_tag = WGA
+			}
+		}
+	}
+
+	###	###	###
+	#	#	# #
+	 #	# #	###
+	  #	# #	# #
+	###	###	# #
+	offset = {
+		x = 22
+		trigger = {
+			original_tag = SGA
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = SGA_continue_trajectory
+					has_completed_focus = SGA_reformist_man
+				}
+			}
+		}
+	}
+	offset = {
+		x = 18
+		trigger = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				original_tag = SGA
+				has_completed_focus = SGA_continue_trajectory
+			}
+			else = {
+				always = no
+			}
+		}
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	bypass_if_unavailable = yes
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	completion_reward = {
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_0
+			amount = 5000
+			producer = GER
+		}
+		custom_effect_tooltip = schutztruppe_upgrade_tt
+		upgrade_schutztruppe_core_attack = yes
+		upgrade_schutztruppe_core_defense = yes
+	}
+}
+
+shared_focus = { # ← Military branch off
+	id = AFRIKA_more_truppe # More Truppe!
+	icon = GFX_
+	cost = 5
+	prerequisite = {
+		focus = AFRIKA_die_schutztruppe
+		focus = AFRIKA_fatherland_instructors
+	}
+	relative_position_id = AFRIKA_die_schutztruppe
+	x = 2
+	y = 1
+
+	offset = {
+		x = -1
+		trigger = {
+			original_tag = MIT
+		}
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	bypass_if_unavailable = yes
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	completion_reward = {
+		custom_effect_tooltip = schutztruppe_upgrade_tt
+		upgrade_schutztruppe_manpower = yes
+	}
+}
+
+shared_focus = { # MIT can't see this one
+	id = AFRIKA_even_more_truppe # Even More Truppe!!!
+	icon = GFX_
+	cost = 5
+	prerequisite = {
+		focus = AFRIKA_more_truppe
+	}
+	relative_position_id = AFRIKA_more_truppe
+	x = 0
+	y = 1
+
+	allow_branch = {
+		OR = {
+			original_tag = OST
+			original_tag = WGA
+			original_tag = SGA
+		}
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	bypass_if_unavailable = yes
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	completion_reward = {
+		custom_effect_tooltip = schutztruppe_upgrade_tt
+		upgrade_schutztruppe_manpower = yes
+	}
+}
+
+shared_focus = { # Only SGA can see this one
+	id = AFRIKA_maximum_truppe # MAXIMUM TRUPPE!!!
+	icon = GFX_
+	cost = 5
+	prerequisite = {
+		focus = AFRIKA_even_more_truppe
+	}
+	relative_position_id = AFRIKA_even_more_truppe
+	x = 0
+	y = 1
+
+	allow_branch = {
+		original_tag = SGA
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	bypass_if_unavailable = yes
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	completion_reward = {
+		custom_effect_tooltip = schutztruppe_upgrade_tt
+		upgrade_schutztruppe_manpower = yes
+	}
+}
+
+shared_focus = { # ← Import branch off
+	id = AFRIKA_small_arms_imports
+	icon = GFX_
+	cost = 5
+	prerequisite = {
+		focus = AFRIKA_die_schutztruppe
+	}
+	relative_position_id = AFRIKA_die_schutztruppe
+	x = -1
+	y = 1
+
+	bypass_if_unavailable = yes
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	completion_reward = {
+		unlock_decision_category_tooltip = deutsch_afrika_military_imports_category
+		unlock_decision_tooltip = deutsch_afrika_import_small_arms
+	}
+}
+
+shared_focus = {
+	id = AFRIKA_widen_scope
+	icon = GFX_
+	cost = 10
+	prerequisite = {
+		focus = AFRIKA_small_arms_imports
+	}
+	relative_position_id = AFRIKA_small_arms_imports
+	mutually_exclusive = {
+		focus = AFRIKA_focus_scope
+	}
+	x = -1
+	y = 1
+
+	completion_reward = {
+		custom_effect_tooltip = AFRIKA_widen_scope_tt
+	}
+}
+
+shared_focus = {
+	id = AFRIKA_focus_scope
+	icon = GFX_
+	cost = 5
+	prerequisite = {
+		focus = AFRIKA_small_arms_imports
+	}
+	relative_position_id = AFRIKA_small_arms_imports
+	mutually_exclusive = {
+		focus = AFRIKA_widen_scope
+	}
+	x = 1
+	y = 1
+
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	completion_reward = {
+		# ← Import only from Germany but make shipments have more guns and better guns instead of inf_eq_0
+	}
+}
+
+shared_focus = {
+	id = AFRIKA_howitzers
+	icon = GFX_
+	cost = 10
+	prerequisite = {
+		focus = AFRIKA_widen_scope
+		focus = AFRIKA_focus_scope
+	}
+	relative_position_id = AFRIKA_widen_scope
+	x = 1
+	y = 1
+
+	completion_reward = {
+		# ← Import arty, if went AFRIKA_widen_Scope then make it cheap arty you can import from any where if AFRIKA_focus_scope make it only from Germany but good arty
+	}
+}
+
+
+
+###	###	###	###	  ### ### ###
+#	# #	#	#	  # # # # #
+ #	###	###	#	  # # ###  #
+  #	#	#	#	  # # #		#
+###	#	###	###	  ### #	  ###
+
+shared_focus = {
+	id = AFRIKA_fatherland_instructors
+	icon = GFX_
+	cost = 5
+	relative_position_id = AFRIKA_die_schutztruppe
+	x = 4
+	y = 0
+
+	offset = {
+		x = -2
+		trigger = {
+			original_tag = MIT
+		}
+	}
+
+	bypass_if_unavailable = yes
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	completion_reward = {
+		custom_effect_tooltip = schutztruppe_upgrade_tt
+		upgrade_schutztruppe_experience_gain_army = yes
+	}
+}
+
+shared_focus = {
+	id = AFRIKA_war_academy
+	icon = GFX_
+	cost = 10
+	prerequisite = {
+		focus = AFRIKA_fatherland_instructors
+	}
+	relative_position_id = AFRIKA_fatherland_instructors
+	x = 2
+	y = 1
+
+	bypass_if_unavailable = yes
+	available = {
+		OR = {
+			is_subject_of = GER
+			AND = {
+				has_country_flag = active_full_afrikan_uprising
+				has_war = yes
+			}
+		}
+	}
+
+	text_icon = AFRIKA_GER_focus_style
+
+	completion_reward = {
+		# ← Army xp + add new spirit called "An Afrikan Army" that gives some basic buffs to div speed and breakthrough
+		army_experience = 50
+		custom_effect_tooltip = schutztruppe_upgrade_tt
+		upgrade_schutztruppe_experience_gain_army = yes
+		if = {
+			limit = {
+				original_tag = SGA
+			}
+			custom_effect_tooltip = CHL_skip_one_line_tt
+			add_ideas = SGA_hermann_ehrhardt_idea
+		}
+	}
+}
+
+shared_focus = {
+	id = AFRIKA_mobile_warfare # The Ways of New
+	icon = GFX_
+	cost = 10
+	prerequisite = {
+		focus = AFRIKA_war_academy
+	}
+	relative_position_id = AFRIKA_war_academy
+	mutually_exclusive = {
+		focus = AFRIKA_superior_firepower
+		focus = AFRIKA_grand_battleplan
+	}
+	x = -2
+	y = 1
+
+	# available = {
+	# 	OR = {
+	# 		is_subject_of = GER
+	# 		AND = {
+	# 			has_country_flag = active_full_afrikan_uprising
+	# 			has_war = yes
+	# 		}
+	# 	}
+	# }
+
+	completion_reward = {
+		# ← Unlocks first mobile warfare doctrine
+		# upgrades "An Afrikan Army" with mobile warfare based stats
+		# if already has doctrine give 100 xp
+		# if already has another doctrine give 100 xp and switch
+		add_doctrine_cost_reduction = {
+			cost_reduction = 1
+			uses = 1
+			category = cat_mobile_warfare
+		}
+	}
+}
+
+shared_focus = {
+	id = AFRIKA_superior_firepower # The Ways of Prussia
+	icon = GFX_
+	cost = 10
+	prerequisite = {
+		focus = AFRIKA_war_academy
+	}
+	relative_position_id = AFRIKA_war_academy
+	mutually_exclusive = {
+		focus = AFRIKA_mobile_warfare
+		focus = AFRIKA_grand_battleplan
+	}
+	x = 0
+	y = 1
+
+	# available = {
+	# 	OR = {
+	# 		is_subject_of = GER
+	# 		AND = {
+	# 			has_country_flag = active_full_afrikan_uprising
+	# 			has_war = yes
+	# 		}
+	# 	}
+	# }
+
+	completion_reward = {
+		# ← Unlocks first superior firepower doctrine
+		# upgrades "An Afrikan Army" with superior firepower based stats
+		# if already has doctrine give 100 xp
+		# if already has another doctrine give 100 xp and switch
+		add_doctrine_cost_reduction = {
+			cost_reduction = 1
+			uses = 1
+			category = cat_superior_firepower
+		}
+	}
+}
+
+shared_focus = {
+	id = AFRIKA_grand_battleplan # The Ways of Old
+	icon = GFX_
+	cost = 10
+	prerequisite = {
+		focus = AFRIKA_war_academy
+	}
+	relative_position_id = AFRIKA_war_academy
+	mutually_exclusive = {
+		focus = AFRIKA_mobile_warfare
+		focus = AFRIKA_superior_firepower
+	}
+	x = 2
+	y = 1
+
+	# available = {
+	# 	OR = {
+	# 		is_subject_of = GER
+	# 		AND = {
+	# 			has_country_flag = active_full_afrikan_uprising
+	# 			has_war = yes
+	# 		}
+	# 	}
+	# }
+
+	completion_reward = {
+		# ← Unlocks first grand battleplan doctrine
+		# upgrades "An Afrikan Army" with grand battleplan based stats
+		# if already has doctrine give 100 xp
+		# if already has another doctrine give 100 xp and switch
+		add_doctrine_cost_reduction = {
+			cost_reduction = 1
+			uses = 1
+			category = cat_grand_battle_plan
+		}
+	}
+}
+
+joint_focus = {
+	id = AFRIKA_the_end_times
+	icon = GFX_
+	cost = 5
+	relative_position_id = AFRIKA_die_schutztruppe
+	x = 2
+	y = 5
+
+	text_icon = AFRIKA_GER_collapsed_focus_style
+
+	offset = {
+		x = -1
+		trigger = {
+			original_tag = MIT
+		}
+	}
+
+	allow_branch = {
+		NOT = { is_subject_of = GER }
+	}
+
+	available = {
+		NOT = {
+			is_subject_of = GER
+		}
+	}
+
+	completion_reward_joint_originator = {
+		if = {
+			limit = {
+				is_faction_leader = yes
+			}
+			add_ideas = AFRIKA_deutsch_afrika_leader
+		}
+		if = {
+			limit = {
+				is_faction_leader = no
+			}
+			add_ideas = AFRIKA_deutsch_afrika
+		}
+	}
+
+	completion_reward_joint_member = {
+		if = {
+			limit = {
+				is_faction_leader = yes
+			}
+			add_ideas = AFRIKA_deutsch_afrika_leader
+		}
+		if = {
+			limit = {
+				is_faction_leader = no
+			}
+			add_ideas = AFRIKA_deutsch_afrika
+		}
+	}
+}

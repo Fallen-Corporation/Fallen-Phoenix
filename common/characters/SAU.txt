@@ -1,0 +1,28 @@
+characters={
+	SAU_rashid_ali_algaylani={
+		name=SAU_rashid_ali_algaylani
+		portraits={
+			civilian={
+				large="GFX_portrait_SAU_rashid_gaylani"
+			}
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	SAU_communist_junta={
+		name=SAU_communist_junta
+		portraits={
+			civilian={
+				large="gfx/leaders/SAU/SAU_communist_junta.png"
+			}
+		}
+		country_leader={
+			ideology=national_communism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

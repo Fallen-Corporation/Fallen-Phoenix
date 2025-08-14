@@ -1,0 +1,30 @@
+state = {
+	id = 885
+	name = STATE_885
+	
+	manpower = 348550 # Was 275000 # Was 550000
+	state_category = pastoral
+
+	history = {
+		owner = CG9
+		add_core_of = CG9
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG9
+		}
+
+		victory_points = {
+			13646 1 # Wau
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1953 10908 13641 13646 13647
+	}
+
+	local_supplies = 0.0
+}

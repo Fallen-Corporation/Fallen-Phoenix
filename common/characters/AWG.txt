@@ -1,0 +1,30 @@
+characters={
+	AWG_William_Z_Foster ={
+		name= "William Z. Foster"
+		portraits={
+			civilian={
+				large="gfx/leaders/AWG/AWG_William_Foster.png"
+			}
+		}
+		country_leader={
+			ideology=radical_socialist_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+	}
+	AWG_Industrial_Workers_World ={
+		name= "Industrial Workers Council"
+		portraits={
+			civilian={
+				large="gfx/leaders/AWG/AWG_IWW_Council.png"
+			}
+		}
+		country_leader={
+			ideology=radical_socialist_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+	}
+}

@@ -1,0 +1,31 @@
+state = {
+	id = 546
+	name = STATE_546
+
+	manpower = 763133 # Was 5299000
+	state_category = rural
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TZN
+		set_variable = {
+			var = THIS.revolt_country
+			value = TZN
+		}
+
+		victory_points = {
+			10932 1 # Mwanza
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		10932
+	}
+
+	local_supplies = 0.0
+}

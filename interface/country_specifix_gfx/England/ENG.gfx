@@ -1,0 +1,20 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_idea_ENG_scottish_resistance"
+		texturefile = "gfx/interface/ideas/ENG/ENG_scottish_resistance.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_ENG_Japanese_Military_Cooperation"
+		texturefile = "gfx/interface/ideas/ENG/ENG_Japanese_Military_Cooperation.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_ENG_Party_Disagreement"
+		texturefile = "gfx/interface/ideas/ENG/ENG_Party_Disagreement.png"
+	}
+	SpriteType = {
+		name = "GFX_idea_ENG_Christian_Resistance"
+		texturefile = "gfx/interface/ideas/ENG/ENG_Christian_Resistance.png"
+	}
+	
+}

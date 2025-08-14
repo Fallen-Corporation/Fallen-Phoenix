@@ -1,0 +1,52 @@
+﻿#!gfx:interface\country_specifix_gfx\russia\RUS_goals.gfx
+#!gfx:interface\country_specifix_gfx\russia\RUS_goals_shine.gfx
+focus_tree = {
+	id = russian_okhrana_postcw_focus
+	country = {
+		factor = 0
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1500 }
+
+	focus = {
+		id = SOV_our_victory
+		icon = GFX_goal_RUS_sunrise_over_moscow
+		x = 8
+		y = 0
+		cost = 2
+
+		available = {
+
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_the_council
+		icon = GFX_goal_RUS_sunrise_over_moscow
+		x = -3
+		y = 1
+		cost = 5
+		prerequisite = { focus = SOV_our_victory }
+		relative_position_id = SOV_our_victory
+
+		available = {
+
+		}
+
+		completion_reward = {
+			create_faction = SOV_OKR_COO
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	
+}

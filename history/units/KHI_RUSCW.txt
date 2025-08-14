@@ -1,0 +1,44 @@
+division_template = {
+	name = "Sulton qo'riqchisi"
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+	}
+}
+
+units = {
+	division= {
+		division_template = "Sulton qo'riqchisi"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12456
+	}
+	division= {
+		division_template = "Sulton qo'riqchisi"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 10435
+	}
+	division= {
+			division_template = "Sulton qo'riqchisi"	
+			start_experience_factor = 0.3
+			start_equipment_factor = 1
+			location = 4488
+	}
+	division= {
+		division_template = "Sulton qo'riqchisi"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 12471
+	}
+	division= {
+		division_template = "Sulton qo'riqchisi"	
+		start_experience_factor = 0.3
+		start_equipment_factor = 1
+		location = 1576
+	}
+}

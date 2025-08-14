@@ -1,0 +1,277 @@
+add_namespace = South_East_Asia
+add_namespace = South_East_Asia_News
+
+country_event = { #war-starts
+	id = South_East_Asia.1
+	title = South_East_Asia.1.t
+	desc = South_East_Asia.1.d
+	picture = GFX_report_event_german_volunteers
+	
+	fire_only_once = yes
+
+	trigger = {
+		date > 1932.09.01
+		TAG = PRV
+	}
+
+	immediate = {
+		hidden_effect = {
+			GXC = {
+				leave_faction = yes
+			}
+			PRV = {
+				declare_war_on = {
+					target = VIN
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = SIA
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = CAM
+					type = annex_everything
+				}
+				division_template = {
+					name = "Indochinese Liberation Volunteers"
+					priority = 1
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+					}
+				}
+				671 = {
+					create_unit = {
+						division = "name = \"Indochinese Liberation Volunteers\" division_template = \"Indochinese Liberation Volunteers\" start_experience_factor = 0.5"
+						owner = PRV
+						count = 5
+					}
+				}
+			}
+			GXC = {
+				create_faction = "IndoChinese Liberation League"
+				add_to_war = {
+					targeted_alliance = PRV
+					enemy = VIN
+					hostility_reason = asked_to_join
+				}
+				add_to_war = {
+					targeted_alliance = PRV
+					enemy = SIA
+					hostility_reason = asked_to_join
+				}
+				add_to_war = {
+					targeted_alliance = PRV
+					enemy = CAM
+					hostility_reason = asked_to_join
+				}
+			}
+			SIA = {
+				create_faction = "East Asian Protection Pact"
+			}
+			news_event = South_East_Asia_News.1
+			set_global_flag = Indochina_war
+			SIA = {
+				add_ideas = indochinesewar
+			}
+			GXC = {
+				add_ideas = indochinesewar
+			}	
+			VIN = {
+				add_ideas = indochinesewar
+			}
+			PRV = {
+				add_ideas = indochinesewar
+			}
+			CAM = {
+				add_ideas = indochinesewar
+			}
+		}
+	}
+	
+	option = {
+		name = South_East_Asia.1.e
+		
+	}
+}
+
+news_event = { #EAST-ASIAN WAR HAPPENS
+	id = South_East_Asia_News.1
+	title = South_East_Asia_News.1.t
+	desc = South_East_Asia_News.1.d
+	picture = GFX_report_event_german_volunteers
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	trigger = {
+	
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = South_East_Asia_News.1.e
+		
+	}
+}
+
+country_event = { #Commies PEACEDEAL
+	id = South_East_Asia.2
+	title = South_East_Asia.2.t
+	desc = South_East_Asia.2.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = no
+	fire_only_once = yes
+
+	trigger = {
+		TAG = GXC
+		has_global_flag = Indochina_war
+		OR = {
+			SIA = {
+				surrender_progress > 0.25
+			}
+			AND = {
+				NOT = {
+					670 = {
+						is_controlled_by = SIA
+					}
+					1115 = {
+						is_controlled_by = SIA
+					}
+					286 = {
+						is_controlled_by = SIA
+					}
+					741 = {
+						is_controlled_by = SIA
+					}
+					1026 = {
+						is_controlled_by = SIA
+					}
+				}
+			}
+		}
+		
+	}
+ 
+	immediate = {
+		clr_global_flag = Indochina_war
+		white_peace = SIA
+		SIA = {
+			dismantle_faction = yes
+		}
+		GXC = {
+			dismantle_faction = yes
+			JAP = { add_to_faction = GXC }
+			JAP = { add_to_faction = PRV }
+		}
+		SIA = {
+				remove_ideas = indochinesewar
+			}
+			GXC = {
+				remove_ideas = indochinesewar
+			}	
+			VIN = {
+				remove_ideas = indochinesewar
+			}
+			PRV = {
+				remove_ideas = indochinesewar
+			}
+			CAM = {
+				remove_ideas = indochinesewar
+			}
+	}
+	
+	option = {
+		name = South_East_Asia.2.e
+		every_state = {
+			limit = {
+				OR = {
+					is_owned_by = SIA
+					is_owned_by = VIN
+					is_owned_by = CAM
+				}
+				OR = {
+					is_in_array = {
+						array = PRV.possiblecores
+						value = THIS.id
+					}
+					is_core_of = PRV
+				}
+			}
+			transfer_state_to = PRV
+		}
+	}
+}
+country_event = { #SIAM PEACEDEAL
+	id = South_East_Asia.3
+	title = South_East_Asia.3.t
+	desc = South_East_Asia.3.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = no
+	fire_only_once = yes
+
+	trigger = {
+		TAG = SIA
+		has_global_flag = Indochina_war
+		PRV = {
+			has_capitulated = yes
+		}
+	}
+
+	immediate = {
+		clr_global_flag = Indochina_war
+		white_peace = GXC
+		SIA = {
+			dismantle_faction = yes
+		}
+		GXC = {
+			dismantle_faction = yes
+			JAP = { add_to_faction = GXC }
+			JAP = { add_to_faction = PRV }
+		}
+			SIA = {
+				remove_ideas = indochinesewar
+			}
+			GXC = {
+				remove_ideas = indochinesewar
+			}	
+			VIN = {
+				remove_ideas = indochinesewar
+			}
+			PRV = {
+				remove_ideas = indochinesewar
+			}
+			CAM = {
+				remove_ideas = indochinesewar
+			}
+	}
+	
+	option = {
+		name = South_East_Asia.3.e
+		every_state = {
+			limit = {
+				is_owned_by = PRV
+				OR = {
+					is_in_array = {
+						array = VIN.possiblecores
+						value = THIS.id
+					}
+					is_core_of = VIN
+				}
+			}
+			transfer_state_to = VIN
+		}
+	}
+}

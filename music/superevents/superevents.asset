@@ -1,0 +1,30 @@
+music = {
+	name = "American_Civil_War"
+	file = "American_Civil_War.ogg"
+	volume = 1
+}
+music = {
+	name = "American_Socialist_Unification"
+	file = "American_Socialist_Unification.ogg"
+	volume = 1
+}
+music = {
+	name = "Legion_Unification"
+	file = "Legion_Unification.ogg"
+	volume = 1
+}
+music = {
+	name = "Federal_Unification"
+	file = "Federal_Unification.ogg"
+	volume = 1
+}
+music = {
+	name = "American_National_Communists_Unification"
+	file = "American_National_Communists_Unification.ogg"
+	volume = 1
+}
+music = {
+	name = "Longist_Unification"
+	file = "Longist_Unification.ogg"
+	volume = 1
+}

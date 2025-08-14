@@ -1,0 +1,65 @@
+﻿capital = 48
+731 = {
+	possible_core = yes
+}
+1146 = {
+	possible_core = yes
+}
+#TROOPS
+oob = "BUL_1936" #VANILLA & DLC
+
+add_ideas = {
+	victory_in_the_sgtwbul
+	limited_conscription
+}
+
+if = {
+	limit = { has_dlc = "By Blood Alone" }
+		set_air_oob = "BUL_1936_air_bba"
+	else = {
+		set_air_oob = "BUL_1936_air_legacy"
+	}
+}
+recruit_character = BUL_ferdinand_i
+
+set_politics = {
+	ruling_party = authoritarian_democracy
+	last_election = "1928.1.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+set_popularities = {
+	national_socialism = 0
+	extreme_nationalism = 6
+	despotism = 10
+	authoritarian_democracy = 18
+	conservative_democracy = 16 
+	liberal_democracy = 18
+	socialism = 16
+	radical_socialist = 10
+	communism = 6
+	national_communism = 0
+}
+
+set_technology = { #VANILLA & DLC
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	fuel_silos = 1
+	basic_train = 1
+	tech_mountaineers = 1
+}
+if = {
+	limit = {
+		NOT = {
+			has_dlc = "By Blood Alone"
+		}
+	}
+	set_technology = {
+		early_fighter = 1
+	}
+}

@@ -1,0 +1,386 @@
+﻿add_namespace = canada_event
+
+# Debate Over America
+country_event = {
+	id = canada_event.1
+	title = canada_event.1.t
+	desc = canada_event.1.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# The United States has leeched off us for long enough
+	option = {
+		name = canada_event.1.a
+		set_country_flag = CAN_event_1a
+		trigger = {}
+		
+		add_popularity = {
+			ideology = conservative_democracy
+			popularity = 0.05
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# The Americans are our ally; The BIN betrays none of their brothers
+	option = {
+		name = canada_event.1.b
+		set_country_flag = CAN_event_1b
+		trigger = {}
+		
+		add_popularity = {
+			ideology = liberal_democracy
+			popularity = 0.05
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+# Quebec Question
+country_event = {
+	id = canada_event.2
+	title = canada_event.2.t
+	desc = canada_event.2.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# Quebec shall be forced to see reason
+	option = {
+		name = canada_event.2.a
+		set_country_flag = CAN_event_2a
+		trigger = {}
+		
+		add_popularity = {
+			ideology = conservative_democracy
+			popularity = 0.06
+		}
+		swap_ideas = {
+			remove_idea = CAN_tensions_with_quebec
+			add_idea = CAN_tensions_with_quebec_2a
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# French Canadians deserve to be heard!
+	option = {
+		name = canada_event.2.b
+		set_country_flag = CAN_event_2b
+		trigger = {}
+		
+		add_popularity = {
+			ideology = liberal_democracy
+			popularity = 0.06
+		}
+		swap_ideas = {
+			remove_idea = CAN_tensions_with_quebec
+			add_idea = CAN_tensions_with_quebec_2b
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	after = {
+		country_event = {
+			id = canada_event.3
+			days = 14
+		}
+	}
+}
+# Whispers from Québec City
+country_event = {
+	id = canada_event.3
+	title = canada_event.3.t
+	desc = canada_event.3.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# Never another conscriptions crisis!
+	option = {
+		name = canada_event.3.a
+		set_country_flag = CAN_event_3a
+		trigger = {}
+		
+		add_popularity = {
+			ideology = conservative_democracy
+			popularity = 0.04
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# Anything for a victory…
+	option = {
+		name = canada_event.3.b
+		set_country_flag = CAN_event_3b
+		trigger = {}
+		
+		add_popularity = {
+			ideology = liberal_democracy
+			popularity = 0.06
+		}
+		if = {
+			limit = { has_idea = CAN_tensions_with_quebec_2b }
+			swap_ideas = {
+				remove_idea = CAN_tensions_with_quebec_2b
+				add_idea = CAN_tensions_with_quebec_2b_3b
+			}
+		}
+		else_if = {
+			limit = { has_idea = CAN_tensions_with_quebec_2a }
+			swap_ideas = {
+				remove_idea = CAN_tensions_with_quebec_2a
+				add_idea = CAN_tensions_with_quebec_2a_3b
+			}
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+# Place within the Old Order
+country_event = {
+	id = canada_event.4
+	title = canada_event.4.t
+	desc = canada_event.4.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# The BIN’s purpose is to liberate England only
+	option = {
+		name = canada_event.4.a
+		set_country_flag = CAN_event_4a
+		trigger = {}
+		
+		add_popularity = {
+			ideology = conservative_democracy
+			popularity = 0.02
+		}
+		custom_effect_tooltip = CAN_event_4a
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# We will not leave our mother nation behind!
+	option = {
+		name = canada_event.4.b
+		set_country_flag = CAN_event_4b
+		trigger = {}
+		
+		add_popularity = {
+			ideology = liberal_democracy
+			popularity = 0.05
+		}
+		custom_effect_tooltip = CAN_event_4b
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+# Immigration Debate
+country_event = {
+	id = canada_event.5
+	title = canada_event.5.t
+	desc = canada_event.5.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# We will safeguard our citizens!
+	option = {
+		name = canada_event.5.a
+		set_country_flag = CAN_event_5a
+		trigger = {}
+		
+		swap_ideas = {
+			remove_idea = CAN_refugees_of_terror
+			add_idea = CAN_locked_nation
+		}
+
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# We will let the educated ones in
+	option = {
+		name = canada_event.5.b
+		set_country_flag = CAN_event_5b
+		trigger = {}
+		
+		swap_ideas = {
+			remove_idea = CAN_refugees_of_terror
+			add_idea = CAN_refugees_of_terror_5b
+		}
+		
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# Canada shall protect those who cannot protect themselves
+	option = {
+		name = canada_event.5.c
+		set_country_flag = CAN_event_5c
+		trigger = {}
+		
+		swap_ideas = {
+			remove_idea = CAN_refugees_of_terror
+			add_idea = CAN_refugees_of_terror_5c
+		}
+		add_popularity = {
+			ideology = liberal_democracy
+			popularity = 0.04
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+# American Welfare Bill
+country_event = {
+	id = canada_event.6
+	title = canada_event.6.t
+	desc = canada_event.6.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# By majority vote Bill I passes
+	option = {
+		name = canada_event.6.a
+		set_country_flag = CAN_event_6a
+		trigger = {}
+		
+		add_political_power =-100
+		every_owned_state = {
+			limit = { is_core_of = USA }
+			add_resistance = -20
+			add_compliance = -15
+			add_dynamic_modifier = {
+				modifier = CAN_separate_welfare
+			}
+		}
+
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# By majority vote, Bill II passes
+	option = {
+		name = canada_event.6.b
+		set_country_flag = CAN_event_6b
+		trigger = {}
+		
+		add_political_power =-100
+		every_owned_state = {
+			limit = { is_core_of = USA }
+			add_resistance = 50
+			add_compliance = 5
+			add_dynamic_modifier = {
+				modifier = CAN_unified_welfare
+			}
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+# Canada Stands With Us - FIRES FOR LOYAL AST
+country_event = {
+	id = canada_event.7
+	title = canada_event.7.t
+	desc = canada_event.7.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# With Canada’s help, we will unite the nation again.
+	option = {
+		name = canada_event.7.a
+		set_country_flag = CAN_event_7a
+		trigger = {}
+		
+		add_stability = 0.1
+		add_war_support = 0.05
+
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+# Canada Stands With Us - FIRES FOR EVIL AST
+country_event = {
+	id = canada_event.8
+	title = canada_event.8.t
+	desc = canada_event.8.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# The revolution is not so easily washed away.
+	option = {
+		name = canada_event.8.a
+		set_country_flag = CAN_event_8a
+		trigger = { is_communist = yes }
+
+		ai_chance = {
+			base = 10
+		}
+	}
+	# Asia will be free of Imperialism; Canadian or British, does not matter.
+	option = {
+		name = canada_event.8.b
+		set_country_flag = CAN_event_8b
+		trigger = { is_communist = no }
+
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	after = {
+		add_opinion_modifier = {
+			target = CAN
+			modifier = CAN_canada_stands_with_the_central_government
+		}
+	}
+}

@@ -1,0 +1,14 @@
+add_namespace = extra_news
+
+news_event = {
+	id = extra_news.1
+	title = extra_news.1.t
+	desc = extra_news.1.d
+	picture = GFX_report_event_GRE_smrna_fire
+	major = yes
+	 
+	is_triggered_only = yes
+	option = {
+	   name = extra_news.1.a
+	}
+}

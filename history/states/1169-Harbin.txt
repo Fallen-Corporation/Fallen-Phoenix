@@ -1,0 +1,25 @@
+state={
+	id=1169
+	name="STATE_1169"
+
+	history={
+		owner = MAN
+		add_core_of = MAN
+		add_core_of = FNG
+		buildings = {
+			infrastructure = 3
+            arms_factory = 1
+			industrial_complex = 1
+		}
+
+	}
+
+	provinces={
+		10433 7652
+	}
+	manpower=1978191
+	buildings_max_level_factor=1.000
+	state_category=large_town
+
+	local_supplies=0.0 
+}

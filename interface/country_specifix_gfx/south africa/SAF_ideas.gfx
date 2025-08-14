@@ -1,0 +1,16 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_SAF_boer_domination_icon"
+		texturefile = "gfx/interface/ideas/SAF/SAF_boer_domination.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SAF_political_breakdown_icon"
+		texturefile = "gfx/interface/ideas/SAF/SAF_political_breakdown.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SAF_african_resistance_icon"
+		texturefile = "gfx/interface/ideas/SAF/SAF_african_resistance.png"
+	}
+}

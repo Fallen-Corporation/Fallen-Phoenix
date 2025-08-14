@@ -1,0 +1,23 @@
+characters={
+	ALB_Fan_Stilian_Noli={
+		name=ALB_Fan_Stilian_Noli
+		portraits={
+			civilian={
+				large="gfx/leaders/ALB/ALB_Fan_Stilian_Noli.png"
+			}
+		}
+		country_leader={
+			ideology=liberal_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	ALB_Boris_III={
+		name=ALB_Boris_III
+		portraits={
+			civilian={
+				large="gfx/leaders/ALB/ALB_Boris_III.png"
+			}
+		}
+	}
+}

@@ -1,0 +1,65 @@
+FRA_struggle_of_power = {
+	initial_value = 0
+	left_side = FRA_Jacques_Arthuys_support
+	right_side = FRA_Edouard_Berth_support #Édouard Berth
+	decision_category = FRA_death_of_valois
+	range = {
+		id = FRA_nooneiswinning
+		min = -0.2
+		max = 0.2
+		modifier = {
+			custom_modifier_tooltip = TSgurtingithink
+		}
+	}
+	side = {
+		id = FRA_Jacques_Arthuys_support
+		icon = GFX_bop_Jacques_Arthuys
+		range = {
+			id = FRA_Jacques_Arthuys_support_left_side_heavy
+			min = -1
+			max = -0.8
+			modifier = {
+				custom_modifier_tooltip = TSgurts
+			}
+		}
+		range = {
+			id = FRA_Jacques_Arthuys_support_left_side_light
+			min = -0.8
+			max = -0.2
+			modifier = {
+				custom_modifier_tooltip = TSgurts
+			}
+		}
+	}
+	side = {
+		id = FRA_Edouard_Berth_support
+		icon = GFX_bop_Edouard_Berth
+		range = {
+			id = FRA_Edouard_Berth_support_right_side_light
+			min = 0.2
+			max = 0.8
+			modifier = {
+				custom_modifier_tooltip = TSdontgurt
+			}
+		}
+		range = {
+			id = FRA_Edouard_Berth_support_right_side_heavy
+			min = 0.8
+			max = 1
+			modifier = {
+				custom_modifier_tooltip = TSdontgurt
+			}
+		}
+	}
+	
+	
+}
+
+#modifier = {	
+#	neutrality_drift = 0.15
+#	drift_defence_factor = 0.1
+#	 war_support_factor = -0.15
+#	stability_factor = 0.10
+#	political_power_factor = 0.10
+#	
+#}

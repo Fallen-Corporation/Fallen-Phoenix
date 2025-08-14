@@ -1,0 +1,23 @@
+state = {
+	id = 1189
+	name = STATE_1189
+
+	manpower = 8343
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = LBA
+		add_core_of = LBA
+
+		buildings = {
+			infrastructure = 0
+		}
+	}
+
+	provinces = {
+		1057 1143 4191 10869 10104 10907 12733 12816
+	}
+
+	local_supplies = 0.0
+}

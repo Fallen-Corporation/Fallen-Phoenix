@@ -1,0 +1,13 @@
+yugoslavia_debug_category = {
+        
+        priority = 10
+
+        allowed = {
+                is_debug = yes
+				tag = YUG
+         }
+         visible = {
+                is_ai = no
+				tag = YUG
+         }
+}

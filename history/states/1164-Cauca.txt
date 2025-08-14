@@ -1,0 +1,24 @@
+state = {
+	id = 1164
+	name = STATE_1164
+
+	manpower = 658800
+
+	state_category  = pastoral
+
+	history = {
+		owner = COL
+		add_core_of = COL
+		set_demilitarized_zone = yes
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		7936 13512 2079 10993 13532 7991 10846
+	}
+
+	local_supplies = 0.0
+}

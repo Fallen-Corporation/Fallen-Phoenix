@@ -1,0 +1,345 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "SOV_JUNTA_SIB_container"
+		position = { x = 0 y = 0 }
+		size = { width = 540 height= 310 } 
+
+		iconType = {
+			name = "SOV_JUNTASIB_bg"
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_bg"
+			position = { x = 0 y = 0 }
+		}
+
+
+		buttonType = {
+			name = "SOV_JUNTASIB_reg1_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region1"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg2_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region2"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg3_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region3"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg4_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region4"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg5_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region5"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg6_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region6"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg7_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region7"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg8_uncontrolled"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region8"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 1
+			scale = 1
+		}
+
+
+
+
+		buttonType = {
+			name = "SOV_JUNTASIB_reg1"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region1"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region2"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region3"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg4"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region4"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg5"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region5"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg6"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region6"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg7"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region7"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg8"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region8"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 2
+			scale = 1
+		}
+
+		buttonType = {
+			name = "SOV_JUNTASIB_reg1_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region1"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg2_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region2"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg3_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region3"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg4_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region4"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg5_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region5"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg6_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region6"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg7_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region7"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg8_esc2"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region8"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 3
+			scale = 1
+		}
+
+
+
+		buttonType = {
+			name = "SOV_JUNTASIB_reg1_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region1"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg2_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region2"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg3_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region3"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg4_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region4"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg5_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region5"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg6_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region6"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg7_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region7"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+		buttonType = {
+			name = "SOV_JUNTASIB_reg8_esc3"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_SOV_decisions_JUNTA_SIB_region8"
+			clicksound = click_open
+			clicksound = click_default
+			Orientation = top
+			frame = 4
+			scale = 1
+		}
+
+	}
+}

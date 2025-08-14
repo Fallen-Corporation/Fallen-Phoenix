@@ -1,0 +1,37 @@
+state = {
+	id = 890
+	name = STATE_890
+
+	manpower = 847674 # Was 1103760 # Was 710035
+	state_category = pastoral
+	resources = {
+		rubber = 3
+	}
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG5
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG5
+		}
+
+		victory_points = {
+			7161 2 # Kasongo
+		}
+		victory_points = {
+			10766 1 # Kindu
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		4941 7161 10766 12907
+	}
+
+	local_supplies = 0.0
+}

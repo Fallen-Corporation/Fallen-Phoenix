@@ -1,0 +1,17 @@
+characters = {
+	WGA_theodor_seitz = {
+		name = WGA_theodor_seitz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_WGA_theodor_seitz
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			# traits = {
+			# 	great_war_hero
+			# }
+			expire = 1949.3.28
+		}
+	}
+}

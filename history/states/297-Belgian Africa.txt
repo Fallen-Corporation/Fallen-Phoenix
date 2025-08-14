@@ -1,0 +1,33 @@
+state = {
+	id = 297
+	name = STATE_297 # Mbini
+
+	manpower = 167000 # Was 185000	
+	state_category = enclave
+
+	history = {
+		owner = KSP
+		add_core_of = CA2
+		set_variable = {
+			var = THIS.revolt_country
+			value = CA2
+		}
+
+		victory_points = {
+			8244 1 # Bata
+		}
+
+		buildings = {
+			infrastructure = 1
+			8244 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		8244
+	}
+
+	local_supplies = 0.0 
+}

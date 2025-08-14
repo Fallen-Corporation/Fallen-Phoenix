@@ -1,0 +1,31 @@
+state = {
+	id = 1200
+	name = STATE_1200
+
+	manpower = 604630
+	state_category = pastoral
+
+	history = {
+		owner = WAC
+		add_core_of = WAC
+		add_core_of = NG4
+		set_variable = {
+			var = THIS.revolt_country
+			value = NG4
+		}
+
+		victory_points = {
+			2025 1 # Bida
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		2025 12900
+	}
+
+	local_supplies = 2.0
+}

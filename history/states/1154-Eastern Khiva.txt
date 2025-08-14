@@ -1,0 +1,25 @@
+state={
+	id=1154
+	name="STATE_1154"
+	provinces={
+		1576 1614 1479 12471 4488 4618 1721
+	}
+	history={
+		victory_points = {
+			1614 1 
+		}
+		owner = SOV
+		buildings = {
+			infrastructure = 1
+
+		}
+		add_core_of = SOV
+		add_core_of = KHI
+		add_core_of = TKS
+
+	}
+	manpower=134087
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+	state_category=rural
+}

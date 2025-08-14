@@ -1,0 +1,73 @@
+autonomy_state = {
+	id = oststaat
+	
+	default = yes
+	is_puppet = yes
+	
+	min_freedom_level = 0.4
+	
+	manpower_influence = 0.9
+	
+	rule = {
+		desc = "RULE_DESC_IS_A_SUBJECT"
+		
+		can_not_declare_war = no
+		can_decline_call_to_war = no
+		can_be_spymaster = no
+		contributes_operatives = yes
+		can_create_collaboration_government = yes
+	}
+	
+	modifier = {
+		peace_score_ratio_transferred_to_overlord = 0.15
+	}
+	
+	ai_subject_wants_higher = {
+		factor = 1.0
+	}
+	
+	ai_overlord_wants_lower = {
+		factor = 1.0
+	}
+
+	ai_overlord_wants_garrison = {
+		always = no
+	}
+
+	allowed = {
+		OR = {
+			original_tag = UKR
+			original_tag = POL
+			original_tag = BLR
+			original_tag = LIT
+			original_tag = LAT
+			original_tag = FIN
+		}
+		OVERLORD = { 
+			original_tag = GER 
+			
+		}
+	}
+
+	#ROOT is puppet - FROM is potential OVERLORD
+	use_for_peace_conference_weight = {
+		base = 0
+		modifier = {
+			add = 10
+			FROM = {
+				OR = {
+					has_wargoal_against = { target = ROOT type = puppet_wargoal_focus }
+					has_rule = can_puppet
+				}
+			}
+		}
+	}
+
+	can_take_level = {
+		always = no
+	}
+
+	can_lose_level = {
+		always = no
+	}
+}

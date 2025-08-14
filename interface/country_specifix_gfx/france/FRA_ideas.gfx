@@ -1,0 +1,155 @@
+spriteTypes = {	
+
+ # events
+ 
+	spriteType = {
+		name = "GFX_french_leader_chosen"
+		texturefile = "gfx/event_pictures/News_france_leader.dds"
+	}
+	spriteType = {
+		name = "GFX_french_leader_chosen_2"
+		texturefile = "gfx/event_pictures/News_france_leader_2.dds"
+	}
+	spriteType = {
+		name = "GFX_french_leader_chosen_3"
+		texturefile = "gfx/event_pictures/News_france_leader_3.dds"
+	}
+
+ #  DECISIONS
+	spriteType = {
+		name = "GFX_decision_send_the_EP"
+		texturefile = "gfx/interface/decisions/FRA/FRA_send_the_EP.png"
+	}
+	spriteType = {
+		name = "GFX_decision_help_allies_enomies"
+		texturefile = "gfx/interface/decisions/FRA/FRA_help_allies_enomies.png"
+	}
+ 
+ #  IDEAS
+ #  IDEAS
+ #  IDEAS
+ #  IDEAS
+ #  IDEAS 
+	spriteType = {
+		name = "GFX_idea_FRA_french_investement_idea"
+		texturefile = "gfx/interface/ideas/FRA/FRA_french_investements.png"
+	}
+	spriteType = {
+		name = "GFX_idea_french_poenix"
+		texturefile = "gfx/interface/ideas/french_poenix.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_breton_nationalism"
+		texturefile = "gfx/interface/ideas/FRA/FRA_breton_nationalism.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_algerian_region"
+		texturefile = "gfx/interface/ideas/FRA/FRA_algerian_region.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_ForeignLegions"
+		texturefile = "gfx/interface/ideas/FRA/FRA_ForeignLegions.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_motorizedidea"
+		texturefile = "gfx/interface/ideas/FRA/FRA_motorizedidea.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_the_army_of_the_Third_Empire"
+		texturefile = "gfx/interface/ideas/FRA/FRA_french_army.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_artilleryidea"
+		texturefile = "gfx/interface/ideas/FRA/FRA_artilleryidea.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_americanababy"
+		texturefile = "gfx/interface/ideas/FRA/FRA_americanababy.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_FRA_the_navy_of_the_Third_Empire"
+		texturefile = "gfx/interface/ideas/FRA/FRA_french_navy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_the_air_of_the_Third_Empire"
+		texturefile = "gfx/interface/ideas/FRA/FRA_french_air.png"
+	}
+	spriteType = {
+		name = "GFX_idea_french_poenix"
+		texturefile = "gfx/interface/ideas/french_poenix.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_entranched_nationalism"
+		texturefile = "gfx/interface/ideas/FRA/FRA_entranched_nationalism.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_south_communists"
+		texturefile = "gfx/interface/ideas/FRA/FRA_south_communists.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_carefully_manage_production"
+		texturefile = "gfx/interface/ideas/FRA/FRA_carefully_manage_production.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_RUS_collaboration"
+		texturefile = "gfx/interface/ideas/FRA/FRA_RUS_collaboration.png"
+	}
+	spriteType = {
+		name = "GFX_idea_FRA_the_failure_of_marseille"
+		texturefile = "gfx/interface/ideas/FRA/FRA_the_failure_of_marseille.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_FRA_france_fascist_party"
+		texturefile = "gfx/leaders/FRA/FRA_portrait_france_fascist_party.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Jacques_Doriot"
+		texturefile = "gfx/leaders/FRA/FRA_portrait_Jacques_Doriot.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Eugene_dolenclue"
+		texturefile = "gfx/leaders/FRA/FRA_portrait_Eugene_dolenclue.png"
+	}
+	spriteType = {
+		name = "GFX_portrait_Prince_Jean"
+		texturefile = "gfx/leaders/FRA/FRA_portrait_Prince_Jean.png"
+	}
+
+
+
+	##MIOS
+	##MIOS
+	##MIOS
+	##MIOS
+	##MIOS
+	spriteType = {
+		name = "GFX_idea_Societe_Nouvelle_des_Forges_et_Chantiers_de_la_Mediterranee"
+		texturefile = "gfx/interface/ideas/FRA/MIOS/FRA_Societe_Nouvelle_des_Forges_et_Chantiers_de_la_Mediterranee.png"
+	}
+
+	#FOCUS ICONS
+	#FOCUS ICONS
+	#FOCUS ICONS
+	#FOCUS ICONS
+	#FOCUS ICONS
+
+
+	# MISC
+	spriteType = {
+		name = "GFX_anticommies"
+		texturefile = "gfx/texticons/hammerandsickletoken.png"
+		legacy_lazy_load = no
+	}
+	
+	# BOP
+	
+	spriteType = {
+		name = "GFX_bop_Jacques_Arthuys"
+		texturefile = "gfx/interface/bop/FRA/BOP_Jacques_Arthuys.png"
+	}
+	spriteType = {
+		name = "GFX_bop_Edouard_Berth"
+		texturefile = "gfx/interface/bop/FRA/BOP_Edouard_Berth.png"
+	}
+}

@@ -1,0 +1,30 @@
+
+state = {
+	id = 666
+	name = "STATE_666"
+	manpower = 100222
+	state_category = rural
+	impassable = yes
+	resources = {
+		tungsten = 44
+		steel = 50
+		chromium = 25
+	}
+
+	history={
+		owner = SWE
+		buildings = {
+			infrastructure = 2
+
+		}
+		
+		add_core_of = SWE
+
+	}
+
+	provinces={
+		58 61 101 148 151 190 201 3054 3095 3104 3179 6055 6074  6155  6168 6170 6206 6208 9083   9178 9186 9226 11060 11073 11102 11155 11208 13119 
+	}
+	
+	local_supplies=0.000
+}

@@ -1,0 +1,33 @@
+state = {
+	id = 1191
+	name = STATE_1191
+
+	manpower = 176564
+	state_category = pastoral
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = CG9
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG9
+		}
+
+		set_demilitarized_zone = yes
+
+		victory_points = {
+			3165 1 # Bangassou
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		3165 10764 12719 13637 13724
+	}
+
+	local_supplies = 0.0
+}

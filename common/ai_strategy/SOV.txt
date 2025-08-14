@@ -1,0 +1,690 @@
+SOV_unit_production = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		always = yes
+	}
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = garrison
+		value = 1
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = paratroopers
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = mountaineers
+		value = 2
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = marines
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = cavalry
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = motorized
+		value = 1
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = mechanized
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 8
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = infantry
+		value = 130 #because doctrine 70
+	}
+
+	#Air unit factors
+	ai_strategy = {
+		type = unit_ratio
+		id = fighter
+		value = 20
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = cas
+		value = 2 #because doctrine this = 15
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = tactical_bomber
+		value = 5
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = strategic_bomber
+		value = 0
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = naval_bomber
+		value = 4
+	}
+
+
+	# Naval unit factors
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = 1
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = carrier
+		value = 1
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = submarine
+		value = 30
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 20
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 20
+	}
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = convoy
+		value = 2
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = tactical_bomber
+		value = -20
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = strategic_bomber
+		value = -20
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = -60 #Accounted for
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = cas
+		value = -30
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = naval_bomber
+		value = -100
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = infantry
+		value = 15
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = artillery
+		value = 80
+	}
+
+	ai_strategy = {
+		type = equipment_production_min_factories_archetype
+		id = artillery_equipment
+		value = 4
+	}
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = armor
+		value = 8
+	}
+}
+
+SOV_bomber_production = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		num_of_military_factories > 30
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = tactical_bomber
+		value = 1
+	}
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = strategic_bomber
+		value = 1
+	}
+}
+
+SOV_market_management = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_market_for_sale_factor
+		id = infantry
+		value = -50  # put less rifles up for sale
+	}
+}
+
+SOV_anti_armor = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		ai_wants_divisions > 5 #Decreasing the amount of motorized the AI wants
+
+		any_enemy_country = {
+			ROOT = {
+				estimated_intel_max_armor = {
+					tag = PREV
+					value > 25
+				}
+			}
+		}
+	}
+	abort = {
+		ai_wants_divisions < 6 #Decreasing the amount of motorized the AI wants
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = motorized
+		value = 5
+	}
+}
+
+SOV_we_want_to_reach_t34_asap = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		NOT = {
+			OR = {
+				has_tech = basic_medium_tank
+				has_tech = basic_medium_tank_chassis
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = research_weight_factor
+		id = basic_medium_tank_chassis
+		value = 100
+	}
+	ai_strategy = {
+		type = research_weight_factor
+		id = basic_medium_tank
+		value = 100
+	}
+}
+
+SOV_we_want_t34_asap = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = research_weight_factor
+		id = improved_medium_tank_chassis
+		value = 100
+	}
+	ai_strategy = {
+		type = research_weight_factor
+		id = improved_medium_tank
+		value = 100
+	}
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = medium_tank_chassis_1
+		value = 100  # 100 essentially means we don't require a stockpile surplus
+	}
+	ai_strategy = {
+		type = production_upgrade_desire_offset
+		id = medium_tank_equipment_1
+		value = 100  # 100 essentially means we don't require a stockpile surplus
+	}
+}
+
+
+SOV_template_design_1 = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		date < 1940.1.1
+	}
+	abort = {
+		date > 1940.1.1
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = motorized
+		value = 10
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = cavalry
+		value = -100
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = light_armor
+		value = 50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = medium_armor
+		value = -10
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = heavy_armor
+		value = -50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = paratroopers
+		value = -50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 50
+	}
+}
+
+SOV_template_design_2 = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		date > 1940.1.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = template_prio
+		id = mechanized
+		value = 20
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = cavalry
+		value = -100
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = light_armor
+		value = 10
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = medium_armor
+		value = 50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = modern_armor
+		value = 60
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = heavy_armor
+		value = 20
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = paratroopers
+		value = -50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 10
+	}
+}
+
+SOV_decision_pp_spending = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		OR = {
+			has_manpower < 100000
+			AND = {
+				has_war = yes
+				has_manpower < 1000000
+			}
+		}
+		has_political_power < 200
+		OR = {
+			has_idea = volunteer_only
+			has_idea = limited_conscription
+			has_idea = extensive_conscription
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = { # dont burn PP on decisions and other shit when we are desparate for manpower laws
+		type = pp_spend_priority
+		id = decision
+		value = -100
+	}
+	ai_strategy = {
+		type = pp_spend_priority
+		id = guarantee
+		value = -200
+	}
+	ai_strategy = {
+		type = pp_spend_priority
+		id = relation
+		value = -200
+	}
+}
+
+SOV_naval_role_ratios_historical = {
+	allowed = {
+		has_dlc = "Man the Guns"
+		original_tag = SOV
+	}
+
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = -25
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bc
+		value = -100
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = -5
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = 150
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = 150
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = 15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = -15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_layer
+		value = 80
+	}
+}
+
+SOV_home_land_is_safe = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = garrison
+		value = -25
+	}
+}
+
+SOV_have_some_train_production = {
+	allowed = {
+		original_tag = SOV
+	}
+
+	enable = {
+		date > 1936.7.1
+		num_of_military_factories > 50
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = train
+		value = 3
+	}
+}
+
+
+###################################
+### FRENCH-RUSSIAN FRIENDSHIP!! ###
+###################################
+SOV_french_frend = {
+	allowed = {
+		original_tag = SOV
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = antagonize
+		id = GER
+		value = 1000
+	}
+	ai_strategy = {
+		type = antagonize
+		id = UKR
+		value = 1000
+	}
+	ai_strategy = {
+		type = antagonize
+		id = BLR
+		value = 1000
+	}
+	ai_strategy = {
+		type = antagonize
+		id = LAT
+		value = 1000
+	}
+	ai_strategy = {
+		type = antagonize
+		id = FIN
+		value = 1000
+	}
+	ai_strategy = {
+		type = antagonize
+		id = LIT
+		value = 1000
+	}
+	ai_strategy = {
+		type = antagonize
+		id = KRL
+		value = 1000
+	}
+	ai_strategy = {
+		type = antagonize
+		id = POL
+		value = 1000
+	}
+	ai_strategy = {
+		type = befriend
+		id = FRA
+		value = 1000
+	}
+}
+eastern_countries_no_retard = { #THIS IS NEEDED TO MAKE EASTERN EUROPEAN COUNTRIES DEFEND THIER OWN BORDERS INSTEAD OF GERMANY
+	allowed = {
+		or = {
+			original_tag = UKR
+			original_tag = POL
+			original_tag = BLR
+			original_tag = KRL
+			original_tag = LIT
+			original_tag = LAT
+			original_tag = FIN
+		}
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = prepare_for_war 
+		id = SOV
+		value = 255			
+	}
+}
+SOV_petrograd_larp = {
+    allowed = {
+        tag = OKR
+    }
+    enable = {
+        country_exists = SOV
+		217 = { is_controlled_by = OKR }
+    }
+    abort = {
+        NOT = { has_war_with = SOV }
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+		type = front_control
+		area = northeast_russia
+		ratio = 0
+		ordertype = front
+		priority = 10000
+		execution_type = rush
+		manual_attack = yes
+		execute_order = yes
+	}
+	ai_strategy = {
+		type = area_priority
+		id = northeast_russia
+		value = 100
+	}
+}
+SOV_volgograd_larp = {
+    allowed = {
+        tag = OKR
+    }
+    enable = {
+        country_exists = SOV
+    }
+    abort = {
+        NOT = { has_war_with = SOV }
+    }
+    abort_when_not_enabled = yes
+    ai_strategy = {
+		type = front_control
+		state = 217
+		ratio = 0.1
+		ordertype = front
+		priority = 99
+		execution_type = rush
+		manual_attack = no
+		execute_order = yes
+	}
+}

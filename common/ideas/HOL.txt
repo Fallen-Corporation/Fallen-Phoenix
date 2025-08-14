@@ -1,0 +1,25 @@
+ideas = {
+
+	country = {
+
+		HOL_colonial_holdings = {
+
+			picture = HOL_colonial_holdings
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				non_core_manpower = -0.996
+			}
+		}
+	}
+}
+

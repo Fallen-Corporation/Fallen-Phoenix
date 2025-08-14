@@ -1,0 +1,742 @@
+# #	###	###	###	###	###	#  # ###
+# # # # # #	 #	#	 #	## # #
+# # ### ##	 #	 #	 #	#### # #
+# #	#	# #	 #	  #	 #	# ## # #
+###	#	# #	###	###	###	#  # ###
+start_full_afrikan_uprising = { # STATE SCOPE ONLY | This doesn't make a tt on it's own, use start_full_afrikan_uprising_tt with a custom_override_tooltip
+	for_each_scope_loop = {
+		array = global.german_afrika
+		if = {
+			limit = {
+				NOT = {
+					tag = ROOT
+				}
+			}
+			give_military_access = ROOT
+		}
+	}
+	log = "This is outside the IF [?THIS.revolt_country.GetName]"
+	if = {
+		limit = {
+			log = "Testing - [?THIS.revolt_country.GetName]"
+			any_country_with_original_tag = {
+				original_tag_to_check = PREV.revolt_country
+				has_war_with = ROOT
+				has_country_flag = active_full_afrikan_uprising_target
+			}
+			log = "Testing after any country with orig tag"
+		}
+		log = "This is in IF [THIS.revolt_country.GetName]"
+		random_country_with_original_tag = {
+			original_tag_to_check = PREV.revolt_country
+			limit = {
+				has_war_with = ROOT
+				has_country_flag = active_full_afrikan_uprising_target
+			}
+			transfer_state = PREV
+			if = {
+				limit = {
+					NOT = {
+						has_template = "Revolt Division"
+					}
+				}
+				division_template = {
+					name = "Revolt Division"
+					is_locked = yes
+					priority = 0
+					regiments = {
+						irregular_infantry = { x = 0 y = 0 }
+						irregular_infantry = { x = 0 y = 1 }
+						irregular_infantry = { x = 0 y = 2 }
+						irregular_infantry = { x = 0 y = 3 }
+						irregular_infantry = { x = 1 y = 0 }
+						irregular_infantry = { x = 1 y = 1 }
+						irregular_infantry = { x = 1 y = 2 }
+						irregular_infantry = { x = 1 y = 3 }
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_army_size = {
+						size < 16
+					}
+				}
+				PREV = {
+					random_list = {
+						50 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 3
+							}
+							log = "3 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						30 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 4
+							}
+							log = "4 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						15 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 5
+							}
+							log = "5 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						5 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 6
+							}
+							log = "6 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+					}
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			var:THIS.revolt_country = {
+				exists = yes
+				NOT = {
+					has_war_with = ROOT
+				}
+			}
+		}
+		set_temp_variable = {
+			temp_revolt_country = THIS.revolt_country
+		}
+		create_dynamic_country = {
+			set_country_flag = active_full_afrikan_uprising_target
+			original_tag = var:temp_revolt_country
+			log = "This is in ELSE_IF [THIS.revolt_country.GetName]"
+			transfer_state = PREV
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				declare_war_on = {
+					target = ROOT
+					type = independence_wargoal
+				}
+			}
+			set_war_support = 1
+			set_stability = 0.5
+			if = {
+				limit = {
+					NOT = {
+						has_template = "Revolt Division"
+					}
+				}
+				division_template = {
+					name = "Revolt Division"
+					is_locked = yes
+					priority = 0
+					regiments = {
+						irregular_infantry = { x = 0 y = 0 }
+						irregular_infantry = { x = 0 y = 1 }
+						irregular_infantry = { x = 0 y = 2 }
+						irregular_infantry = { x = 0 y = 3 }
+						irregular_infantry = { x = 1 y = 0 }
+						irregular_infantry = { x = 1 y = 1 }
+						irregular_infantry = { x = 1 y = 2 }
+						irregular_infantry = { x = 1 y = 3 }
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_army_size = {
+						size < 16
+					}
+				}
+				PREV = {
+					random_list = {
+						50 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 3
+							}
+							log = "3 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						30 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 4
+							}
+							log = "4 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						15 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 5
+							}
+							log = "5 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						5 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 6
+							}
+							log = "6 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+					}
+				}
+			}
+		}
+	}
+	else = {
+		log = "This is in ELSE [THIS.revolt_country.GetName]"
+		var:THIS.revolt_country = { # Only works on states with a `revolt_country` var
+			set_country_flag = active_full_afrikan_uprising_target
+			transfer_state = PREV
+			if = {
+				limit = {
+					NOT = {
+						has_war_with = ROOT
+					}
+				}
+				declare_war_on = {
+					target = ROOT
+					type = independence_wargoal
+				}
+			}
+			set_war_support = 1
+			set_stability = 0.5
+			if = {
+				limit = {
+					NOT = {
+						has_template = "Revolt Division"
+					}
+				}
+				division_template = {
+					name = "Revolt Division"
+					is_locked = yes
+					priority = 0
+					regiments = {
+						irregular_infantry = { x = 0 y = 0 }
+						irregular_infantry = { x = 0 y = 1 }
+						irregular_infantry = { x = 0 y = 2 }
+						irregular_infantry = { x = 0 y = 3 }
+						irregular_infantry = { x = 1 y = 0 }
+						irregular_infantry = { x = 1 y = 1 }
+						irregular_infantry = { x = 1 y = 2 }
+						irregular_infantry = { x = 1 y = 3 }
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_army_size = {
+						size < 16
+					}
+				}
+				PREV = {
+					random_list = {
+						50 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 3
+							}
+							log = "3 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						30 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 4
+							}
+							log = "4 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						15 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 5
+							}
+							log = "5 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+						5 = {
+							create_unit = {
+								division = "division_template = \"Revolt Division\" start_experience_factor = 0.5 start_equipment_factor = 0.8 start_manpower_factor = 0.8"
+								owner = PREV
+								count = 6
+							}
+							log = "6 uprising divs for [PREV.GetName] in [THIS.GetName]"
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+# #	###	###	###	###	##	###
+# #	# #	#	# #	# #	# #	#
+# #	###	# #	##	###	# #	###
+# #	#	# #	# #	# #	# #	#
+###	#	###	# #	# #	##	###
+upgrade_schutztruppe_manpower = {
+	set_temp_variable = {
+		temp_schutztruppe_manpower = schutztruppe_manpower
+	}
+	multiply_temp_variable = {
+		var = temp_schutztruppe_manpower
+		value = 2
+	}
+	set_temp_variable = {
+		temp_loc_schutztruppe_manpower = temp_schutztruppe_manpower
+	}
+	subtract_from_temp_variable = {
+		temp_loc_schutztruppe_manpower = schutztruppe_manpower
+	}
+	set_variable = {
+		schutztruppe_manpower = temp_schutztruppe_manpower
+	}
+	effect_tooltip = {
+		add_to_variable = {
+			var = schutztruppe_manpower
+			value = temp_loc_schutztruppe_manpower
+			tooltip = weekly_manpower_tt
+		}
+	}
+}
+upgrade_schutztruppe_core_attack = {
+	add_to_variable = {
+		var = schutztruppe_core_attack
+		value = 0.05
+		tooltip = army_core_attack_factor_tt
+	}
+}
+upgrade_schutztruppe_core_defense = {
+	add_to_variable = {
+		var = schutztruppe_core_defense
+		value = 0.05
+		tooltip = army_core_defence_factor_tt
+	}
+}
+upgrade_schutztruppe_experience_gain_army = {
+	add_to_variable = {
+		var = schutztruppe_experience_gain_army
+		value = 0.2
+		tooltip = experience_gain_army_tt
+	}
+}
+
+###	###	###	###	###	###	#  #
+#	# #	#	 #	 #	# #	## #
+###	###	#	 #	 #	# #	####
+#	# #	#	 #	 #	# #	# ##
+#	# #	###	 #	###	###	#  #
+save_faction_overlord_autonomy = { # Saves ROOT's faction leader, overlord, and autonomy state
+	if = { # If ROOT is in a faction save it's leader
+		limit = {
+			is_in_faction = yes
+		}
+		set_variable = {
+			saved_faction_leader = ROOT.faction_leader
+		}
+	}
+	else = { # Set to zero if not in a faction, just to make sure it's 0
+		set_variable = {
+			saved_faction_leader = 0
+		}
+	}
+	if = { # If ROOT is a puppet save it's overlord
+		limit = {
+			is_puppet = yes
+		}
+		set_variable = {
+			saved_overlord = ROOT.overlord
+		}
+		if = { # Save the specific autonomy level of ROOT
+			limit = {
+				has_autonomy_state = autonomy_colony
+			}
+			set_variable = {
+				saved_autonomy_state = 1
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_dominion
+			}
+			set_variable = {
+				saved_autonomy_state = 2
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_integrated_puppet
+			}
+			set_variable = {
+				saved_autonomy_state = 3
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = oststaat
+			}
+			set_variable = {
+				saved_autonomy_state = 4
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_wtt_imperial_associate
+			}
+			set_variable = {
+				saved_autonomy_state = 5
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+			set_variable = {
+				saved_autonomy_state = 6
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_wtt_imperial_subject
+			}
+			set_variable = {
+				saved_autonomy_state = 7
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_reichskolonie
+			}
+			set_variable = {
+				saved_autonomy_state = 8
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_emirate
+			}
+			set_variable = {
+				saved_autonomy_state = 9
+			}
+		}
+		else = { # Fallback incase ROOT is an autonomy level not present in the above checks
+			set_variable = {
+				saved_autonomy_state = 0
+			}
+		}
+	}
+	else = { # Set to zero if independent
+		set_variable = {
+			saved_overlord = 0
+		}
+	}
+
+	log = "Faction leader is [?saved_faction_leader.GetName]"
+	log = "Overlord is [?saved_overlord.GetName]"
+	log = "Autonomy state is [?saved_autonomy_state]"
+}
+save_and_leave_faction_overlord_autonomy = { # Saves ROOT's faction leader, overlord, and autonomy state and then leaves # MUST BE BEFORE ANY WAR DEC TO AVOID OVERLORD OR FACTION BEING DRAGGED IN
+	if = { # If ROOT is in a faction save it's leader
+		limit = {
+			is_in_faction = yes
+		}
+		set_variable = {
+			saved_faction_leader = ROOT.faction_leader
+		}
+		custom_override_tooltip = {
+			tooltip = save_and_leave_faction_overlord_autonomy_tt1
+			leave_faction = yes
+		}
+	}
+	else = { # Set to zero if not in a faction, just to make sure it's 0
+		set_variable = {
+			saved_faction_leader = 0
+		}
+	}
+	if = { # If ROOT is a puppet save it's overlord
+		limit = {
+			is_subject = yes
+		}
+		set_variable = {
+			saved_overlord = ROOT.overlord
+		}
+		if = { # Save the specific autonomy level of ROOT
+			limit = {
+				has_autonomy_state = autonomy_colony
+			}
+			set_variable = {
+				saved_autonomy_state = 1
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_dominion
+			}
+			set_variable = {
+				saved_autonomy_state = 2
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_integrated_puppet
+			}
+			set_variable = {
+				saved_autonomy_state = 3
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = oststaat
+			}
+			set_variable = {
+				saved_autonomy_state = 4
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_wtt_imperial_associate
+			}
+			set_variable = {
+				saved_autonomy_state = 5
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_wtt_imperial_protectorate
+			}
+			set_variable = {
+				saved_autonomy_state = 6
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_wtt_imperial_subject
+			}
+			set_variable = {
+				saved_autonomy_state = 7
+			} # TODO: Add more else_ifs for each autonomy level and then copy and paste it to `save_faction_overlord_autonomy`, then adjust `reload_faction_overlord_autonomy` to include the new states
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_reichskolonie
+			}
+			set_variable = {
+				saved_autonomy_state = 8
+			}
+		}
+		else_if = {
+			limit = {
+				has_autonomy_state = autonomy_emirate
+			}
+			set_variable = {
+				saved_autonomy_state = 9
+			}
+		}
+		else = { # Fallback incase ROOT is an autonomy level not present in the above checks
+			set_variable = {
+				saved_autonomy_state = 0
+			}
+		}
+		custom_override_tooltip = {
+			tooltip = save_and_leave_faction_overlord_autonomy_tt2
+			OVERLORD = {
+				set_autonomy = {
+					target = ROOT
+					autonomy_state = autonomy_free
+				}
+			}
+		}
+	}
+	else = { # Set to zero if independent
+		set_variable = {
+			saved_overlord = 0
+		}
+	}
+
+	log = "Faction leader is [?saved_faction_leader.GetName]"
+	log = "Overlord is [?saved_overlord.GetName]"
+	log = "Autonomy state is [?saved_autonomy_state]"
+}
+reload_faction_overlord_autonomy = { # Re-add THIS to any left factions and repuppet it if needed
+	if = { # Check if THIS was in a faction
+		limit = {
+			NOT = {
+				check_variable = {
+					THIS.saved_faction_leader = 0
+				}
+			}
+		}
+		var:THIS.saved_faction_leader = { # If they are, re add them
+			add_to_faction = PREV
+		}
+		set_variable = { # Set to zero to clear old memory
+			saved_faction_leader = 0
+		}
+	}
+	if = { # Check if ROOT was a puppet
+		limit = {
+			NOT = {
+				check_variable = {
+					saved_overlord = 0
+				}
+			}
+		}
+		get_current_ideology_popularities = yes
+		get_current_ruling_party = yes
+		var:THIS.saved_overlord = {
+			if = { # Check if the saved autonomy state is a autonomy_colony
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 1
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_colony
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is a autonomy_dominion
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 2
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_dominion
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is a autonomy_integrated_puppet
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 3
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_integrated_puppet
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is a oststaat
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 4
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = oststaat
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is a autonomy_wtt_imperial_associate
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 5
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_wtt_imperial_associate
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is autonomy_wtt_imperial_protectorate
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 6
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_wtt_imperial_protectorate
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is autonomy_wtt_imperial_subject 
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 7
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_wtt_imperial_subject
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is autonomy_reichskolonie 
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 8
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_reichskolonie
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else_if = { # Check if the saved autonomy state is autonomy_emirate 
+				limit = {
+					check_variable = {
+						PREV.saved_autonomy_state = 9
+					}
+				}
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_emirate
+					freedom_level = 0.5
+					end_wars = no
+					end_civil_wars = no
+				}	
+			}
+			else = { # If yes, puppet them to their old autonomy state
+				puppet = PREV # If not, puppet them normally
+			}	
+			restore_ideology_popularities = yes
+			restore_THIS_ruling_party = yes
+		}
+		set_variable = { # Set to zero to clear old memory
+			saved_overlord = 0
+		}
+		set_variable = {
+			saved_autonomy_state = 0
+		}
+	}
+}

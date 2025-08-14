@@ -1,0 +1,34 @@
+state = {
+	id = 1173
+	name = STATE_1173
+
+	manpower = 897051
+	state_category = pastoral
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TG3
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG3
+		}
+
+		victory_points = {
+			13898 2 # Tabora
+		}
+		victory_points = {
+			5060 1 # Mbeya
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		5060 5180 10988 13898
+	}
+
+	local_supplies = 0.0
+}

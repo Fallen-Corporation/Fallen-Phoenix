@@ -1,0 +1,8 @@
+areas = {
+	northeast_russia = {
+		strategic_regions = {
+			132
+			291
+		}
+	}
+}

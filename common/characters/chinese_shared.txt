@@ -1,0 +1,174 @@
+characters = {
+
+	PRM_Zhao_Shangzhi = {
+		name = PRM_Zhao_Shangzhi
+		portraits = {
+			civilian = {
+				large = GFX_PRM_Zhao_Shangzhi
+			}
+		}
+		country_leader = {
+			ideology = communism_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	ZHE_Mad_Baron = {
+		name = ZHE_Mad_Baron
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/ZHE_Mad_Baron.png
+			}
+		}
+		country_leader = {
+			ideology = extreme_nationalism_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	KOR_Kim_Tu-bong = {
+		name = KOR_Kim_Tu-bong
+		portraits = {
+			civilian = {
+				large = GFX_KOR_Kim_Tu-bong
+			}
+		}
+		country_leader = {
+			ideology = national_communism_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	CHI_Hu_Hanmin = {
+		name = CHI_Hu_Hanmin
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/CHI_Hu_Hanmin.png
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	CHI_Wang_Chonghui = {
+		name = CHI_Wang_Chonghui
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/CHI_Wang_Chonghui.png
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	PRC_Shikai = {
+		name = PRC_Shikai
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/PRC_Shikai.png
+			}
+		}
+		country_leader = {
+			ideology = despotism_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	YUN_Long_yun = {
+		name = YUN_Long_yun
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/YUN_Long_yun.png
+			}
+		}
+		country_leader = {
+			ideology = despotism_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	FNG_zhang_xueling = {
+		name = FNG_zhang_xueling
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/FNG_zhang_xueling.png
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	GSA_Li_Zongren = {
+		name = GSA_Li_Zongren
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/GSA_Li_Zongren.png
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	GXC_Wang_Jing = {
+		name = GXC_Wang_Jing
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/GXC_Wang_Jing.dds
+			}
+		}
+		country_leader = {
+			ideology = radical_socialist_subtype
+			expire = "1944.3.1.1"
+			id = -1
+		}
+	}
+	RTU_Pavel_Rafailovich = {
+		name = RTU_Pavel_Rafailovich
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/RTU_Pavel_Rafailovich.png
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1944.3.1.1"
+			id = -1
+		}
+	}
+	
+	MAN_Pyotr_Vrangel = {
+		name = MAN_Pyotr_Vrangel
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/MAN_Pyotr_Vrangel.png
+			}
+		}
+		country_leader = {
+			ideology = despotism_subtype
+			expire = "1944.3.1.1"
+			id = -1
+		}
+	}
+	MON_Great_Khural = {
+		name = MON_Great_Khural
+		portraits = {
+			civilian = {
+				large = gfx/leaders/china_shared/MON_Great_Khural.png
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1944.3.1.1"
+			id = -1
+		}
+	}
+	
+}

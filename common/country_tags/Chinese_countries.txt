@@ -1,0 +1,3 @@
+ZHE	= "countries/Zheltorussia.txt"
+FNG = "countries/Fengtian.txt"
+CHA = "countries/Chamdo Army.txt"

@@ -1,0 +1,25 @@
+state={
+	id=1119
+	name="STATE_1119"
+	
+	history={
+		owner = KSP
+		add_core_of = KSP
+		victory_points = {
+			9840 1 
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+
+	}
+	
+	provinces={
+		9840 11838 9842 915 899 11821 11819 13225 11793 790 9813 6901 9857
+	}
+	manpower=79218
+	buildings_max_level_factor=1.000
+	state_category=large_city
+	local_supplies=0.000
+}

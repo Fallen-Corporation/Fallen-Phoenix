@@ -1,0 +1,41 @@
+leader_traits = {
+	
+	RUS_advocate_of_national_unity = {
+		random = no
+		
+		stability_factor = 0.1
+		political_power_gain = 0.05
+		army_org_factor = -0.1
+	}
+	
+	RUS_freemason = {
+		random = no
+		
+		stability_factor = -0.05
+		extreme_nationalism_acceptance = 20
+		civilian_intel_to_others = -0.3
+	}
+	RUS_eyes_of_junta = {
+		random = no
+		encryption_factor = 0.2
+		decryption_factor = 0.2
+		drift_defence_factor = 0.5
+	}
+	RUS_fist_of_junta = {
+		random = no
+		resistance_damage_to_garrison = -0.5
+		resistance_growth = -0.5
+	}
+	RUS_okhrana_director = {
+		random = no
+		mobilization_speed = 0.2
+		local_supplies_for_controller = 0.5
+		local_intel_to_enemies = -0.5
+	}
+	RUS_okhrana_vicedirector = {
+		random = no
+		local_factory_sabotage = -0.5
+		compliance_growth = 0.15
+	}
+	
+}

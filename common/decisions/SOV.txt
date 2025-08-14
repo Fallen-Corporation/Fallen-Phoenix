@@ -1,0 +1,3044 @@
+SOV_balance_of_power_category = {
+	SOV_expatriate_the_okhrana = {
+        icon = GFX_decision_generic_nationalism
+		priority = 91
+		visible = {
+		}
+        cost = 30
+        fire_only_once = no
+		complete_effect = {
+			add_power_balance_value = {
+                id = SOV_power_balance
+                value = 0.15
+                tooltip_side = SOV_default_right_side
+            }
+		}
+	}
+    SOV_exploit_military_corruption = {
+        icon = GFX_decision_generic_break_treaty
+		priority = 91
+		visible = {
+		}
+        fire_only_once = no
+        cost = 50
+		complete_effect = {
+			add_power_balance_value = {
+                id = SOV_power_balance
+                value = -0.25
+                tooltip_side = SOV_default_left_side
+            }
+		}
+	}
+    SOV_assasinate_savinkov = {
+        icon = GFX_decision_generic_assassination
+		visible = {
+		}
+        cost = 150
+        fire_only_once = yes
+		complete_effect = {
+            hidden_effect = {
+                set_country_flag = SOV_savinkov_dead
+            }
+			add_power_balance_value = {
+                id = SOV_power_balance
+                value = 0.75
+                tooltip_side = SOV_default_right_side
+            }
+		}
+	}
+    SOV_blackmail_military_officials = {
+        icon = GFX_decision_generic_prepare_civil_war
+		priority = 91
+		visible = {
+		}
+        cost = 20
+        fire_only_once = no
+		complete_effect = {
+			add_power_balance_value = {
+                id = SOV_power_balance
+                value = -0.1
+                tooltip_side = SOV_default_left_side
+            }
+		}
+	}
+    SOV_send_spies_in_the_okhrana = {
+        icon = GFX_decision_generic_intelligence_operation
+		priority = 91
+		visible = {
+		}
+        cost = 40
+        fire_only_once = no
+		complete_effect = {
+			add_power_balance_value = {
+                id = SOV_power_balance
+                value = 0.2
+                tooltip_side = SOV_default_right_side
+            }
+		}
+	}
+    SOV_create_military_disarray = {
+        icon = GFX_decision_generic_ignite_civil_war
+		priority = 91
+		visible = {
+		}
+        cost = 50
+        fire_only_once = no
+		complete_effect = {
+			add_power_balance_value = {
+                id = SOV_power_balance
+                value = -0.2
+                tooltip_side = SOV_default_left_side
+            }
+		}
+	}
+    
+}
+SOV_debug_decisions = {
+    SOV_load_kerensky_tree = {
+		icon = generic_research
+
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			#load_focus_tree = SOV_Kerensky_Tree
+		}
+	}
+    SOV_load_intro_tree = {
+		icon = generic_research
+
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			load_focus_tree = russian_focus
+		}
+	}
+    SOV_collapse_russia = {
+		icon = generic_research
+
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			country_event = {
+                id = RUS_cw.1
+            }
+		}
+	}
+}
+SOV_influencing_pups_category = {
+	SOV_influence_sinkiang = {
+		icon = generic_research
+		days_remove = 15
+        days_re_enable = 15
+        cost = 40
+		highlight_states = {
+			highlight_state_targets = {
+				state = 617
+				state = 287
+				state = 619
+				state = 760
+				state = 618
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		remove_effect = {
+			add_to_variable = { RTU.okhrana_support = 1 }
+			custom_effect_tooltip = l_RTU_okhrana_support_increase_1
+		}
+    }
+	SOV_train_sinkiang_okhrana = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		highlight_states = {
+			highlight_state_targets = {
+				state = 617
+				state = 287
+				state = 619
+				state = 760
+				state = 618
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		complete_effect = {
+        hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -2000
+				}
+		   }
+		}
+		remove_effect = {
+			add_to_variable = { RTU.okhrana_support = 2 }
+			custom_effect_tooltip = l_RTU_okhrana_support_increase_2
+		}
+    }
+	SOV_influence_mongolia = {
+		icon = generic_research
+		days_remove = 15
+        days_re_enable = 15
+        cost = 40
+		highlight_states = {
+			highlight_state_targets = {
+				state = 818
+				state = 820
+				state = 330
+				state = 817
+				state = 819
+				state = 621
+				state = 611
+				state = 612
+				state = 761
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		remove_effect = {
+			add_to_variable = { MON.okhrana_support = 1 }
+			custom_effect_tooltip = l_MON_okhrana_support_increase_1
+		}
+    }
+	SOV_train_mongolian_okhrana = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		highlight_states = {
+			highlight_state_targets = {
+				state = 818
+				state = 820
+				state = 330
+				state = 817
+				state = 819
+				state = 621
+				state = 611
+				state = 612
+				state = 761
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		complete_effect = {
+        hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -2000
+				}
+		   }
+		}
+		remove_effect = {
+			add_to_variable = { MON.okhrana_support = 2 }
+			custom_effect_tooltip = l_MON_okhrana_support_increase_2
+		}
+    }
+	SOV_influence_manchuria = {
+		icon = generic_research
+		days_remove = 15
+        days_re_enable = 15
+        cost = 40
+		highlight_states = {
+			highlight_state_targets = {
+				state = 714
+				state = 715
+				state = 717
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		remove_effect = {
+			add_to_variable = { MAN.okhrana_support = 1 }
+			custom_effect_tooltip = l_MAN_okhrana_support_increase_1
+		}
+    }
+	SOV_train_manchurian_okhrana = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		highlight_states = {
+			highlight_state_targets = {
+				state = 714
+				state = 715
+				state = 717
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		complete_effect = {
+        hidden_effect = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -2000
+				}
+		   }
+		}
+		remove_effect = {
+			add_to_variable = { MAN.okhrana_support = 2 }
+			custom_effect_tooltip = l_MAN_okhrana_support_increase_2
+		}
+    }
+}
+SOV_OKR_FRA_support_category = {
+	SOV_buy_guns_from_FRA = {
+		icon = GFX_decision_generic_industry
+		days_re_enable = 40
+		cost = 25
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				has_equipment = {
+					infantry_equipment < 0
+				}
+				factor = 1000
+			}
+			modifier = {
+				has_equipment = {
+					infantry_equipment > 100
+				}
+				has_equipment = {
+					artillery_equipment < 0
+				}
+				factor = 0
+			}
+		}
+		visible = {
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment_1
+				amount = 500
+				producer = FRA
+			}
+		}
+	}
+	SOV_buy_artillery_from_FRA = {
+		icon = GFX_decision_generic_industry
+		days_re_enable = 40
+		cost = 45
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				has_equipment = {
+					artillery_equipment < 0
+				}
+				factor = 1000
+			}
+			modifier = {
+				has_equipment = {
+					artillery_equipment > 20
+				}
+				has_equipment = {
+					infantry_equipment < 0
+				}
+				factor = 0
+			}
+		}
+		visible = {
+		}
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment_1
+				amount = 500
+				producer = FRA
+			}
+		}
+	}
+	SOV_french_volunteer_training = {
+		icon = GFX_decision_generic_industry
+		days_re_enable = 40
+		cost = 45
+		custom_cost_trigger = {
+			AND = {
+				check_variable = { SOV.french_volunteers_standby > 0 }
+				has_equipment = {
+					infantry_equipment > 899
+				}
+			}
+		}
+		custom_cost_text = SOV_decision_cost_french_vol_batch_and_inf_900
+		ai_will_do = {
+			factor = 1000
+		}
+		visible = {
+		}
+		complete_effect = {
+			add_to_variable = {SOV.french_volunteers_standby = -1}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -900
+			}
+			if = {
+				limit = {
+					NOT = { has_template = "Volontaires Françaises" }
+				}
+				division_template = {
+					name = "Volontaires Françaises"
+					regiments = {
+					    infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+						recon = { x = 0 y = 1 }
+						logistics_company = { x = 0 y = 2 }
+						engineer = { x = 0 y = 3 }
+					}
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Volontaires Françaises\" division_template = \"Volontaires Françaises\" start_experience_factor = 0.2"
+					owner = PREV
+				}
+			}
+		}
+	}
+	SOV_stir_pro_okhrana_sentiment = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 15
+		available = {
+			NOT = { FRA = { has_idea = SOV_stirring_pro_okhrana_sentiment } }
+		}
+		ai_will_do = {
+			#yes
+		}
+		complete_effect = {
+			FRA = {
+				add_timed_idea = {
+					idea = SOV_stirring_pro_okhrana_sentiment
+					days = 60
+				}
+			}
+		}
+	}
+}
+SOV_civil_war_category = {
+	SOV_debug_increase_war_escalation = {
+		icon = generic_research
+
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		visible = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+
+		complete_effect = {
+			add_to_variable = { SOV.war_escalation_level = 1 }
+		}
+	}
+	# REVOLT MISSIONS
+	SOV_bukharan_revolt_mission = {
+		icon = GFX_decision_icon_default
+		activation = {
+				OR = { tag = SOV tag = OKR }
+				has_global_flag = SOV_CW
+				check_variable = { SOV.war_escalation_level = 1 }
+			}
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW }
+				has_global_flag = SOV_CW_END
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 32
+		fire_only_once = yes
+		selectable_mission = yes
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+			if = { 
+				limit = { ROOT = { tag = OKR } }
+			
+			news_event = {
+				id = RUS_cw.4
+				hours = 12
+				random_hours = 6
+			}
+			add_to_variable = { SOV.war_escalation_level = 1 }
+			}
+		}
+	}
+	SOV_transcaspian_revolt_mission = {
+		icon = GFX_decision_icon_default
+		activation = {
+				OR = { tag = SOV tag = OKR }
+				has_global_flag = SOV_CW
+				check_variable = { SOV.war_escalation_level = 2 }
+			}
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW }
+				has_global_flag = SOV_CW_END
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 32
+		fire_only_once = yes
+		selectable_mission = yes
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+			if = { 
+				limit = { ROOT = { tag = OKR } }
+			
+			news_event = {
+				id = RUS_cw.5
+				hours = 12
+				random_hours = 6
+			}
+			add_to_variable = { SOV.war_escalation_level = 1 }
+			}
+		}
+	}
+	SOV_khivan_revolt_mission = {
+		icon = GFX_decision_icon_default
+		activation = {
+				OR = { tag = SOV tag = OKR }
+				has_global_flag = SOV_CW
+				check_variable = { SOV.war_escalation_level = 3 }
+			}
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW }
+				has_global_flag = SOV_CW_END
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 64
+		fire_only_once = yes
+		selectable_mission = yes
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+			if = { 
+				limit = { ROOT = { tag = OKR } }
+			
+			news_event = {
+				id = RUS_cw.6
+				hours = 12
+				random_hours = 6
+			}
+			add_to_variable = { SOV.war_escalation_level = 1 }
+			}
+		}
+	}
+	SOV_turkestani_revolt_mission = {
+		icon = GFX_decision_icon_default
+		activation = {
+				OR = { tag = SOV tag = OKR }
+				has_global_flag = SOV_CW
+				check_variable = { SOV.war_escalation_level = 4 }
+			}
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW }
+				has_global_flag = SOV_CW_END
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 64
+		fire_only_once = yes
+		selectable_mission = yes
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+			if = { 
+				limit = { ROOT = { tag = OKR } }
+			
+			news_event = {
+				id = RUS_cw.7
+				hours = 12
+				random_hours = 6
+			}
+			add_to_variable = { SOV.war_escalation_level = 1 }
+			}
+		}
+	}
+	SOV_kazakhstan_revolt_mission = {
+		icon = GFX_decision_icon_default
+		activation = {
+				OR = { tag = SOV tag = OKR }
+				has_global_flag = SOV_CW
+				check_variable = { SOV.war_escalation_level = 5 }
+			}
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW }
+				has_global_flag = SOV_CW_END
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 64
+		fire_only_once = yes
+		selectable_mission = yes
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+			if = { 
+				limit = { ROOT = { tag = OKR } }
+			
+			news_event = {
+				id = RUS_cw.11
+				hours = 12
+				random_hours = 6
+			}
+			add_to_variable = { SOV.war_escalation_level = 1 }
+			}
+		}
+	}
+	# DIRECTIVES
+	OKR_petrograd_directive = {
+		icon = GFX_decision_hol_draw_up_staff_plans
+		days_re_enable = 200
+		days_remove = 120
+		cost = 50
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW_END }
+				has_global_flag = SOV_CW
+				NOT = { 195 = { is_controlled_by = OKR } }
+			}
+		}
+		ai_will_do = {
+			factor = 50
+			modifier = {
+				260 = { is_controlled_by = OKR }
+				factor = 1000
+			}
+		}
+		visible = {
+			tag = OKR
+		}
+		targeted_modifier = {
+			tag = SOV
+			breakthrough_bonus_against = 0.5
+			attack_bonus_against = 0.25
+			defense_bonus_against = -0.15
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = SOV_CW_END
+				195 = { is_controlled_by = OKR }
+			}
+		}
+		remove_effect = {
+			add_timed_idea = {
+    			idea = RUS_failed_directive
+    			days = 100
+			}
+		}
+	}
+	OKR_volgograd_directive = {
+		icon = GFX_decision_hol_draw_up_staff_plans
+		days_re_enable = 200
+		days_remove = 120
+		cost = 50
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW_END }
+				has_global_flag = SOV_CW
+				NOT = { 260 = { is_controlled_by = OKR } }
+			}
+		}
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				195 = { is_controlled_by = OKR }
+				factor = 1000
+			}
+		}
+		visible = {
+			tag = OKR
+		}
+		targeted_modifier = {
+			tag = SOV
+			breakthrough_bonus_against = 0.5
+			attack_bonus_against = 0.25
+			defense_bonus_against = -0.15
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = SOV_CW_END
+				260 = { is_controlled_by = OKR }
+			}
+		}
+		remove_effect = {
+			add_timed_idea = {
+    			idea = RUS_failed_directive
+    			days = 100
+			}
+		}
+	}
+	SOV_moscow_directive = {
+		icon = GFX_decision_hol_draw_up_staff_plans
+		days_re_enable = 200
+		days_remove = 120
+		cost = 50
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW_END }
+				has_global_flag = SOV_CW
+				NOT = { 219 = { is_controlled_by = SOV } }
+			}
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		visible = {
+			tag = SOV
+		}
+		targeted_modifier = {
+			tag = OKR
+			breakthrough_bonus_against = 0.5
+			attack_bonus_against = 0.25
+			defense_bonus_against = -0.15
+		}
+		cancel_trigger = {
+			OR = {
+				has_global_flag = SOV_CW_END
+				219 = { is_controlled_by = SOV }
+			}
+		}
+		remove_effect = {
+			add_timed_idea = {
+    			idea = RUS_failed_directive
+    			days = 100
+			}
+		}
+	}
+	SOV_petrograd_emergency_protection = {
+		icon = GFX_decision_hol_draw_up_staff_plans
+		days_re_enable = 200
+		cost = 75
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW_END }
+				has_global_flag = SOV_CW
+				195 = { is_controlled_by = SOV }
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				OR = { 208 = { is_controlled_by = OKR } 244 = { is_controlled_by = OKR } }
+				factor = 10000
+			}
+		}
+		visible = {
+			tag = SOV
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = { has_template = "Emergency Protection Division" }
+				}
+				division_template = {
+					name = "Emergency Protection Division"
+					regiments = {
+					    infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+						infantry = { x = 2 y = 3 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+					}
+				}
+			}
+			195 = {
+				create_unit = {
+					division = "name = \"Petrograd Protection Brigade\" division_template = \"Emergency Protection Division\" start_experience_factor = 0.2"
+					owner = SOV
+				}
+				create_unit = {
+					division = "name = \"Petrograd Protection Brigade\" division_template = \"Emergency Protection Division\" start_experience_factor = 0.2"
+					owner = SOV
+				}
+				create_unit = {
+					division = "name = \"Petrograd Protection Brigade\" division_template = \"Emergency Protection Division\" start_experience_factor = 0.2"
+					owner = SOV
+				}
+			}
+		}
+	}
+	SOV_moscow_emergency_protection = {
+		icon = GFX_decision_hol_draw_up_staff_plans
+		days_re_enable = 200
+		cost = 75
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW_END }
+				has_global_flag = SOV_CW
+				219 = { is_controlled_by = OKR }
+			}
+		}
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				OR = { 
+					246 = { is_controlled_by = SOV } 
+					247 = { is_controlled_by = SOV } 
+					248 = { is_controlled_by = SOV }
+					253 = { is_controlled_by = SOV }
+					205 = { is_controlled_by = SOV }
+					223 = { is_controlled_by = SOV }
+					254 = { is_controlled_by = SOV }
+				}
+				factor = 10000
+			}
+		}
+		visible = {
+			tag = OKR
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					NOT = { has_template = "Emergency Protection Division" }
+				}
+				division_template = {
+					name = "Emergency Protection Division"
+					regiments = {
+					    infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+						infantry = { x = 2 y = 3 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+					}
+				}
+			}
+			219 = {
+				create_unit = {
+					division = "name = \"Petrograd Protection Brigade\" division_template = \"Emergency Protection Division\" start_experience_factor = 0.2"
+					owner = OKR
+				}
+				create_unit = {
+					division = "name = \"Petrograd Protection Brigade\" division_template = \"Emergency Protection Division\" start_experience_factor = 0.2"
+					owner = OKR
+				}
+				create_unit = {
+					division = "name = \"Petrograd Protection Brigade\" division_template = \"Emergency Protection Division\" start_experience_factor = 0.2"
+					owner = OKR
+				}
+			}
+		}
+	}
+	
+}
+SOV_central_asia_border_wars_category = {
+	SOV_start_border_war = {
+		targets_dynamic = yes
+		target_trigger = {
+			AND = {
+				FROM = {
+					is_in_array = {
+						array = ROOT.neighbors
+						value = FROM.id
+					}
+				}
+				if = {
+					limit = { tag = KHI }
+					NOT = { FROM = { tag = TKS } }
+				}
+				NOT = { FROM = { tag = OKR } }
+				NOT = { FROM = { tag = SOV } }
+				NOT = { FROM = { tag = RTU } }
+				NOT = { FROM = { tag = AFG } }
+				NOT = { FROM = { tag = PER } }
+			}
+		}
+		icon = generic_research
+		cost = 20
+		ai_will_do = {
+			base = 100
+			modifier = {
+				add = 100000000
+				has_equipment = {
+					infantry_equipment_1 < 500
+				}
+				
+			}
+		}
+		available = {
+			NOT = { 
+				AND = { 
+					FROM = { has_country_flag = sovcw_is_in_border_war } 
+					ROOT = { has_country_flag = sovcw_is_in_border_war } 
+				} 
+			} 
+		}
+		war_with_target_on_complete = no
+		complete_effect = {
+			if = {
+				limit = { ROOT = { tag = BUK } }
+				if = {
+					limit = { 
+							FROM = { tag = TRS } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 830
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 584
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+				if = {
+					limit = { 
+							FROM = { tag = TKS } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 1069
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 742
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+			}
+			if = {
+				limit = { ROOT = { tag = TRS } }
+				if = {
+					limit = { 
+							FROM = { tag = BUK } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 584
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 830
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+				if = {
+					limit = { 
+							FROM = { tag = KHI } 
+							log = "[ROOT.GetName] tries attacking [FROM.GetName]"
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 832
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 831
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+				if = {
+					limit = { 
+							FROM = { tag = KAZ } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 823
+							num_provinces = 4
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 587
+							num_provinces = 4
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+			}
+			if = {
+				limit = { ROOT = { tag = KHI } }
+				if = {
+					limit = { 
+							FROM = { tag = TRS } 					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 831
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 832
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+			}
+			if = {
+				limit = { ROOT = { tag = TKS } }
+				if = {
+					limit = { 
+							FROM = { tag = BUK } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 742
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 1069
+							num_provinces = 2
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+				if = {
+					limit = { 
+							FROM = { tag = KAZ } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 589
+							num_provinces = 5
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 588
+							num_provinces = 5
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+			}
+			if = {
+				limit = { ROOT = { tag = KAZ } }
+				if = {
+					limit = { 
+							FROM = { tag = TRS } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 587
+							num_provinces = 4
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 823
+							num_provinces = 4
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+				if = {
+					limit = { 
+							FROM = { tag = TKS } 
+					} 
+					FROM = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					ROOT = {
+						set_country_flag = sovcw_is_in_border_war
+					}
+					start_border_war = {
+						change_state_after_war = no
+						attacker = {
+							state = 588
+							num_provinces = 5
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+							modifier = 0.1
+							dig_in_factor = 0
+							terrain_factor = 0
+						}	
+						defender = {
+							state = 589
+							num_provinces = 5
+							on_win = RUS_CW_CA_bw.1
+							on_lose = RUS_CW_CA_bw.2
+							on_cancel = RUS_CW_CA_bw.3
+						}
+					}
+				}
+			}
+		}
+	}
+}
+SOV_OKR_MAN_support_category = {
+	SOV_manpower_to_MAN = {
+
+		cost = 10
+
+		days_re_enable = 31
+
+		icon = generic_research
+
+
+		available = {
+			country_exists = MAN
+		}
+
+		complete_effect = {
+
+			ROOT = {
+				add_manpower = -10000
+			}
+
+			MAN = {
+				add_manpower = 10000
+				army_experience = 15
+			}
+
+			hidden_effect = {
+
+			}
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	SOV_weaponry_to_MAN = {
+
+		cost = 10
+
+		days_re_enable = 31
+
+		icon = generic_research
+
+
+		available = {
+			country_exists = MAN
+			ROOT = {
+				has_equipment = {
+					infantry_equipment_1 > 2000
+				}
+			}
+			ROOT = {
+				has_equipment = {
+					infantry_equipment_0 > 2000
+				}
+			}
+			ROOT = {
+				has_equipment = {
+					infantry_equipment_2 > 2000
+				}
+			}
+		}
+
+		complete_effect = {
+
+			ROOT = {
+				send_equipment = {
+				    equipment = infantry_equipment
+				    amount = 2000
+				    target = MAN
+				}
+			}
+
+			hidden_effect = {
+
+			}
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	SOV_industry_to_MAN = {
+
+		cost = 120
+
+		days_re_enable = 91
+
+		icon = generic_research
+
+
+		available = {
+			country_exists = MAN
+		}
+
+		complete_effect = {
+
+			MAN = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+
+			hidden_effect = {
+
+			}
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	SOV_train_brigades_MAN = {
+
+		cost = 120
+
+		days_re_enable = 91
+
+		icon = generic_research
+
+
+		available = {
+			country_exists = MAN
+		}
+
+		complete_effect = {
+
+			MAN = {
+				if = {
+					limit = { NOT = { has_template = "Manchurian Brigade" } }
+					division_template = {
+						name = "Manchurian Brigade"
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+							infantry = { x = 2 y = 2 }
+						}
+						support = {
+							recon = { x = 0 y = 0 }
+							artillery = { x = 0 y = 1}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Manchurian Brigade\" division_template = \"Manchurian Brigade\" start_experience_factor = 0.5"
+					owner = MAN
+				}
+				}
+			}
+
+			hidden_effect = {
+
+			}
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+	SOV_transfer_eastern_front_to_MAN = {
+		cost = 50
+
+		fire_only_once = yes
+
+		icon = generic_research
+
+
+		available = {
+			AND = {
+			has_global_flag = SOV_CW
+			country_exists = MAN
+			}
+		}
+
+		complete_effect = {
+			408 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 408
+					}
+				}
+			}
+			409 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 409
+					}
+				}
+			}
+			560 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 560
+					}
+				}
+			}
+			561 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 561
+					}
+				}
+			}
+			657 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 657
+					}
+				}
+			}
+			562 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 562
+					}
+				}
+			}
+			874 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 874
+					}
+				}
+			}
+			637 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 637
+					}
+				}
+			}
+			655 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 655
+					}
+				}
+			}
+			822 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 822
+					}
+				}
+			}
+			875 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 875
+					}
+				}
+			}
+			644 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 644
+					}
+				}
+			}
+			877 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 877
+					}
+				}
+			}
+			574 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 574
+					}
+				}
+			}
+			563 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 563
+					}
+				}
+			}
+			564 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 564
+					}
+				}
+			}
+			565 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 565
+					}
+				}
+			}
+			575 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 575
+					}
+				}
+			}
+			878 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 878
+					}
+				}
+			}
+			876 = {
+				if = {
+					limit = { is_controlled_by = OKR }
+					MAN = {
+						set_state_controller = 876
+					}
+				}
+			}
+			
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+	}
+}
+SOV_JUNTASIB_category = {
+	SOV_JUNTASIB_doubt_in_all_regions_rising = {
+		icon = GFX_decision_icon_default
+		activation = {
+				tag = SOV
+				has_global_flag = SOV_CW
+			}
+		available = {
+			AND = {
+				NOT = { has_global_flag = SOV_CW }
+				has_global_flag = SOV_CW_END
+			}
+		}
+		is_good = no
+		days_mission_timeout = 62
+		complete_effect = {
+			
+		}
+		timeout_effect = {
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg1 = 1 }
+			}
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg2 = 1 }
+			}
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg3 = 1 }
+			}
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg4 = 1 }
+			}
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg5 = 1 }
+			}
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg6 = 1 }
+			}
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg7 = 1 }
+			}
+			random = {
+				chance = 75
+				add_to_variable = { JUNTASIB_escalation_reg8 = 1 }
+			}
+		}
+	}
+
+	## JUNTASIB reg1
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg1 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg1 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg1_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg1 > 0 }
+			SOV_JUNTASIB_controls_region1 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 579
+				state = 824
+				state = 516
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg1 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg1 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg1 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg1 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg1 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg1_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg1 > 0 }
+			SOV_JUNTASIB_controls_region1 = yes
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		highlight_states = {
+			highlight_state_targets = {
+				state = 579
+				state = 824
+				state = 516
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg1 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg1 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg1 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg1 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg1 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg1 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg1 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region1 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg1 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region1 = no
+			has_country_flag = SOV_JUNTASIB_region1_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 579
+				state = 824
+				state = 516
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					579 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					824 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					516 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+
+	# JUNTASIB reg2
+
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg2 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg2 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg2_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg2 > 0 }
+			SOV_JUNTASIB_controls_region2 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 577
+				state = 1041
+				state = 578
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg2 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg2 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg2 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg2 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg2 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg2_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg2 > 0 }
+			SOV_JUNTASIB_controls_region2 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 577
+				state = 1041
+				state = 578
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg2 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg2 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg2 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg2 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg2 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg2 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg2 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region2 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg2 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region2 = no
+			has_country_flag = SOV_JUNTASIB_region2_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 577
+				state = 1041
+				state = 578
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+
+
+# JUNTASIB reg3
+
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg3 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg3 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg3_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg3 > 0 }
+			SOV_JUNTASIB_controls_region3 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 40
+				state = 569
+				state = 654
+				state = 570
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg3 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg3 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg3 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg3 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg3 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg3_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg3 > 0 }
+			SOV_JUNTASIB_controls_region3 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 40
+				state = 569
+				state = 654
+				state = 570
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg3 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg3 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg3 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg3 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg3 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg3 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg3 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region3 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg3 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region3 = no
+			has_country_flag = SOV_JUNTASIB_region3_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 40
+				state = 569
+				state = 654
+				state = 570
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+# JUNTASIB reg4
+
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg4 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg4 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg4_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg4 > 0 }
+			SOV_JUNTASIB_controls_region4 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 568
+				state = 567
+				state = 566
+				state = 564
+				state = 563
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg4 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg4 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg4 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg4 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg4 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg4_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg4 > 0 }
+			SOV_JUNTASIB_controls_region4 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 568
+				state = 567
+				state = 566
+				state = 564
+				state = 563
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg4 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg4 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg4 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg4 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg4 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg4 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg4 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region4 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg4 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region4 = no
+			has_country_flag = SOV_JUNTASIB_region4_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 568
+				state = 567
+				state = 566
+				state = 564
+				state = 563
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+# JUNTASIB reg5
+
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg5 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg5 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg5_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg5 > 0 }
+			SOV_JUNTASIB_controls_region5 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 576
+				state = 565
+				state = 575
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg5 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg5 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg5 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg5 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg5 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg5_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg5 > 0 }
+			SOV_JUNTASIB_controls_region5 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 576
+				state = 565
+				state = 575
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg5 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg5 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg5 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg5 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg5 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg5 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg5 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region5 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg5 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region5 = no
+			has_country_flag = SOV_JUNTASIB_region5_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 576
+				state = 565
+				state = 575
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+# JUNTASIB reg6
+
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg6 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg6 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg6_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg6 > 0 }
+			SOV_JUNTASIB_controls_region6 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 574
+				state = 562
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg6 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg6 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg6 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg6 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg6 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg6_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg6 > 0 }
+			SOV_JUNTASIB_controls_region6 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 574
+				state = 562
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg6 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg6 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg6 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg6 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg6 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg6 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg6 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region6 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg6 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region6 = no
+			has_country_flag = SOV_JUNTASIB_region6_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 574
+				state = 562
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+# JUNTASIB reg7
+
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg7 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg7 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg7_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg7 > 0 }
+			SOV_JUNTASIB_controls_region7 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 408
+				state = 409
+				state = 560
+				state = 657
+				state = 561
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg7 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg7 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg7 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg7 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg7 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg7_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg7 > 0 }
+			SOV_JUNTASIB_controls_region7 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 408
+				state = 409
+				state = 560
+				state = 657
+				state = 561
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg7 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg7 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg7 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg7 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg7 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg7 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg7 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region7 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg7 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region7 = no
+			has_country_flag = SOV_JUNTASIB_region7_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 408
+				state = 409
+				state = 560
+				state = 657
+				state = 561
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+# JUNTASIB reg8
+
+	SOV_JUNTASIB_anti_okhrana_propaganda_reg8 = {
+		icon = generic_research
+		days_remove = 30
+        days_re_enable = 30
+		cost = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg8 > 0 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg8_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg8 > 0 }
+			SOV_JUNTASIB_controls_region8 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 878
+				state = 876
+				state = 877
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg8 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg8 > 2 }
+			}
+		}
+		complete_effect = {
+			random = {
+				chance = 85
+				add_to_variable = { JUNTASIB_escalation_reg8 = -1 }
+			}
+		}
+	}
+	SOV_JUNTASIB_suppress_the_doubtful_reg8 = {
+		icon = generic_confiscation
+		days_remove = 40
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg8 > 1 }
+		}
+		visible = {
+			OR = { has_country_flag=SOV_JUNTASIB_reg8_selected is_ai = yes }
+			check_variable = { JUNTASIB_escalation_reg8 > 0 }
+			SOV_JUNTASIB_controls_region8 = yes
+		}
+		highlight_states = {
+			highlight_state_targets = {
+				state = 878
+				state = 876
+				state = 877
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment > 1999
+			}
+		}
+		custom_cost_text = decision_cost_ie_2000
+		ai_will_do = {
+			base = 10
+			modifier = {
+				add = 100000000000
+				check_variable = { JUNTASIB_escalation_reg8 > 3 }
+			}
+			modifier = {
+				add = 10
+				check_variable = { JUNTASIB_escalation_reg8 > 2 }
+			}
+		}
+		complete_effect = {
+			random_list = {
+				65 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg8 < 2 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg8 = -2 }
+				}
+				5 = {
+					add_to_variable = { JUNTASIB_escalation_reg8 = -1 }
+				}
+				30 = {
+					modifier = {
+						factor = 0
+						check_variable = { JUNTASIB_escalation_reg8 = 3 }
+					}
+					add_to_variable = { JUNTASIB_escalation_reg8 = 1 }
+				}
+			}
+		}
+	}
+	SOV_JUNTASIB_support_resistance_region8 = {
+		icon = GFX_decision_generic_ignite_civil_war
+		days_remove = 50
+        days_re_enable = 30
+		available = {
+			tag = SOV
+			has_global_flag = SOV_CW
+			check_variable = { JUNTASIB_escalation_reg8 > 1 }
+		}
+		visible = {
+			SOV_JUNTASIB_controls_region8 = no
+			has_country_flag = SOV_JUNTASIB_region8_selected
+		}
+		cost = 50
+		highlight_states = {
+			highlight_state_targets = {
+				state = 878
+				state = 876
+				state = 877
+			}
+			highlight_color_while_active = 3
+			highlight_color_before_active = 2
+		}
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			random_list = {
+				90 = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						add_resistance = 20
+					}
+				}
+				10 = { add_political_power = -30
+					
+				}
+			}
+		}
+	}
+}

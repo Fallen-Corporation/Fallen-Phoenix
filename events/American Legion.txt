@@ -1,0 +1,236 @@
+﻿add_namespace = USF
+add_namespace = USF_Collapse
+
+country_event = {
+	id = USF.1
+	title = "The Mormon War"
+	desc = USF.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	trigger = {
+		tag = USF
+		USF = {
+			check_variable = {
+				var = mormon_percent_var
+				value = 100
+				compare = greater_than_or_equals
+			}
+		}
+	}	
+    fire_only_once = yes
+
+	option = {
+		name = USF.1.a
+		hidden_effect = {
+			DES = {
+				transfer_state = 380
+			}
+			complete_national_focus = USF_The_Mormon_war
+		}
+		declare_war_on = {
+			target = DES
+			type = annex_everything
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Patton Assasination
+	id = USF_Collapse.1
+	title = "The Final Speech"
+	desc = USF_Collapse.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	is_triggered_only = yes
+
+	option = {
+		name = USF_Collapse.1.a
+		kill_country_leader = yes
+		hidden_effect = {
+			set_party_name = {
+    			ideology = extreme_nationalism
+    			long_name = USF_collapse_party_long
+    			name = USF_collapse_party		
+			}
+			country_event = {
+				id = USF_Collapse.2
+				days = 10
+			}
+			load_focus_tree = american_legion_power_stuggle_focus
+			complete_national_focus = USF_Death_Of_Leader
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Power Struggle
+	id = USF_Collapse.2
+	title = "After"
+	desc = USF_Collapse.2.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			country_event = {
+				id = USF_Collapse.3
+				days = 10
+			}
+		}
+	}
+	
+	option = {
+		name = "Let's Hope This Doesnt Turn Ugly."	
+		hidden_effect = {
+			set_power_balance = {
+    			id = USF_power_balance
+    			left_side = USF_default_left_side
+    			right_side = USF_default_right_side
+			}
+			country_event = {
+				id = USF_Collapse.4
+				days = 1
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Rebels Rise
+	id = USF_Collapse.3
+	title = "Rise Of The Rebels"
+	desc = USF_Collapse.3.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	is_triggered_only = yes
+	
+	option = {
+		name = "The Fire Rises."	
+		hidden_effect = {
+			set_party_name = {
+				ideology = national_communism
+				long_name = USF_Anti_Legion_party
+				name = USF_Anti_Legion_party
+			}
+			set_party_name = {
+				ideology = socialism
+				long_name = USF_Anti_Legion_party
+				name = USF_Anti_Legion_party
+			}
+			set_party_name = {
+				ideology = liberal_democracy
+				long_name = USF_Anti_Legion_party
+				name = USF_Anti_Legion_party
+			}
+			set_party_name = {
+				ideology = conservative_democracy
+				long_name = USF_Anti_Legion_party
+				name = USF_Anti_Legion_party
+			}
+
+			379 = {
+				set_demilitarized_zone = yes
+			}
+			1138 = {
+				set_demilitarized_zone = yes
+			}
+			380 = {
+				set_demilitarized_zone = yes
+			}
+			377 = {
+				set_demilitarized_zone = yes
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Rebels Rise
+	id = USF_Collapse.4
+	title = "Who To Side With?"
+	desc = USF_Collapse.4.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	is_triggered_only = yes
+	
+	option = {
+		name = "MacArthur"	
+		hidden_effect = {
+			complete_national_focus = USF_Side_Macarthur
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = "Crommelin"	
+		hidden_effect = {
+			complete_national_focus = USF_Side_Crommelin
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+
+country_event = { # MacArthur Victorious
+	id = USF_Collapse.5
+	title = "End Of The Struggle"
+	desc = USF_Collapse.5.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	is_triggered_only = yes
+
+	option = {
+		name = "Veni, Vidi, Vici"
+		set_politics = {
+			ruling_party = authoritarian_democracy
+			elections_allowed = no
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Crommelin Victorious
+	id = USF_Collapse.6
+	title = "End Of The Struggle"
+	desc = USF_Collapse.6.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	is_triggered_only = yes
+
+	option = {
+		set_politics = {
+			ruling_party = despotism
+			elections_allowed = no
+		}
+		name = USF_Collapse.6.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Emergency Coup
+	id = USF_Collapse.7
+	title = "Emergency Measures"
+	desc = USF_Collapse.7.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	is_triggered_only = yes
+
+	option = {
+		name = USF_Collapse.7.a
+		promote_character = {
+			character = USF_Military_Government
+			ideology = extreme_nationalism_subtype
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}

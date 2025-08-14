@@ -1,0 +1,32 @@
+state = {
+	id = 1166
+	name = STATE_1166
+
+	manpower = 1221000
+
+	state_category  = town
+
+	history = {
+		owner = COL
+		add_core_of = COL
+
+		buildings = {
+			infrastructure = 1
+			12790 = {
+				naval_base = 5
+			}
+			8056 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			12790 5 
+		}
+	}
+
+	provinces = {
+		12703 13510 13524 2085 8056 1937 12790 13459 13509 10864
+	}
+
+	local_supplies = 0.0
+}

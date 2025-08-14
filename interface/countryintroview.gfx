@@ -1,0 +1,38 @@
+spriteTypes = {	
+
+	SpriteType = {
+		name = "GFX_logo_kt_intro"
+		texturefile = "gfx/interface/logo_kt.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_button_intro"
+		texturefile = "gfx/interface/button_intro.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_intro_bg"
+		texturefile = "gfx/interface/intro_bg.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_french_image"
+		texturefile = "gfx/interface/french_loading_screen.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_german_image"
+		texturefile = "gfx/interface/german_loading_screen.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_american_image"
+		texturefile = "gfx/interface/american_loading_screen.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_other_countries_image"
+		texturefile = "gfx/interface/other_countries_loading_screen.png"
+	}
+
+}

@@ -1,0 +1,5 @@
+NUS_hired_mercenaries = { 
+	icon = GFX_idea_NUS_hired_mercenaries
+
+	consumer_goods_factor = NUS_hired_mercenaries_cgf
+}

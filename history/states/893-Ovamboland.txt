@@ -1,0 +1,31 @@
+state = {
+	id = 893
+	name = STATE_893
+
+	manpower = 79233 # Was 46200
+	state_category = wasteland
+
+	history = {
+		owner = SGA
+		add_core_of = SGA
+		add_core_of = NM3
+		set_variable = {
+			var = THIS.revolt_country
+			value = NM3
+		}
+
+		victory_points = {
+			8136 1 # Ondangwa
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		8136
+	}
+
+	local_supplies = 0.0
+}

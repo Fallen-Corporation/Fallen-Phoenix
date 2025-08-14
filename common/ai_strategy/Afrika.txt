@@ -1,0 +1,24 @@
+Afrika_inf_eq_stockpile = {
+	allowed = {
+		original_tag = OST
+		original_tag = MIT
+		original_tag = SGA
+		original_tag = WGA
+	}
+	enable = {
+		always = yes
+	}
+	abort = {
+		always = no
+	}
+
+	ai_strategy = {
+		type = equipment_stockpile_surplus_ratio
+		value = 25
+	}
+	ai_strategy = {
+		type = equipment_production_surplus_management
+		id = infantry_equipment
+		value = 5
+	}
+}

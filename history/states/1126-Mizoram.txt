@@ -1,0 +1,36 @@
+
+state={
+	id=1126
+	name="STATE_1126"
+	resources={
+		steel=11.000
+		chromium=53.000
+	}
+
+	history={
+		owner = BNG
+		buildings = {
+			infrastructure = 3
+			arms_factory = 1
+			industrial_complex = 5
+			air_base = 3
+
+		}
+		
+		add_core_of = FSA
+		add_core_of = BNG
+
+		victory_points = {
+			997 1
+		}
+
+	}
+
+	provinces={
+		997 10090
+	}
+	manpower=1226120
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

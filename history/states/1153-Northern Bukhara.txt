@@ -1,0 +1,22 @@
+state={
+	id=1153
+	name="STATE_1153"
+	history={
+		owner = SOV
+		buildings = {
+			infrastructure = 2
+
+		}
+		add_core_of = SOV
+		add_core_of = BUK
+		add_core_of = TKS
+
+	}
+	provinces={
+		1623 7775 9605 10470 12161 
+	}
+	manpower=345871
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+	state_category=rural
+}

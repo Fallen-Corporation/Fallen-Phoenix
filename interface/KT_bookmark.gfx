@@ -1,0 +1,24 @@
+spriteTypes = {	
+
+	
+    spriteType = {
+		name = "GFX_new_patch"
+		texturefile = "gfx/interface/new_patch.dds"
+	}
+
+	spriteType = {
+		name = "GFX_gold_icon"
+		texturefile = "gfx/interface/gold_icon.dds"
+	}
+
+	spriteType = {
+		name = "GFX_book_button"
+		texturefile = "gfx/interface/book_button.dds"
+	}
+
+	spriteType = {
+		name = "GFX_setting_button"
+		texturefile = "gfx/interface/setting_button.dds"
+	}
+
+}

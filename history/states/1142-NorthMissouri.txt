@@ -1,0 +1,21 @@
+state={
+	id=1142
+	name="STATE_1142"
+	
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 2
+		}
+		
+		add_core_of = USA
+	}
+	
+	provinces={
+		10333 10516 7449 10391 7607 1523
+	}
+	manpower=990391
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+}

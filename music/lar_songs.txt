@@ -1,0 +1,40 @@
+
+music_station = "base_music"
+
+music = {
+	song = "resistance_french"		#"liberty_equality_fraternity"
+	chance = {
+		base = 0
+		modifier = { add = 5		tag = FRA }
+		modifier = { add = 5		is_communist = yes }
+		modifier = { factor = 0		has_war = yes }
+	}
+}
+
+music = {
+	song = "resistance_spanish"		#"imperterrita"
+	chance = {
+		base = 0
+		modifier = { add = 5		tag = FRA }
+		modifier = { add = 5		is_communist = yes }
+	}
+}
+
+music = {
+	song = "resistance_spying"		#"cloak_and_dagger"
+	chance = {
+		base = 0
+		modifier = { add = 5		is_fascist = yes }
+		modifier = { add = 5		is_communist = yes }
+		modifier = { factor = 0		has_war = yes }
+	}
+}
+
+music = {
+	song = "resistance_fascist"		#"a_storm_coming"
+	chance = {
+		base = 0
+		modifier = { add = 5		is_fascist = yes }
+	}
+}
+

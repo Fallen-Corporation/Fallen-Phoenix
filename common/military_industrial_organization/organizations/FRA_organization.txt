@@ -1,0 +1,221 @@
+
+FRA_renault_organization = {
+	include = generic_medium_tank_organization
+	icon = GFX_idea_renault
+	allowed = {	
+		OR = {
+			tag = FRA
+		}
+	}
+	
+	equipment_type = { light_tank_chassis medium_tank_chassis }
+	
+	visible = {
+	
+	}
+
+	available = {
+
+	}
+	
+	
+	initial_trait = {
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+	}
+	add_trait = { 
+		token = FRA_mio_trait_automitrailleuses
+		name = FRA_mio_trait_automitrailleuses
+		icon = GFX_generic_mio_trait_icon_maximum_speed
+		special_trait_background = yes
+		
+		position = { x=3 y=0 }  
+		
+		available = { 
+			FROM = {
+				has_completed_focus = FRA_develop_french_imos
+			}
+		}
+		
+		limit_to_equipment_type = { medium_tank_chassis }
+		
+		equipment_bonus = {
+			maximum_speed = 0.1
+			armor_value = -0.05
+		} 
+
+	}
+	
+	
+}
+FRA_Societe_Nouvelle_des_Forges_et_Chantiers_de_la_Mediterranee = {  #Société Nouvelle des Forges et Chantiers de la Méditerranée
+	include = generic_heavy_tank_organization
+	icon = GFX_idea_Societe_Nouvelle_des_Forges_et_Chantiers_de_la_Mediterranee
+	allowed = {	
+		OR = {
+			tag = FRA
+		}
+	}
+	
+	equipment_type = { heavy_tank_chassis }
+	
+	visible = {
+	
+	}
+
+	available = {
+
+	}
+	
+	
+	initial_trait = {
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.05
+		}
+	}
+	add_trait = {
+		token = FRA_mio_trait_b1_bis_suspension
+		name = FRA_mio_trait_b1_bis_suspension
+		icon = GFX_generic_mio_trait_icon_breakthrough
+		special_trait_background = yes
+		
+		position = { x=3 y=0 }  
+		
+		available = { 
+			FROM = {
+				has_completed_focus = FRA_develop_french_imos
+			}
+		}
+		
+		limit_to_equipment_type = { heavy_tank_chassis }
+		
+		equipment_bonus = {
+			maximum_speed = 0.05
+			breakthrough = 0.1 
+		} 
+	}
+	
+}
+
+FRA_mas_organization = {
+	include = generic_infantry_equipment_organization
+	icon = GFX_idea_mas
+	
+	allowed = {	 
+		tag = FRA 
+	}
+	
+	visible = {
+	}
+
+	available = {
+	}
+}
+
+FRA_schneider_organization = {
+	include = generic_artillery_organization
+	icon = GFX_idea_schneider
+	allowed = {	
+		tag = FRA 
+	}
+}
+
+FRA_panhard_organization = {
+	include = generic_armored_car_organization
+	icon = GFX_idea_FRA_panhard
+	allowed = {	
+		tag = FRA 
+		has_dlc = "La Resistance"
+	}
+}
+
+FRA_somua_organization = {
+	include = generic_motorized_mechanized_organization
+	icon = GFX_idea_somua
+	
+	allowed = {	
+		tag = FRA 
+	}
+
+	visible = {
+	
+	}
+
+	available = {
+	
+	}
+}
+
+FRA_morane_saulnier_organization = {
+	include = generic_light_aircraft_organization
+	icon = GFX_idea_morane_saulnier
+	allowed = {	
+		tag = FRA 
+	}
+}
+
+FRA_bloch_organization = {
+	include = generic_medium_aircraft_organization
+	icon = GFX_idea_bloch
+	allowed = {	
+		tag = FRA 
+	}
+
+	visible = {
+	}
+	
+	available = {
+
+	}
+}
+
+FRA_amiot_organization = {
+	include = generic_heavy_aircraft_organization
+	icon = GFX_idea_amiot
+	allowed = {	
+		tag = FRA 
+	}
+}
+
+FRA_levasseur_organization = {
+	include = generic_naval_aircraft_organization
+	icon = GFX_idea_levasseur
+	allowed = {	
+		tag = FRA 
+	}
+}
+
+FRA_fcm_organization = {
+	include = generic_escort_ship_organization
+	icon = GFX_idea_fcm
+	allowed = {	
+		tag = FRA 
+	}
+}
+
+FRA_aeb_organization = {
+	include = generic_task_force_ship_organization
+	icon = GFX_idea_FRA_aeb
+	allowed = {	
+		tag = FRA 
+	}
+}
+
+FRA_acl_organization = {
+	include = generic_battle_line_ship_organization
+	icon = GFX_idea_FRA_acl
+	allowed = {	
+		tag = FRA 
+	}
+}
+
+FRA_acf_organization = {
+	include = generic_raider_ship_organization
+	icon = GFX_idea_FRA_acf
+	allowed = {
+		tag = FRA
+	}
+	available = {
+	}
+}

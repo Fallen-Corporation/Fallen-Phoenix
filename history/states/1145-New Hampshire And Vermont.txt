@@ -1,0 +1,22 @@
+state={
+	id=1145
+	name="STATE_1145"
+	
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+		}
+		
+		add_core_of = USA
+	}
+	
+	provinces={
+		7629 10481 733 4445 9675 3715 3712
+	}
+	manpower=825293
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

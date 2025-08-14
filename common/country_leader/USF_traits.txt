@@ -1,0 +1,11 @@
+leader_traits = {
+
+	USF_American_Ceaser = {
+	    random = no		
+		offence = 0.3
+		defence = 0.25
+		stability_weekly = 0.1
+		war_support_factor = 0.2
+		political_power_gain = 0.05
+	}
+}

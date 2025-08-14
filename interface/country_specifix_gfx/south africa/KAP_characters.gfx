@@ -1,0 +1,9 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_KAP_Jan_Smuts"
+		texturefile = "gfx/leaders/KAP/Jan_Smuts.png"
+	}
+
+
+}

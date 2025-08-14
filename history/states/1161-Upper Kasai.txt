@@ -1,0 +1,31 @@
+state = {
+	id = 1161
+	name = STATE_1161
+
+	manpower = 421006
+	state_category = pastoral
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG1
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG1
+		}
+
+		victory_points = {
+			4128 1 # Tshikapa
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		4128 9986 12795
+	}
+
+	local_supplies = 0.0
+}

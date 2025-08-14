@@ -1,0 +1,31 @@
+state = {
+	id = 774
+	name = STATE_774
+
+	manpower = 479232 # Was 605831 # Was 1442456
+	state_category = pastoral
+
+	history = {
+		owner = WGA
+		add_core_of = WGA
+		add_core_of = EA5
+		set_variable = {
+			var = THIS.revolt_country
+			value = EA5
+		}
+
+		victory_points = {
+			4897 1 # Ati
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		1883 4897 7919 
+	}
+
+	local_supplies = 3.0
+}

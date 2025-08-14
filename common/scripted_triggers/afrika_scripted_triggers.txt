@@ -1,0 +1,49 @@
+# SGA
+SGA_transfered_all_oversight = {
+	custom_override_tooltip = {
+		tooltip = SGA_transfered_all_oversight_tt
+		AND = {
+			has_country_flag = SGA_transfered_policy_oversight_flag
+			has_country_flag = SGA_transfered_diplomatic_oversight_flag
+			has_country_flag = SGA_transfered_economic_oversight_flag
+			has_country_flag = SGA_transfered_military_oversight_flag
+			has_country_flag = SGA_transfered_immigration_oversight_flag
+		}
+	}
+}
+
+# Manpower check thing
+calculate_africa_manpower = {
+    if = {
+        limit = {
+            var:core_states^temp_counter = {
+                is_on_continent = africa
+            }
+        }
+        add_to_temp_variable = { africa_manpower = core_states^temp_counter:state_population_k }
+    }
+    add_to_temp_variable = { temp_counter = 1 }
+    if = {
+        limit = {
+            check_variable = { temp_counter < core_states^num }
+        }
+        calculate_africa_manpower = yes
+    }
+}
+
+AFRIKA_80_percent_core_manpower = {
+	calculate_africa_manpower = yes
+	set_temp_variable = {
+		value = THIS.max_manpower_k
+		var = THIS.total_manpower
+	}
+	multiply_temp_variable = {
+		var = THIS.total_manpower
+		value = 0.8
+	}
+	check_variable = {
+		var = THIS.africa_manpower
+		value = THIS.total_manpower
+		compare = greater_than_or_equals
+	}
+}

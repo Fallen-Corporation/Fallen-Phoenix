@@ -1,0 +1,63 @@
+﻿l_english:
+ ### Ideas
+
+ ### Leader Names
+
+ ### Super Events
+ SE_AWG_T: "Socialists Unify America"
+ SE_AWG_Q: ""Workers of the world, unite!"\n-Karl Marx"
+ SE_AWG_A: "A Nation For The Workers"
+
+ SE_AWG_natcom_T: "Radical Socialists Unite America"
+ SE_AWG_natcom_Q: ""The strongest bond of human sympathy, outside the family relation, should be one uniting working people of all nations and tongues and kindreds\n-Abraham Lincon""
+ SE_AWG_natcom_A: "Solidarity Forever!"
+
+ ### Events
+
+ ### Country Names
+
+ AWG: "American Workers Congress"
+ AWG_DEF: "the American Workers Congress"
+ AWG_ADJ: "American"
+
+ AWG_national_communism: "United Communes Of America"
+ AWG_national_communism_DEF: "the United Communes Of America"
+ AWG_national_communism_ADJ: "American"
+
+ AWG_Black_Legion: "Black Legion"
+ AWG_Black_Legion_DEF: "the Black Legion"
+ AWG_Black_Legion_ADJ: "Black"
+
+ AWG_Unified: "Socialist Republic of America"
+ AWG_Unified_DEF: "the Socialist Republic of America"
+ AWG_Unified_ADJ: "American"
+
+ AWG_Unified_national_communism: "United American Socialist Republics"
+ AWG_Unified_national_communism_DEF: "the United American Socialist Republics"
+ AWG_Unified_national_communism_ADJ: "American"
+  
+
+ ### Political Parties
+ AWG_socialism_party: "CPUSA (Progressive)"
+ AWG_socialism_party_long: "Communist Party of the United States of America (Progressive Faction)"
+ AWG_radical_socialist_party: "CPUSA (Center)"
+ AWG_radical_socialist_party_long: "Communist Party of the United States of America (Center Faction)"
+ AWG_communism_party: "CPUSA (Left)"
+ AWG_communism_party_long: "Communist Party of the United States of America (Leftist Faction)"
+ AWG_national_communism_party: "CPUSA (Radical)"
+ AWG_national_communism_party_long: "Communist Party of the United States of America (Radical Faction)"
+
+ AWG_industrial_workers_world_party: "IWW"
+ AWG_industrial_workers_world_party_long: "Industrial Workers of the World"
+
+ AWG_extreme_nationalism_party: "Black Legion"
+ AWG_extreme_nationalism_party_long: "The Black Legion"
+
+ ### Focus Tree
+ AWG_Nation_For_Workers: "A Nation For The Workers"
+
+ ### Decisions
+
+ ### Leader Traits
+
+ ### Tooltips

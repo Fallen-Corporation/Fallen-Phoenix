@@ -1,0 +1,30 @@
+spriteTypes = {
+
+	SpriteType = {
+		name = "GFX_USF_American_Saviours"
+		texturefile = "gfx/interface/goals/USF/American_Saviours.png"			
+	}
+	SpriteType = {
+		name = "GFX_USF_No_Traitors"
+		texturefile = "gfx/interface/goals/USF/No_Traitors.png"			
+	}
+	SpriteType = {
+		name = "GFX_USF_Better_Dead_Than_Red"
+		texturefile = "gfx/interface/goals/USF/Better_Dead_Than_Red.png"			
+	}
+	SpriteType = {
+		name = "GFX_USF_Mormon_War"
+		texturefile = "gfx/interface/goals/USF/Mormon_War.png"			
+	}
+	SpriteType = {
+		name = "GFX_USF_American_Triumvirate"
+		texturefile = "gfx/interface/goals/USF/American_Triumvirate.png"			
+	}
+
+
+	SpriteType = {
+		name = "GFX_USF_Death_Of_Leader"
+		texturefile = "gfx/interface/goals/USF/Death_Of_Leader.png"			
+	}
+
+}

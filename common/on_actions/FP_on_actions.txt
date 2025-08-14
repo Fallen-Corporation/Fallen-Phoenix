@@ -1,0 +1,2751 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			#set_global_flag = public_release
+			AUS = {
+				country_event = {
+					id = austria.1
+					days = 18
+					random_hours = 6
+				}
+			}
+			USA = {
+				remove_ideas = USA_outdatedarmy_mockup
+			}
+			FRA = {
+				remove_ideas = FRA_waking_economy_mockup_idea
+				remove_ideas = {
+					FRA_the_army_of_the_Third_Empire_MOCKUP
+					FRA_the_air_of_the_Third_Empire_MOCKUP
+					FRA_the_navy_of_the_Third_Empire_MOCKUP
+				}
+				country_event = { 
+					id = FP_france_foreign_policy.4 
+					days = 270
+				}
+			}
+			AST = {
+				country_event = { 
+					id = Australia.1
+					days = 578
+				}
+			}	
+			NOR = {
+				country_event = { id = Scandinavia.1 days = 180 }
+			}
+			every_country = {
+				limit = {
+					is_ai = no
+				}
+				set_variable = { show_intro = 1.0 } # Intro screen
+			}
+			every_country = {
+				limit = {
+					num_of_factories > 36
+				}
+				add_ideas = Major_Volunteers
+			}
+			ITA = {
+				remove_ideas = {
+					ITA_undeveloped_fake
+					ITA_backwards_army_fake
+				}
+			}
+
+			SGA = {
+				country_event = {
+					id = sudafrika.1
+					days = 32
+					hours = 6
+				}
+			}
+			
+			SAU = {
+				country_event = {
+					id = Saudi.1
+					days = 10
+					hours = 6
+				}
+			}
+			
+			BRA = {
+				country_event = {
+					id = Brazil.1
+					days = 5
+					hours = 6
+				}
+			}
+
+			OST = {
+				remove_ideas = AFRIKA_schutztruppe_OST_WGA_fake
+				every_owned_state = {
+					add_to_array = {
+						array = global.german_afrika_states
+						value = THIS.id
+					}
+				}
+			}
+			MIT = {
+				remove_ideas = AFRIKA_schutztruppe_MIT_fake
+				every_owned_state = {
+					add_to_array = {
+						array = global.german_afrika_states
+						value = THIS.id
+					}
+				}
+			}
+			SGA = {
+				remove_ideas = AFRIKA_schutztruppe_SGA_fake
+				every_owned_state = {
+					add_to_array = {
+						array = global.german_afrika_states
+						value = THIS.id
+					}
+				}
+			}
+			WGA = {
+				remove_ideas = AFRIKA_schutztruppe_OST_WGA_fake
+				every_owned_state = {
+					add_to_array = {
+						array = global.german_afrika_states
+						value = THIS.id
+					}
+				}
+			}
+		}
+	}
+	on_monthly = {
+        effect = {
+            for_each_scope_loop = {
+                array = possiblecores
+                
+                if = {
+                    limit = {
+                        compliance > 50
+                    }
+                    remove_dynamic_modifier = { modifier = Integration }
+                    add_core_of = ROOT
+                    remove_from_array = {
+                        array = ROOT.possiblecores
+                        value = THIS.id
+                    }
+                    clr_state_flag = possible_core_of@ROOT
+                }
+            }
+        }
+    }
+
+	on_state_control_changed = {
+        effect = {
+            if = {
+                limit = {
+                    FROM.FROM = {
+						is_in_array = {
+							array = ROOT.possiblecores
+							value = THIS.id
+						}
+                    }
+                }
+                FROM.FROM = {
+					add_dynamic_modifier = {
+						modifier = Integration
+					}
+                }
+            }
+			else = {
+				FROM.FROM = {
+					if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = Integration
+							}
+						}
+						remove_dynamic_modifier = { 
+							modifier = Integration  
+						}
+					}
+				}
+			}
+        }
+    }
+	on_before_peace_conference_start = {
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						has_country_flag = active_full_afrikan_uprising
+					}
+				}
+				FROM = {
+					if = {
+						limit = {
+							OR = {
+								original_tag = OST
+								original_tag = MIT
+								original_tag = SGA
+								original_tag = WGA
+							}
+						}
+						every_core_state = {
+							remove_core_of = FROM
+							if = {
+								limit = {
+									is_owned_by = FROM
+								}
+								transfer_state_to = THIS.revolt_country
+							}
+						}
+						save_event_target_as = afrikan_uprising_collapse
+					}
+				}
+				ROOT = {
+					if = {
+						limit = {
+							has_country_flag = active_full_afrikan_uprising_target
+						}
+						set_rule = {
+							can_join_factions = yes
+						}
+						clr_country_flag = active_full_afrikan_uprising_target
+					}
+					news_event = {
+						id = afrika_news.2
+						hours = 12
+						random_hours = 12
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					ROOT = {
+						has_country_flag = active_full_afrikan_uprising
+					}
+				}
+				if = {
+					limit = {
+						FROM = {
+							has_country_flag = active_full_afrikan_uprising_target
+						}
+					}
+					FROM = {
+						every_owned_state = {
+							transfer_state_to = ROOT
+						}
+						clr_country_flag = active_full_afrikan_uprising_target
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							any_state_in = {
+								array = global.german_afrika_states
+								var:THIS.revolt_country = {
+									has_war_with = ROOT
+									NOT = {
+										original_tag = FROM
+									}
+								}
+							}
+						}
+					}
+					ROOT = {
+						if = {
+							limit = {
+								OR = {
+									original_tag = OST
+									original_tag = MIT
+									original_tag = SGA
+									original_tag = WGA
+								}
+							}
+							set_rule = {
+								can_join_factions = yes
+							}
+							reload_faction_overlord_autonomy = yes
+							clr_country_flag = active_full_afrikan_uprising
+						}
+					}
+				}
+			}
+
+			if = {
+				limit = {
+					FROM = {
+						original_tag = GER
+						OR = {
+							MIT = { is_puppet_of = PREV }
+							OST = { is_puppet_of = PREV }
+							WGA = { is_puppet_of = PREV }
+							SGA = { is_puppet_of = PREV }
+						}
+					}
+					NOT = { has_global_flag = GERMAN_AFRIKA_LEFT_FUNNY_MOMENTS }
+				}
+				MIT = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				OST = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				WGA = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				SGA = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				set_global_flag = GERMAN_AFRIKA_LEFT_FUNNY_MOMENTS
+				ROOT = {
+					country_event = afrika_events.1
+				}
+			}
+		}
+	}
+	
+	on_daily_GER = {
+		effect = {
+			every_country = { 
+				limit = {
+					any_allied_country = { 
+						has_idea = german_customs_union_leader
+					}
+				}
+				add_ideas = german_customs_union_member 
+			}
+		}
+	}
+	
+	on_daily_FRA = {
+		effect = {
+			every_country = {
+				limit = {
+					has_global_flag = TheFrenchPhoenix
+					has_idea = french_phoenix_membership
+				}
+				add_dynamic_modifier = {
+					modifier = FRA_Phoenix_Dynamic_Modifier
+				}
+			}
+			every_country = { 
+				limit = {
+					any_allied_country = { 
+						has_idea = french_phoenix_leader
+					}
+				}
+				add_ideas = french_phoenix_membership 
+			}
+		}
+	}
+	on_daily_SOV = {
+
+		# yall will kill me fr
+
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = SOV_CW
+				}
+				if = {
+					limit = {
+						195 = { is_controlled_by = OKR }
+					}
+					add_to_variable = { SOV.okr_petrograd_control_days = 1 }
+				}
+				else = {
+					set_variable = { SOV.okr_petrograd_control_days = 0 }
+				}
+				if = {
+					limit = {
+						217 = { is_controlled_by = OKR }
+					}
+					add_to_variable = { SOV.okr_volgograd_control_days = 1 }
+				}
+				else = {
+					set_variable = { SOV.okr_volgograd_control_days = 0 }
+				}
+				if = {
+					limit = {
+						219 = { is_controlled_by = SOV }
+					}
+					add_to_variable = { SOV.sov_moscow_control_days = 1 }
+				}
+				else = {
+					set_variable = { SOV.sov_moscow_control_days = 0 }
+				}
+				log = "petro: [?SOV.okr_petrograd_control_days], volgo: [?SOV.okr_volgograd_control_days], moskau: [?SOV.sov_moscow_control_days] [GetDateText]"
+			}
+	
+			if = {
+				limit = { 
+					has_global_flag = SOV_CW
+					NOT = { has_global_flag = SOV_CW_END }
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region1 = yes 
+						check_variable = { JUNTASIB_escalation_reg1 = 2 } 
+					}
+					579 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					824 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					516 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region1 = yes 
+							check_variable = { JUNTASIB_escalation_reg1 = 3 } 
+						}
+						579 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						824 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						516 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					579 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					824 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					516 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region2 = yes 
+						check_variable = { JUNTASIB_escalation_reg2 = 2 } 
+					}
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region2 = yes 
+							check_variable = { JUNTASIB_escalation_reg2 = 3 } 
+						}
+						577 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						1041 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						578 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					577 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					1041 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					578 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region3 = yes 
+						check_variable = { JUNTASIB_escalation_reg3 = 2 } 
+					}
+					570 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					40 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					569 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+                    654 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region3 = yes 
+							check_variable = { JUNTASIB_escalation_reg3 = 3 } 
+						}
+						570 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						40 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						569 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+                        654 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					570 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					40 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					569 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+                    654 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region4 = yes 
+						check_variable = { JUNTASIB_escalation_reg4 = 2 } 
+					}
+					568 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					564 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					567 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+                    566 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+                    563 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region4 = yes 
+							check_variable = { JUNTASIB_escalation_reg4 = 3 } 
+						}
+						568 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						564 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						567 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+                        566 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+                        563 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					568 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					564 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					567 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+                    566 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+                    563 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region5 = yes 
+						check_variable = { JUNTASIB_escalation_reg5 = 2 } 
+					}
+					576 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					575 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					565 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region5 = yes 
+							check_variable = { JUNTASIB_escalation_reg5 = 3 } 
+						}
+						576 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						575 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						565 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					576 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					575 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					565 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region6 = yes 
+						check_variable = { JUNTASIB_escalation_reg6 = 2 } 
+					}
+					574 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					562 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region6 = yes 
+							check_variable = { JUNTASIB_escalation_reg6 = 3 } 
+						}
+						574 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						562 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					574 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					562 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region7 = yes 
+						check_variable = { JUNTASIB_escalation_reg7 = 2 } 
+					}
+					408 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					657 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					409 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+                    560 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+                    561 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region7 = yes 
+							check_variable = { JUNTASIB_escalation_reg7 = 3 } 
+						}
+						408 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						657 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						409 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+                        560 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+                        561 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					408 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					657 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					409 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+                    560 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+                    561 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+				if = { 
+					limit = { 
+						SOV_JUNTASIB_controls_region8 = yes 
+						check_variable = { JUNTASIB_escalation_reg8 = 2 } 
+					}
+					878 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					876 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+					877 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_enable_resistance = THIS.controller
+							start_resistance = yes
+						}
+						set_resistance = 15
+					}
+				}
+				else_if = {
+						limit = { 
+							SOV_JUNTASIB_controls_region8 = yes 
+							check_variable = { JUNTASIB_escalation_reg8 = 3 } 
+						}
+						878 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						876 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+						877 = {
+							if = {
+								limit = { AND = { has_resistance = yes check_variable = { THIS.resistance > 39 }}}
+								random = {
+									chance = 50
+									if = { limit = { SIB = { exists = no } } 
+										THIS = { transfer_state_to = SIB }
+										SIB = {
+											declare_war_on = {
+												target = SOV
+												type = independence_wargoal
+											}
+										}
+									}
+									else = {
+										THIS = { transfer_state_to = SIB }
+									}
+									if = { 
+										limit = { NOT = { SIB = { has_template = "Siberian Guard" } } }
+										SIB = {
+											division_template = {
+												name = "Siberian Guard"
+												regiments = {
+													infantry = { x = 0 y = 0 }
+													infantry = { x = 0 y = 1 }
+													infantry = { x = 0 y = 2 }
+													infantry = { x = 1 y = 0 }
+													infantry = { x = 1 y = 1 }
+													infantry = { x = 1 y = 2 }
+												}
+												support = {
+													artillery = { x = 0 y = 0 }
+												}
+											}
+										}
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									create_unit = {
+										division = "name = \"Siberian Guard\" division_template = \"Siberian Guard\" start_experience_factor = 0.5"
+										owner = SIB
+									}
+									
+								}
+								}
+								if = { limit = { THIS = { is_owned_by = SOV }}
+									if = {
+										limit = { NOT = { has_resistance = yes } }
+										force_enable_resistance = THIS.controller
+										start_resistance = yes
+									}
+									set_resistance = 40
+								}
+						}
+				}
+				else = {
+					878 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					876 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+					877 = {
+						if = {
+							limit = { NOT = { has_resistance = yes } }
+							force_disable_resistance = THIS.controller
+							cancel_resistance = yes
+						}
+					}
+				}
+
+
+
+
+
+
+ 
+			}
+			
+		}
+	}
+	on_monthly_OKR = {
+		effect = {
+			if = {
+				limit = {
+					FRA = { has_country_flag = helping_OKR }
+				}
+				random_list = {
+					50 = {
+						modifier = {
+							factor = 2
+							FRA = { has_idea = SOV_stirring_pro_okhrana_sentiment }
+						}
+						country_event = {
+							id = RUS_misc.1
+							hours = 12
+							random_hours = 6
+						}
+					}
+					50 = {
+					}
+				}
+			}
+		}
+	}
+	
+	on_weekly_FRA = {
+		effect = {
+			add_to_variable = { AntiCommunistPoint = modifier@AntiCommunistPointGain }
+		}
+	}
+
+	on_monthly_OST = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = afrika_windhuk_massacre
+				}
+				random_list = {
+					20 = {
+						random_owned_state = {
+							limit = {
+								is_core_of = OST
+								is_on_continent = africa
+								NOT = {
+									has_state_flag = active_afrikan_uprising
+								}
+								has_variable = revolt_country
+							}
+							set_state_flag = active_afrikan_uprising
+							ROOT = {
+								activate_targeted_decision = {
+									target = PREV
+									decision = deutsch_afrika_suppress_uprising_mission
+								}
+							}
+						}
+					}
+					80 = {
+						# Do nothing ¯\_(ツ)_/¯
+					}
+				}
+			}
+		}
+	}
+	on_monthly_MIT = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = afrika_windhuk_massacre
+				}
+				random_list = {
+					20 = {
+						random_owned_state = {
+							limit = {
+								is_core_of = MIT
+								is_on_continent = africa
+								NOT = {
+									has_state_flag = active_afrikan_uprising
+								}
+								has_variable = revolt_country
+							}
+							set_state_flag = active_afrikan_uprising
+							ROOT = {
+								activate_targeted_decision = {
+									target = PREV
+									decision = deutsch_afrika_suppress_uprising_mission
+								}
+							}
+						}
+					}
+					80 = {
+						# Do nothing ¯\_(ツ)_/¯
+					}
+				}
+			}
+		}
+	}
+	on_monthly_SGA = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = afrika_windhuk_massacre
+				}
+				random_list = {
+					20 = {
+						random_owned_state = {
+							limit = {
+								is_core_of = SGA
+								is_on_continent = africa
+								NOT = {
+									has_state_flag = active_afrikan_uprising
+								}
+								has_variable = revolt_country
+							}
+							set_state_flag = active_afrikan_uprising
+							ROOT = {
+								activate_targeted_decision = {
+									target = PREV
+									decision = deutsch_afrika_suppress_uprising_mission
+								}
+							}
+						}
+					}
+					80 = {
+						# Do nothing ¯\_(ツ)_/¯
+					}
+				}
+			}
+		}
+	}
+	on_monthly_WGA = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = afrika_windhuk_massacre
+				}
+				random_list = {
+					20 = {
+						random_owned_state = {
+							limit = {
+								is_core_of = WGA
+								is_on_continent = africa
+								NOT = {
+									has_state_flag = active_afrikan_uprising
+								}
+								has_variable = revolt_country
+							}
+							set_state_flag = active_afrikan_uprising
+							ROOT = {
+								activate_targeted_decision = {
+									target = PREV
+									decision = deutsch_afrika_suppress_uprising_mission
+								}
+							}
+						}
+					}
+					80 = {
+						# Do nothing ¯\_(ツ)_/¯
+					}
+				}
+			}
+		}
+	}
+	on_daily = { #you hate to do it to em
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						check_variable = { modifier@fascism_drift > 0 }
+						check_variable = { modifier@fascism_drift < 0 }
+					}
+				}
+				set_temp_variable = { pop_change = modifier@fascism_drift }
+				divide_temp_variable = { pop_change = 200 }
+				add_popularity = {
+					ideology = extreme_nationalism
+					popularity = pop_change
+				}
+				add_popularity = {
+					ideology = national_socialism
+					popularity = pop_change
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = { modifier@neutrality_drift > 0 }
+						check_variable = { modifier@neutrality_drift < 0 }
+					}
+				}
+				set_temp_variable = { pop_change = modifier@neutrality_drift }
+				divide_temp_variable = { pop_change = 200 }
+				add_popularity = {
+					ideology = authoritarian_democracy
+					popularity = pop_change
+				}
+				add_popularity = {
+					ideology = despotism
+					popularity = pop_change
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						check_variable = { modifier@democratic_drift > 0 }
+						check_variable = { modifier@democratic_drift < 0 }
+					}
+				}
+				set_temp_variable = { pop_change = modifier@democratic_drift }
+				divide_temp_variable = { pop_change = 300 }
+				add_popularity = {
+					ideology = socialism
+					popularity = pop_change
+				}
+				add_popularity = {
+					ideology = liberal_democracy
+					popularity = pop_change
+				}
+				add_popularity = {
+					ideology = conservative_democracy
+					popularity = pop_change
+				}
+			}
+		}
+	}
+	
+}

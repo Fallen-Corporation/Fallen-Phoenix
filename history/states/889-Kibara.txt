@@ -1,0 +1,34 @@
+state = {
+	id = 889
+	name = STATE_889
+
+	manpower = 788400 # Was 708190
+	state_category = pastoral
+	resources = {
+		tungsten = 12
+	}
+
+	history = {
+		owner = MIT
+		add_core_of = MIT
+		add_core_of = CG4
+		set_variable = {
+			var = THIS.revolt_country
+			value = CG4
+		}
+
+		victory_points = {
+			191 1
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		191 1817 4515
+	}
+
+	local_supplies = 0.0
+}

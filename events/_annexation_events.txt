@@ -1,0 +1,1723 @@
+add_namespace = annexation
+
+country_event = {  #Ireland
+	id = annexation.1
+	title = annexation.1.t
+	desc = annexation.1.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = ire
+					is_core_of = ire
+				}
+				NOT = {
+					state = 119
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = IRE
+				}
+			}
+			transfer_state_to = IRE
+			ROOT = {
+				set_autonomy = {
+					target = IRE
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		name = integration.1.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Italy
+	id = annexation.2
+	title = annexation.2.t
+	desc = annexation.2.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = ITA
+					is_core_of = ITA
+				}
+				NOT = {
+					state = 39
+					state = 850
+					state = 736
+					state = 853
+					state = 852
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = ITA
+				}
+			}
+			transfer_state_to = ITA
+			ROOT = {
+				set_autonomy = {
+					target = ITA
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		name = integration.2.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  # GREAT BRITAIN
+	id = annexation.3
+	title = annexation.3.t
+	desc = annexation.3.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { # Whole Britain
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = ENG
+					is_core_of = ENG
+				}
+				NOT = {
+					state = 119
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = OBR
+				}
+			}
+			transfer_state_to = OBR
+			ROOT = {
+				set_autonomy = {
+					target = ENG
+					autonomous_state = autonomy_puppet
+				}
+			}
+
+		every_state = {
+    		limit = {
+        		OR = {
+            	is_core_of = ENG
+            	is_claimed_by = ENG
+        	}
+    	}
+    	add_core_of = OBR
+    	remove_claim_by = ENG
+    	remove_core_of = ENG
+		}
+
+		}
+		name = integration.3.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+
+	option = { # Britannia delenda est
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = ENG
+					is_core_of = ENG
+				}
+				NOT = {
+					state = 119
+					state = 120
+					state = 121
+					state = 122
+					state = 123
+					state = 133
+					state = 136
+					state = 933
+
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = OBR
+				}
+			}
+			119 = {
+			add_core_of = SCO
+			}
+			120 = {
+			add_core_of = SCO
+			}
+			121 = {
+			add_core_of = SCO
+			}
+			122 = {
+			add_core_of = WLS
+			}
+			123 = {
+			add_core_of = CWL
+			}
+			133 = {
+			add_core_of = SCO
+			}
+			136 = {
+			add_core_of = SCO
+			}
+			936 = {
+			add_core_of = SCO
+			}
+			transfer_state_to = OBR
+			OBR = {
+				set_cosmetic_tag = OBR_England
+			}
+			ROOT = {
+				set_autonomy = {
+					target = OBR
+					autonomous_state = autonomy_puppet
+				}
+			}
+
+			every_state = {
+				limit = {
+					is_core_of = ENG
+					is_claimed_by = ENG
+				}
+				remove_core_of = ENG
+			}
+			every_state = {
+				limit = {
+					NOT = {
+						is_core_of = SCO
+						is_core_of = CWL
+						is_core_of = WLS
+					}
+				}
+				add_core_of = OBR
+			}
+		}
+		name = integration.3.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+
+country_event = {  #Northern Ireland
+	id = annexation.4
+	title = annexation.4.t
+	desc = annexation.4.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			country_exists = IRE
+		}
+		119 = {
+			transfer_state_to = ire
+		}
+		name = integration.4.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			country_exists = ENG
+		}
+		119 = {
+			transfer_state_to = ENG
+		}
+		name = integration.4.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Spain
+	id = annexation.5
+	title = annexation.5.t
+	desc = annexation.5.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = KSP
+					is_claimed_by = FSP
+					is_claimed_by = CSP
+					is_claimed_by = RSP
+					is_core_of = KSP
+					is_core_of = FSP
+					is_core_of = CSP
+					is_core_of = RSP
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = KSP
+					country_exists = FSP
+					country_exists = CSP
+					country_exists = RSP
+				}
+			}
+			if = {
+				limit = {
+					root = {
+						or = {
+							has_government = extreme_nationalism
+							has_government = national_socialism
+						}
+					}
+				}
+				add_core_of = FSP
+				transfer_state_to = FSP
+			}
+			if = {
+				limit = {
+					root = {
+						or = {
+							has_government = despotism
+							has_government = authoritarian_democracy
+						}
+					}
+				}
+				add_core_of = KSP
+				transfer_state_to = KSP
+			}
+			if = {
+				limit = {
+					root = {
+						or = {
+							has_government = conservative_democracy
+							has_government = liberal_democracy
+							has_government = socialism
+						}
+					}
+				}
+				add_core_of = RSP
+				transfer_state_to = RSP
+			}
+			if = {
+				limit = {
+					root = {
+						or = {
+							has_government = radical_socialist
+							has_government = communism
+							has_government = national_communism
+						}
+					}
+				}
+				add_core_of = CSP
+				transfer_state_to = CSP
+			}
+			ROOT = {
+				if = {
+					limit = {
+						root = {
+							or = {
+								has_government = extreme_nationalism
+								has_government = national_socialism
+							}
+						}
+					}
+					set_autonomy = {
+						target = FSP
+						autonomous_state = autonomy_puppet
+					}
+				}
+				if = {
+					limit = {
+						root = {
+							or = {
+								has_government = despotism
+								has_government = authoritarian_democracy
+							}
+						}
+					}
+					set_autonomy = {
+						target = KSP
+						autonomous_state = autonomy_puppet
+					}
+				}
+				if = {
+					limit = {
+						root = {
+							or = {
+								has_government = conservative_democracy
+								has_government = liberal_democracy
+								has_government = socialism
+							}
+						}
+					}
+					set_autonomy = {
+						target = RSP
+						autonomous_state = autonomy_puppet
+					}
+				}
+				if = {
+					limit = {
+						root = {
+							or = {
+								has_government = radical_socialist
+								has_government = communism
+								has_government = national_communism
+							}
+						}
+					}
+					set_autonomy = {
+						target = CSP
+						autonomous_state = autonomy_puppet
+					}
+				}
+			}
+		}
+		name = integration.5.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Portugal
+	id = annexation.6
+	title = annexation.6.t
+	desc = annexation.6.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = POR
+					is_core_of = POR
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = POR
+				}
+			}
+			transfer_state_to = POR
+			ROOT = {
+				set_autonomy = {
+					target = POR
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		name = integration.6.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			OR = {
+				is_in_faction_with = KSP
+				is_in_faction_with = FSP
+				is_in_faction_with = CSP
+				is_in_faction_with = RSP
+			}
+		}
+		41 = { 
+			controller = {
+				every_state = {
+					limit = {
+						is_owned_by = root
+						or = {
+							is_claimed_by = POR
+							is_core_of = POR
+						}
+						NOT = {
+							is_claimed_by = ROOT
+							is_core_of = ROOT
+								is_in_array = {
+								array = ROOT.possiblecores  #required 
+								value = THIS.id
+							}
+							country_exists = POR
+						}
+					}
+					possible_core = yes
+					transfer_state_to = PREV
+				}
+			}
+		}
+		name = integration.6.B
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Switzerland
+	id = annexation.7
+	title = annexation.7.t
+	desc = annexation.7.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = SWI
+					is_core_of = SWI
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = SWI
+				}
+			}
+			transfer_state_to = SWI
+			ROOT = {
+				set_autonomy = {
+					target = SWI
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.7.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Dietsland
+	id = annexation.8
+	title = annexation.8.t
+	desc = annexation.8.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = BEL
+					is_core_of = BEL
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = BEL
+				}
+			}
+			transfer_state_to = BEL
+			ROOT = {
+				set_autonomy = {
+					target = BEL
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.8.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #France
+	id = annexation.9
+	title = annexation.9.t
+	desc = annexation.9.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = FRA
+					is_core_of = FRA
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = FRA
+				}
+			}
+			transfer_state_to = FRA
+			ROOT = {
+				set_autonomy = {
+					target = FRA
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.9.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Austria
+	id = annexation.10
+	title = annexation.10.t
+	desc = annexation.10.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					state = 848
+					state = 153
+					state = 1035
+					state = 152
+					state = 4
+					state = 982
+					state = 70
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = aus
+				}
+			}
+			transfer_state_to = AUS
+			ROOT = {
+				set_autonomy = {
+					target = AUS
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.10.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Trentino
+	id = annexation.11
+	title = annexation.11.t
+	desc = annexation.11.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			country_exists = AUS
+		}
+		850 = {
+			if = {
+				limit = {
+					is_owned_by = ROOT
+				}
+			transfer_state_to = AUS
+			}
+		}
+		39 = {
+			if = {
+				limit = {
+					is_owned_by = ROOT
+				}
+			transfer_state_to = AUS
+			}
+		}
+		name = integration.11.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			country_exists = ITA
+		}
+		850 = {
+			if = {
+				limit = {
+					is_owned_by = ROOT
+				}
+			transfer_state_to = ITA
+			}
+		}
+		39 = {
+			if = {
+				limit = {
+					is_owned_by = ROOT
+				}
+			transfer_state_to = ITA
+			}
+		}
+		name = integration.11.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			country_exists = ITA
+			country_exists = AUS
+			850 = { is_owned_by = ROOT }
+			39 = { is_owned_by = ROOT }
+		}
+		850 = {
+			transfer_state_to = ITA
+		}
+		39 = {
+			transfer_state_to = AUS
+		}
+		name = integration.11.c
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Slovenia
+	id = annexation.12
+	title = annexation.12.t
+	desc = annexation.12.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			country_exists = AUS
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 102
+					state = 853
+					state = 852
+					state = 736
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = AUS
+		}
+		name = integration.11.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		trigger = {
+			country_exists = YUG
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 102
+					state = 853
+					state = 852
+					state = 736
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = YUG
+		}
+		name = integration.12.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			country_exists = AUS
+			country_exists = ITA
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 102
+					state = 853
+					
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = AUS
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 852
+					state = 736
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = ITA
+		}
+		name = integration.12.c
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			country_exists = YUG
+			country_exists = ITA
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 102
+					state = 853
+					
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = YUG
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 852
+					state = 736
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = ITA
+		}
+		name = integration.12.e
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Czechia
+	id = annexation.13
+	title = annexation.13.t
+	desc = annexation.13.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = CZE
+					is_core_of = CZE
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = CZE
+				}
+			}
+			transfer_state_to = CZE
+			ROOT = {
+				set_autonomy = {
+					target = CZE
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.13.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			any_state = {
+				state = 1106
+				is_owned_by = ROOT
+			}
+			country_exists = AUS
+		}
+		1106 = {
+			transfer_state_to = AUS
+		}
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = CZE
+					is_core_of = CZE
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = CZE
+				}
+			}
+			transfer_state_to = CZE
+			ROOT = {
+				set_autonomy = {
+					target = CZE
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.13.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Yugoslavia
+	id = annexation.14
+	title = annexation.14.t
+	desc = annexation.14.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				region = 24
+				or = {
+					is_claimed_by = YUG
+					is_core_of = YUG
+					is_in_array = {
+						array = YUG.possiblecores  #required 
+						value = THIS.id
+					}
+				}
+				NOT = {
+					state = 853
+					state = 852
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = YUG
+				}
+			}
+			transfer_state_to = YUG
+			ROOT = {
+				set_autonomy = {
+					target = YUG
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		name = integration.14.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Bulgaria
+	id = annexation.15
+	title = annexation.15.t
+	desc = annexation.15.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			country_exists = YUG
+		}
+		every_state = {
+			limit = {
+				is_owned_by = root
+				region = 26
+				or = {
+					is_claimed_by = BUL
+					is_core_of = BUL
+					is_in_array = {
+						array = YUG.possiblecores  #required 
+						value = THIS.id
+					}
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = BUL
+				}
+			}
+			transfer_state_to = YUG
+		}
+		name = integration.15.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				region = 26
+				or = {
+					is_claimed_by = BUL
+					is_core_of = BUL
+				}
+				NOT = {
+					state = 1054
+					state = 106
+					state = 803
+					state = 184
+					state = 981
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = BUL
+				}
+			}
+			transfer_state_to = BUL
+			ROOT = {
+				set_autonomy = {
+					target = BUL
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		name = integration.15.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Macedonia
+	id = annexation.16
+	title = annexation.16.t
+	desc = annexation.16.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			country_exists = BUL
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 1054
+					state = 106
+					state = 803
+					state = 731
+				}
+				NOT = {
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = BUL
+		}
+		name = integration.16.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		trigger = {
+			country_exists = YUG
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 1054
+					state = 106
+					state = 803
+				}
+				NOT = {
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = yug
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 731
+				}
+				NOT = {
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+				}
+				country_exists = GRE
+				is_owned_by = ROOT
+			}
+			transfer_state_to = GRE
+		}
+		name = integration.16.c
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+}
+
+country_event = {  #Thessaloniki
+	id = annexation.17
+	title = annexation.17.t
+	desc = annexation.17.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			
+		}
+		731 = { 
+			controller = {
+				every_state = {
+					limit = {
+						or = {
+							state = 1146
+						}
+						is_owned_by = ROOT
+					}
+					transfer_state_to = PREV
+				}
+			}
+		}
+		
+		name = integration.17.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		trigger = {
+			
+		}
+		every_state = {
+			limit = {
+				or = {
+					state = 1146
+				}
+				is_owned_by = ROOT
+			}
+			transfer_state_to = JTS
+		}
+		ROOT = {
+			set_autonomy = {
+				target = JTS
+				autonomous_state = autonomy_puppet
+			}
+		}
+		
+		name = integration.17.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Greece
+	id = annexation.18
+	title = annexation.18.t
+	desc = annexation.18.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				region = 25
+				or = {
+					is_claimed_by = GRE
+					is_core_of = GRE
+				}
+				NOT = {
+					state = 1146
+					state = 731
+					state = 805
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = GRE
+				}
+			}
+			transfer_state_to = GRE
+			ROOT = {
+				set_autonomy = {
+					target = GRE
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		name = integration.18.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Albania
+	id = annexation.19
+	title = annexation.19.t
+	desc = annexation.19.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = {
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = ALB
+					is_core_of = ALB
+				}
+				NOT = {	
+					state = 805
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores  #required 
+						value = THIS.id
+					}
+					country_exists = ALB
+				}
+			}
+			transfer_state_to = ALB
+			ROOT = {
+				set_autonomy = {
+					target = ALB
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		name = integration.1.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Northern Epirus
+	id = annexation.20
+	title = annexation.20.t
+	desc = annexation.20.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			country_exists = ALB
+		}
+		805 = {
+			transfer_state_to = ALB
+		}
+		name = integration.20.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	
+	option = { 
+		trigger = {
+			country_exists = GRE
+		}
+		805 = {
+			transfer_state_to = GRE
+		}
+		name = integration.20.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  #Thrace
+	id = annexation.21
+	title = annexation.21.t
+	desc = annexation.21.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		trigger = {
+			
+		}
+		731 = { 
+			controller = {
+				every_state = {
+					limit = {
+						or = {
+							state = 184
+							state = 341
+							state = 981
+						}
+						is_owned_by = ROOT
+					}
+					transfer_state_to = PREV
+				}
+			}
+		}
+		
+		name = integration.21.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		trigger = {
+			731 = { 
+				owner  = {
+					not = {
+						owns_state = 211
+					}
+				}
+			}
+		}
+		731 = { 
+			owner = {
+				every_state = {
+					limit = {
+						or = {
+							state = 184
+							state = 341
+						}
+						is_owned_by = ROOT
+					}
+					transfer_state_to = PREV
+				}
+			}
+		}
+		211 = { 
+			owner = {
+				every_state = {
+					limit = {
+						or = {
+							state = 981
+						}
+						is_owned_by = ROOT
+					}
+					transfer_state_to = PREV
+				}
+			}
+		}
+		
+		name = integration.21.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  # SCOTLAND
+	id = annexation.22
+	title = annexation.22.t
+	desc = annexation.22.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = { # Create a Scottish republic
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = SCO
+					is_core_of = SCO
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores
+						value = THIS.id
+					}
+					country_exists = SCO
+				}
+			}
+			transfer_state_to = SCO
+			ROOT = {
+				set_autonomy = {
+					target = SCO
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.22.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		every_state = { # Create a Scottish monarchy
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = SCO
+					is_core_of = SCO
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores
+						value = THIS.id
+					}
+					country_exists = SCO
+				}
+			}
+			transfer_state_to = SCO
+			set_cosmetic_tag = SCO_Monarchy
+			ROOT = {
+				set_autonomy = {
+					target = SCO
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.22.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  # WALES
+	id = annexation.23
+	title = annexation.23.t
+	desc = annexation.23.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = { # Create a Welsh Republic
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = WLS
+					is_core_of = WLS
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores
+						value = THIS.id
+					}
+					country_exists = WLS
+				}
+			}
+			transfer_state_to = WLS
+			ROOT = {
+				set_autonomy = {
+					target = WLS
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.23.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		every_state = { # Create a Scottish monarchy
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = WLS
+					is_core_of = WLS
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores
+						value = THIS.id
+					}
+					country_exists = WLS
+				}
+			}
+			transfer_state_to = WLS
+			set_cosmetic_tag = WLS_Monarchy
+			ROOT = {
+				set_autonomy = {
+					target = WLS
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.23.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}
+
+country_event = {  # CORNWALL
+	id = annexation.24
+	title = annexation.24.t
+	desc = annexation.24.d
+	
+	trigger = {
+	
+	}
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	option = { 
+		every_state = { # Create an independent Cornwall
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = CWL
+					is_core_of = CWL
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores
+						value = THIS.id
+					}
+					country_exists = CWL
+				}
+			}
+			transfer_state_to = CWL
+			ROOT = {
+				set_autonomy = {
+					target = CWL
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.24.a
+		ai_chance = {
+			base = 10000
+		}
+	}
+	option = { 
+		every_state = { # Create a military garrisson
+			limit = {
+				is_owned_by = root
+				or = {
+					is_claimed_by = CWL
+					is_core_of = CWL
+				}
+				NOT = {
+					is_claimed_by = ROOT
+					is_core_of = ROOT
+					is_in_array = {
+						array = ROOT.possiblecores
+						value = THIS.id
+					}
+					country_exists = CWL
+				}
+			}
+			transfer_state_to = CWL
+			set_cosmetic_tag = CWL_Military #This was essentially supposed to be a cosmetic tag to make it a military garrisson puppet
+			ROOT = {
+				set_autonomy = {
+					target = CWL
+					autonomous_state = autonomy_puppet
+				}
+			}
+		}
+		
+		name = integration.24.b
+		ai_chance = {
+			base = 10000
+		}
+	}
+}

@@ -1,0 +1,114 @@
+#!gfx:interface\country_specifix_gfx\russia\RUS_goals.gfx
+#!gfx:interface\country_specifix_gfx\russia\RUS_goals_shine.gfx
+focus_tree = {
+	id = okhrana_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = OKR
+		}
+
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1500 }
+
+	focus = {
+		id = SOV_the_west_okhrana
+		icon = GFX_goal_RUS_okhrana_west
+		x = 3
+		y = 0
+		cost = 2
+
+		available = {
+
+		}
+
+		completion_reward = {
+			add_political_power = 50
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_reach_out_to_france
+		icon = GFX_goal_RUS_okhrana_screech
+		x = -1
+		y = 1
+		cost = 2
+		relative_position_id = SOV_the_west_okhrana
+		prerequisite = { focus = SOV_the_west_okhrana }
+
+		completion_reward = {
+			add_political_power = 30
+			FRA = {
+				country_event = { 
+					id = RUS_precw.6
+					hours = 12
+					random_hours = 12
+				}
+			}
+
+		}
+		ai_will_do = {
+			factor = 10
+    	}
+
+	}
+	
+	focus = {
+		id = SOV_the_east_okhrana
+		icon = GFX_goal_RUS_okhrana_east
+		x = 8
+		y = 0
+		cost = 5
+
+		available = {
+
+		}
+
+		completion_reward = {
+			add_political_power = 100
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
+	focus = {
+		id = SOV_siberia_partnership
+		icon = GFX_goal_RUS_okhrana_screech
+		x = -1
+		y = 1
+		cost = 2
+		relative_position_id = SOV_the_east_okhrana
+		prerequisite = { focus = SOV_the_east_okhrana }
+
+		available = {
+			SIB = {
+				exists = yes
+			}
+		}
+
+		completion_reward = {
+			add_political_power = 30
+			diplomatic_relation = {
+				country = SIB
+				relation = military_access
+				active = no
+			}
+			diplomatic_relation = {
+				country = SIB
+				relation = non_aggression_pact
+				active = no
+			}
+
+		}
+		ai_will_do = {
+			factor = 10
+    	}
+
+	}
+}

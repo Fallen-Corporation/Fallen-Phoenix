@@ -1,0 +1,29 @@
+characters={
+	BLR_Vasil_Zacharka={
+		name = BLR_Vasil_Zacharka
+		portraits={
+			civilian={
+				large="gfx/leaders/BLR/BLR_Vasil_Zacharka.png"
+			}
+		}
+		country_leader={
+			ideology=social_democrat_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	
+	BLR_Ernst_II={
+		name = BLR_Ernst_II
+		portraits={
+			civilian={
+				large="gfx/leaders/BLR/BLR_Ernst_II.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

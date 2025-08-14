@@ -1,0 +1,14 @@
+guiTypes = {
+	containerWindowType = {
+		name = "MR_neg_stability_window"
+		position = { x = 0 y = 43% }
+		size = { width = 100% height = 57% }
+	
+		background = {
+			name = "MR_neg_stability_bg"
+			quadTextureSprite = "GFX_tiled_window2_1b_border"
+			alwaystransparent = no
+			pdx_tooltip = MR_neg_stability_tt
+		}
+	}
+}

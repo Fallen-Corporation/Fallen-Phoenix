@@ -1,0 +1,30 @@
+state = {
+	id = 451
+	name = STATE_451
+
+	manpower = 870965	
+	state_category = rural
+
+	history = {
+		owner = POR
+		add_core_of = MA4
+		set_variable = {
+			var = THIS.revolt_country
+			value = MA4
+		}
+
+		victory_points = {
+			10966 1 # Huambo
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		5158 8138 10966 12958 12985 14028
+	}
+
+	local_supplies = 4.0
+}

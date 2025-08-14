@@ -1,0 +1,27 @@
+state={
+	id=1077
+	name="STATE_1077"
+
+	history={
+		owner = GER
+		victory_points = {
+			3560 3 
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			air_base = 10
+
+		}
+		add_core_of = FRA
+
+	}
+
+	provinces={
+		3560 5291 
+	}
+	manpower=711632
+	state_category=town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

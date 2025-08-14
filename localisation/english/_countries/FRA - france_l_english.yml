@@ -1,0 +1,377 @@
+﻿l_english:
+
+ FWA_Jules_Brevie:0 "Jules Brévié"
+ 
+ FRA_complete_party_control_monarchists:0 "Complete Party Control"
+ 
+ FRA_authoritarian_democracy_party:0 "AdTE"
+ FRA_authoritarian_democracy_party_long:0 "Armée du Troisième Empire" #  - Radical
+ FRA_national_socialism_party:0 "Cercle Proudhon" #  - Ra
+ FRA_national_socialism_party_long:0 "Cercle Proudhon" #  - Radical
+ FRA_extreme_nationalism_party:0 "Cercle Proudhon" # - Mo
+ FRA_extreme_nationalism_party_long:0 "Cercle Proudhon" # - Modéré
+ FRA_despotism_party:0 "Cercle Proudhon" #  - Ro
+ FRA_despotism_party_long:0 "Cercle Proudhon" # - Royaliste
+ 
+ FRA_Grand_Council_Of_Fascism:0 "Confédération Générale du Travail"
+ 
+ FRA_Jacques_Maritain:0 "Jacques Maritain"
+ FRA_Jacques_Maritain_desc:0 "Jacques Maritain is a nationalist-conservative politican, best known for his strong support to certain reforms of Georges Valois, most notably, the heavier integration of church and state and the heavier role of the church in the days of the workers-peaseants. Born in 1882 and raised in a Protestant family, he converted to Catholicism in 1906, at the age of 24. \n\nDuring The Great War he was one of the loudest outspooker against the abandonment of Paris, going as far as stating that Paris should be first burned to the ground and destroyed before being allowed into the hands of the Germans again.  After the collapse of the Republic, he became a key member of the Valois government, representing the old conservative class and being a strong supporter of the re-integration of the Catholic faith into modern France, being a key ally of Valois in the exploitation and exiling of Jews.\n\nBy some account, Maritain is the most popular politican in France, now with the death of Valois. His strong, pro-catholic stance has earned him many favours from the people and most view him as an easy choice for a succesor."
+ FRA_Edouard_Berth:0 "Edouard Berth"
+ FRA_Edouard_Berth_desc:0 "Édouard Berth is a French Syndicalist and was a close ally of Georges Valois, having co-founded the Cercle Proudhon. Born in 1875, he was one of the oldest members of French Syndicalism, being a close disipline of Georges Sorel. His personal connections to Valois allowed Berth to rise to power unopposed and gather support later on, once he had the ability to bribe people for support.\n\nHis personal relations with Valois slowly worsened as the two giant's views clashed more and more. Berth saw the idea of a monarchy as the future of France, as strong head of state is what France lacked during The Great War, which led to their defeat. Luckily for Berth, his connections and bribes paid off, as the majority of the military began passively siding with him. As a result, Valois reshuffled the general staff and army, splintering Berth's supporters across the wast French colonial empire.\n\nThis has caused Berth to be sevearly weakend politically and fearing possible arrest, considered fleeing France. Only when the Chief of the army himself treathened to resign if Berth was arrested did Valois give up on trying to purge him. With politically weak, Berth decided to lay low and rebuild his support within the army as much as he could.\n\nAfter the death of Valois, using his support within the conservatives and the military, Berth succesfully took the place of the late Valois, becoming head of the French State. "
+ FRA_Jacques_Arthuys:0 "Jacques Arthuys"
+ FRA_Jacques_Arthuys_desc:0 "Jasques Arthuys is a young industrialist and a close friend of the late Valois. Born in 1894, son to a military officer. His father was a key figure in his life, carving discipline and loyalty into his son at a young age, which shined best during his friendship with Valois. An outspoken opponent to monarchism, he found home in the nationalism represented by Jacques and quickly grew to be an outspoken opponent and critic of Edouard Berth.\n\nBy some account, Arthuys was promised the role of presidency by Valois if he should ever retire or die, thought this claim has been widely attacked by both Berth and Maritain as mere popular speech, trying to cement his authority with as little resistance as possible. None the less, his support among the already established deep state allowed him to come to power withouth any meaningful support from the people or army."
+ FRA_chaos:0 "Cercle Proudhon"
+ FRA_Georges_Valois:0 "Georges Valois"
+ FRA_Georges_Valois_desc:0 "Georges Valois is a National-Syndicalist and the head of the French National State ever since its founding in 1921. Born in 1878 to a poor peasant family, his rise to politics was a slow and gradual one. A writer, his popularity slowly rose during the early 20th century with some of his books catching the eyes and the minds of the people. Critics argued that some of his writings and actions were Anti-semitic, which in the end resulted in heavy disagreement between him and the French Jews, even going as far to try to undo the rights given to Algerian Jews in 1870. His view on religion has alienated many old supporters, as his integralist views did not sit well with conservatives nor liberals, as they either felt he went too far or not far enough. \n\nAfter the collapse of the French army in the Great War, and the demonstration of failure of both capitalist parties, Valois was elected, barely beating the communists,  in an attempt to improve the home situation for the common Frenchman. His charisma and communication were what led to him winning the elections. Using his newfound position with no limitations, Valois abolished the parliament and declared an "Eternal National Republic".\n\nThe economics of France slowly improved under his leadership, as he did his best to do what all French politicians have done since Napoleon Bonaparte; Play with fire as much as one can. Using the occupied territories, the French government illegally smuggled thousands of guns and ammunition into occupied France and Belgium, causing several shootouts and general chaos in the region, but just barely enough to not cause German reprisals. With Berlin busy, many war payments were delayed, slowed or straight up went "Missing".\n\nThe French National Syndicate today stands as a reborn nation; Gone is the era of weak governments, the lack of order and discipline. France today stands as an Emerging Bulwark against the Kaiser and International, still licking its wounds while sharpening their teeth. France will soon heal and do what should have been done years ago; Avenge the humiliation and the betrayers on all that raised a finger on the Glorious French Nation."
+ FRA_father_of_national_syndicalism:0 "The Father Of France"
+ 
+ FRA_left_triangle:0 "Modéré Support" 
+ FRA_right_triangle:0 "Radical Support"
+ FRA_top_triangle:0 "Royaliste Support"
+ FRA_player_tt:0 "Popular Support"
+ FRA_player_tt_desc:0 "§L Popular support indicates which candidate the \n French People and the General Confederation of Labour, whichever side wins the power struggle, will become the official successor of the Cercle Proudhon§!"
+ FRA_top_triangle_desc:0 "§L \n\n\n£FRA_Edouarth_Berth_tinyIcon\n\n\n\n\n Edoudard Berth's faction, consisting of \n Monarchists, nationalists and right syndicalists has become one of the strongest political foces in France. Their hold consists of mostly the Souther areas of France, their headquarters being based in Vichy. Their support is not limited to just the mainland as colonial officers and generals have seemed to highly favour suck thinking, resulting in almost all of the colonial administration and garrisons being made out of Berth royalists.§!"
+ FRA_left_triangle_desc:0 "§L \n\n\n£FRA_Jacques_Arthuys_tinyIcon\n\n\n\n\n National Syndicalism, born out of the ashes of The\n Great war is the ideology that has been dominating French politics for a decade now. The idea splintered and regrouped under many organisations, with the current leader, Jacques Arthuys claiming to be the legitimate succesor to the first national syndicalsit party. Their claims come from the reasoning that people such as Edoudard Berth and Jacques Martitain have abandoned the ideas of syndicalism, as their ideas have betrayed the worker's and their struggles and go against the very principle of both Nationalism and Syndicalism."
+ FRA_right_triangle_desc:0 "§L  \n\n\n£FRA_Jacques_Maritain_tinyIcon\n\n\n\n\n The radical wing of National-Syndicalism, known as Radical, is the ideology which has grown upon the averedge French the most. Many disagree with ideas such as Monarchism and Anti-semitism, but few have a problem with ideas such as Nationalism and God. To the common class, there is no bad taste left from pogroms or the idea of the return of an absolute monarchy. Today, while Jacques Martian commands the least people of importance, it is unquestionable that he holds the heart and should the time call, the arms of the people."
+ 
+ 
+ FRA_republican_collapse:0 "Collapse of the Republican Front"
+ FRA_republican_collapse_desc:0 " "
+  
+ FRA_waking_economy:0 "Waking Economy"
+ FRA_waking_economy_desc:0 "The illegitimate state to the east will be put down once and for all."
+ 
+ FRA_FRA_RUS_collaboration:0 "Franco-Russian Collaboration"
+ FRA_FRA_RUS_collaboration_better:0 "Franco-Russian Collaboration"
+ 
+ FRA_algerian_region:0 "Algerian Department"
+ FRA_algerian_region_desc:0 "While the region is tecnically part of france proper, most of the people living there are not treated as the people living in the mainland."
+ 
+ FRA_the_army_of_the_Third_Empire:0 "Armée Du Troisième Empire"
+ FRA_the_air_of_the_Third_Empire:0 "Force Aérienne Du Troisième Empire"
+ FRA_the_navy_of_the_Third_Empire:0 "Marine Du Troisième Empire"
+ FRA_new_regime:0 "The Syndicate"
+ FRA_french_investement_idea:0 "French Investments"
+ FRA_sent_mlitary_aid:0 "French Military Aid"
+ FRA_french_turists:0 "French Turism"
+ FWA_Colonial_Economy:0 "Colonial Economy"
+ FRA_Axis:0 "La Fraternité Internationale"
+ 
+########  ########  ######  ####  ######  ####  #######  ##    ##  ######  
+##     ## ##       ##    ##  ##  ##    ##  ##  ##     ## ###   ## ##    ## 
+##     ## ##       ##        ##  ##        ##  ##     ## ####  ## ##       
+##     ## ######   ##        ##   ######   ##  ##     ## ## ## ##  ######  
+##     ## ##       ##        ##        ##  ##  ##     ## ##  ####       ## 
+##     ## ##       ##    ##  ##  ##    ##  ##  ##     ## ##   ### ##    ## 
+########  ########  ######  ####  ######  ####  #######  ##    ##  ######     
+ 
+ 
+ FRA_change_the_flag:0 "Change The French Flag"
+ FP_france_cosmetic.1.t:0 "Choosing a Better Flag"
+ FP_france_cosmetic.1.a:0 "Let's keep simple, civilian flags for army and state"
+ FP_france_cosmetic.1.b:0 "France and it's army craves blood"
+ FP_france_cosmetic.2.c:0 "Use 2 different flags for the army and state"
+ 
+
+ cantbecommunized_tt:0 "This State Will No Longer Be Influenced By Communism"
+ communists_rising_up_after_british_war:0 "This State Will Rise Up Once War On The Communists Is Decleared"
+ recently_invested_in_an_ally:0 "Has Recently Invested In An Ally"
+ recently_sent_mlitary_aid:0"Has Recently Boosted An Allied Armed Forces"
+ recently_encorauged_french_turists:0 "Has Recently Encouraged Turism To One Of Our Allies"
+ FRA_French_Eagle_decisions:0 "L'Union du Phénix Français"
+ FRA_French_Eagle_decisions_desc:0 "§3L'Union du Phénix Français§! is an §YEconomic Bloc§! which seeks to fund and help the economies of our brothers all around the world. Here, we find decisions to help our allies in their struggle and to help their economies, military, and more. While this might not seem very useful as of right now, the stronger your members are, the higher the chance is that they win their regional conflict.\n\n"
+ FRA_investing_in_allies:0 "Invest in the [FROM.GetAdjective] Economy"
+ FRA_help_allied_armies:0 "Boost the [FROM.GetAdjective] Army"
+ FRA_encorauge_french_turists:0 "Promote Turism to [FROM.GetNameDef]"
+ FRA_train_anti_communist_guards:0 "Train The Gardiens Anti-Revolutionnaire"
+ FRA_Managing_communists:0 "Managing The Communists"
+ FRA_Managing_communists_desc:0 "With the recent military coup of the republic, some socialist elements are still present in our great nation, and we are sure that the historic enemy on the other side of the English channel is ready to support them in thier revolution. We need to be ready and to defend our new empire from those whom can cause it’s demise.\n\n§3You can see your§! §Wcurrent Action Points£anticommies  by§! §Rovering the 1984 icon.§!\n\n"
+ FRA_recruit_loyals:0 "Recruit Nationalists"
+ FRA_increasing_socialist_activity:0 "Increasing Socialist Activity"
+ FRA_better_inspections:0 "Send The PN"
+ FRA_entranched_nationalism:0 "Entrenched Nationalism"
+ FRA_entrenching_nationalism:0 "Entrench Nationalism In [FROM.GetName]"
+ FRA_entrench_nationalism_in_paris:0 "Entrench Nationalism In The Capital"
+ 
+ FRA_increasing_socialist_activity_tt:0 "Clearing Regions From Communists Will Cost §R+1§!£anticommies\n"
+ FRA_better_inspections_tt:0 "Clearing Regions From Communists Will Cost §G-1§!£anticommies\n"
+ 
+ FRA_recruit_loyals_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Recruitable Population Factor: §Y+0.10%§!\n"
+
+ AntiCommunistPointGain:0 "£anticommies Weekly Communist Point Gain"
+
+ FRA_Commie_Coup_Incoming:0 "§RThe Commune In Paris§!"
+ FRA_Dealing_With_Commies:0 "Search For Communists In [FROM.GetName]"
+ FRA_anti_communist_points:0 "Current Anti Communist Action Points [?AntiCommunistPoint|.0Y]£anticommies"
+ AntiCommunistPoint_COST_CUSTOM:0 "£anticommies [?AntiCommunistPointCost]"
+ AntiCommunistPoint_COST_CUSTOM_blocked:0 "£anticommies [?AntiCommunistPointCost|.0R]"
+ AntiCommunistPoint_COST_CUSTOM_tooltip:0 "It costs £anticommies [?AntiCommunistPointCost|.0Y] to take the decision"
+ Comunists_are_gone:0 "The Communist Coup Has Failed"
+ AntiCommunistPoint_COST_10:0 "£anticommies 10"
+ AntiCommunistPoint_COST_10_blocked:0 "£anticommies §R10§!"
+ AntiCommunistPoint_COST_10_tooltip:0 "It costs £anticommies §Y10§! to take the decision"
+ AntiCommunistPoint_COST_6:0 "£anticommies 6"
+ AntiCommunistPoint_COST_6_blocked:0 "£anticommies §R6§!"
+ AntiCommunistPoint_COST_6_tooltip:0 "It costs £anticommies §Y6§! to take the decision"
+ AntiCommunistPoint_COST_20:0 "£anticommies 20"
+ AntiCommunistPoint_COST_20_blocked:0 "£anticommies §R20§!"
+ AntiCommunistPoint_COST_20_tooltip:0 "It costs £anticommies §Y20§! to take the decision"
+   
+   ######## ##     ## ########    ######## ########  ######## ##    ##  ######  ##     ##    ########  ##     ##  #######  ######## ##    ## #### ##     ## 
+      ##    ##     ## ##          ##       ##     ## ##       ###   ## ##    ## ##     ##    ##     ## ##     ## ##     ## ##       ###   ##  ##   ##   ##  
+      ##    ##     ## ##          ##       ##     ## ##       ####  ## ##       ##     ##    ##     ## ##     ## ##     ## ##       ####  ##  ##    ## ##   
+      ##    ######### ######      ######   ########  ######   ## ## ## ##       #########    ########  ######### ##     ## ######   ## ## ##  ##     ###    
+      ##    ##     ## ##          ##       ##   ##   ##       ##  #### ##       ##     ##    ##        ##     ## ##     ## ##       ##  ####  ##    ## ##   
+      ##    ##     ## ##          ##       ##    ##  ##       ##   ### ##    ## ##     ##    ##        ##     ## ##     ## ##       ##   ###  ##   ##   ##  
+      ##    ##     ## ########    ##       ##     ## ######## ##    ##  ######  ##     ##    ##        ##     ##  #######  ######## ##    ## #### ##     ## 
+ 
+ 
+ FRA_Phoenix_Dynamic_Modifier:0 "[FRA_French_Phoenix_Current_Status]"
+ FRA_French_Phoenix_Current_Status_Horrible:0 "L'Union du Phénix Français §RHorrible Organization§!"
+ FRA_French_Phoenix_Current_Status_Avarage:1 "L'Union du Phénix Français §ODecent Organization§!"
+ FRA_French_Phoenix_Current_Status_Very_Organized:2 "L'Union du Phénix Français §GOrganized§!"
+ FRA_French_Phoenix_Current_Status_Very_Globally_Acclaimed:3 "L'Union du Phénix Français §5Perfectly Organized§!"
+ FRA_French_Phoenix_Current_Status_Unknown:0 "L'Union du Phénix Français §gI have no fucking clue how you are readin this, cheater§!"
+
+   ##     ## ####  #######   ######  
+   ###   ###  ##  ##     ## ##    ## 
+   #### ####  ##  ##     ## ##       
+   ## ### ##  ##  ##     ##  ######  
+   ##     ##  ##  ##     ##       ## 
+   ##     ##  ##  ##     ## ##    ## 
+   ##     ## ####  #######   ######   
+ 
+ famh_improvedd:0 "FAMH"
+ sfr_improved:0 "Société Française Radio-Électrique"
+ 
+ FRA_Societe_Nouvelle_des_Forges_et_Chantiers_de_la_Mediterranee:0 "SNFCM"
+ 
+ FRA_communists:0 "Communist Unrest" 
+
+
+   #### ##    ## ########  ##     ##  ######  ######## ########  ####    ###    ##          ######## ##     ## ######## ##    ## ########  ######  
+    ##  ###   ## ##     ## ##     ## ##    ##    ##    ##     ##  ##    ## ##   ##          ##       ##     ## ##       ###   ##    ##    ##    ## 
+    ##  ####  ## ##     ## ##     ## ##          ##    ##     ##  ##   ##   ##  ##          ##       ##     ## ##       ####  ##    ##    ##       
+    ##  ## ## ## ##     ## ##     ##  ######     ##    ########   ##  ##     ## ##          ######   ##     ## ######   ## ## ##    ##     ######  
+    ##  ##  #### ##     ## ##     ##       ##    ##    ##   ##    ##  ######### ##          ##        ##   ##  ##       ##  ####    ##          ## 
+    ##  ##   ### ##     ## ##     ## ##    ##    ##    ##    ##   ##  ##     ## ##          ##         ## ##   ##       ##   ###    ##    ##    ## 
+   #### ##    ## ########   #######   ######     ##    ##     ## #### ##     ## ########    ########    ###    ######## ##    ##    ##     ######  
+
+
+ FP_France_Industry.1.t:0 "The Economy Of France"
+ FP_France_Industry.1.d:0 "todo"
+ FP_France_Industry.1.a:0 "France Will Shine Again"
+ FP_France_Industry.2.t:0 "Rebuilding An Economy"
+ FP_France_Industry.2.d:0 "todo"
+ FP_France_Industry.2.a:0 "focus on mils"
+ FP_France_Industry.2.b:0 "focus on civs"
+ FP_France_Industry.3.t:0 "The Sun On Algiers"
+ FP_France_Industry.3.d:0 "todo"
+ FP_France_Industry.3.a:0 "Do i Love the Meditarrean"
+ FP_France_Industry.4.t:0 "Nancy And Sedan"
+ FP_France_Industry.4.d:0 "todo"
+ FP_France_Industry.4.a:0 "Come back To Your Brothers"
+ 
+ 
+   ########   #######  ##       #### ######## ####  ######   ######     ######## ##     ## ######## ##    ## ######## 
+   ##     ## ##     ## ##        ##     ##     ##  ##    ## ##    ##    ##       ##     ## ##       ###   ##    ##    
+   ##     ## ##     ## ##        ##     ##     ##  ##       ##          ##       ##     ## ##       ####  ##    ##    
+   ########  ##     ## ##        ##     ##     ##  ##        ######     ######   ##     ## ######   ## ## ##    ##    
+   ##        ##     ## ##        ##     ##     ##  ##             ##    ##        ##   ##  ##       ##  ####    ##    
+   ##        ##     ## ##        ##     ##     ##  ##    ## ##    ##    ##         ## ##   ##       ##   ###    ##    
+   ##         #######  ######## ####    ##    ####  ######   ######     ########    ###    ######## ##    ##    ##    
+
+ FP_Handling_Communists.1.t:0 "Terror on the Streets"
+ FP_Handling_Communists.1.d:0 "President Valois has been assasinated by communists. Their motives are clear, they aim to weaken France with such a cowardly move and use out the lack of clear succesor to Valois to bring the communist terror to France.  For the time being, we must settle the succesion crisis as well as fight the socialists anyway we can and anywhere.\nFor now, we must mourn Valois, the hero that, when nobody else would, shielded France with his body and mind and countinued to do so until the very end..."
+ FP_Handling_Communists.1.a:0 "Adieu, sauveur de la France. Que ton héritage soit éternel."
+ FP_Handling_Communists.1.b:0 "C'est le moment! Quittez vos usines, travailleurs, la France a besoin d'être sauvée!"
+ 
+ FP_Handling_Communists.2.t:0 "President Georges Valois Assasinated!"
+ FP_Handling_Communists.2.d:0 "The French president since 1920 and the exclaimed "Savoiur of France", Georges Valois was assasinated today in broad daylight. The 52 year old president was leaving the office of the Paris Policeforce after congratulating two brave police officers injured in a fight against armed communist insurgents from a few days ago. As he was leaving, two unnamed jewish communists walked up to the president and shot him from behind, gunning down two the president's own guards before being killed in the following firefight.\nMedics arrived on the scene and took the president to the best hospital in Paris, where they fought for his life for 7 hours. By late afternoon, the head of the hospital has announced that Georges Valois has passed away from blood loss and the trauma caused by the bullets.\nThe provisional French government announced 4 days of mourning. In the meantime, questions appear within the minds of many."
+ FP_Handling_Communists.2.a:0 "Who will succed the giant that was Valois"
+ 
+ FP_france_foreign_policy.8.t:0 "Radicals Win In France"
+ FP_france_foreign_policy.8.d:0 "Jaques Maritain, one of the oldest members of Valois's circle has been elected head of state by a narrow vote in the provisional council that was formed shorthly after the murder of Georges Valois.\nKnown for his staunch catholic views as well as strong love for his people, Maritain is considered to be a populist that takes the Valois ideas even further, as he plans on strenghtening the role of the Catholic church even further.\nPolitically and economically, he already announced a sevear expension of the French army, to the dismay of the Germans and British who have officially filed a note of protest. None the less, it seems like France has truly begun arming for war."
+ FP_france_foreign_policy.7.t:0 "Moderates Win In France"
+ FP_france_foreign_policy.7.d:0 "Jacques Arthuys has succesfully rallied the nation behind himself and was appointed head of state by the provisional council that was organised after the assasination of Valois.\nKnown for being a staunch Valoist, Arthuys was considered to be the most likely succesor out of the three, as rumours even spread that Valois himself intented for that to happen should he have resigned on his own terms.\nMost people expect little change from the staunch Valoist docrtine, as the economics and politics will most likely change little in the coming years. "
+ FP_france_foreign_policy.6.t:0 "Royalists Win In France"
+ FP_france_foreign_policy.6.d:0 "Edouard Berth, has been given the mandate of French president by the council tasked with ensuring a smooth transition of power from the late Valois to one of his succesor. Popular amongst the military, some speculate that his appointment was to avoid a possible civil war, should the tables have not turned in his favour.\nBerth, known for his staunch monarchist views, has already proclaimed that France will be saved from the "coldness of death" and that he will restore his royal majesty to the throne.\nComments about which of the three candidates he has on mind was not eleborated on, so the Legitimists, Orléanists and even the Bonepartists hold their breath, waiting for things to happen. It seems the return of the French monarchy is now just a matter of time. "
+
+ FP_france_foreign_policy.6.a:0 "The Phoenix Can Never Fall"
+   ########  #######   #######  ##       ######## #### ########   ######  
+      ##    ##     ## ##     ## ##          ##     ##  ##     ## ##    ## 
+      ##    ##     ## ##     ## ##          ##     ##  ##     ## ##       
+      ##    ##     ## ##     ## ##          ##     ##  ########   ######  
+      ##    ##     ## ##     ## ##          ##     ##  ##              ## 
+      ##    ##     ## ##     ## ##          ##     ##  ##        ##    ## 
+      ##     #######   #######  ########    ##    #### ##         ######  
+
+    #######  #####  ####### #     # ####### #     # #     # 
+    #       #     # #     # ##    # #     # ##   ##  #   #  
+    #       #       #     # # #   # #     # # # # #   # #   
+    #####   #       #     # #  #  # #     # #  #  #    #    
+    #       #       #     # #   # # #     # #     #    #    
+    #       #     # #     # #    ## #     # #     #    #    
+    #######  #####  ####### #     # ####### #     #    #    
+
+ FRA_better_industrial_concerns_tt:0 "Will Improve Industrial Concerns \n\nModify §YSociété Française Radio-Électrique§! by \n - §YInfrastructure§! construction speed: §G+7.50%§!\nModify §YFAMH§! by \n - Construction Speed: §G+2.50%§!"
+ FRA_the_economy_of_france_tt:0 "Modify §YWaking Economy§! by \n - Factory Output: §G+5.00%§!\n - §YMilitary Factory§! construction speed: §G+5.00%§!"
+ #"+0.05% factory output and mils are built +0.05% faster"
+ FRA_southern_military_factiories_tt:0 "Modify §YWaking Economy§! by \n - Factory Output: §G+5.00%§!\n"
+ #"+0.05% factory output"
+ FRA_develop_northern_industries_tt:0 "Modify §YWaking Economy§! by \n - §YCivilian Factory§! construction speed: §G+5.00%§!"
+ #"civs are built +0.05% faster"
+ FRA_military_industries_focus_tt:0 "Modify §YWaking Economy§! by \n - Factory Output: §G+10.00%§!\n"  #+0.10% factory output
+ FP_France_Industry_b_tt:0 "Modify §YWaking Economy§! by \n - §YCivilian Factory§! construction speed: §G+5.00%§!\n - Max Factories in a State: §G+1§!" #+0.05% factory output +1 buildin slot
+ FRA_focus_on_developing_civilian_industries_tt:0 "Modify §YWaking Economy§! by \n - §YCivilian Factory§! construction speed: §G+5.00%§!"
+ FRA_state_industries_tt:0 "Modify §YWaking Economy§! by \n - §YMilitary Factory§! construction speed: §G+10.00%§!\n"
+ FRA_an_economy_to_destroy_the_reich_tt:0 "Modify §YWaking Economy§! by \n - Recruitable Population Factor: §G+10%§!\n"
+ FRA_corporatism_tt:0 "Modify §YWaking Economy§! by \n - Consumer Goods Factories factor: §Y-10.0%§!\n"
+ FRA_man_on_the_work_tt:0 "Modify §YWaking Economy§! by \n - Factory Output: §G+5.00%§!\n - Recruitable Population Factor: §G+5%§!\n"
+ 
+
+       #    ######  #     # #     # 
+      # #   #     # ##   ##  #   #  
+     #   #  #     # # # # #   # #   
+    #     # ######  #  #  #    #    
+    ####### #   #   #     #    #    
+    #     # #    #  #     #    #    
+    #     # #     # #     #    #    
+
+
+ FRA_better_aim_tt:0 "Modify §YForce Aérienne Du Troisième Empire§! by \n - Agility: §G+10%§!\n - Air Support Mission Efficency: §G+5%§!\n - Air Superiority Mission Efficency: §G+10%§!"
+ FRA_air_school_tt:0 "Modify §YForce Aérienne Du Troisième Empire§! by \n - Air Accidents Chance: §G-10%§!\n - Air Range: §G+10%§!"
+ FRA_the_men_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Division Defence: §G+5.0%§!\n - Breakthrough: §G+2.50%§!\n - Division Defense on core territory: §R-5.0%§!"
+ FRA_tanks_go_brrr_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Armor Division Attack: §G+5.0%§!\n - Division Attack: §G+2.5%§!\n - Breakthrough: §G+5.00%§!\n - Division Defense on core territory: §R-5.0%§!"
+ FRA_speed_doctrine_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Breakthrough: §G+2.50%§!\n - Division Defence: §R-2.5%§!\n - Division Attack: §G+2.5%§!\n - Breakthrough: §G+7.5%§!"
+ FRA_strong_mobile_artillery_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Divisions speed: §G+2.50%§!\n - Artillery Attack: §G+7.5%§!"
+ FRA_old_ways_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Recruitable Population: §Y+1.50%§!\n - Entranchement speed: §G+15.0%§!"
+ FRA_patriotism_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Recruitable Population: §Y+1.50%§!\n - Division Defense on core territory: §G+5.0%§!"
+ FRA_allied_cooperation_tt:0 "For each ally in your faction\n\nModify §YArmée Du Troisième Empire§! by \n - Max Planning factor: §G+2.0%§!"
+ FRA_army_of_the_empire_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Division Attack: §G+2.50%§!\n - Division Defense: §G+2.50%§!"
+ FRA_air_ground_collaboration_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Damage Reduction Against CAS: §G+7.50%§!\n\nModify §YForce Aérienne Du Troisième Empire§! by \n - Air Support Mission Efficency: §G+5%§!"
+ FRA_train_on_the_new_combat_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Divisions speed: §G+2.50%§!\n - Armor Division Attack: §G+2.50%§!\n - Division Experience Gain: §G+3.5%§!"
+ FRA_develop_military_strategies_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Max Planning factor: §G+10.0%§!\n - Planning Speed: §R-5.0%§!\n - Division Experience Gain: §R-10.0%§!"
+ FRA_better_coordination_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Division Recovery Rate: §G+10.0%§!\n - Division Experience Gain: §R-5.0%§!"
+ FRA_better_generals_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Division Defence: §G+5.0%§!\n - Breakthrough: §G+5.0%§!\n - Division Attack: §G+5.0%§!\n - Starting Planning skill level of new army leaders: §G+1§!"
+ FRA_french_motors_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Division Defence: §G+5.0%§!\n - Breakthrough: §G+2.5%§!\n - Division Attack: §G+5.0%§!\n - Division Defense on core territory: §R-10.0%§!"
+ FRA_soldiers_of_france_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Recruitable Population: §Y+1.50%§!\n - Division Attack: §G+2.5%§!\n - Breakthrough: §G+5.0%§!"
+ FRA_protectors_of_the_empire_tt:0 "Modify §YArmée Du Troisième Empire§! by \n - Recruitable Population: §Y+1.00%§!\n - Division Attack: §G+5.0%§!\n - Division Defence: §G+5.0%§!\n - Division Defense on core territory: §R-5.0%§!"
+ FRA_water_army_tt:0 "Modify §YMarine Du Troisième Empire§! by \n - Fleet Coordination: §G+10%§!\n - Retreat Decision Chance: §G+10%§!"
+ FRA_navy_training_tt:0 "Modify §YMarine Du Troisième Empire§! by \n - Fleet Coordination: §G+5%§!\n - Navy Organization: §G+5.0%§!"
+ FRA_rebuild_pride_tt:0 "Modify §YMarine Du Troisième Empire§! by \n - Naval Damage: §G+15.00%§!\n - Naval Defense: §G+15.00%§!\n - Dockyard Output: §G+10.00%§!"
+ FRA_under_the_Sea_tt:0 "Modify §YMarine Du Troisième Empire§! by \n - Submarine Attack: §G+10.00%§!\n - Submarine Defense: §G+10.00%§!"
+ FRA_eagle_flies_tt:0 "Modify §YMarine Du Troisième Empire§! by \n - Naval Damage: §G+10.00%§!\n - Naval Defense: §G+10.00%§!"
+ FRA_marine_corps_tt:0 "Modify §YMarine Du Troisième Empire§! by \n - Extra Marine Supply Grace: §G+96.0§! Hour(s)\n - Special Forces Division Training time: §G-10.0%§!"
+ FRA_normandy_dockyards_tt:0 "Modify §YMarine Du Troisième Empire§! by \n - Dockyard Output: §G+10.00%§!"
+
+
+
+
+
+
+ FRA_moderates_coalition_tt:0 "The §RModerates§! Will Join Our Coalition"
+ FRA_radicalists_coalition_tt:0 "The §RRadicalists§! Will Join Our Coalition"
+ FRA_royalist_coalition_tt:0 "The §RRoyalists§! Will Join Our Coalition"
+ FRA_moderates_victory_tt:0 "The §RModerates§! Have Won The Power Struggle"
+ FRA_radicalists_victory_tt:0 "The §RRadicalists§! Have Won The Power Struggle"
+ FRA_royalist_victory_tt:0 "The §RRoyalist§! Have Won The Power Struggle"
+
+
+ FRA_AntiCommunistPointGain_tt_1:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+1§!"
+ FRA_AntiCommunistPointGain_tt_2:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+2§!"
+ FRA_AntiCommunistPointGain_tt_3:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+3§!"
+ FRA_AntiCommunistPointGain_tt_4:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+4§!"
+ FRA_AntiCommunistPointGain_tt_5:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+5§!"
+ FRA_AntiCommunistPointGain_tt_6:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+6§!"
+ FRA_AntiCommunistPointGain_tt_7:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+7§!"
+ FRA_AntiCommunistPointGain_tt_8:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+8§!"
+ FRA_AntiCommunistPointGain_tt_9:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+9§!"
+ 
+ FRA_concentrate_berth_domination_tt:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+4§!\n - Political Power Gain: §G+5%§!\n - Stability: §G+10.00%§!"
+ FRA_spread_our_efforts_tt:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+3§!\n - Political Power Gain: §G+5%§!\n - Daily Marxism Support: §R-0.02§!\n - Daily Vanguardism Support: §R-0.02§!\n - Daily National Communist Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!"
+ FRA_destroy_marxists_tt:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+3§!\n - Political Power Gain: §G+5%§!\n - Daily Marxism Support: §R-0.02§!"
+ FRA_strike_an_alliance_with_the_radicalists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Daily Right Syndicalism Support: §G+0.05§!\n - Daily Theocratic Syndicalist Support: §G+0.05§!\n - Ideology drift defense: §G+10.0%§!"
+ FRA_destroy_the_other_factions_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Daily National Syndicalism Support: §R-0.05§!\n - Daily Theocratic Syndicalist Support: §R-0.05§!\n - Ideology drift defense: §G+10.0%§!"
+ FRA_destroy_liberal_party_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Daily Conservatism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Progressivism Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!"
+ FRA_arrest_the_opposition_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Stability: §G+0.50%§!\n - Weekly War Support: §G+0.50%§!\n\nRemove §YCollapse of the Republican Front§!, which grants:\n - Stability: §R-10.00%§!\n - Daily Progressivism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Conservatism Support: §R-0.02§!"
+ FRA_deploy_the_army_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!\n\nRemoves "§RCommunist Unrest§!" from 3 random states\n\n"
+ FRA_strike_a_deal_with_moderate_syndicalists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Construction Speed: §G+5.00%§!\n - Consumer Goods Factories factor: §Y-5.0%§!"
+ FRA_crush_radical_syndicalists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Stability: §G+5.00%§!\n - War Support: §G+10.00%§!"
+ FRA_disband_the_blue_guard_tt:0 "Modify §YThe Syndicate§! by \n - Stability: §G+10.00%§!"
+ FRA_recruit_german_divisions_tt:0 "Modify §YThe Syndicate§! by \n - War Support: §G+10.00%§!"
+ FRA_learn_from_the_legionaries_tt:0 "Modify §YThe Syndicate§! by \n - Research Speed: §G+10.00%§!"
+ FRA_royal_equipment_tt:0 "Modify §YThe Syndicate§! by \n - Factory Output: §G+5.00%§!"
+ FRA_integrate_the_legion_tt:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+2§!\n - Free Repair: §G+30.00%§!\n - Weekly War Support (Combat Casualties): §G+0.60%§!"
+ FRA_legionary_command_tt:0 "Unlocks §YCharles Maurras§! As An Advisor"
+ FRA_legionary_units_tt:0 "Unlocks §YMaxime Real del Sarte§! As An Advisor"
+ FRA_cooperate_with_the_ra_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
+ FRA_strike_a_deal_with_the_ro_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
+ FRA_allow_radical_publishing_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
+ FRA_strike_the_marxists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
+ FRA_strengthen_the_blue_guard_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+1§!"
+ 
+ 
+ 
+ 
+ FRA_political_power_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+ FRA_adding_comunist_points_10:0 "£anticommies §G+10§! Communist Points"
+ 
+ 
+ 
+    #######  #####  ####### #     # ####### #     # ###  #####     ######  #       #######  #####  
+    #       #     # #     # ##    # #     # ##   ##  #  #     #    #     # #       #     # #     # 
+    #       #       #     # # #   # #     # # # # #  #  #          #     # #       #     # #       
+    #####   #       #     # #  #  # #     # #  #  #  #  #          ######  #       #     # #       
+    #       #       #     # #   # # #     # #     #  #  #          #     # #       #     # #       
+    #       #     # #     # #    ## #     # #     #  #  #     #    #     # #       #     # #     # 
+    #######  #####  ####### #     # ####### #     # ###  #####     ######  ####### #######  #####  
+
+ FRA_allied_advisors_tt: "Every Single Member Of §YL'Union du Phénix Français§! Will Receive The Following §5Modifiers§!\n - Political Power Gain: §G+5%§!\n - Construction Speed: §G+2.50%§!"
+ FRA_help_allied_economies_tt: "Every Single Member Of §YL'Union du Phénix Français§! Will Receive The Following §5Modifiers§!\n - Consumer Goods Factories factor: §Y-5.00%§!\n - Construction Speed: §G+2.50%§!"
+ FRA_common_reserve_currency_tt: "Every Single Member Of §YL'Union du Phénix Français§! Will Receive The Following §5Modifiers§!\n - Consumer Goods Factories factor: §Y-2.50%§!\n - Political Power Gain: §G+5%§!"
+ FRA_unified_army_structure_tt: "Every Single Member Of §YL'Union du Phénix Français§! Will Receive The Following §5Modifiers§!\n - War Support: §G+10.00%§!\n - Supply Range: §G+10%§!\n - Division Attack: §G+5.0%§!"
+ FRA_develop_the_capitals_tt: "Every Single Member Of §YL'Union du Phénix Français§! Will Receive The Following §5Modifiers§!\n - Consumer Goods Factories factor: §Y-2.50%§!\n\nEvery Member Of Our Faction Will Receive 1 §GFree Military Factory§! And 2§O Free Civilian Factories§!"
+ FRA_a_european_struggle_tt:  "Every Single Member Of §YL'Union du Phénix Français§! Will Receive The Following §5Modifiers§!\n - Consumer Goods Factories factor: §Y-2.50%§!\n - Political Power Gain: §G+5%§!\n - Construction Speed: §G+2.50%§!\n - Division Attack: §G+5.0%§!\n - War Support: §G+5.00%§!\n - Factory Output: §G+5.00%§!"
+
+ FRA_military_allied_industry_tt:0 "Gets §G1 Off-Map Military Factory§! For Every Member In Your Faction"
+ FRA_allied_investments_tt:0 "Every Single One Of Your Allies Gets §G2 Free Military Factories§! In One Of Thier States"
+ FRA_the_french_phoenix_tt:0 "Every Single One Of Your Allies §G( Even the Ones That Join In The Future )§! Will Receive a National Spirit Called §YL'Union du Phénix Français§!, It Will Start Really §RDisorganized§! But Every Focus In This Branch Will Make It §5More Organized§! And Give More Bonuses To You And Your Allies\n\n§5You Will Also Have More Decisions To Help Them.§!"
+
+########  ########   #######  ########     ###     ######      ###    ##    ## ########     ###    
+##     ## ##     ## ##     ## ##     ##   ## ##   ##    ##    ## ##   ###   ## ##     ##   ## ##   
+##     ## ##     ## ##     ## ##     ##  ##   ##  ##         ##   ##  ####  ## ##     ##  ##   ##  
+########  ########  ##     ## ########  ##     ## ##   #### ##     ## ## ## ## ##     ## ##     ## 
+##        ##   ##   ##     ## ##        ######### ##    ##  ######### ##  #### ##     ## ######### 
+##        ##    ##  ##     ## ##        ##     ## ##    ##  ##     ## ##   ### ##     ## ##     ## 
+##        ##     ##  #######  ##        ##     ##  ######   ##     ## ##    ## ########  ##     ## 
+
+ FRA_a_new_era:0 "Socialism And It's Knife"
+ FRA_a_new_era_desc:0 "\n\n\n\n\n\n\n\n£PROP_FRA_anewera\n\n\n\n\n\n\n\n"
+ FRA_break_the_unions:0 "Work For France"
+ FRA_break_the_unions_desc:0 "\n\n\n\n\n\n\n\n£PROP_FRA_breaktheunions\n\n\n\n\n\n\n\n"
+ FRA_ep_calls:0 "The PN Needs You"
+ FRA_ep_calls_desc:0 "\n\n\n\n\n\n\n\n£PROP_FRA_epcalls\n\n\n\n\n\n\n\n"
+ FRA_mechanized_production:0 "Mechanized Blitz" 
+ FRA_mechanized_production_desc:0 "\n\n\n\n\n\n\n\n£PROP_FRA_mechanized_production\n\n\n\n\n\n\n\n"
+ FRA_a_greater_effort:0 "Crush German Military Hegemony"
+ FRA_a_greater_effort_desc:0 "\n\n\n\n\n\n\n\n£PROP_FRA_a_greater_effort\n\n\n\n\n\n\n\n"
+ FRA_usethecolonies:0 "The French Empire"
+ FRA_usethecolonies_desc:0 "\n\n\n\n\n\n\n\n£PROP_FRA_usethecolonies\n\n\n\n\n\n\n\n"
+ 
+ FRA_a_new_era_idea:0 "Propaganda Active- Socialism And It's Knife"
+ FRA_break_the_unions_idea:0 "Propaganda Active- Work For France"
+ FRA_ep_calls_idea:0 "Propaganda Active- The PN Needs You"
+ FRA_mechanized_production_idea:0 "Propaganda Active- Mechanized Blitz"
+ FRA_a_greater_effort_idea:0 "Propaganda Active- Crush German Military Hegemony"
+ FRA_usethecolonies_idea:0 "Propaganda Active- The French Empire"
+ 
+ FRA_slot_3_propaganda:0 "Middle Row Propaganda Ongoing"
+ FRA_slot_1_propaganda:0 "Left Row Propaganda"
+ FRA_slot_2_propaganda:0 "Right Row Propaganda"
+ 
+ slot1used:0 "Left Row Propaganda Must Be Empty"
+ slot2used:0 "Right Row Propaganda Must Be Empty"
+ slot3used:0 "Middle Row Propaganda Must Be Empty"
+ 

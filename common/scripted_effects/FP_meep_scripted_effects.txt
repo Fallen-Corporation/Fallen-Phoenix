@@ -1,0 +1,44 @@
+move_popularity_effect = {
+	
+	##USAGE##
+	#set_temp_variable = { move_popularity_effect_from = token:fascism } #token: is required, otherwise can be whatever ideology required
+	#set_temp_variable = { move_popularity_effect_to = token:democratic } #same here but this is where the support will end up
+	#move_popularity_effect = yes
+	
+	set_temp_variable = { new_popularity_national_communism = ROOT.party_popularity_100@national_communism }
+	set_temp_variable = { new_popularity_communism = ROOT.party_popularity_100@communism }
+	set_temp_variable = { new_popularity_radical_socialist = ROOT.party_popularity_100@radical_socialist }
+	set_temp_variable = { new_popularity_socialism = ROOT.party_popularity_100@socialism }
+	set_temp_variable = { new_popularity_liberal_democracy = ROOT.party_popularity_100@liberal_democracy }
+	set_temp_variable = { new_popularity_conservative_democracy = ROOT.party_popularity_100@conservative_democracy }
+	set_temp_variable = { new_popularity_authoritarian_democracy = ROOT.party_popularity_100@authoritarian_democracy }
+	set_temp_variable = { new_popularity_despotism = ROOT.party_popularity_100@despotism }
+	set_temp_variable = { new_popularity_extreme_nationalism = ROOT.party_popularity_100@extreme_nationalism }
+	set_temp_variable = { new_popularity_national_socialism = ROOT.party_popularity_100@national_socialism }
+	
+	meta_effect = {
+		text = {
+			add_to_temp_variable = { new_popularity_[IDEOLOGY_TO] = ROOT.party_popularity_100@[IDEOLOGY_FROM] }
+			set_temp_variable = { new_popularity_[IDEOLOGY_FROM] = 0 }
+		}
+		IDEOLOGY_TO = "[?move_popularity_effect_to.GetTokenKey]"
+		IDEOLOGY_FROM = "[?move_popularity_effect_from.GetTokenKey]"
+	}
+	
+	hidden_effect = {
+		set_popularities = {
+			national_communism = new_popularity_national_communism
+			communism = new_popularity_communism
+			radical_socialist = new_popularity_radical_socialist
+			socialism = new_popularity_socialism
+			liberal_democracy = new_popularity_liberal_democracy
+			conservative_democracy = new_popularity_conservative_democracy
+			authoritarian_democracy = new_popularity_authoritarian_democracy
+			despotism = new_popularity_despotism
+			extreme_nationalism = new_popularity_extreme_nationalism
+			national_socialism = new_popularity_national_socialism
+		}
+	}
+	
+	custom_effect_tooltip = move_popularity_effect_tt
+}

@@ -1,0 +1,30 @@
+characters = {
+	ETH_Zewditu = {
+		name = ETH_Zewditu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ETH/ETH_zewditu.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1930.4.2.1"
+			traits = {  }
+			id = -1
+		}
+	}
+	ETH_haile_selassie = {
+		name = ETH_haile_selassie
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ETH/ETH_haile_selassie.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1965.1.1.1"
+			traits = {  }
+			id = -1
+		}
+	}
+}

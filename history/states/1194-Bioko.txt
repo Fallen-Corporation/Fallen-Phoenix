@@ -1,0 +1,28 @@
+state = {
+	id = 1194
+	name = STATE_1194
+
+	manpower = 25000
+	state_category = tiny_island
+
+	history = {
+		owner = KSP
+
+		victory_points = {
+			1903 1 
+		}
+
+		buildings = {
+			infrastructure = 1
+			1903 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		1903
+	}
+
+	local_supplies = 0.0
+}

@@ -1,0 +1,21 @@
+COL_economic_crisis = { 
+	icon = GFX_idea_usa_great_depression
+	production_speed_buildings_factor = COL.COL_ec_cs
+	stability_factor = COL.COL_ec_st
+	consumer_goods_factor = COL.COL_ec_cg
+	political_power_gain = COL.COL_ec_pp
+	production_speed_infrastructure_factor = COL.COL_ec_infr
+	research_speed_factor = COL.COL_ec_research
+	industrial_capacity_factory = COL.COL_ec_fo
+}
+
+COL_military = { 
+	icon = GFX_ideas_COL_ENdC
+	political_power_gain = COL.COL_military_pp_gain
+	experience_gain_army = COL.COL_military_exp
+	army_attack_factor = COL.COL_military_atk
+	army_defence_factor = COL.COL_military_def
+	army_org_factor = COL.COL_military_org
+	army_speed_factor = COL.COL_military_spd
+	research_speed_factor = COL.COL_military_research
+}

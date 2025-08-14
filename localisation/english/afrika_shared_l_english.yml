@@ -1,0 +1,87 @@
+﻿l_english:
+ ## CHARACTERS ##
+ WGA_theodor_seitz: "Theodor Seitz"
+ MIT_ernst_junger: "Ernst Jünger"
+
+ ## EVENTS ##
+ afrika_news.1.title: "Windhuk Massacre"
+ afrika_news.1.desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed condimentum a elit quis consectetur. Donec gravida libero vel ipsum lacinia feugiat sit amet in elit. Ut facilisis pharetra rhoncus. Etiam commodo, quam non fermentum dignissim, mauris lacus ultrices ex, at scelerisque est lacus sed tellus. Mauris commodo arcu metus. Cras non tortor vestibulum ipsum egestas cursus eu a dui. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam non sodales nulla. Nullam eget nisi dignissim, dictum diam interdum, efficitur enim. Aenean blandit quam id dolor finibus, eget molestie ligula facilisis. Mauris egestas ac sapien et sagittis. Curabitur tristique nibh eu nibh ultrices, quis commodo enim sollicitudin. Sed iaculis ante in erat fringilla, ac efficitur lorem cursus. Morbi dolor quam, egestas eget quam eget, fermentum varius lorem." # TODO: Finish this
+ afrika_news.1.a: "Surely this isn't a sign of what comes."
+ afrika_news.1.b: "They can handle themselves."
+ afrika_news.1.c: "Are we the baddies?"
+ afrika_news.1.d: "What's a wind hook?"
+ afrika_news.1.e: "May the fallen rest in peace."
+ afrika_news.2.title: "Collapse of [afrikan_uprising_collapse.GetNameDef]"
+ afrika_news.2.desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed condimentum a elit quis consectetur. Donec gravida libero vel ipsum lacinia feugiat sit amet in elit. Ut facilisis pharetra rhoncus. Etiam commodo, quam non fermentum dignissim, mauris lacus ultrices ex, at scelerisque est lacus sed tellus. Mauris commodo arcu metus. Cras non tortor vestibulum ipsum egestas cursus eu a dui. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam non sodales nulla. Nullam eget nisi dignissim, dictum diam interdum, efficitur enim. Aenean blandit quam id dolor finibus, eget molestie ligula facilisis. Mauris egestas ac sapien et sagittis. Curabitur tristique nibh eu nibh ultrices, quis commodo enim sollicitudin. Sed iaculis ante in erat fringilla, ac efficitur lorem cursus. Morbi dolor quam, egestas eget quam eget, fermentum varius lorem." # TODO: Finish this
+ afrika_news.2.a: "A Fissure in Germany's Empire."
+
+ ## SCRIPTED EFFECTS ##
+ start_full_afrikan_uprising: "No vaild uprising locations"
+ start_full_afrikan_uprising_tt: "§RNative forces in [FROM.GetName] will rise up against us!§!"
+ save_and_leave_faction_overlord_autonomy_tt1: "[ROOT.GetNameDefCap] will leave their faction for the time being."
+ save_and_leave_faction_overlord_autonomy_tt2: "[ROOT.GetNameDefCap] will gain independence for the time being."
+
+ ## FOCUS ##
+ AFRIKA_die_schutztruppe: "$AFRIKA_schutztruppe$"
+ AFRIKA_widen_scope_tt: "Allows us to purchase guns from other §Hmajor powers§!."
+
+ ## DECISIONS ##
+ # Debug #
+ deutsch_afrika_debug_uprising: "§RDEBUG§! - Start Afrikan Uprising"
+ # Regular #
+ deutsch_afrika_occupation_category: "Occupation of Afrika"
+ deutsch_afrika_suppress_uprising_mission: "Suppress Uprising"
+ deutsch_afrika_military_imports_category: "Military Imports"
+ deutsch_afrika_import_small_arms: "Import Small Arms from [FROM.GetNameDef]"
+ decision_cost_100_mp_100_inf_eq: "£GFX_manpower_texticon §Y100§! £GFX_infantry_equipment_text_icon §Y100§!"
+ decision_cost_100_mp_100_inf_eq_blocked: "£GFX_manpower_texticon §R100§! £GFX_infantry_equipment_text_icon §R100§!"
+ decision_cost_100_mp_100_inf_eq_tooltip: "It costs £GFX_manpower_texticon §Y100§! and £GFX_infantry_equipment_text_icon §Y100§! to take this decision"
+ deutsch_afrika_suppress_uprising_mission_tt: "Suppress uprising in [FROM.GetName]"
+
+ ## IDEAS ##
+ AFRIKA_schutztruppe: "Die Schutztruppe"
+ AFRIKA_schutztruppe_desc: ""
+ AFRIKA_deutsch_afrika: "Deutsch-Afrika"
+
+ ## MISC ##
+ active_full_afrikan_uprising: "Has ongoing rebellion"
+ schutztruppe_upgrade_tt: "Modify §Y$AFRIKA_schutztruppe$§! by"
+ marine_enthusiast: "Marine Enthusiast"
+ more_than_poltical_power_trigger_tt: "At least $NUMBER|H$ Politcal Power"
+ GERMAN_AFRIKA_FACTION_TT: "Deutsch-Afrika"
+
+
+
+
+
+ ## WAC ## TODO: decide if this should be put in its own file
+ #WAC_national_socialism_party: ""
+ #WAC_national_socialism_party_long: ""
+ #WAC_national_socialism_party_long_banned: ""
+ #WAC_extreme_nationalism_party: ""
+ #WAC_extreme_nationalism_party_long: ""
+ #WAC_extreme_nationalism_party_long_banned: ""
+ #WAC_despotism_party: ""
+ #WAC_despotism_party_long: ""
+ #WAC_despotism_party_long_banned: "" 
+ WAC_authoritarian_democracy_party: "CBAWA"
+ WAC_authoritarian_democracy_party_long: "Council of British Administration of West Africa"
+ WAC_authoritarian_democracy_party_long_banned: "The CBAWA is §ROUTLAWED§!"
+ WAC_conservative_democracy_party: "NCBWA"
+ WAC_conservative_democracy_party_long: "National Congress of British West Africa"
+ WAC_conservative_democracy_party_long_banned: "The NBAWA is §ROUTLAWED§!"
+ WAC_liberal_democracy_party: "NNDP"
+ WAC_liberal_democracy_party_long: "Nigerian National Democratic Party"
+ WAC_liberal_democracy_party_long_banned: "The NNDP is §ROUTLAWED§!"
+ #WAC_socialism_party: ""
+ #WAC_socialism_party_long: ""
+ #WAC_socialism_party_long_banned: ""
+ #WAC_radical_socialist_party: ""
+ #WAC_radical_socialist_party_long: ""
+ #WAC_radical_socialist_party_long_banned: ""
+ #WAC_communism_party: ""
+ #WAC_communism_party_long: ""
+ #WAC_communism_party_long_banned: ""
+ #WAC_national_communism_party: ""
+ #WAC_national_communism_party_long: ""
+ #WAC_national_communism_party_long_banned: ""

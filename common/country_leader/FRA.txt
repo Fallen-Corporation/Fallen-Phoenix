@@ -1,0 +1,86 @@
+leader_traits = {
+	
+	
+	FRA_father_of_national_syndicalism = {
+		random = no
+		political_power_gain = 0.05
+		stability_factor = 0.15
+		war_support_factor = 0.15
+		political_advisor_cost_factor = -0.10
+		trade_laws_cost_factor = -0.10
+		mobilization_laws_cost_factor = -0.10
+		economy_cost_factor = -0.10
+		
+		extreme_nationalism_drift = 0.02
+		national_socialism_drift = 0.02
+		despotism_drift = 0.02
+	}
+	
+	FRA_complete_party_control_monarchists = {
+		random = no
+		political_advisor_cost_factor = -0.05
+		trade_laws_cost_factor = -0.05
+		mobilization_laws_cost_factor = -0.05
+		economy_cost_factor = -0.05
+		
+		despotism_drift = 0.02
+	}
+	
+	FRA_death_of_the_father = {
+		random = no
+		
+		stability_factor = -0.25
+		war_support_factor = -0.25
+		
+	}
+	FRA_extremely_disorganized = {
+		random = no
+		
+		political_advisor_cost_factor = 0.25
+		trade_laws_cost_factor = 0.25
+		mobilization_laws_cost_factor = 0.25
+		economy_cost_factor = 0.25
+	}
+	
+	FRA_council_of_fascism = {
+		random = no
+		political_power_gain = 0.05
+		mobilization_laws_cost_factor = -0.05
+		industrial_capacity_factory = 0.05
+	}
+	
+	FRA_staunch_anti_communist = {
+		random = no
+		
+		political_power_gain = 0.05
+		AntiCommunistPointGain = 1
+		national_communism_drift = -0.02
+		communism_drift = -0.02
+		radical_socialist_drift = -0.02
+	}
+	
+	FRA_king_of_france = {
+		random = no
+		
+		research_speed_factor = 0.05
+		conscription_factor = 0.05
+		despotism_drift = 0.03
+	}
+	
+	FRA_legionary_high_command = {
+		random = no
+		
+		conscription_factor = 0.10
+		weekly_manpower = 250
+		industrial_capacity_factory = 0.1
+	}
+	
+	FRA_legionary_units = {
+		random = no
+		
+		army_speed_factor = 0.05
+		army_core_defence_factor = 0.05
+		industrial_capacity_factory = 0.05
+	}
+}
+

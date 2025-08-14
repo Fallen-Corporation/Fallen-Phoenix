@@ -1,0 +1,27 @@
+state = {
+	id = 1185
+	name = "STATE_1185"
+	manpower = 60000
+	
+	state_category = city
+
+	history = {
+		victory_points = {
+			5037 20
+		}
+		owner = HEJ
+		add_core_of = HEJ
+		
+		buildings = {
+			infrastructure = 5
+			5037 = {
+			    bunker = 10
+			}
+		}
+	}
+
+	provinces = {
+		5037
+	}
+	local_supplies = 0.0 
+}

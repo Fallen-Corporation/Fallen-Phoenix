@@ -1,0 +1,54 @@
+state = {
+	id = 1172
+	name = STATE_1172
+
+	manpower = 1805109 # Was 897749
+	state_category = town
+	resources = {
+		rubber = 2
+	}
+
+	history = {
+		owner = OST
+		add_core_of = OST
+		add_core_of = TG1
+		set_variable = {
+			var = THIS.revolt_country
+			value = TG1
+		}
+
+		victory_points = {
+			13689 2 # Stone Town
+		}
+		victory_points = {
+			2196 4 # Dar es Salaam
+		}
+		victory_points = {
+			8183 1 # Tanga
+		}
+		victory_points = {
+			5210 3 # Mombasa
+		}
+
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			industrial_complex = 2
+			2196 = {
+				naval_base = 2
+			}
+			13689 = {
+				naval_base = 1
+			}
+			5210 = {
+				naval_base = 2
+			}
+		}
+	}
+
+	provinces = {
+		2196 5210 8182 8183 12944 13689 13690
+	}
+
+	local_supplies = 1.0
+}
