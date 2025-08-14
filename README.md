@@ -1,3 +1,3 @@
-#  Fallen Phoenix MOD
+# Fallen Phoenix
 
-skibidi
+**Fallen Phoenix (FP)** is an overhaul mod for Hearts of Iron IV. It's set in an alternate universe where IEX exists and makes everyone sad.
