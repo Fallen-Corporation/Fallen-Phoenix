@@ -10,7 +10,7 @@ state={
 
 		}
 		victory_points = {
-			4799 15
+			4799 2
 		}
 		add_core_of = USA
 	}
