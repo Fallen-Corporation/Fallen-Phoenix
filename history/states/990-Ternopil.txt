@@ -7,7 +7,7 @@ oil=6
 	}
 
 	history={
-		owner = AUS
+		owner = POL
 		victory_points = {
 			3483 5
 		}
@@ -17,7 +17,7 @@ oil=6
 			air_base = 5
 
 		}
-		add_core_of = AUS
+		add_core_of = POL
 
 	}
 

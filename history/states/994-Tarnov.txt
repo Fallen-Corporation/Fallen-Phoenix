@@ -4,7 +4,7 @@ state={
 	name="STATE_994"
 
 	history={
-		owner = AUS
+		owner = POL
 		victory_points = {
 			442 5 
 		}
@@ -14,7 +14,7 @@ state={
 			air_base = 1
 
 		}
-		add_core_of = AUS
+		add_core_of = POL
 
 	}
 

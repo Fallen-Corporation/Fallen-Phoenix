@@ -3,7 +3,7 @@ state={
 	name="STATE_1063"
 
 	history={
-		owner = GER
+		owner = LIT
 		victory_points = {
 			3254 1 
 		}
@@ -11,14 +11,14 @@ state={
 			infrastructure = 3
 
 		}
-		add_core_of = POL
+		add_core_of = LIT
 
 	}
 
 	provinces={
-		3254 13735 11329 400 11386
+		3254 13735  400 
 	}
-	manpower=69206
+	manpower=29206
 	state_category=pastoral
 	buildings_max_level_factor=1.000
 	local_supplies=0.000

@@ -20,7 +20,7 @@ state={
 	}
 
 	provinces={
-		266 3351 6375 9327 9346 9372 
+		266 3351 6375 9327 9346 9372 11386
 	}
 	manpower=990487
 	buildings_max_level_factor=1.000

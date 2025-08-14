@@ -4,7 +4,7 @@ state={
 	name="STATE_852"
 
 	history={
-		owner = AUS
+		owner = GER
 		victory_points = {
 			11564 10 
 		}
@@ -18,7 +18,8 @@ state={
 
 		}
 		add_claim_by = ITA
-		add_claim_by = YUG
+		add_core_of = GER
+		add_core_of = YUG
 		add_core_of = AUS
 	}
 

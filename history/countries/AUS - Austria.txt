@@ -1,9 +1,6 @@
 ﻿capital = 4
 
 oob = "AUS_1936"
-create_faction = AUS_triple_monarchy
-add_to_faction = HUN
-add_to_faction = YUG
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 		set_air_oob = "AUS_1936_air_bba"
@@ -22,30 +19,7 @@ if = {
 	}
 }
 
-every_state = {
-	limit = {
-		OR = {
-			state = 1034
-			state = 160
-			state = 159
-			state = 52
-			state = 50
-			state = 1033
-			state = 54
 			state = 53
-		    state = 762
-			state = 67
-			state = 66
-			is_core_of = HUN
-			is_core_of = YUG
-		}
-		NOT = {
-		state = 982
-		}
-	}
-	possible_core = yes
-}
-
 set_research_slots = 3
 
 set_technology = {

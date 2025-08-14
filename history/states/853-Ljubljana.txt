@@ -8,15 +8,16 @@ state=
 	
 	history =
 	{
-		owner = AUS
+		owner = GER
 		buildings = {
 			infrastructure = 3
 		}
 		victory_points = {
 			9627 3 
 		}
+		add_core_of = GER
 		add_core_of = AUS
-		add_claim_by = YUG
+		add_core_of = YUG
 	}
 	provinces={
 		6650 9627

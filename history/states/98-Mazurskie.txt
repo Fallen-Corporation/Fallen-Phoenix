@@ -17,7 +17,7 @@ state={
 	}
 
 	provinces={
-		6259 6567 11385 13368 
+		11329 11274 6567 11385  
 	}
 	manpower=847260
 	buildings_max_level_factor=1.000

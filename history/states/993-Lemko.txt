@@ -4,12 +4,12 @@ state={
 	name="STATE_993"
 
 	history={
-		owner = AUS
+		owner = POL
 		buildings = {
 			infrastructure = 2
 
 		}
-		add_core_of = AUS
+		add_core_of = POL
 
 	}
 

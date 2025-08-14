@@ -7,18 +7,22 @@ state = {
 	state_category = town
 
 	history = {
+		
 		victory_points = { #Trento
 			9598 1
 		}
 		victory_points = { #Bolzano
 			11598 1
 		}
-		owner = AUS
+		
 		buildings = {
 			infrastructure = 2 #was 3 before split
 		}
-		add_core_of = AUS
+		owner = GER
 		add_claim_by = ITA
+		add_core_of = YUG
+		add_core_of = GER
+		add_core_of = AUS
 	}
 
 	provinces = {
