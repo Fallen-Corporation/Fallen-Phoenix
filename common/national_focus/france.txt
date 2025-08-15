@@ -1120,10 +1120,14 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_3
+			custom_effect_tooltip = FRA_gather_labor_union_support_tt
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 3
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
 			}
 		}
 	}
@@ -1502,12 +1506,8 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_political_power_tt
 			add_research_slot = 1
-			add_to_variable = {
-				var = FRA_new_regime_ppf
-				value = 0.05
-			}
+			
 		}
 	}
 	focus = {
@@ -1533,11 +1533,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_political_power_tt
-			add_to_variable = {
-				var = FRA_new_regime_ppf
-				value = 0.05
-			}
+			
 		}
 	}
 	focus = {
@@ -2447,7 +2443,7 @@
 	}
 	focus = {
 		id = FRA_foreign_divisions
-		icon = GFX_
+		icon = GFX_goal_FRA_foreign_legions
 		x = 12
 		y = 7
 		
