@@ -1,25 +1,26 @@
-state={
-	id=1000
-	name="STATE_1000"
+state = {
+	id = 1000
+	name = STATE_1000
 
-	history={
+	manpower = 54536
+	state_category = pastoral
+
+	history = {
 		owner = GER
+		add_core_of = GER
+
 		buildings = {
 			infrastructure = 3
-
 		}
+
 		victory_points = {
 			6401 1
 		}
-		add_core_of = GER
-
 	}
 
-	provinces={
-		6401 11515 
+	provinces = {
+		6401 11515
 	}
-	manpower=54536
-	state_category=pastoral
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
+
+	local_supplies = 0.000
 }

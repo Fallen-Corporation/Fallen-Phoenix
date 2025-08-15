@@ -1,23 +1,22 @@
+state = { # Has deported poles
+	id = 993
+	name = STATE_993
+	
+	manpower = 210557
+	state_category = pastoral
 
-state={
-	id=993
-	name="STATE_993"
-
-	history={
+	history = {
 		owner = POL
-		buildings = {
-			infrastructure = 2
-
-		}
 		add_core_of = POL
 
+		buildings = {
+			infrastructure = 2
+		}
 	}
 
-	provinces={
-		466 13625 
+	provinces = {
+		466 13625
 	}
-	manpower=168675
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+
+	local_supplies = 0.000
 }

@@ -1,23 +1,23 @@
-state={
-	id=995
-	name="STATE_995"
+state = { # Has deported poles
+	id = 995
+	name = STATE_995
 
-	history={
+	manpower = 569413
+	state_category = rural
+
+	history = {
 		owner = POL
+		add_core_of = POL
+		#add_core_of = ROM # 266,003 Poles were added, I think that's enough to justify no core from game start
+
 		buildings = {
 			infrastructure = 3
-
 		}
-		add_core_of = ROM
-		add_core_of = POL
-
 	}
 
 	provinces={
 		6761 11689 
 	}
-	manpower=303410
-	state_category=rural
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
+
+	local_supplies = 0.000
 }

@@ -1,30 +1,30 @@
-state={
-	id=991
-	name="STATE_991"
+state = { # Has deported poles
+	id = 991
+	name = STATE_991
 
-	resources={
-		oil=9
+	manpower = 899470
+	state_category = rural
+	resources = {
+		oil = 9
 	}
 
-	history={
+	history = {
+		owner = POL
+		add_core_of = POL
+
 		victory_points = {
 			6483 1 
 		}
-		owner = POL
+
 		buildings = {
 			infrastructure = 3
 			air_base = 1
-
 		}
-		add_core_of = POL
-
 	}
 
-	provinces={
-		6431 6460 6483 
+	provinces = {
+		6431 6460 6483
 	}
-	manpower=719499
-	state_category=rural
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
+
+	local_supplies = 0.000
 }

@@ -1,25 +1,26 @@
-state={
-	id=1001
-	name="STATE_1001"
+state = { # Poles were deported from here
+	id = 1001
+	name = STATE_1001
+	
+	manpower = 282420
+	state_category = rural
 
-	history={
+	history = {
+		owner = GER
+		add_core_of = GER
+
 		victory_points = {
 			9316 1
 		}
-		owner = GER
+
 		buildings = {
 			infrastructure = 3
-
 		}
-		add_core_of = GER
-
 	}
 
-	provinces={
-		3230 6321 9290 9316 13368  6259
+	provinces = {
+		3230 6321 9290 9316 13368 6259
 	}
-	manpower=564840
-	state_category=rural
-	buildings_max_level_factor=1.000
-	local_supplies=0.000
+
+	local_supplies = 0.000
 }

@@ -1,31 +1,31 @@
+state = { # Has deported poles
+	id = 92
+	name = STATE_92
+	
+	manpower = 1701809
+	state_category = large_town
 
-state={
-	id=92
-	name="STATE_92"
+	history = {
+		owner = POL
+		add_core_of = POL
 
-	history={
 		victory_points = {
 			11399 1 
 		}
 		victory_points = {
 			9452 3
 		}
-		owner = POL
+
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 2
 			air_base = 3
-
 		}
-		add_core_of = POL
-
 	}
 
-	provinces={
+	provinces = {
 		6580 9452 11399 11466 
 	}
-	manpower=1651282
-	buildings_max_level_factor=1.000
-	state_category=large_town
-	local_supplies=9.000
+
+	local_supplies = 9.000
 }

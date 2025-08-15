@@ -1,0 +1,27 @@
+state = {
+	id = 1206
+	name = STATE_1206
+
+	manpower = 220900
+	state_category = pastoral
+
+	history = {
+		owner = GER
+		add_core_of = GER
+		add_core_of = BEL
+
+		victory_points = { # GER = Arel | BEL = Arlon
+			9418 1
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		9418 11407
+	}
+
+	local_supplies = 0.0
+}
