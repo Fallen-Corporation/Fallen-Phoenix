@@ -1,44 +1,9 @@
-﻿capital = 109
+﻿capital = 104
 
 set_research_slots = 3
 
-set_cosmetic_tag = YUG_AS
-
 oob = "YUG_1936"
 
-
-add_ideas = {
-
-}
-
-#add_dynamic_modifier = { modifier = YUG_army }
-
-YUG = {
-	set_variable = {
-		YUG_var_org = -0.15
-	}
-	set_variable = {
-		YUG_var_breaktrough = -0.10
-	}
-	set_variable = {
-		YUG_var_speed = -0.05
-	}
-	set_variable = {
-		YUG_var_cd = 0.0
-	}
-	set_variable = {
-		YUG_var_ca = 0.0
-	}
-	set_variable = {
-		YUG_var_dig = -0.10
-	}
-	set_variable = {
-		YUG_var_orgloss = +0.15
-	}
-	set_variable = {
-		YUG_var_plan_speed = -0.15
-	}
-}
 
 set_technology = {
 	tech_support = 1		
@@ -81,23 +46,22 @@ if = {
 
 set_convoys = 10
 set_politics = {
-	ruling_party = conservative_democracy
+	ruling_party = authoritarian_democracy
 	last_election = "1929.1.1"
 	election_frequency = 48
 	elections_allowed = yes
 }
-recruit_character = YUG_Stjepan_Radic
 recruit_character = YUG_Alexander_I
 set_popularities = {
 	national_socialism = 0
-	extreme_nationalism = 6
-	despotism = 10
-	authoritarian_democracy = 16
-	conservative_democracy = 18
-	liberal_democracy = 18
-	socialism = 16
-	radical_socialist = 10
-	communism = 6
+	extreme_nationalism = 0
+	despotism = 0
+	authoritarian_democracy = 75
+	conservative_democracy = 25
+	liberal_democracy = 0
+	socialism = 0
+	radical_socialist = 0
+	communism = 0
 	national_communism = 0
 }
 

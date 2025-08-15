@@ -57,12 +57,3 @@ set_popularities = {
 }
 
 set_stability = 0.50
-
-set_autonomy = {
-	target = YUG
-	autonomous_state = autonomy_integrated_puppet
-}
-set_autonomy = {
-	target = HUN
-    autonomous_state = autonomy_integrated_puppet
-}

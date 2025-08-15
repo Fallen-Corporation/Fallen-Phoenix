@@ -245,8 +245,8 @@ ROM = {
 	color_ui = rgb { 255 255 120 }
 }
 YUG = {
-	color = rgb { 13 152 186 }
-	color_ui = rgb { 13 152 186 }
+	color = rgb { 74 112 148 }
+	color_ui = rgb { 74 112 148 }
 }
 SWI = {
 	color = rgb { 224 5 5 }

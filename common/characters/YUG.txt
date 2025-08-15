@@ -1,24 +1,17 @@
 characters = {
 
-	YUG_Stjepan_Radic = {
-		name = YUG_Stjepan_Radic
-		portraits = {
-			civilian = {
-				large = "gfx/leaders/YUG/YUG_Stjepan_Radic.png"
-			}
-		}
-		country_leader = {
-			ideology = social_conservative_subtype
-			expire = "1953.3.1.1"
-			id = -1
-		}
-	}
+	
 	YUG_Alexander_I  = {
 		name = YUG_Alexander_I
 		portraits = {
 			civilian = {
 				large = "gfx/leaders/YUG/YUG_Alexander_I.png"
 			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
 		}
 	}
 }
