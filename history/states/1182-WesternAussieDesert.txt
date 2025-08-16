@@ -2,11 +2,11 @@
 state={
 	id=1182
 	name="STATE_1182"
+	impassable = yes
 
 	history={
 		owner = AST
 		add_core_of = AST
-		set_demilitarized_zone = yes
 	}
 
 	provinces={

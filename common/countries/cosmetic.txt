@@ -46,10 +46,6 @@ HUN_free_hungary = {
     color = rgb { 90 130 93 }
     color_ui = rgb { 90 130 93 }
 }
-CZE_AUS = {
-    color = rgb { 107 121 135 }
-    color_ui = rgb { 107 121 135 }
-}
 BUL_Albania = {
     color = rgb { 30 130 70 }
     color_ui = rgb { 30 130 70 }

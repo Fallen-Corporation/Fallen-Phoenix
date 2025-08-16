@@ -15,7 +15,7 @@ state = {
 		buildings = {
 			infrastructure = 5
 			5037 = {
-			    bunker = 10
+			    bunker = 4 # 10 | Base max for mountain tiles is 4
 			}
 		}
 	}

@@ -32,12 +32,9 @@
  YUG_AUS_subject_DEF:0 "Kingdom Of Illyria"
  YUG_AUS_subject_ADJ:0 "Illyrian"
 
- CZE:0 "Czechia"
- CZE_DEF:0 "Czechia"
- CZE_ADJ:0 "Czechian"
- CZE_AUS_subject:0 "Duchy Of Bohemia"
- CZE_AUS_subject_DEF:0 "Duchy Of Bohemia"
- CZE_AUS_subject_ADJ:0 "Bohemian"
+ CZE: "Bohemia and Moravia"
+ CZE_DEF: "Bohemia and Moravia"
+ CZE_ADJ: "Bohemian-Moravian"
  
  
  SLO:0 "Slovakia"

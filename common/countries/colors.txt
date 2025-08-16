@@ -212,8 +212,8 @@ BEL = {
 	color_ui = rgb { 186 84 47 }
 }
 CZE = {	
-	color = rgb { 54 167 156 }
-	color_ui = rgb { 70 217 203 }
+	color = rgb { 226 83 86 }
+	color_ui = rgb { 250 113 116 }
 }
 POL = {
 	color = rgb { 176 81 111 }

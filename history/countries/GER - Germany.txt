@@ -118,6 +118,10 @@ set_autonomy = {
 	autonomous_state = autonomy_puppet
 }
 set_autonomy = {
+	target = CZE
+	autonomous_state = autonomy_puppet
+}
+set_autonomy = {
 	target = OST
 	autonomous_state = autonomy_reichskolonie
 }
@@ -307,6 +311,7 @@ add_to_faction = SGA
 add_to_faction = WGA
 add_to_faction = MIT
 add_to_faction = HOL
+add_to_faction = CZE
 
 add_ideas = {
 	GER_wilhelm_ii
