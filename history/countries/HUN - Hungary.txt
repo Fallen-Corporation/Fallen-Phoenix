@@ -1,13 +1,5 @@
 ﻿capital = 43
-#109 = {
-	possible_core = yes
-}
-#1056 = {
-	possible_core = yes
-}
-#1055 = {
-	possible_core = yes
-}
+
 oob = "HUN_1936"
 
 add_ideas = {
