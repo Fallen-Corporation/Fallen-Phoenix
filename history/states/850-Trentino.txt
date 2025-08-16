@@ -20,7 +20,6 @@ state = {
 		}
 		owner = GER
 		add_claim_by = ITA
-		add_core_of = YUG
 		add_core_of = GER
 		add_core_of = AUS
 	}
