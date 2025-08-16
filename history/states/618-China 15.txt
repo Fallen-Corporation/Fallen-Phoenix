@@ -7,8 +7,8 @@ state={
 	state_category = pastoral
 
 	history={
-		owner = SIK
-		add_core_of = SIK
+		owner = ZHE
+		add_core_of = ZHE
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -19,7 +19,7 @@ state={
 	}
 
 	provinces={
-		1708 1783 1844 4714  4823 4849 7693 7737 7866  10691 12590 12737 7808 7870
+		1708 1783 1844 4714  4823 4849 7693 7737 7866  10691 12590 12737 7808 7870 7850 12526 12601  
 	}
 
 	local_supplies=0.0 
