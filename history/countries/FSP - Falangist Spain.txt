@@ -48,7 +48,11 @@ if = {
 recruit_character = FSP_Ramon_Serrano_Suner
 recruit_character = FSP_Ramiro_Ledesma_Ramos
 recruit_character = FSP_jose_antonio_primo_de_rivera
-
+add_ideas = {
+	SPAIN_Legacy_of_the_Rift_War
+	SPAIN_Violent_Paramilitaries
+	SPAIN_Collapsed_Economy
+}
 set_convoys = 10
 set_politics = {
 	ruling_party = extreme_nationalism

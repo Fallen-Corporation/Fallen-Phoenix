@@ -2,6 +2,7 @@
 
 set_research_slots = 3
 recruit_character = KSP_Miguel_Primo_de_Rivera
+recruit_character = KSP_Jose_Sanjurjo
 
 oob = "KSP_1936"
 
@@ -46,6 +47,14 @@ if = {
 	set_technology = {
 		gwtank = 1
 	}
+}
+add_ideas = {
+	SPAIN_Legacy_of_the_Rift_War
+	SPAIN_Violent_Paramilitaries
+	SPAIN_Collapsed_Economy
+}
+add_ideas = {
+	KSP_Unpopular_Dictatorship
 }
 
 set_convoys = 10

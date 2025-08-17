@@ -456,6 +456,10 @@ recruit_character = FRA_Maxime_Real_del_Sarte
 recruit_character = FRA_Charles_Maurras
 recruit_character = FRA_Jacques_Doriot
 recruit_character = FRA_Prince_Jean
+recruit_character = FRA_Adolf_Hitler
+recruit_character = FRA_Oswald_Mosley
+recruit_character = FRA_Philippe_Petain
+recruit_character = FRA_Pierre_Laval
 
 
 #generals

@@ -158,6 +158,60 @@ characters={
             }
 		}
 	}
+	FRA_Adolf_Hitler={ 
+		name=FRA_Adolf_Hitler
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/FRA_Adolf_Hitler.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Adolf_Hitler_idea
+			cost = 65
+			traits = { FRA_exiled_outsider_hero }
+		}
+	}
+	FRA_Oswald_Mosley={ 
+		name=FRA_Oswald_Mosley
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/FRA_Oswald_Mosley.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Oswald_Mosley_idea
+			cost = 65
+			traits = { FRA_exiled_outsider_hero }
+		}
+	}
+	FRA_Pierre_Laval={ 
+		name=Pierre_Laval
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Pierre_Laval.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Pierre_Laval_idea
+			traits = { FRA_minister_of_labour }
+		}
+	}
+	FRA_Philippe_Petain={ 
+		name=FRA_Philippe_Petain
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Philippe_Petain.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Philippe_Petain_idea
+			traits = { FRA_great_war_hero }
+		}
+	}
 	
 	#GENERALS
 	FRA_Joseph_Darnand = {

@@ -16,7 +16,7 @@
 	
 	focus = {
 		id = FRA_royaliste_victory
-		icon = GFX_
+		icon = GFX_goal_FRA_royaliste_victory
 		x = -5
 		y = 0
 		
@@ -41,6 +41,13 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_royalist_victory_tt
+			hidden_effect = {
+				activate_advisor = FRA_Prince_Jean_idea
+				set_can_be_fired_in_advisor_role = {
+					character = FRA_Prince_Jean
+					value = no
+				}
+			}
 		}
 	}
 	focus = {
@@ -1070,7 +1077,7 @@
 	}
 	focus = {
 		id = FRA_moderate_victory
-		icon = GFX_
+		icon = GFX_goal_FRA_moderate_victory
 		x = 12
 		y = 0
 		
@@ -1752,7 +1759,7 @@
 	}
 	focus = {
 		id = FRA_radicalist_victory
-		icon = GFX_
+		icon = GFX_goal_FRA_radicalist_victory
 		x = 29
 		y = 0
 		

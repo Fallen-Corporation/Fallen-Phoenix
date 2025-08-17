@@ -179,6 +179,8 @@ news_event = { #SPANISH CW
 					authoritarian_democracy = 30
 				}
 				add_ideas = german_customs_union_member
+				remove_ideas  = KSP_Unpopular_Dictatorship
+				retire_character = KSP_Miguel_Primo_de_Rivera
 				load_oob = "ksp_cw"
 				country_event = spain.1
 			}

@@ -45,7 +45,11 @@ if = {
 		gwtank = 1
 	}
 }
-
+add_ideas = {
+	SPAIN_Legacy_of_the_Rift_War
+	SPAIN_Violent_Paramilitaries
+	SPAIN_Collapsed_Economy
+}
 set_convoys = 10
 set_politics = {
 	ruling_party = socialism
@@ -61,8 +65,8 @@ set_popularities = {
 	authoritarian_democracy = 0
 	conservative_democracy = 33
 	liberal_democracy = 33
-	socialism = 33
-	radical_socialist = 1
+	socialism = 34
+	radical_socialist = 0
 	communism = 0
 	national_communism = 0
 }

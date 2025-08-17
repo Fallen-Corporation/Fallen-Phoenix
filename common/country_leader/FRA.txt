@@ -33,6 +33,27 @@ leader_traits = {
 		war_support_factor = -0.25
 		
 	}
+	FRA_minister_of_labour = {
+		random = no
+		
+		production_speed_industrial_complex_factor = 0.1
+		production_speed_infrastructure_factor = 0.15
+		industrial_capacity_factory = 0.05
+	}
+	FRA_great_war_hero = {
+		random = no
+		
+		experience_gain_army = 0.10
+		war_support_factor = 0.15
+		stability_factor = 0.10
+	}
+	FRA_exiled_outsider_hero = {
+		random = no
+		
+		conscription_factor = 0.02
+		war_support_factor = 0.05
+		political_power_factor = -0.01
+	}
 	FRA_extremely_disorganized = {
 		random = no
 		

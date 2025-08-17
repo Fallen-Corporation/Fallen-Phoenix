@@ -14,6 +14,20 @@ characters={
 			id=-1
 		}
 	}
+	KSP_Jose_Sanjurjo={
+		name=KSP_Jose_Sanjurjo
+		portraits={
+			civilian={
+				large="gfx/leaders/SPA/KSP_Jose_Sanjurjo.png"
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
 	
 	RSP_Manuel_Azaña={
 		name=RSP_Manuel_Azana

@@ -12,8 +12,25 @@
  FRA_extreme_nationalism_party_long:0 "Cercle Proudhon" # - Modéré
  FRA_despotism_party:0 "Cercle Proudhon" #  - Ro
  FRA_despotism_party_long:0 "Cercle Proudhon" # - Royaliste
+ FRA_extremely_disorganized:0 "Extreme Disorganization"
  
  FRA_Grand_Council_Of_Fascism:0 "Confédération Générale du Travail"
+ FRA_Maxime_Real_del_Sarte:0 "Maxime Real"
+ FRA_Charles_Maurras:0 "Charles Maurras"
+ FRA_Jacques_Doriot:0 "Jacques Doriot" 
+ FRA_Prince_Jean:0 "Jean d'Orléans"
+ FRA_Adolf_Hitler:0 "Adolf Hitler"
+ FRA_Oswald_Mosley:0 "Oswald Mosley"
+ FRA_Philippe_Petain:0 "Philippe Pétain"
+ FRA_Pierre_Laval:0 "Pierre Laval"
+ FRA_minister_of_labour:0 "Minister of Labour"
+ FRA_great_war_hero:0  "Great War Hero"
+ FRA_exiled_outsider_hero:0 "Exiled Foreign Hero"
+ FRA_council_of_fascism:0 "National Trade Union"
+ FRA_staunch_anti_communist:0 "Anti Communist"
+ FRA_king_of_france:0 "King Of France"
+ FRA_legionary_high_command:0 "Legionary Director"
+ FRA_legionary_units:0 "Legionary Commander"
  
  FRA_Jacques_Maritain:0 "Jacques Maritain"
  FRA_Jacques_Maritain_desc:0 "Jacques Maritain is a nationalist-conservative politican, best known for his strong support to certain reforms of Georges Valois, most notably, the heavier integration of church and state and the heavier role of the church in the days of the workers-peaseants. Born in 1882 and raised in a Protestant family, he converted to Catholicism in 1906, at the age of 24. \n\nDuring The Great War he was one of the loudest outspooker against the abandonment of Paris, going as far as stating that Paris should be first burned to the ground and destroyed before being allowed into the hands of the Germans again.  After the collapse of the Republic, he became a key member of the Valois government, representing the old conservative class and being a strong supporter of the re-integration of the Catholic faith into modern France, being a key ally of Valois in the exploitation and exiling of Jews.\n\nBy some account, Maritain is the most popular politican in France, now with the death of Valois. His strong, pro-catholic stance has earned him many favours from the people and most view him as an easy choice for a succesor."
@@ -25,6 +42,8 @@
  FRA_Georges_Valois:0 "Georges Valois"
  FRA_Georges_Valois_desc:0 "Georges Valois is a National-Syndicalist and the head of the French National State ever since its founding in 1921. Born in 1878 to a poor peasant family, his rise to politics was a slow and gradual one. A writer, his popularity slowly rose during the early 20th century with some of his books catching the eyes and the minds of the people. Critics argued that some of his writings and actions were Anti-semitic, which in the end resulted in heavy disagreement between him and the French Jews, even going as far to try to undo the rights given to Algerian Jews in 1870. His view on religion has alienated many old supporters, as his integralist views did not sit well with conservatives nor liberals, as they either felt he went too far or not far enough. \n\nAfter the collapse of the French army in the Great War, and the demonstration of failure of both capitalist parties, Valois was elected, barely beating the communists,  in an attempt to improve the home situation for the common Frenchman. His charisma and communication were what led to him winning the elections. Using his newfound position with no limitations, Valois abolished the parliament and declared an "Eternal National Republic".\n\nThe economics of France slowly improved under his leadership, as he did his best to do what all French politicians have done since Napoleon Bonaparte; Play with fire as much as one can. Using the occupied territories, the French government illegally smuggled thousands of guns and ammunition into occupied France and Belgium, causing several shootouts and general chaos in the region, but just barely enough to not cause German reprisals. With Berlin busy, many war payments were delayed, slowed or straight up went "Missing".\n\nThe French National Syndicate today stands as a reborn nation; Gone is the era of weak governments, the lack of order and discipline. France today stands as an Emerging Bulwark against the Kaiser and International, still licking its wounds while sharpening their teeth. France will soon heal and do what should have been done years ago; Avenge the humiliation and the betrayers on all that raised a finger on the Glorious French Nation."
  FRA_father_of_national_syndicalism:0 "The Father Of France"
+ 
+ 
  
  FRA_left_triangle:0 "Modéré Support" 
  FRA_right_triangle:0 "Radical Support"

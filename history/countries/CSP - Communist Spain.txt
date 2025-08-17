@@ -47,7 +47,11 @@ if = {
 		gwtank = 1
 	}
 }
-
+add_ideas = {
+	SPAIN_Legacy_of_the_Rift_War
+	SPAIN_Violent_Paramilitaries
+	SPAIN_Collapsed_Economy
+}
 set_convoys = 10
 set_politics = {
 	ruling_party = communism
