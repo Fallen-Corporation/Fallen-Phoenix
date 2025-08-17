@@ -291,11 +291,11 @@
 
 
  FRA_moderates_coalition_tt:0 "The §RModerates§! Will Join Our Coalition"
- FRA_radicalists_coalition_tt:0 "The §RRadicalists§! Will Join Our Coalition"
- FRA_royalist_coalition_tt:0 "The §RRoyalists§! Will Join Our Coalition"
+ FRA_radicalists_coalition_tt:0 "The §0Radicalists§! Will Join Our Coalition"
+ FRA_royalist_coalition_tt:0 "The §ORoyalists§! Will Join Our Coalition" 
  FRA_moderates_victory_tt:0 "The §RModerates§! Have Won The Power Struggle"
- FRA_radicalists_victory_tt:0 "The §RRadicalists§! Have Won The Power Struggle"
- FRA_royalist_victory_tt:0 "The §RRoyalist§! Have Won The Power Struggle"
+ FRA_radicalists_victory_tt:0 "The §0Radicalists§! Have Won The Power Struggle"
+ FRA_royalist_victory_tt:0 "The §ORoyalist§! Have Won The Power Struggle"
 
 
  FRA_AntiCommunistPointGain_tt_1:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+1§!"
@@ -325,13 +325,13 @@
  FRA_integrate_the_legion_tt:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+2§!\n - Free Repair: §G+30.00%§!\n - Weekly War Support (Combat Casualties): §G+0.60%§!"
  FRA_legionary_command_tt:0 "Unlocks §YCharles Maurras§! As An Advisor"
  FRA_legionary_units_tt:0 "Unlocks §YMaxime Real del Sarte§! As An Advisor"
- FRA_cooperate_with_the_ra_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
- FRA_strike_a_deal_with_the_ro_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
+ FRA_cooperate_with_the_ra_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Theocratic Syndicalist Support: §G+0.01§!\n - Stability: §G+5.00%§!\n - Ideology drift defense: §G+5.0%§!"
+ FRA_strike_a_deal_with_the_ro_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Right Syndicalism Support: §G+0.01§!\n - Stability: §G+5.00%§!\n - Ideology drift defense: §G+5.0%§!"
  FRA_allow_radical_publishing_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
- FRA_strike_the_marxists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
+ FRA_strike_the_marxists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Marxism Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!\n\nRemoves "§RCommunist Unrest§!" from 3 random states\n\n"
  FRA_strengthen_the_blue_guard_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+1§!"
- FRA_gather_labor_union_support_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!"
- 
+ FRA_gather_labor_union_support_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!\n - Daily National Syndicalism Support: §G+0.03§!"
+ FRA_destroy_capitalist_parties_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Daily Progressivism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Conservatism Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!"
  
  
  FRA_political_power_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"

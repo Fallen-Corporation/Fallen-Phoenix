@@ -1136,6 +1136,18 @@
 				var = FRA_new_regime_ppf
 				value = 0.05
 			}
+			add_to_variable = {
+				var = extreme_nationalism_drift
+				value = 0.03
+			}
+			add_popularity = {
+				ideology = despotism
+				popularity = -0.025
+			}
+			add_popularity = {
+				ideology = national_socialism
+				popularity = -0.025
+			}
 		}
 	}
 	focus = {
@@ -1169,6 +1181,24 @@
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 2
+			}
+			add_to_variable = {
+				var = FRA_ns_drift
+				value = 0.01
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = 0.05
+			}
+			custom_effect_tooltip = FRA_radicalists_coalition_tt
+			add_to_array = {
+				array = CurrentCoalitionMembers
+				value = 1
+				index = 9
 			}
 		}
 	}
@@ -1268,6 +1298,24 @@
 				var = FRA_AntiCommunistPointGain
 				value = 2
 			}
+			add_to_variable = {
+				var = FRA_rs_drift
+				value = 0.01
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = 0.05
+			}
+			custom_effect_tooltip = FRA_royalist_coalition_tt
+			add_to_array = {
+				array = CurrentCoalitionMembers
+				value = 1
+				index = 7
+			}
 		}
 	}
 	focus = {
@@ -1355,10 +1403,39 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_political_power_tt
+			custom_effect_tooltip = FRA_destroy_capitalist_parties_tt
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_socialism_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_liberal_democracy_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_conservative_democracy_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.1
+			}
+
+			add_popularity = {
+				ideology = liberal_democracy
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = conservative_democracy
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = socialism
+				popularity = -0.05
 			}
 		}
 	}
@@ -1395,6 +1472,104 @@
 				var = FRA_AntiCommunistPointGain
 				value = 2
 			}
+			add_to_variable = {
+				var = FRA_radical_socialist_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.1
+			}
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = -0.05
+			}
+			hidden_effect = {
+				random_owned_controlled_state = {
+					limit = {
+						or = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_communists }
+					}
+					else_if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_small_commies }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						or = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_communists }
+					}
+					else_if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_small_commies }
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						or = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+					}
+					if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_communists
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_communists }
+					}
+					else_if = {
+						limit = {
+							has_dynamic_modifier = {
+								modifier = FRA_small_commies
+							}
+						}
+						remove_dynamic_modifier = { modifier = FRA_small_commies }
+					}
+				}
+			}
 		}
 	}
 	focus = {
@@ -1425,6 +1600,11 @@
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
+			}
+			add_trait = {
+				character = FRA_Jacques_Arthuys
+				ideology = extreme_nationalism_subtype
+				trait = FRA_complete_party_control_moderates
 			}
 		}
 	}

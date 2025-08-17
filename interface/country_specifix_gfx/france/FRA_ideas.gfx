@@ -29,7 +29,15 @@ spriteTypes = {
  #  IDEAS
  #  IDEAS
  #  IDEAS
- #  IDEAS 
+ #  IDEAS
+	spriteType = {
+		name = "GFX_idea_FRA_collapse_of_the_republic"
+		texturefile = "gfx/interface/ideas/FRA/FRA_collapse_of_the_republic.png"
+	} 
+	spriteType = {
+		name = "GFX_idea_FRA_the_syndicate"
+		texturefile = "gfx/interface/ideas/FRA/FRA_the_syndicate.png"
+	} 
 	spriteType = {
 		name = "GFX_idea_FRA_french_investement_idea"
 		texturefile = "gfx/interface/ideas/FRA/FRA_french_investements.png"

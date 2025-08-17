@@ -747,9 +747,9 @@ FRA_debug_decisions = {
 				add_to_array = { CurrentCoalitionMembers = 0 }
 				add_to_array = { CurrentCoalitionMembers = 0 }
 				add_to_array = { CurrentCoalitionMembers = 0 }
-				add_to_array = { CurrentCoalitionMembers = 1 }
 				add_to_array = { CurrentCoalitionMembers = 0 }
-				add_to_array = { CurrentCoalitionMembers = 1 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
+				add_to_array = { CurrentCoalitionMembers = 0 }
 			}
 		}
 		ai_will_do = {

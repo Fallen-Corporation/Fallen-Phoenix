@@ -69,7 +69,7 @@ FRA_waking_economy = {
 }
 
 FRA_new_regime = { 
-	icon = GFX_idea_generic_constitutional_guarantees
+	icon = GFX_idea_FRA_the_syndicate
 	
 	political_power_factor = FRA_new_regime_ppf
 	AntiCommunistPointGain = FRA_AntiCommunistPointGain

@@ -106,7 +106,7 @@ ideas = {
 		
 		FRA_republican_collapse = {
 
-			picture = FRA_political_violence
+			picture = FRA_collapse_of_the_republic
 			
 			allowed = {
 				always = no
