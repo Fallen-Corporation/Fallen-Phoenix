@@ -207,7 +207,7 @@ country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST BULGARIA
 			transfer_state = 934
 			transfer_state = 1054
 			transfer_state = 802
-			
+			set_cosmetic_tag = YUG_BUL
 			if = {
 				limit = {
 					ROM = {
