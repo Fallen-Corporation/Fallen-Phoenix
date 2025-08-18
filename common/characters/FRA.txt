@@ -129,16 +129,16 @@ characters={
             }
 		}
 	}
-	FRA_Jacques_Doriot={ 
-		name=FRA_Jacques_Doriot
+	FRA_Francois_de_La_Rocque={ 
+		name=FRA_Francois_de_La_Rocque
 		portraits={
 			civilian={
-				small="gfx/characters/FRA/Jacques_Doriot.png"
+				small="gfx/characters/FRA/Francois_de_La_Rocque.png"
 			}
 		}
 		advisor = {
 			slot = political_advisor
-			idea_token = FRA_Jacques_Doriot_idea
+			idea_token = FRA_Francois_de_La_Rocque_idea
 			traits = { FRA_staunch_anti_communist }
 		}
 	}
@@ -187,7 +187,7 @@ characters={
 		}
 	}
 	FRA_Pierre_Laval={ 
-		name=Pierre_Laval
+		name=FRA_Pierre_Laval
 		portraits={
 			civilian={
 				small="gfx/characters/FRA/Pierre_Laval.png"
@@ -212,7 +212,85 @@ characters={
 			traits = { FRA_great_war_hero }
 		}
 	}
-	
+	FRA_Andre_Tardieu={ 
+		name=FRA_Andre_Tardieu
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Andre_Tardieu.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Andre_Tardieu_idea
+			traits = { FRA_Intellectual_Compromiser }
+		}
+	}
+	FRA_Marcel_Bucard={ 
+		name=FRA_Marcel_Bucard
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Marcel_Bucard.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Marcel_Bucard_idea
+			traits = { FRA_National_Syndicalist_Liberator }
+		}
+	}
+	FRA_Pierre_Taittinger={ 
+		name=FRA_Pierre_Taittinger
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Pierre_Taittinger.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Pierre_Taittinger_idea
+			traits = { FRA_Organiser_of_the_Patriotic_Youths }
+		}
+	}
+	FRA_Marcel_Deat={ 
+		name=FRA_Marcel_Deat
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Marcel_Deat.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Marcel_Deat_idea
+			traits = { FRA_Reformed_Socialist }
+		}
+	}
+	FRA_Jean_Verdier={ 
+		name=FRA_Jean_Verdier
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Jean_Verdier.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Jean_Verdier_idea
+			traits = { FRA_Archbishop_of_Paris }
+		}
+	}
+	FRA_Leon_Daudet={ 
+		name=FRA_Leon_Daudet
+		portraits={
+			civilian={
+				small="gfx/characters/FRA/Leon_Daudet.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRA_Leon_Daudet_idea
+			traits = { FRA_Monarchist_Journalist }
+		}
+	}
+
 	#GENERALS
 	FRA_Joseph_Darnand = {
         name = FRA_Joseph_Darnand

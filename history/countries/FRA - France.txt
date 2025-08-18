@@ -454,13 +454,18 @@ recruit_character = FRA_Jacques_Maritain
 recruit_character = FRA_Grand_Council_Of_Fascism
 recruit_character = FRA_Maxime_Real_del_Sarte
 recruit_character = FRA_Charles_Maurras
-recruit_character = FRA_Jacques_Doriot
+recruit_character = FRA_Francois_de_La_Rocque
 recruit_character = FRA_Prince_Jean
 recruit_character = FRA_Adolf_Hitler
 recruit_character = FRA_Oswald_Mosley
 recruit_character = FRA_Philippe_Petain
 recruit_character = FRA_Pierre_Laval
-
+recruit_character = FRA_Andre_Tardieu
+recruit_character = FRA_Marcel_Bucard
+recruit_character = FRA_Pierre_Taittinger
+recruit_character = FRA_Marcel_Deat
+recruit_character = FRA_Jean_Verdier
+recruit_character = FRA_Leon_Daudet
 
 #generals
 recruit_character = FRA_Joseph_Darnand

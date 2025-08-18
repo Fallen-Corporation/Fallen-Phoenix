@@ -113,5 +113,59 @@ leader_traits = {
 		army_core_defence_factor = 0.05
 		industrial_capacity_factory = 0.05
 	}
+	
+	FRA_Intellectual_Compromiser = {
+		random = no
+		
+		research_speed_factor = 0.05
+		political_power_factor = 0.10
+	}
+	
+	FRA_National_Syndicalist_Liberator = {
+		random = no
+		
+		extreme_nationalism_drift = 0.01
+		send_volunteer_size = 1
+		air_volunteer_cap = 100
+		war_support_factor = -0.05
+	}
+	FRA_Organiser_of_the_Patriotic_Youths = {
+		random = no
+		
+		conscription_factor = 0.02
+		army_org_factor = 0.05
+		training_time_army_factor = -0.05
+	}
+	
+	FRA_Reformed_Socialist = {
+		random = no
+		
+		war_support_factor = 0.1
+		stability_factor = 0.1
+		national_communism_drift = -0.02
+		communism_drift = -0.02
+		radical_socialist_drift = -0.02
+	}
+	
+	FRA_Archbishop_of_Paris = {
+		random = no
+		
+		industrial_capacity_factory  = 0.05 
+		production_speed_buildings_factor = 0.05
+		consumer_goods_factor = -0.05
+		research_speed_factor = -0.05
+		national_socialism_drift = 0.01
+	}
+	
+	FRA_Monarchist_Journalist = {
+		random = no
+		
+		army_core_defence_factor = 0.05
+		industrial_capacity_factory = 0.05 
+		war_support_factor = 0.05
+		consumer_goods_factor = 0.05
+		despotism_drift = 0.01
+	}
+	
 }
 
