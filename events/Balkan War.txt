@@ -345,6 +345,7 @@ country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST HUNGARY
 			transfer_state = 1075
 			transfer_state = 996
 			transfer_state = 73
+			transfer_state = 70
 		}
 		664 = {
 			set_demilitarized_zone = yes
