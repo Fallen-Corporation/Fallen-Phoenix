@@ -4,6 +4,17 @@ set_research_slots = 3
 
 oob = "YUG_1936"
 
+108 = { possible_core = yes }
+802 = { possible_core = yes }
+934 = { possible_core = yes }
+1054 = { possible_core = yes }
+106 = { possible_core = yes }
+803 = { possible_core = yes }
+48 = { possible_core = yes }
+212 = { possible_core = yes }
+801 = { possible_core = yes }
+211 = { possible_core = yes }
+
 
 set_technology = {
 	tech_support = 1		
