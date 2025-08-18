@@ -26,6 +26,9 @@ every_state = {
 			state = 80
 			state = 764
 			state = 154
+			state = 995
+			state = 996
+			state = 73
 		}
 	}
 	possible_core = yes
