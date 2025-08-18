@@ -1,5 +1,18 @@
 ideas = {
+	# New and cool shit
 	country = {
+		GER_the_dormant_eagle_fake = {
+			picture = generic_reserve_divisions
+
+			name = GER_the_dormant_eagle
+			
+			modifier = {	
+				conscription_factor = -0.33
+			}
+		}
+
+
+	# Old shit bro, get this shit off me
 		GER_powerful_unions = {
 			picture = FIN_finnish_federation_of_trade_unions
 			

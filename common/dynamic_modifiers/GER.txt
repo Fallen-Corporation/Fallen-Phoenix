@@ -1,0 +1,13 @@
+GER_the_dormant_eagle = {
+	icon = GFX_idea_generic_reserve_divisions # TODO: This maybe should not be a generic gfx zro
+
+	enable = {
+		original_tag = GER
+	}
+
+	remove_trigger = {
+		has_war_with_major = yes
+	}
+	
+	conscription_factor = tde_conscription_factor
+}

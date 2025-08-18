@@ -152,32 +152,21 @@ POL_CAV_01 =
 	# Number reservation system will tie to another group.
 	#link_numbering_with = { POL_INF_01 }
 
-	fallback_name = "%d Brygada Kawalerii"
+	fallback_name = "%d Hussar"
 
 	# Names with numbers (only one number per entry). 
 	# It's okay to have gaps in numbering.
-	ordered =
-	{
-		101 = { "Krakowska Brygada Kawalerii" }		# use historical named brigades for initial names then default numbered divisions for ahistorical names
-		102 = { "Kresowa Brygada Kawalerii" }		
-		103 = { "Mazowiecka Brygada Kawalerii" }		
-		104 = { "Nowogródzka Brygada Kawalerii" }		
-		105 = { "Podlaska Brygada Kawalerii" }		
-		106 = { "Podolska Brygada Kawalerii" }		
-		107 = { "Pomorska Brygada Kawalerii" }		
-		108 = { "Suwalska Brygada Kawalerii" }		
-		109 = { "Wielkopolska Brygada Kawalerii" }		
-		110 = { "Wilenska Brygada Kawalerii" }		
-		111 = { "Wołyńska Brygada Kawalerii" }		
-		#fictional names fitting the theme
-		112 = { "Lwowska Brygada Kawalerii" }		
-		113 = { "Poleska Brygada Kawalerii" }		
-		114 = { "Łódzka Brygada Kawalerii" }		
-		115 = { "Lubelska Brygada Kawalerii" }		
-		116 = { "Kielecka Brygada Kawalerii" }		
-		117 = { "Górnośląska Brygada Kawalerii" }		
-		118 = { "Tarnopolska Brygada Kawalerii" }		
-		119 = { "Stanisławowska Brygada Kawalerii" }		
+	ordered = {
+		1 = { "1st Hussar" }
+		2 = { "2nd Hussar" }
+		3 = { "3rd Hussar" }
+		4 = { "4th Hussar" }
+		5 = { "5th Hussar" }
+		6 = { "6th Hussar" }
+		7 = { "7th Hussar" }
+		8 = { "8th Hussar" }
+		9 = { "9th Hussar" }
+		10 = { "10th Hussar" }
 	}
 }
 

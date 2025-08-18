@@ -1,5 +1,11 @@
 ﻿capital = 64
 
+set_variable = { tde_conscription_factor = -0.33 }
+
+add_dynamic_modifier = {
+	modifier = GER_the_dormant_eagle
+}
+
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 		set_air_oob = "GER_1936_air_bba"
@@ -314,17 +320,19 @@ add_to_faction = HOL
 add_to_faction = CZE
 
 add_ideas = {
-	GER_wilhelm_ii
-	GER_victory_tgw
-	GER_powerful_unions
-	GER_german_breadbasket_to_ukr
-	GER_too_big_to_fail
-	GER_switching_to_oil
-	GER_colonial_exploitation
+	# GER_wilhelm_ii
+	# GER_victory_tgw
+	# GER_powerful_unions
+	# GER_german_breadbasket_to_ukr
+	# GER_too_big_to_fail
+	# GER_switching_to_oil
+	# GER_colonial_exploitation
 	german_customs_union_leader
+	GER_the_dormant_eagle_fake
+	
 	
 	low_economic_mobilisation
-	limited_conscription
+	volunteer_only
 	export_focus
 	
 }
