@@ -16,17 +16,6 @@ if = {
 }
 
 
-
-every_state = {
-    limit = {
-        OR = {
-            is_core_of  = IRE
-            state= 337
-        }
-    }
-    possible_core = yes
-}
-
 set_variable = { ENG_experience_gain_army = 0.03 }
 
 starting_train_buffer = 4
@@ -186,21 +175,28 @@ recruit_character = ENG_Harry_Pollitt
 recruit_character = ENG_J_R_Campbell
 recruit_character = ENG_Willie_Gallacher
 recruit_character = ENG_Tom_Mann
+recruit_character = ENG_John_Beckett
+recruit_character = ENG_Sean_Murray
+recruit_character = ENG_Walter_Citrine
+recruit_character = ENG_G_D_H_Cole
+recruit_character = ENG_Ellen_Wilkinson
 
 add_ideas = {
 
 	communist_international_council_leader
 	
-	ENG_scottish_resistance
+	#ENG_scottish_resistance
 	ENG_Japanese_Military_Cooperation
-	ENG_Party_Disagreement
-	ENG_Christian_Resistance
-	ENG_Land_Reform
+	#ENG_Party_Disagreement
+	#ENG_Christian_Resistance
+	#ENG_Land_Reform
 	
-	ENG_Harry_Pollitt_idea
-	ENG_J_R_Campbell_idea
 	ENG_Tom_Mann_idea
-	ENG_Willie_Gallacher_idea
+	ENG_John_Beckett_idea
+	ENG_Sean_Murray_idea
+	ENG_Walter_Citrine_idea
+	ENG_G_D_H_Cole_idea
+	ENG_Ellen_Wilkinson_idea
 }
 
 create_faction = ENG_international_union

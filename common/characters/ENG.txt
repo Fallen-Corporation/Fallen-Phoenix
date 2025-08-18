@@ -52,7 +52,7 @@ characters={
 		advisor = {
 			slot = political_advisor
 			idea_token = ENG_Tom_Mann_idea
-			traits = { ENG_Secretary_of_Education }
+			traits = { ENG_Head_of_Government }
 			can_be_fired = no 
 		}
 	}
@@ -67,6 +67,76 @@ characters={
 			slot = political_advisor
 			idea_token = ENG_Willie_Gallacher_idea
 			traits = { ENG_Secretary_of_Labour }
+			can_be_fired = no 
+		}
+	}
+	ENG_John_Beckett={
+		name=ENG_John_Beckett
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_John_Beckett.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_John_Beckett_idea
+			traits = { ENG_Director_of_PSS }
+			can_be_fired = no 
+		}
+	}
+	ENG_Sean_Murray={
+		name=ENG_Sean_Murray
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_Sean_Murray.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_Sean_Murray_idea
+			traits = { ENG_Governor_of_Ireland }
+			can_be_fired = no 
+		}
+	}
+	ENG_Walter_Citrine={
+		name=ENG_Walter_Citrine
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_Walter_Citrine.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_Walter_Citrine_idea
+			traits = { ENG_Secretary_of_Labour }
+			can_be_fired = no 
+		}
+	}
+	ENG_G_D_H_Cole={
+		name=ENG_G_D_H_Cole
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_G_D_H_Cole.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_G_D_H_Cole_idea
+			traits = { ENG_Secretary_of_Economics }
+			can_be_fired = no 
+		}
+	}
+	ENG_Ellen_Wilkinson={
+		name=ENG_Ellen_Wilkinson
+		portraits={
+			civilian={
+				small="gfx/characters/ENG/ENG_Ellen_Wilkinson.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_Ellen_Wilkinson_idea
+			traits = { ENG_Secretary_of_Education }
 			can_be_fired = no 
 		}
 	}
