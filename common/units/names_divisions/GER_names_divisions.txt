@@ -1,5 +1,4 @@
-﻿GER_Inf_01 = 
-{
+﻿GER_Inf_01 = {
 	name = "Infantry Divisions"
 
 	for_countries = { GER }
@@ -339,6 +338,95 @@
 		# deleted 99. leichte as it was soon converted in to 7. Gebirgs-Division
 		# added 1-3. Marine-Infanterie-Division to the infantry list, as they were ground combat units formed from surplus naval personnel at the end of the war, not "Marines" in the proper sense. 11. and 16. Divisions were deleted as they were most likely camouflage/deception units that never saw combat.
 	}
+}
+
+GER_ast_01 = {
+	name = "Assault Divisions"
+
+	for_countries = { GER }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" "artillery_brigade" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { GER_Inf_01 }
+
+	fallback_name = "%d. Sturm-Division"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+    ordered = {
+        # German Constituents
+        1 = { "%d. Sturm-Division 'Preußen'" }
+        2 = { "%d. Sturm-Division 'Bayern'" }
+        3 = { "%d. Sturm-Division 'Sachsen'" }
+        4 = { "%d. Sturm-Division 'Württemberg'" }
+        5 = { "%d. Sturm-Division 'Baden'" }
+        6 = { "%d. Sturm-Division 'Hesse'" }
+        7 = { "%d. Sturm-Division 'Mecklenburg-Schwerin'" }
+        8 = { "%d. Sturm-Division 'Mecklenburg-Strelitz'" }
+        9 = { "%d. Sturm-Division 'Oldenburg'" }
+        10 = { "%d. Sturm-Division 'Sachsen-Weimar-Eisenach'" }
+        11 = { "%d. Sturm-Division 'Bremen'" }
+        12 = { "%d. Sturm-Division 'Hamburg'" }
+        13 = { "%d. Sturm-Division 'Lübeck'" }
+        14 = { "%d. Sturm-Division 'Anhalt'" }
+        15 = { "%d. Sturm-Division 'Braunschweig'" }
+        16 = { "%d. Sturm-Division 'Sachsen-Altenburg'" }
+        17 = { "%d. Sturm-Division 'Sachsen-Coburg und Gotha'" }
+        18 = { "%d. Sturm-Division 'Sachsen-Lauenburg'" }
+        19 = { "%d. Sturm-Division 'Sachsen-Meiningen'" }
+        20 = { "%d. Sturm-Division 'Lippe'" }
+        21 = { "%d. Sturm-Division 'Reuß-Greiz'" }
+        22 = { "%d. Sturm-Division 'Reuß-Gera'" }
+        23 = { "%d. Sturm-Division 'Schaumburg-Lippe'" }
+        24 = { "%d. Sturm-Division 'Schwarzburg-Rudolstadt'" }
+        25 = { "%d. Sturm-Division 'Schwarzburg-Sondershausen'" }
+        26 = { "%d. Sturm-Division 'Waldeck und Pyrmont'" }
+
+        # Austrain Crown Lands
+        28 = { "%d. Sturm-Division 'Oberösterreich'" }
+        29 = { "%d. Sturm-Division 'Niederösterreich'" }
+        30 = { "%d. Sturm-Division 'Kärnten'" }
+        31 = { "%d. Sturm-Division 'Salzburg'" }
+        32 = { "%d. Sturm-Division 'Steiermark'" }
+        33 = { "%d. Sturm-Division 'Tirol'" }
+        34 = { "%d. Sturm-Division 'Vorarlberg'" }
+        # Skip to Prussian provinces until Berlin, before Berlin come back and do these ones.
+        48 = { "%d. Sturm-Division 'Ober- und Niederschlesien'" }
+        49 = { "%d. Sturm-Division 'Krain'" }
+        50 = { "%d. Sturm-Division 'Istrien'" }
+        51 = { "%d. Sturm-Division 'Görz und Gradisca'" }
+        52 = { "%d. Sturm-Division 'Triest'" }
+
+        # Prussian Provinces
+        35 = { "%d. Sturm-Division 'Provinz Sachsen'" }
+        36 = { "%d. Sturm-Division 'Provinz Westfalen'" }
+        37 = { "%d. Sturm-Division 'Rheinprovinz'" }
+        38 = { "%d. Sturm-Division 'Provinz Brandenburg'" }
+        39 = { "%d. Sturm-Division 'Provinz Ostpreußen'" }
+        40 = { "%d. Sturm-Division 'Provinz Westpreußen'" }
+        41 = { "%d. Sturm-Division 'Provinz Pommern'" }
+        42 = { "%d. Sturm-Division 'Provinz Posen'" }
+        43 = { "%d. Sturm-Division 'Provinz Schlesien'" }
+        44 = { "%d. Sturm-Division 'Provinz Hohenzollernsche'" }
+        45 = { "%d. Sturm-Division 'Provinz Hannover'" }
+        46 = { "%d. Sturm-Division 'Provinz Hessen-Nassau'" }
+        47 = { "%d. Sturm-Division 'Provinz Schleswig-Holstein'" }
+        53 = { "%d. Sturm-Division 'Provinz Berlin'" }
+        # Böhmen and Mähren come first
+        56 = { "%d. Sturm-Division 'Provinz Ostposen'" } # Ostposen is a new province, but not a Frei Provinz as it was directly annexed into Prussia
+
+        # German Provinces - Frei Provinz
+        # These are separate from Prussian Provinces, they are neutral territories not owned by any of the other constiuents
+        27 = { "%d. Sturm-Division 'Elsaß-Lothringen'" } # Originally dubbed "Imperial Territory" before and during WWI, it was renamed by the SPD to
+                                                         # a Frei Provinz, the first of it's kind. It includes Sedan and Nancy, though the federal
+                                                         # government has higher control in the region due to French discontent.
+        54 = { "%d. Sturm-Division 'Frei Provinz Böhmen'" }
+        55 = { "%d. Sturm-Division 'Frei Provinz Mähren'" }
+        57 = { "%d. Sturm-Division 'Frei Provinz Luxemburg'" }
+    }
 }
 
 GER_ALTINF_01 = 
