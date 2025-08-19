@@ -291,7 +291,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 8
 		}
-		location = 6371
+		location = 6326
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -302,7 +302,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 37
 		}
-		location = 6220
+		location = 9323
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -315,7 +315,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 7
 		}
-		location = 3267
+		location = 11241
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -326,7 +326,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 11
 		}
-		location = 11216
+		location = 9288
 		division_template = "Kavaleriyskaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -577,7 +577,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 24
 		}
-		location = 215
+		location = 11230
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -591,7 +591,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 3
 		}
-		location = 418
+		location = 11405
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -602,7 +602,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 25
 		}
-		location = 418
+		location = 11405
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -613,7 +613,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 30
 		}
-		location = 418
+		location = 11405
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
@@ -624,7 +624,7 @@ units = {
 			is_name_ordered = yes
 			name_order = 41
 		}
-		location = 418
+		location = 11405
 		division_template = "Strelkovaya Diviziya"
 		start_experience_factor = 0.2
 		start_equipment_factor = 0.85
