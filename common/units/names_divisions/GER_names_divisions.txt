@@ -418,13 +418,13 @@ GER_ast_01 = {
         # Böhmen and Mähren come first
         56 = { "%d. Sturm-Division 'Provinz Ostposen'" } # Ostposen is a new province, but not a Frei Provinz as it was directly annexed into Prussia
 
-        # German Provinces - Frei Provinz
+        # Frei Provinzen
         # These are separate from Prussian Provinces, they are neutral territories not owned by any of the other constiuents
         27 = { "%d. Sturm-Division 'Frei Provinz Elsaß-Lothringen'" } # Originally dubbed "Imperial Territory" before and during WWI, it was renamed by the SPD to
                                                          # a Frei Provinz, the first of it's kind. It includes Sedan and Nancy, though the federal
                                                          # government has higher control in the region due to French discontent.
         54 = { "%d. Sturm-Division 'Frei Provinz Böhmen'" }
-        55 = { "%d. Sturm-Division 'Frei Provinz Mähren'" }
+        55 = { "%d. Sturm-Division 'Frei Provinz Sudetenland'" }
         57 = { "%d. Sturm-Division 'Frei Provinz Luxemburg'" }
     }
 }
