@@ -92,8 +92,9 @@ ideas = {
 				attrition = -0.2
 				required_garrison_factor = -0.2
 				training_time_factor = -0.2
-				breakthrough_factor = 0.15
-				army_morale_factor = 0.3
+				breakthrough_factor = 0.2
+				army_morale_factor = 0.4
+				max_planning_factor = 0.2
 				industry_repair_factor = 0.5
 
 			}
