@@ -420,7 +420,7 @@ GER_ast_01 = {
 
         # German Provinces - Frei Provinz
         # These are separate from Prussian Provinces, they are neutral territories not owned by any of the other constiuents
-        27 = { "%d. Sturm-Division 'Elsaß-Lothringen'" } # Originally dubbed "Imperial Territory" before and during WWI, it was renamed by the SPD to
+        27 = { "%d. Sturm-Division 'Frei Provinz Elsaß-Lothringen'" } # Originally dubbed "Imperial Territory" before and during WWI, it was renamed by the SPD to
                                                          # a Frei Provinz, the first of it's kind. It includes Sedan and Nancy, though the federal
                                                          # government has higher control in the region due to French discontent.
         54 = { "%d. Sturm-Division 'Frei Provinz Böhmen'" }
