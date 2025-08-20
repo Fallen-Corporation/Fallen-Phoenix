@@ -208,6 +208,10 @@ country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST BULGARIA
 			transfer_state = 1054
 			transfer_state = 802
 			set_cosmetic_tag = YUG_BUL
+			set_country_leader_portrait = {
+				ideology = authoritarian_democracy
+				portrait = GFX_portrait_YUG_BUL_union
+			}
 			if = {
 				limit = {
 					ROM = {
