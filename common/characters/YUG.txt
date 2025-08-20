@@ -1,11 +1,11 @@
 characters = {
 
 	
-	YUG_Alexander_I  = {
-		name = YUG_Alexander_I
+	YUG_council_of_kings  = {
+		name = YUG_council_of_kings
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/YUG/YUG_Alexander_I.png"
+				large = "gfx/leaders/YUG/YUG_council_of_kings.png"
 			}
 		}
 		country_leader = {

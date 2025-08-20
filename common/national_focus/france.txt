@@ -3151,31 +3151,6 @@
 		}
 	}
 	focus = {
-		id = FRA_kmt_support
-		icon = GFX_
-		x = 4
-		y = 1
-		
-		available = {
-			
-		}
-		prerequisite = { focus = FRA_the_far_east}
-		relative_position_id = FRA_the_far_east
-		allow_branch = { 
-			
-		}
-		cost = 5
-			ai_will_do = {
-			factor = 1
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			
-		}
-	}
-	focus = {
 		id = FRA_indian_allies
 		icon = GFX_
 		x = -1

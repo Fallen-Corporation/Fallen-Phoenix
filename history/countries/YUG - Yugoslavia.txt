@@ -62,7 +62,7 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = yes
 }
-recruit_character = YUG_Alexander_I
+recruit_character = YUG_council_of_kings
 set_popularities = {
 	national_socialism = 0
 	extreme_nationalism = 0
