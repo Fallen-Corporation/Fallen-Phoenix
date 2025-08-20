@@ -3,6 +3,45 @@ ideas = {
 		law = yes
 		use_list_view = yes
 
+		german_workers_economy = {
+			available = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			allowed = {
+				original_tag = GER
+			}
+			visible = {
+				is_democratic = yes
+			}
+			allowed_to_remove = {
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = GER_the_dormant_eagle
+					}
+				}
+			}
+			
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_expected_value = 0.4
+				production_speed_industrial_complex_factor = -0.15
+				production_speed_arms_factory_factor = -0.5
+				conversion_cost_civ_to_mil_factor = 0.75
+				conversion_cost_mil_to_civ_factor = -0.1
+				max_fuel_factor = -0.33
+				fuel_gain_factor = -0.45
+			}
+
+			cancel_if_invalid = no
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+
 		undisturbed_isolation = {
 
 			allowed = {

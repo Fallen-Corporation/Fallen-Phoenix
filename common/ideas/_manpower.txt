@@ -27,6 +27,19 @@ ideas = {
 			removal_cost = -1
 			level = 6
 
+			allowed_to_remove = {
+				if = {
+					limit = {
+						original_tag = GER
+					}
+					NOT = {
+						has_dynamic_modifier = {
+							modifier = GER_the_dormant_eagle
+						}
+					}
+				}
+			}
+
 			available = {
 				#has_manpower_for_recruit_change_to =  { value = 0.015 group = mobilization_laws }
 				IF = {

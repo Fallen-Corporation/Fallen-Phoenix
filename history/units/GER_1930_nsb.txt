@@ -1,0 +1,1036 @@
+﻿division_template = {
+	name = "Infanterie-Division"
+
+	division_names_group = GER_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+        infantry = { x = 0 y = 3 }
+
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+	}
+	
+	support = {
+        engineer = { x = 0 y = 0 }
+        artillery = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Reserve Infanterie-Division"
+
+	division_names_group = GER_RES_01
+	
+	priority = 0
+	obsolete = yes
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Leichte Artillerie-Division"
+
+	division_names_group = GER_INF_01
+
+	template_counter = 3
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	
+	support = {
+        engineer = { x = 0 y = 0 }
+        artillery = { x = 0 y = 1 }
+		recon = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Reserve Leichte Artillerie-Division"
+
+	division_names_group = GER_RES_01
+
+	priority = 0
+	obsolete = yes
+	template_counter = 3
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 3 }
+
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	
+	support = {
+        artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Motorisierte Infanterie-Division"
+
+	division_names_group = GER_MOT_01
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+	    motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+		
+		motorized = { x = 2 y = 0 }
+	    motorized = { x = 2 y = 1 }
+		motorized = { x = 2 y = 2 }
+	}
+	support = {
+        mot_recon = { x = 0 y = 0 }
+	 	engineer = { x = 0 y = 1 }
+        artillery = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Gebirgs-Division"
+
+	division_names_group = GER_MNT_01
+
+	regiments = { # TODO: If and when we add pack or light arty replace artillery and replace a single mountaineers brigade with a pack/light arty brigade
+		mountaineers = { x = 0 y = 0 }
+	    mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 0 y = 3 }
+
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+		mountaineers = { x = 1 y = 3 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		engineer = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Sturm-Division"
+
+	division_names_group = GER_AST_01
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 0 y = 3 }
+
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+
+		mot_artillery_brigade = { x = 2 y = 0 }
+		mot_artillery_brigade = { x = 2 y = 1 }
+		mot_artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+		recon = { x = 0 y = 2 }
+	}
+}
+division_template = { # Colonial-use division
+	name = "Kavallerie-Brigade"
+
+	division_names_group = GER_CAV_01
+	
+	priority = 0
+
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Garde-Infanterie-Division"
+
+	division_names_group = GER_GK_01
+
+	is_locked = yes
+	force_allow_recruiting = yes
+	template_counter = 76
+
+	regiments = { # OTL 2. Garde-Division had 6 infantry brigades (~19 some odd regiments), 2 calvary regiments, 3 field artillery brigades (~6 regiments), 1 machine gun + sniper battalion?, and 2 pioneer battalions. While yes, this is probably inaccurate sizing, real-life divisions are organized to be much bigger. The same goes for the below division.
+		infantry = { x = 0 y = 0 }
+        infantry = { x = 0 y = 1 }
+        infantry = { x = 0 y = 2 }
+
+		infantry = { x = 1 y = 0 }
+        infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+
+		cavalry = { x = 2 y = 0 }
+		cavalry = { x = 2 y = 1 }
+
+        artillery_brigade = { x = 3 y = 0 }
+        artillery_brigade = { x = 3 y = 1 }
+        artillery_brigade = { x = 3 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Garde-Kavallerie-Division"
+
+	division_names_group = GER_GK_02
+
+	is_locked = yes
+	force_allow_recruiting = yes
+	template_counter = 76
+
+	regiments = { # OTL Garde-Kavallerie-Division had 7 calavry brigades (~14 regiments), 1 mounted(?) feild artillery battalion, 1 mounted machine gun battalion, and 1 pioneer battalion.
+		cavalry = { x = 0 y = 0 }
+        cavalry = { x = 0 y = 1 }
+        cavalry = { x = 0 y = 2 }
+		cavalry = { x = 0 y = 3 }
+
+        cavalry = { x = 1 y = 0 }
+        cavalry = { x = 1 y = 1 }
+        cavalry = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Liechte-Division"
+
+	division_names_group = GER_LTARM_01
+
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+
+		light_armor = { x = 2 y = 0 }
+		light_armor = { x = 2 y = 1 }
+        light_armor = { x = 2 y = 2 }
+		light_armor = { x = 2 y = 3 }
+	}
+	support = {
+		mot_recon = { x = 0 y = 0 }
+        engineer = { x = 0 y = 1 }
+	}
+}
+division_template = {
+	name = "Schwere-Division"
+
+	division_names_group = GER_HYARM_01
+
+	priority = 2
+
+	regiments = { # TODO: If and when we add semi-mot divs sawp these inf for those
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+
+		heavy_tank_destroyer_brigade = { x = 2 y = 0 }
+		light_armor = { x = 2 y = 1 }
+		light_armor = { x = 2 y = 2 }
+
+		heavy_tank_destroyer_brigade = { x = 3 y = 0 }
+		light_armor = { x = 3 y = 1 }
+		light_armor = { x = 3 y = 2 }
+	}
+	support = {
+        recon = { x = 0 y = 0 }
+        engineer = { x = 0 y = 1 }
+        artillery = { x = 0 y = 2 }
+	}
+}
+division_template = {
+	name = "Sicherungs-Division"
+
+	division_names_group = GER_GAR_01
+
+	priority = 0
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+	}
+}
+
+instant_effect = {
+	create_colonial_division_template = {
+		subject = POL
+		division_template = {
+			name = "Polnische Sicherungs-Division"
+
+			division_names_group = GER_GAR_01
+
+			priority = 0
+			template_counter = 7
+
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+
+				artillery_brigade = { x = 2 y = 0 }
+			}
+			support = {
+				artillery = { x = 0 y = 0 }
+			}
+		}
+	}
+}
+
+units = {
+	# 1. Ostarmee
+		# Prußenkorps
+		division = {
+			location = 3288
+			division_template = "Motorisierte Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 5
+			}
+			start_experience_factor = 0.58
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 362
+			division_template = "Motorisierte Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 6
+			}
+			start_experience_factor = 0.56
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 3544
+			division_template = "Motorisierte Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 16
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.8
+		}
+		division = {
+			location = 6332
+			division_template = "Liechte-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 1
+			}
+			start_experience_factor = 0.69
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.8
+		}
+		division = {
+			location = 6464
+			division_template = "Motorisierte Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 12
+			}
+			start_experience_factor = 0.24
+			start_manpower_factor = 0.88
+			start_equipment_factor = 0.7
+		}
+
+		# Gardekorps | The Gardekorps consisted of calvary, infantry, artillery, and pioneers.
+		division = { # During Mobilization in WWI the Gardekorps were over 40,000 strong. I know they technically shouldn't be mobilized, but this is more for fun than anything. The player will get a decision/event to disband them after a bit.
+			location = 6521
+			division_template = "Garde-Kavallerie-Division"
+			name = "Garde-Kavallerie-Division" # Historically did not have a number designation as it was the only Garde-Kavallerie-Division.
+			start_experience_factor = 1
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.8
+		}
+		division = {
+			location = 3499
+			division_template = "Garde-Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 1
+			}
+			start_experience_factor = 1
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.8
+		}
+		division = {
+			location = 6521
+			division_template = "Garde-Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 2
+			}
+			start_experience_factor = 1
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.8
+		}
+
+	# 2. Ostarmee
+		# I. Ostkorps
+		division = {
+			location = 11437
+			division_template = "Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 3
+			}
+			start_experience_factor = 0.65
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 3468
+			division_template = "Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 1
+			}
+			start_experience_factor = 0.67
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 525
+			division_template = "Liechte-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 3
+			}
+			start_experience_factor = 0.12
+			start_manpower_factor = 1
+			start_equipment_factor = 0.7
+		}
+		division = {
+			location = 11683
+			division_template = "Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 4
+			}
+			start_experience_factor = 0.55
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+
+		# II. Ostkorps
+		division = {
+			location = 9289
+			division_template = "Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 7
+			}
+			start_experience_factor = 0.41
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 9340
+			division_template = "Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 9
+			}
+			start_experience_factor = 0.40
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 3393
+			division_template = "Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 8
+			}
+			start_experience_factor = 0.41
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 9249
+			division_template = "Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 13
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.9
+		}
+
+	# 1. Westarmee
+		# I. Rheinkorps
+		division = {
+			location = 11560
+			division_template = "Sturm-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 1
+			}
+			start_experience_factor = 0.44
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 9503
+			division_template = "Schwere-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 2
+			}
+			start_experience_factor = 0.44
+			start_manpower_factor = 1.0
+			start_equipment_factor = 0.9
+		}
+		division = {
+			location = 678
+			division_template = "Sturm-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 4
+			}
+			start_experience_factor = 0.35
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 6583
+			division_template = "Sturm-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 2
+			}
+			start_experience_factor = 0.43
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.75
+		}
+
+		# II. Rheinkorps
+		division = {
+			location = 9536
+			division_template = "Sturm-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 5
+			}
+			start_experience_factor = 0.33
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 587
+			division_template = "Sturm-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 7
+			}
+			start_experience_factor = 0.33
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 11519
+			division_template = "Sturm-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 3
+			}
+			start_experience_factor = 0.42
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 6488
+			division_template = "Sturm-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 6
+			}
+			start_experience_factor = 0.34
+			start_manpower_factor = 0.95
+			start_equipment_factor = 0.75
+		}
+
+		# I. Westkorps
+		division = {
+			location = 6594
+			division_template = "Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 14
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 3692
+			division_template = "Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 10
+			}
+			start_experience_factor = 0.23
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 6469
+			division_template = "Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 2
+			}
+			start_experience_factor = 0.66
+			start_manpower_factor = 1
+			start_equipment_factor = 1
+		}
+		division = {
+			location = 3423
+			division_template = "Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 11
+			}
+			start_experience_factor = 0.35
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+		division = {
+			location = 9575
+			division_template = "Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 15
+			}
+			start_experience_factor = 0.25
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.75
+		}
+
+	# 1. Südarmee
+		# I. Alpinkorps
+		division = {
+			location = 11598
+			division_template = "Gebirgs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 1
+			}
+			start_experience_factor = 0.35
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.9
+		}
+		division = {
+			location = 6626
+			division_template = "Gebirgs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 2
+			}
+			start_experience_factor = 0.35
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.9
+		}
+		division = {
+			location = 9598
+			division_template = "Gebirgs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 3
+			}
+			start_experience_factor = 0.35
+			start_manpower_factor = 0.9
+			start_equipment_factor = 0.9
+		}
+
+		# I. Polnisches Expeditionskorps
+		division = {
+			location = 9627
+			division_template = "Polnische Sicherungs-Division"
+			name = "1. Polnische Sicherungs-Division"
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 1
+		}
+		division = {
+			location = 665
+			division_template = "Polnische Sicherungs-Division"
+			name = "2. Polnische Sicherungs-Division"
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 1
+		}
+		division = {
+			location = 3654
+			division_template = "Polnische Sicherungs-Division"
+			name = "3. Polnische Sicherungs-Division"
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 1
+		}
+	
+	# 1. Reservearmee
+		# I. Reservekorps
+		division = {
+			location = 11666
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 1
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 589
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 2
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 11401
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 4
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 3561
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 5
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+
+		# II. Reservekorps
+		division = {
+			location = 688
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 7
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 11499
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 8
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 11544
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 10
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 6469
+			division_template = "Reserve Infanterie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 11
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+
+		# I. Reserve-Leichtartilleriekorps
+		division = {
+			location = 11666
+			division_template = "Reserve Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 3
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 9515
+			division_template = "Reserve Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 6
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 9517
+			division_template = "Reserve Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 9
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+		division = {
+			location = 564
+			division_template = "Reserve Leichte Artillerie-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 12
+			}
+			start_experience_factor = 0.1
+			start_manpower_factor = 1
+			start_equipment_factor = 0.25
+		}
+
+	# 1. Küstenverteidigungsarmee
+		# I. Küstenwache
+		division = {
+			location = 3326
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 1
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+		division = {
+			location = 241
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 2
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+		division = {
+			location = 13375
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 3
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+		division = {
+			location = 374
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 4
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+		# II. Küstenwache
+		division = {
+			location = 9347
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 5
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+		division = {
+			location = 6389
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 6
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+		division = {
+			location = 11305
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 7
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+		division = {
+			location = 317
+			division_template = "Sicherungs-Division"
+			division_name = {
+				is_name_ordered = yes
+				name_order = 8
+			}
+			start_experience_factor = 0.2
+			start_manpower_factor = 0.8
+			start_equipment_factor = 0.5
+		}
+}
+
+#########################
+## STARTING PRODUCTION ##
+#########################
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "GER"
+		}
+		requested_factories = 10
+		progress = 0.1
+		efficiency = 27
+		industrial_manufacturer = mio:GER_mauser_organization
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+			creator = "GER" 
+		}
+		requested_factories = 2
+		progress = 0.3
+		efficiency = 50
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_1
+			creator = "GER" 
+		}
+		requested_factories = 4
+		progress = 0.3
+		efficiency = 22
+		industrial_manufacturer = mio:GER_rheinmetall_organization
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "GER" 
+		}
+		requested_factories = 5
+		progress = 0.4
+		efficiency = 80
+		industrial_manufacturer = mio:GER_opel_organization
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = heavy_tank_destroyer_chassis_1
+			creator = "GER" 
+			version_name = "Jagdpanzer I Staub"
+		}
+		requested_factories = 5
+		progress = 0.8
+		efficiency = 62
+		industrial_manufacturer = mio:GER_porsche_organization
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = light_tank_chassis_1
+			creator = "GER" 
+			version_name = "Panzer I Ausf. A"
+		}
+		requested_factories = 2
+		progress = 0.99
+		efficiency = 49
+		industrial_manufacturer = mio:GER_henschel_organization
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = light_tank_chassis_1
+			creator = "GER" 
+			version_name = "Panzer I Ausf. B"
+		}
+		requested_factories = 2
+		progress = 0.4
+		efficiency = 40
+		industrial_manufacturer = mio:GER_henschel_organization
+	}
+}
+
+#####################
