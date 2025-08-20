@@ -1,4 +1,4 @@
 graphical_culture = eastern_european_gfx 
 graphical_culture_2d = eastern_european_2d
 
-color = { 48 48 48 }
+color = { 0 60 22 }

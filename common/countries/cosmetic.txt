@@ -169,8 +169,8 @@ PER_OMN = {
 	color_ui = rgb { 0 84 18 }
 }
 SOV_OKR = {
-	color = rgb { 13 38 22 }
-	color_ui = rgb { 13 38 22 }
+	color = rgb { 0 60 22 }
+	color_ui = rgb { 0 60 22 }
 }
 YUG_COM = {
 	color = rgb { 150 35 0 }

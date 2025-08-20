@@ -890,8 +890,8 @@ JTS = {
 	color_ui = rgb { 0 8 161 }
 }
 OKR = {
-	color = rgb { 48 48 48 }
-	color_ui = rgb { 48 48 48 }
+	color = rgb { 0 60 22 }
+	color_ui = rgb { 0 60 22 }
 }
 BUK = {
 	color = rgb { 156 44 0 }
@@ -1118,8 +1118,8 @@ US2 = {
 	color_ui = rgb { 60 120 180 }
 }
 SIB = {
-	color = rgb { 0 84 7 }
-	color_ui = rgb { 0 84 7 }
+	color = rgb { 0 111 11 }
+	color_ui = rgb { 0 111 11 }
 }
 CA1 = {
 	color = rgb { 174 106 107 }

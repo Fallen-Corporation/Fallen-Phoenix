@@ -1069,11 +1069,16 @@ news_event = {
 	picture = GFX_report_event_generic_parliament
 
 	trigger = {
-			195 = { is_controlled_by = OKR }
-			check_variable = { SOV.okr_petrograd_control_days > 40 }
-			217 = { is_controlled_by = OKR }
-			check_variable = { SOV.okr_volgograd_control_days > 40 }
-			has_global_flag = SOV_CW
+			OR = {
+				AND = {
+					195 = { is_controlled_by = OKR }
+					check_variable = { SOV.okr_petrograd_control_days > 40 }
+					217 = { is_controlled_by = OKR }
+					check_variable = { SOV.okr_volgograd_control_days > 40 }
+					has_global_flag = SOV_CW
+				}
+				SOV = { surrender_progress > 0.99 }
+			}
 	}
 	
 	mean_time_to_happen = {
@@ -1136,6 +1141,12 @@ news_event = {
 						transfer_state_to = SOV
 					}
 				}
+				SOV = {
+					delete_unit_template_and_units = {
+						division_template = "Civil Militia"
+						disband = no
+					}
+				}
 				
 
 			}
@@ -1154,9 +1165,14 @@ news_event = {
 	picture = GFX_report_event_generic_parliament
 
 	trigger = {
-		219 = { is_controlled_by = SOV }
-		check_variable = { SOV.sov_moscow_control_days = 40 }
-		has_global_flag = SOV_CW
+		OR = {
+			AND = {
+				219 = { is_controlled_by = SOV }
+				check_variable = { SOV.sov_moscow_control_days = 40 }
+				has_global_flag = SOV_CW
+			}
+			OKR = { surrender_progress > 0.99 }
+		}
 	}
 	
 	mean_time_to_happen = {
@@ -1193,6 +1209,10 @@ news_event = {
 						MAN = { is_puppet_of = OKR }
 					}
 					puppet = MAN
+				}
+				delete_unit_template_and_units = {
+					division_template = "Civil Militia"
+					disband = no
 				}
 			}
 		}
