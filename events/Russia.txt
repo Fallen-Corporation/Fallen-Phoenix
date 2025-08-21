@@ -1069,13 +1069,13 @@ news_event = {
 	picture = GFX_report_event_generic_parliament
 
 	trigger = {
+		has_global_flag = SOV_CW
 			OR = {
 				AND = {
 					195 = { is_controlled_by = OKR }
 					check_variable = { SOV.okr_petrograd_control_days > 40 }
 					217 = { is_controlled_by = OKR }
 					check_variable = { SOV.okr_volgograd_control_days > 40 }
-					has_global_flag = SOV_CW
 				}
 				SOV = { surrender_progress > 0.99 }
 			}
@@ -1165,11 +1165,11 @@ news_event = {
 	picture = GFX_report_event_generic_parliament
 
 	trigger = {
+		has_global_flag = SOV_CW
 		OR = {
 			AND = {
 				219 = { is_controlled_by = SOV }
 				check_variable = { SOV.sov_moscow_control_days = 40 }
-				has_global_flag = SOV_CW
 			}
 			OKR = { surrender_progress > 0.99 }
 		}
