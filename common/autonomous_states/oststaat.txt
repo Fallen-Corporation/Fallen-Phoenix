@@ -20,6 +20,7 @@ autonomy_state = {
 	
 	modifier = {
 		peace_score_ratio_transferred_to_overlord = 0.15
+		# can_master_build_for_us = 1 # TODO: Choose if Germany should be allowed to build in oststaats
 	}
 	
 	ai_subject_wants_higher = {
