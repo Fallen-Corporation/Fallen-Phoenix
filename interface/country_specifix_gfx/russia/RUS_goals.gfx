@@ -111,5 +111,9 @@ spriteTypes = {
 		name = "GFX_goal_RUS_junta_railway_yekaterinodar_volgograd"
 		texturefile = "gfx/interface/goals/SOV/FP_ruscw_yekatovolgogradrailway.png"
 	}
+	spriteType = {
+		name = "GFX_goal_RUS_junta_sabotage"
+		texturefile = "gfx/interface/goals/SOV/FP_ruscw_junta_sabotage.png"
+	}
 
 }

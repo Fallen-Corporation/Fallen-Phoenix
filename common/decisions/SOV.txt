@@ -1804,20 +1804,25 @@ SOV_JUNTASIB_category = {
 			}
 		}
 	}
-	SOV_JUNTASIB_support_resistance_region1 = {
+	SOV_JUNTASIB_sabotage_infrastructure_region1 = {
 		icon = GFX_decision_generic_ignite_civil_war
-		days_remove = 50
+		days_remove = 10
         days_re_enable = 30
 		available = {
 			tag = SOV
 			has_global_flag = SOV_CW
-			check_variable = { JUNTASIB_escalation_reg1 > 1 }
+			has_completed_focus = SOV_sabotage
+			OR = { 
+				579 = { infrastructure > 0 }
+				824 = { infrastructure > 0 }
+				516 = { infrastructure > 0 }
+			}
 		}
 		visible = {
 			SOV_JUNTASIB_controls_region1 = no
-			has_country_flag = SOV_JUNTASIB_region1_selected
+			OR = { has_country_flag=SOV_JUNTASIB_reg1_selected is_ai = yes }
 		}
-		cost = 50
+		cost = 15
 		highlight_states = {
 			highlight_state_targets = {
 				state = 579
@@ -1835,32 +1840,34 @@ SOV_JUNTASIB_category = {
 				90 = {
 					579 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+						
 					}
 					824 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
 					516 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
 				}
-				10 = { add_political_power = -30
-					
-				}
+				10 = { add_political_power = -30 }
 			}
 		}
 	}
@@ -1971,20 +1978,25 @@ SOV_JUNTASIB_category = {
 			}
 		}
 	}
-	SOV_JUNTASIB_support_resistance_region2 = {
+	SOV_JUNTASIB_sabotage_infrastructure_region2 = {
 		icon = GFX_decision_generic_ignite_civil_war
-		days_remove = 50
+		days_remove = 10
         days_re_enable = 30
 		available = {
 			tag = SOV
 			has_global_flag = SOV_CW
-			check_variable = { JUNTASIB_escalation_reg2 > 1 }
+			has_completed_focus = SOV_sabotage
+			OR = { 
+				577 = { infrastructure > 0 }
+				1041 = { infrastructure > 0 }
+				578 = { infrastructure > 0 }
+			}
 		}
 		visible = {
 			SOV_JUNTASIB_controls_region2 = no
-			has_country_flag = SOV_JUNTASIB_region2_selected
+			OR = { has_country_flag=SOV_JUNTASIB_reg2_selected is_ai = yes }
 		}
-		cost = 50
+		cost = 15
 		highlight_states = {
 			highlight_state_targets = {
 				state = 577
@@ -2002,32 +2014,34 @@ SOV_JUNTASIB_category = {
 				90 = {
 					577 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+						
 					}
 					1041 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
 					578 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
 				}
-				10 = { add_political_power = -30
-					
-				}
+				10 = { add_political_power = -30 }
 			}
 		}
 	}
@@ -2141,20 +2155,26 @@ SOV_JUNTASIB_category = {
 			}
 		}
 	}
-	SOV_JUNTASIB_support_resistance_region3 = {
+	SOV_JUNTASIB_sabotage_infrastructure_region3 = {
 		icon = GFX_decision_generic_ignite_civil_war
-		days_remove = 50
+		days_remove = 10
         days_re_enable = 30
 		available = {
 			tag = SOV
 			has_global_flag = SOV_CW
-			check_variable = { JUNTASIB_escalation_reg3 > 1 }
+			has_completed_focus = SOV_sabotage
+			OR = { 
+				40 = { infrastructure > 0 }
+				569 = { infrastructure > 0 }
+				654 = { infrastructure > 0 }
+				570 = { infrastructure > 0 }
+			}
 		}
 		visible = {
 			SOV_JUNTASIB_controls_region3 = no
-			has_country_flag = SOV_JUNTASIB_region3_selected
+			OR = { has_country_flag=SOV_JUNTASIB_reg3_selected is_ai = yes }
 		}
-		cost = 50
+		cost = 15
 		highlight_states = {
 			highlight_state_targets = {
 				state = 40
@@ -2171,34 +2191,45 @@ SOV_JUNTASIB_category = {
 		complete_effect = {
 			random_list = {
 				90 = {
-					577 = {
+					40 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+						
 					}
-					1041 = {
+					569 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
-					578 = {
+					570 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+					}
+					654 = {
+						if = {
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
+						}
 					}
 				}
-				10 = { add_political_power = -30
-					
-				}
+				10 = { add_political_power = -30 }
 			}
 		}
 	}
@@ -2312,20 +2343,27 @@ SOV_JUNTASIB_category = {
 			}
 		}
 	}
-	SOV_JUNTASIB_support_resistance_region4 = {
+	SOV_JUNTASIB_sabotage_infrastructure_region4 = {
 		icon = GFX_decision_generic_ignite_civil_war
-		days_remove = 50
+		days_remove = 10
         days_re_enable = 30
 		available = {
 			tag = SOV
 			has_global_flag = SOV_CW
-			check_variable = { JUNTASIB_escalation_reg4 > 1 }
+			has_completed_focus = SOV_sabotage
+			OR = { 
+				568 = { infrastructure > 0 }
+				567 = { infrastructure > 0 }
+				566 = { infrastructure > 0 }
+				563 = { infrastructure > 0 }
+				564 = { infrastructure > 0 }
+			}
 		}
 		visible = {
 			SOV_JUNTASIB_controls_region4 = no
-			has_country_flag = SOV_JUNTASIB_region4_selected
+			OR = { has_country_flag=SOV_JUNTASIB_reg4_selected is_ai = yes }
 		}
-		cost = 50
+		cost = 15
 		highlight_states = {
 			highlight_state_targets = {
 				state = 568
@@ -2343,34 +2381,54 @@ SOV_JUNTASIB_category = {
 		complete_effect = {
 			random_list = {
 				90 = {
-					577 = {
+					568 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+						
 					}
-					1041 = {
+					567 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
-					578 = {
+					566 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+					}
+					564 = {
+						if = {
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
+						}
+					}
+					563 = {
+						if = {
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
+						}
 					}
 				}
-				10 = { add_political_power = -30
-					
-				}
+				10 = { add_political_power = -30 }
 			}
 		}
 	}
@@ -2480,20 +2538,25 @@ SOV_JUNTASIB_category = {
 			}
 		}
 	}
-	SOV_JUNTASIB_support_resistance_region5 = {
+	SOV_JUNTASIB_sabotage_infrastructure_region5 = {
 		icon = GFX_decision_generic_ignite_civil_war
-		days_remove = 50
+		days_remove = 10
         days_re_enable = 30
 		available = {
 			tag = SOV
 			has_global_flag = SOV_CW
-			check_variable = { JUNTASIB_escalation_reg5 > 1 }
+			has_completed_focus = SOV_sabotage
+			OR = { 
+				576 = { infrastructure > 0 }
+				565 = { infrastructure > 0 }
+				575 = { infrastructure > 0 }
+			}
 		}
 		visible = {
 			SOV_JUNTASIB_controls_region5 = no
-			has_country_flag = SOV_JUNTASIB_region5_selected
+			OR = { has_country_flag=SOV_JUNTASIB_reg5_selected is_ai = yes }
 		}
-		cost = 50
+		cost = 15
 		highlight_states = {
 			highlight_state_targets = {
 				state = 576
@@ -2509,34 +2572,36 @@ SOV_JUNTASIB_category = {
 		complete_effect = {
 			random_list = {
 				90 = {
-					577 = {
+					576 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+						
 					}
-					1041 = {
+					565 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
-					578 = {
+					575 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
 				}
-				10 = { add_political_power = -30
-					
-				}
+				10 = { add_political_power = -30 }
 			}
 		}
 	}
@@ -2644,20 +2709,24 @@ SOV_JUNTASIB_category = {
 			}
 		}
 	}
-	SOV_JUNTASIB_support_resistance_region6 = {
+	SOV_JUNTASIB_sabotage_infrastructure_region6 = {
 		icon = GFX_decision_generic_ignite_civil_war
-		days_remove = 50
+		days_remove = 10
         days_re_enable = 30
 		available = {
 			tag = SOV
 			has_global_flag = SOV_CW
-			check_variable = { JUNTASIB_escalation_reg6 > 1 }
+			has_completed_focus = SOV_sabotage
+			OR = { 
+				574 = { infrastructure > 0 }
+				562 = { infrastructure > 0 }
+			}
 		}
 		visible = {
 			SOV_JUNTASIB_controls_region6 = no
-			has_country_flag = SOV_JUNTASIB_region6_selected
+			OR = { has_country_flag=SOV_JUNTASIB_reg6_selected is_ai = yes }
 		}
-		cost = 50
+		cost = 15
 		highlight_states = {
 			highlight_state_targets = {
 				state = 574
@@ -2672,34 +2741,27 @@ SOV_JUNTASIB_category = {
 		complete_effect = {
 			random_list = {
 				90 = {
-					577 = {
+					574 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+						
 					}
-					1041 = {
+					562 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
-					}
-					578 = {
-						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
-						}
-						add_resistance = 20
 					}
 				}
-				10 = { add_political_power = -30
-					
-				}
+				10 = { add_political_power = -30 }
 			}
 		}
 	}
@@ -2813,20 +2875,27 @@ SOV_JUNTASIB_category = {
 			}
 		}
 	}
-	SOV_JUNTASIB_support_resistance_region7 = {
+	SOV_JUNTASIB_sabotage_infrastructure_region7 = {
 		icon = GFX_decision_generic_ignite_civil_war
-		days_remove = 50
+		days_remove = 10
         days_re_enable = 30
 		available = {
 			tag = SOV
 			has_global_flag = SOV_CW
-			check_variable = { JUNTASIB_escalation_reg7 > 1 }
+			has_completed_focus = SOV_sabotage
+			OR = { 
+				408 = { infrastructure > 0 }
+				409 = { infrastructure > 0 }
+				560 = { infrastructure > 0 }
+				657 = { infrastructure > 0 }
+				561 = { infrastructure > 0 }
+			}
 		}
 		visible = {
 			SOV_JUNTASIB_controls_region7 = no
-			has_country_flag = SOV_JUNTASIB_region7_selected
+			OR = { has_country_flag=SOV_JUNTASIB_reg7_selected is_ai = yes }
 		}
-		cost = 50
+		cost = 15
 		highlight_states = {
 			highlight_state_targets = {
 				state = 408
@@ -2844,34 +2913,54 @@ SOV_JUNTASIB_category = {
 		complete_effect = {
 			random_list = {
 				90 = {
-					577 = {
+					408 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+						
 					}
-					1041 = {
+					409 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
 					}
-					578 = {
+					560 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
-							force_enable_resistance = THIS.controller
-							start_resistance = yes
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
 						}
-						add_resistance = 20
+					}
+					657 = {
+						if = {
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
+						}
+					}
+					561 = {
+						if = {
+							limit = { infrastructure > 0 }
+							damage_building = {
+								type = infrastructure
+								damage = 1
+							}
+						}
 					}
 				}
-				10 = { add_political_power = -30
-					
-				}
+				10 = { add_political_power = -30 }
 			}
 		}
 	}

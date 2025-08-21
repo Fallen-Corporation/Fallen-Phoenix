@@ -619,21 +619,21 @@ on_actions = {
 				else = {
 					579 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					824 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					516 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
@@ -846,21 +846,21 @@ on_actions = {
 				else = {
 					577 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					1041 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					578 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
@@ -1137,28 +1137,28 @@ on_actions = {
 				else = {
 					570 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					40 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					569 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
                     654 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
@@ -1499,35 +1499,35 @@ on_actions = {
 				else = {
 					568 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					564 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					567 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
                     566 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
                     563 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
@@ -1740,21 +1740,21 @@ on_actions = {
 				else = {
 					576 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					575 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					565 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
@@ -1903,14 +1903,14 @@ on_actions = {
 				else = {
 					574 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					562 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
@@ -2251,35 +2251,35 @@ on_actions = {
 				else = {
 					408 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					657 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
 					409 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
                     560 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}
 					}
                     561 = {
 						if = {
-							limit = { NOT = { has_resistance = yes } }
+							limit = { NOT = { has_resistance = no } }
 							force_disable_resistance = THIS.controller
 							cancel_resistance = yes
 						}

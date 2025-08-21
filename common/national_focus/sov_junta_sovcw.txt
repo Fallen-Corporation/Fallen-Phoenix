@@ -178,4 +178,27 @@ focus_tree = {
     	}
 
 	}
+	focus = {
+		id = SOV_sabotage
+		icon = GFX_goal_RUS_junta_sabotage
+		x = -1
+		y = 1
+		cost = 6
+		prerequisite = {
+			focus = SOV_the_east_junt
+		}
+		relative_position_id = SOV_the_east_junt
+
+		available = {
+
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = SOVCW_JUNT_allow_sabotage_decisions
+		}
+		ai_will_do = {
+			factor = 5
+    	}
+
+	}
 }
