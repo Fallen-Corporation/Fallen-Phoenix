@@ -3,8 +3,8 @@ state = {
 	name = "STATE_616"
 
 	history = {
-		owner = PRC
-		add_core_of = PRC
+		owner = GLQ
+		add_core_of = GLQ
 
 		buildings = {
 			infrastructure = 1

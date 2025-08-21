@@ -173,7 +173,7 @@
  MAN_SOV_DEF:0 "Zheltorossiya"
  MAN_SOV_ADJ:0 "Zheltorossian"
 
- SIK:0 "Xinjiang"
+ SIK:0 "Xinjiang Clique"
  SIK_DEF:0 "Xinjiang Clique"
  SIK_ADJ:0 "Dzungari"
  
@@ -644,29 +644,13 @@
  CHI_DEF:0 "the Republic of China"
  CHI_ADJ:0 "Chinese"
  
- QIN:0 "Northern Army"
- QIN_DEF:0 "the NRA Northern Army"
+ QIN:0 "Ma Clique"
+ QIN_DEF:0 "the Ma Clique"
  QIN_ADJ:0 "Chinese"
  
- YSA:0 "South Western Army"
- YSA_DEF:0 "the NRA South Western Army"
- YSA_ADJ:0 "Chinese"
- 
- KUM:0 "Kumul Khanate"
- KUM_DEF:0 "Kumul Khanate"
- KUM_ADJ:0 "Kumul"
- 
- GSA:0 "Southern Army"
- GSA_DEF:0 "NRA Southern Army"
- GSA_ADJ:0 "Chinese"
- 
- GOL:0 "Golok Tribes"
- GOL_DEF:0 "the Golok Union"
- GOL_ADJ:0 "Golok"
- 
- XSM:0 "Ma Clique"
- XSM_DEF:0 "Ma Province Pacification Comitee"
- XSM_ADJ:0 "Sichuan"
+ GLQ:0 "Gaozu Clique"
+ GLQ_DEF:0 "the Gaozu Clique"
+ GLQ_ADJ:0 "Chinese"
  
  YUN:0 "Yunnan Clique"
  YUN_DEF:0 "Yunnan Clique"

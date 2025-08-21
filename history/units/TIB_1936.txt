@@ -22,7 +22,8 @@ units = {
 		}
 		location = 5033
 		division_template = "Juntuan"		
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.1
 
 	}
 	division = {
@@ -33,7 +34,32 @@ units = {
 		}
 		location = 8068
 		division_template = "Juntuan"
-		start_equipment_factor = 0.3
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.1
+
+	}
+	division = {
+		#name = "Xi'zang Juntuan 2"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 8059
+		division_template = "Juntuan"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.1
+
+	}
+	division = {
+		#name = "Xi'zang Juntuan 2"
+		division_name = {    # New syntax for compatibility with name lists
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 5102
+		division_template = "Juntuan"
+		start_equipment_factor = 0.9
+		start_experience_factor = 0.1
 
 	}
 }

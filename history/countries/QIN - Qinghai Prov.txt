@@ -1,6 +1,6 @@
-capital = 7940
+capital = 754
 
-oob = 
+oob = "QIN_1930"
 
 recruit_character = 
 

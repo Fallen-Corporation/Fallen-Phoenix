@@ -8,13 +8,10 @@ state={
 	buildings_max_level_factor=1.000
 	state_category = wasteland
 	history={
-		owner = ZHE
-		add_core_of = ZHE
+		owner = GLQ
+		add_core_of = GLQ
 		buildings = {
 			infrastructure = 1
-		}
-		victory_points = {
-			8102 2
 		}
 
 	}

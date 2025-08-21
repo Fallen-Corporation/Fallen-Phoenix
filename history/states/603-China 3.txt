@@ -3,9 +3,8 @@ state={
 	name="STATE_603"
 
 	history={
-		owner = YSA
+		owner = YUN
 		add_core_of = YUN
-		add_core_of = YSA
 		buildings = {
 			infrastructure = 1
 			industrial_complex = 2

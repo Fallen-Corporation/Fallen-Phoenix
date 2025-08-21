@@ -3,8 +3,8 @@ state={
 	name="STATE_1170"
 
 	history={
-		owner = GOL
-		add_core_of = GOL
+		owner = QIN
+		add_core_of = QIN
 		buildings = {
 			infrastructure = 2
             arms_factory = 1

@@ -1,7 +1,7 @@
 on_actions = {
 	on_startup = {
 		effect = {
-			#set_global_flag = public_release # What is ts?
+			#set_global_flag = public_release # What is ts? Idk man, probably old stuff
 			
 			USA = {
 				remove_ideas = USA_outdatedarmy_mockup
@@ -111,6 +111,29 @@ on_actions = {
 						array = global.german_afrika_states
 						value = THIS.id
 					}
+				}
+			}
+		}
+	}
+	on_peaceconference_ended = { 
+		effect = { 
+			if = {
+				limit = {
+					or = {
+						from = { tag = CHA }
+						from = { tag = TIB }
+					}
+				}
+				TIB = { remove_ideas = Mountain_Civil_War }
+				CHA = { remove_ideas = Mountain_Civil_War }
+			}
+			if = {
+				limit = {
+					root = { tag = CHA }
+					from = { tag = TIB }
+				}
+				CHA = {
+					set_cosmetic_tag = TIB
 				}
 			}
 		}

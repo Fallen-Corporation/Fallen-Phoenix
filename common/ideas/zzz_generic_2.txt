@@ -45,7 +45,29 @@ ideas = {
 				supply_consumption_factor = -0.5
 			}
 		}
+		Mountain_Civil_War = {
 
+			picture = FIN_patriotic_peoples_movement
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				supply_node_range = 1
+				breakthrough_factor = 0.45
+				army_attack_factor = 0.6
+				supply_consumption_factor = -0.5
+				combat_width_factor = -0.5
+			}
+		}
+		
 		indochinesewar = { #replaced by different spirits for each nation. can be found in the greek file
 
 			picture = ENG_the_war_to_end_all_wars

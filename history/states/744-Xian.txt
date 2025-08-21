@@ -6,8 +6,8 @@ state={
 	}
 
 	history={
-		owner = CHI
-		add_core_of = CHI
+		owner = PRC
+		add_core_of = PRC
 		victory_points = {
 			7418 1 
 		}
