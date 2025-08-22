@@ -1,0 +1,17 @@
+characters = {
+
+	
+	SIK_Yang_Zengxin  = {
+		name = SIK_Yang_Zengxin
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SIK/SIK_Yang_Zengxin.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+}

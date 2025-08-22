@@ -1,7 +1,7 @@
 ﻿capital = 617
 
 oob = "SIK_1936"
-
+recruit_character = SIK_Yang_Zengxin
 set_technology = {
 	infantry_weapons = 1
 	
