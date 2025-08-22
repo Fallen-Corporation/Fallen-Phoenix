@@ -326,6 +326,12 @@ country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST HUNGARY
 	option = {
 		name = balkan_war.7.a
 		set_global_flag = HUNGARY_BALKAN_WAR
+		SLO = {
+		    transfer_state = 70
+			transfer_state = 1042
+			transfer_state = 71
+			transfer_state = 1043
+		}
 		YUG = {
 			transfer_state = 764
 			transfer_state = 45
@@ -338,20 +344,19 @@ country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST HUNGARY
 			transfer_state = 997
 			transfer_state = 998
 			transfer_state = 76
-			transfer_state = 154
+			#transfer_state = 154
 			white_peace = HUN
 		}
-		SLO = {
-			transfer_state = 1042
-			transfer_state = 1074
-			transfer_state = 71
-			transfer_state = 1043
-			transfer_state = 1075
-			transfer_state = 996
-			transfer_state = 73
-			transfer_state = 70
+		70 = {
+			set_demilitarized_zone = yes
 		}
-		664 = {
+		1042 = {
+			set_demilitarized_zone = yes
+		}
+		1043 = {
+			set_demilitarized_zone = yes
+		}
+		71 = {
 			set_demilitarized_zone = yes
 		}
 		HUN = {
@@ -359,6 +364,14 @@ country_event = { #FRENCH ALIGNED VICTORY IN THE WAR AGAINST HUNGARY
 			transfer_state = 664
 			transfer_state = 155
 			transfer_state = 1029
+			
+			add_ai_strategy = {
+                type = prepare_for_war
+                id = SLO
+                value = 150
+            }
+			
+			country_event = { days = 28 id = balkan_war.11 } 
 		}
 		
 		ai_chance = {
@@ -549,5 +562,82 @@ country_event = { #HUNGARIAN VICTORY AGAINST ROMANIA
 			factor = 50
 		}
 		
+	}
+}
+country_event = { #SLOVAK REBELLION AGAINST HUNGARY
+	id = balkan_war.11
+	title = balkan_war.11.t
+	desc = balkan_war.11.d
+	picture = GFX_report_event_german_speech
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		
+	}
+
+	option = {
+		name = balkan_war.10.a
+		SLO = {
+		    #transfer_state = 70
+			#transfer_state = 1042
+			#transfer_state = 71
+			#transfer_state = 1043
+			
+			declare_war_on = {
+			    target = HUN
+			    type = annex_everything
+		    }
+			
+			set_country_flag = slo_revolt
+			
+			load_oob = "SLO_independence"
+		}
+		70 = {
+			set_demilitarized_zone = no
+		}
+		1042 = {
+			set_demilitarized_zone = no
+		}
+		1043 = {
+			set_demilitarized_zone = no
+		}
+		71 = {
+			set_demilitarized_zone = no
+		}
+	}
+}
+country_event = { #SLOVAK BIG WIN
+	id = balkan_war.12
+	title = balkan_war.12.t
+	desc = balkan_war.12.d
+	picture = GFX_report_event_german_speech
+
+	#is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = SLO
+		SLO = {
+		    has_war_with = HUN
+			has_country_flag = slo_revolt
+		}
+	}
+	
+	mean_time_to_happen = {
+        months = 2
+    }
+
+	option = {
+		name = balkan_war.12.a
+		SLO = {
+		    transfer_state = 1074
+			transfer_state = 73
+			
+			white_peace = {
+			    tag = HUN
+				message = slo_big_win
+			}
+			clr_country_flag = slo_revolt
+		}
 	}
 }
