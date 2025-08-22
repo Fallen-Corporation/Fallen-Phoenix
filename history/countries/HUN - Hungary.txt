@@ -5,8 +5,10 @@ oob = "HUN_1936"
 add_ideas = {
 	
 }
-recruit_character = HUN_Karoly_Wolff
+#recruit_character = HUN_Karoly_Wolff
 #recruit_character = HUN_provisional_governament
+
+recruit_character = HUN_Mihaly_Karolyi
 
 if = {
 	limit = { has_dlc = "By Blood Alone" }
@@ -95,7 +97,7 @@ if = {
 }
 
 set_politics = {
-	ruling_party = conservative_democracy
+	ruling_party = liberal_democracy
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
@@ -103,14 +105,14 @@ set_politics = {
 
 set_popularities = {
 	national_socialism = 0
-	extreme_nationalism = 6
-	despotism = 10
-	authoritarian_democracy = 16
-	conservative_democracy = 18
-	liberal_democracy = 18
-	socialism = 16
-	radical_socialist = 10
-	communism = 6
+	extreme_nationalism = 0
+	despotism = 3
+	authoritarian_democracy = 15
+	conservative_democracy = 29
+	liberal_democracy = 34
+	socialism = 19
+	radical_socialist = 0
+	communism = 0
 	national_communism = 0
 }
 

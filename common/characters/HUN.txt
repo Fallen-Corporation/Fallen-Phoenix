@@ -1,4 +1,18 @@
 characters={
+    HUN_Mihaly_Karolyi={
+			name=HUN_Mihaly_Karolyi
+			portraits={
+				civilian={
+					large="gfx/leaders/HUN/HUN_Mihaly_Karolyi.png"
+				}
+			}
+			country_leader={
+				ideology=liberal_subtype
+				expire="1965.1.1.1"
+				id=500
+			}
+		}
+		
 	HUN_Karoly_Wolff={
 			name=HUN_Karoly_Wolff
 			portraits={
