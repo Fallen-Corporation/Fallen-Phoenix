@@ -7,10 +7,9 @@ UKR_INF_01 = {
 
 	division_types = { "infantry" }
 
-
 	fallback_name = "%d-a Pikhotna diviziya"
 
-	ordered ={
+	ordered = {
 		1 = { "Persha pikhotna divisiya" }
 	}
 }
@@ -24,10 +23,9 @@ UKR_CAV_01 = {
 
 	division_types = { "Cavalry" }
 
-
 	fallback_name = "%d-a Kavaleriys'ka Dyviziya"
 
-	ordered ={
+	ordered = {
 		1 = { "Persha Kavaleriys'ka Dyviziya" }
 	}
 }
@@ -41,11 +39,42 @@ UKR_MOT_01 = {
 
 	division_types = { "Motorized" }
 
-
 	fallback_name = "%d-a Motostrilets'ka Dyviziya"
 
-	ordered ={
+	ordered = {
 		1 = { "Persha Motostrilets'ka Dyviziya" }
+	}
+}
+
+UKR_MEC_01 = {
+	name = "Mechanized division"
+
+	for_countries = { UKR }
+
+	can_use = { always = yes }
+
+	division_types = { "mechanized" }
+
+	fallback_name = "%d-a Myekhanizovana Diviziya"
+
+	ordered = {
+		1 = { "Persha Myekhanizovana Diviziya" }
+	}
+}
+
+UKR_ARM_01 = {
+	name = "Armored division"
+
+	for_countries = { UKR }
+
+	can_use = { always = yes }
+
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+
+	fallback_name = "%d-a Bronyetankova Diviziya"
+
+	ordered = {
+		1 = { "Persha Bronyetankova Diviziya" }
 	}
 }
 
@@ -56,13 +85,11 @@ UKR_SCH_01 = {
 
 	can_use = { always = yes }
 
-	division_types = { "Infantry" }
-
+	division_types = { "Infantry" "motorized" "mechanized" }
 
 	fallback_name = "Sichovi Stril'tsi"
 
-	ordered ={
+	ordered = {
 		1 = { "Sichovi Stril'tsi" }
 	}
 }
-
