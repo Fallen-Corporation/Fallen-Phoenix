@@ -340,7 +340,7 @@
  FRA_legionary_units_tt:0 "Unlocks §YMaxime Real del Sarte§! As An Advisor"
  FRA_cooperate_with_the_ra_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Theocratic Syndicalist Support: §G+0.01§!\n - Stability: §G+5.00%§!\n - Ideology drift defense: §G+5.0%§!"
  FRA_strike_a_deal_with_the_ro_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Right Syndicalism Support: §G+0.01§!\n - Stability: §G+5.00%§!\n - Ideology drift defense: §G+5.0%§!"
- FRA_allow_radical_publishing_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!"
+ FRA_allow_radical_publishing_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Theocratic Syndicalist Support: §G+0.01§!\n - Stability: §R-5.00%§!"
  FRA_strike_the_marxists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Marxism Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!\n\nRemoves "§RCommunist Unrest§!" from 3 random states\n\n"
  FRA_strengthen_the_blue_guard_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+1§!"
  FRA_gather_labor_union_support_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!\n - Daily National Syndicalism Support: §G+0.03§!"

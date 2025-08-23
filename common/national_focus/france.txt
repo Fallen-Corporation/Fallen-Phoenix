@@ -694,7 +694,7 @@
 		y = 1
 		
 		prerequisite = { focus = FRA_crush_radical_syndicalists focus = FRA_strike_a_deal_with_moderate_syndicalists }
-		prerequisite = { focus = FRA_deploy_the_army }
+		
 		relative_position_id = FRA_crush_radical_syndicalists
 		allow_branch = {
 
@@ -730,7 +730,7 @@
 		y = 1
 		
 		prerequisite = { focus = FRA_crush_radical_syndicalists focus = FRA_strike_a_deal_with_moderate_syndicalists }
-		prerequisite = { focus = FRA_destroy_marxists }
+		
 		relative_position_id = FRA_strike_a_deal_with_moderate_syndicalists
 		allow_branch = {
 
@@ -1237,6 +1237,10 @@
 			add_to_variable = {
 				var = FRA_new_regime_sf
 				value = -0.05
+			}
+			add_to_variable = {
+				var = FRA_ns_drift
+				value = 0.01
 			}
 		}
 	}

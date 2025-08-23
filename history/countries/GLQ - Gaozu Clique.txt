@@ -2,7 +2,7 @@ capital = 616
 
 oob = "GLQ_1930"
 
-recruit_character = 
+recruit_character = GLQ_Yuan_Kewen
 
 set_research_slots = 3
 

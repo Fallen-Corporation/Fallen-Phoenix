@@ -1,7 +1,7 @@
 ﻿capital = 757
 
 oob = "TIB_1936"
-
+recruit_character = TIB_13th_Dalai_lama
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
