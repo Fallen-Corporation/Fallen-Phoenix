@@ -12,4 +12,17 @@ characters={
 			id=-1
 		}
 	}
+	TIB_Thubten_Kunphela={
+		name=TIB_Thubten_Kunphela
+		portraits={
+			civilian={
+				large=gfx/leaders/TIB/TIB_Thubten_Kunphela.png
+			}
+		}
+		country_leader={
+			ideology=authoritarian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
 }

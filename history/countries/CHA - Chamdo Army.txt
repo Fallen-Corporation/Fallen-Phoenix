@@ -2,7 +2,7 @@ capital = 1167
 
 oob = "CHA_1930"
 
-recruit_character = 
+recruit_character = TIB_Thubten_Kunphela
 
 set_research_slots = 3
 
