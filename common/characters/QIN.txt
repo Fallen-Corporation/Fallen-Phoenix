@@ -1,0 +1,17 @@
+characters = {
+
+	
+	QIN_Ma_Hongbin  = {
+		name = QIN_Ma_Hongbin 
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/QIN/QIN_Ma_Hongbin.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+}

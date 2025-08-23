@@ -1234,6 +1234,10 @@
 				var = FRA_AntiCommunistPointGain
 				value = 2
 			}
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = -0.05
+			}
 		}
 	}
 	focus = {

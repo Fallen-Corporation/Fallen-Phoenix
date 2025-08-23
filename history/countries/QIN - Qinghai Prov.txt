@@ -2,7 +2,7 @@ capital = 754
 
 oob = "QIN_1930"
 
-recruit_character = 
+recruit_character = QIN_Ma_Hongbin
 
 set_research_slots = 3
 
