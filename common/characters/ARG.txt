@@ -1,0 +1,31 @@
+characters = {
+
+	ARG_Leopoldo_Lugones = {
+		name = ARG_Leopoldo_Lugones
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARG/ARG_Leopoldo_Lugones.png"
+			}
+		}
+		country_leader = {
+			ideology = extreme_nationalism_subtype
+			expire = "1955.1.1.1"
+			id = -1
+			traits = { }
+		}
+	}
+	ARG_Leopoldo_Melo = {
+		name = ARG_Leopoldo_Melo
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/ARG/ARG_Leopoldo_Melo.png"
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype 
+			expire = "1955.1.1.1"
+			id = -1
+			traits = { }
+		}
+	}
+}

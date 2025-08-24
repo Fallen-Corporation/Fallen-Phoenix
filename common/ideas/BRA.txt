@@ -13,7 +13,7 @@ ideas = {
 		BRA_milk_coffee = {
 		
 		    allowed = { original_tag = BRA }
-		    picture = generic_pp_unity_bonus
+		    picture = BRA_mcp
 			modifier = {
 				consumer_goods_factor = -0.15
 				industrial_capacity_factory = 0.1
@@ -47,7 +47,7 @@ ideas = {
 	    CBR_red_front = {
 		
 		    allowed = { original_tag = CBR }
-		    picture = generic_pp_unity_bonus
+		    picture = CBR_sawf
 			modifier = {
 			    political_power_gain = -0.05
 				stability_weekly = 0.001

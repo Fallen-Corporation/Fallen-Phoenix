@@ -2,12 +2,12 @@
 state = {
 	id = 490
 	name = "STATE_490"
-	manpower = 70020
+	manpower = 170020
 	
 	state_category = pastoral
 
 	history = {
-		owner = ECU #Used to be PRU but should become theirs through the Peruvian-Ecuadorian War
+		owner = PRU  #Used to be PRU but should become theirs through the Peruvian-Ecuadorian War
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
@@ -17,13 +17,17 @@ state = {
 		victory_points = {
 			13289 2
 		}
+		
+		victory_points = {
+			5120 2
+		}
 
 		add_core_of = PRU
 		add_core_of = ECU
 	}
 
 	provinces = {
-		8149 10942 13289 13290
+		8149 10942 13289 13290 11020 10888 8075 5120
 	}
 
 	local_supplies = 6.0 

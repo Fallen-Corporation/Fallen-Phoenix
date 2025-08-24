@@ -2,7 +2,7 @@
 state = {
 	id = 305
 	name = "STATE_305"
-	manpower = 2000000
+	manpower = 1900000
 
 	resources = {
 		oil = 2 # was: 2
@@ -33,14 +33,10 @@ state = {
 			8252 5
 		}
 
-		victory_points = {
-			5120 2
-		}
-
 	}
 
 	provinces = {
-		5051 5120 8047 8075 8252 10888 11020 12798 
+		5051 8047 8252 12798 
 	}
 
 	local_supplies = 0.0 

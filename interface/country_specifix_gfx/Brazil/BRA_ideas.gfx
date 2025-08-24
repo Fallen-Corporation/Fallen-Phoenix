@@ -1,7 +1,7 @@
 spriteTypes = {	
 
 	SpriteType = {
-		name = "GFX_idea_BRA_sawf"
+		name = "GFX_idea_CBR_sawf"
 		texturefile = "gfx/interface/ideas/BRA/CBR_sawf.png"
 	}
 	SpriteType = {

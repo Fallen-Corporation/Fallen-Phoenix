@@ -1,0 +1,34 @@
+state = {
+	id = 1207
+	name = "STATE_1207"
+	manpower = 96000
+
+	resources = {
+		steel = 2 # was: 2.000
+	}
+	
+	state_category = city
+
+	history = {
+
+		owner = BOL
+		add_core_of = BOL
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+		
+		victory_points = {
+			5229 5 
+		}
+
+	}
+
+	provinces = {
+		5229
+	}
+	
+	buildings_max_level_factor = 1.000
+	local_supplies = 0.0 
+}
