@@ -1,27 +1,17 @@
 technologies = {
 
-	basic_machine_tools = {
+	gw_machine_tooling = {
 	
 		production_factory_max_efficiency_factor = 0.1
 
 		
 		path = {
-			leads_to_tech = improved_machine_tools 
-			research_cost_coeff = 1
-		}
-		
-		path = {
-			leads_to_tech = concentrated_industry 
-			research_cost_coeff = 1
-		}
-
-		path = {
-			leads_to_tech = dispersed_industry
+			leads_to_tech = basic_machine_tooling 
 			research_cost_coeff = 1
 		}
 		
 		research_cost = 1.5
-		start_year = 1930
+		start_year = 1920
 		folder = {
 			name = industry_folder
 			position = { x = 0 y = 0 }
@@ -37,29 +27,53 @@ technologies = {
 		}
 	}
 
-	#Machine tools branch	
-	improved_machine_tools = {
+	basic_machine_tooling = {
 	
 		production_factory_max_efficiency_factor = 0.1
 
+		
 		path = {
-			leads_to_tech = advanced_machine_tools 
-			research_cost_coeff = 1
-		}
-
-		path = {
-			leads_to_tech = improved_equipment_conversion
+			leads_to_tech = innovative_factories 
 			research_cost_coeff = 1
 		}
 		
 		research_cost = 1.5
 		start_year = 1931
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 2 }
+		}
+		
+		ai_will_do = {
+			factor = 50
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	innovative_factories = {
+		production_factory_max_efficiency_factor = 0.1
+
+		path = {
+			leads_to_tech = dedicated_factories
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = universal_floor_plan
+			research_cost_coeff = 1
+		}
+
+		research_cost = 1.5
+		start_year = 1933
 		
 		folder = {
 			name = industry_folder
 			position = { x = 0 y = 4 }
 		}
-		
+
 		ai_will_do = {
 			factor = 40
 						
@@ -68,28 +82,30 @@ technologies = {
 				date > "1931.1.1"
 			}
 		}
-		
+
 		categories = {
 			industry
 			cat_production
 		}
 	}
-	
-	advanced_machine_tools = {
-	
-		production_factory_max_efficiency_factor = 0.1
-		
+
+	dedicated_factories = {
+
 		path = {
-			leads_to_tech = assembly_line_production 
+			leads_to_tech = improved_machine_tooling
 			research_cost_coeff = 1
 		}
-		
+
+		XOR = {
+			universal_floor_plan
+		}
+
 		research_cost = 2
-		start_year = 1933
+		start_year = 1935
 		
 		folder = {
 			name = industry_folder
-			position = { x = 0 y = 6 }
+			position = { x = 1 y = 6 }
 		}
 		
 		ai_will_do = {
@@ -97,7 +113,101 @@ technologies = {
 						
 			modifier = {
 				factor = 10
-				date > "1933.1.1"
+				date > "1935.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	universal_floor_plan = {
+
+		path = {
+			leads_to_tech = improved_machine_tooling
+			research_cost_coeff = 1
+		}
+
+		XOR = {
+			dedicated_factories
+		}
+		
+		research_cost = 2
+		start_year = 1935
+		
+		folder = {
+			name = industry_folder
+			position = { x = -1 y = 6 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+						
+			modifier = {
+				factor = 10
+				date > "1935.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	improved_machine_tooling = {
+
+		path = {
+			leads_to_tech = advanced_machine_tooling
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1937
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 8 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+						
+			modifier = {
+				factor = 10
+				date > "1937.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+
+	advanced_machine_tooling = {
+
+		path = {
+			leads_to_tech = modernized_assembly_line
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1939
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+						
+			modifier = {
+				factor = 10
+				date > "1939.1.1"
 			}
 		}
 		
@@ -107,32 +217,26 @@ technologies = {
 		}
 	}
 	
-	assembly_line_production = {
-	
+	modernized_assembly_line = {
 		production_factory_max_efficiency_factor = 0.1
 		
-		#path = {
-		#	leads_to_tech = improved_machine_tools 
-		#	research_cost_coeff = 1
-		#}
-		
 		path = {
-			leads_to_tech = flexible_line
+			leads_to_tech = production_streamlining
 			research_cost_coeff = 1
 		}
 		
 		path = {
-			leads_to_tech = streamlined_line
+			leads_to_tech = production_flexibility
 			research_cost_coeff = 1
 		}
 		
 		
 		research_cost = 2
-		start_year = 1935
+		start_year = 1941
 		
 		folder = {
 			name = industry_folder
-			position = { x = 0 y = 8 }
+			position = { x = 0 y = 12 }
 		}
 		
 		ai_will_do = {
@@ -140,7 +244,7 @@ technologies = {
 			
 			modifier = {
 				factor = 10
-				date > "1935.1.1"
+				date > "1941.1.1"
 			}			
 		}
 		
@@ -150,21 +254,92 @@ technologies = {
 		}
 	}
 	
-	flexible_line = {
-
+	production_streamlining = {
 		production_factory_max_efficiency_factor = 0.1
-		line_change_production_efficiency_factor = 0.2
-		
+		production_factory_efficiency_gain_factor = 0.1
+
+		path = {
+			leads_to_tech = improved_production_streamlining
+			research_cost_coeff = 1
+		}
+			
 		research_cost = 2.5
-		start_year = 1937
+		start_year = 1943
 		
 		XOR = {
-			streamlined_line
+			production_flexibility
 		}
 		
 		folder = {
 			name = industry_folder
-			position = { x = -1 y = 10 }
+			position = { x = -1 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			modifier = {
+				factor = 10
+				date > "1943.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+	
+	improved_production_streamlining = {
+		production_factory_max_efficiency_factor = 0.1
+		production_factory_efficiency_gain_factor = 0.1
+			
+		research_cost = 2.5
+		start_year = 1945
+		
+		XOR = {
+			production_flexibility
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = -1 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			modifier = {
+				factor = 10
+				date > "1945.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			cat_production
+		}
+	}
+	
+	production_flexibility = {
+		production_factory_max_efficiency_factor = 0.1
+		line_change_production_efficiency_factor = 0.2
+
+		path = {
+			leads_to_tech = improved_production_flexibility
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2.5
+		start_year = 1943
+		
+		XOR = {
+			production_streamlining
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 14 }
 		}
 		
 		ai_will_do = {
@@ -172,7 +347,7 @@ technologies = {
 						
 			modifier = {
 				factor = 10
-				date > "1937.1.1"
+				date > "1943.1.1"
 			}
 		}
 		
@@ -182,104 +357,28 @@ technologies = {
 		}
 	}
 	
-	streamlined_line = {
-
+	improved_production_flexibility = {
 		production_factory_max_efficiency_factor = 0.1
-		production_factory_efficiency_gain_factor = 0.1
-			
+		line_change_production_efficiency_factor = 0.2
+		
 		research_cost = 2.5
-		start_year = 1937
+		start_year = 1945
 		
 		XOR = {
-			flexible_line
+			production_streamlining
 		}
 		
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 10 }
+			position = { x = 1 y = 16 }
 		}
 		
 		ai_will_do = {
 			factor = 15
-			
+						
 			modifier = {
 				factor = 10
-				date > "1937.1.1"
-			}
-			
-		}
-		
-		categories = {
-			industry
-			cat_production
-		}
-	}
-
-	#Conversion branch - Enabled in DoD
-	improved_equipment_conversion = {
-	
-		equipment_conversion_speed = 0.40
-
-		allow_branch = {
-			has_dlc = "Death or Dishonor"
-		}
-
-		path = {
-			leads_to_tech = advanced_equipment_conversion
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2
-		start_year = 1931
-		
-		folder = {
-			name = industry_folder
-			position = { x = 2 y = 4 }
-		}
-
-		ai_will_do = {
-			factor = 1
-
-			modifier = {
-				factor = 2
-				date > "1931.1.1"
-			}
-
-			modifier = {
-				factor = 0
-				NOT = { has_government = extreme_nationalism }
-			}
-		}
-		
-		categories = {
-			industry
-			cat_production
-		}
-	}
-	
-	advanced_equipment_conversion = {
-		
-		equipment_conversion_speed = 0.40
-
-		research_cost = 2
-		start_year = 1933
-		
-		folder = {
-			name = industry_folder
-			position = { x = 2 y = 6 }
-		}
-		
-		ai_will_do = {
-			factor = 1
-
-			modifier = {
-				factor = 2
-				date > "1931.1.1"
-			}
-
-			modifier = {
-				factor = 0
-				NOT = { has_government = extreme_nationalism }
+				date > "1945.1.1"
 			}
 		}
 		
@@ -290,26 +389,26 @@ technologies = {
 	}
 
 	###############
-	concentrated_industry = {
+	centralized_industry = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
 		
 		path = {
-			leads_to_tech = concentrated_industry2 
+			leads_to_tech = centralized_industry2 
 			research_cost_coeff = 1
 		}
 		
 		research_cost = 2
 		
 		XOR = {
-			dispersed_industry
+			decentralized_industry
 		}
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 2 }
+			position = { x = 0 y = 0 }
 		}
 		
 		ai_will_do = {
@@ -337,12 +436,12 @@ technologies = {
 
 			modifier = {
 				factor = 0
-				has_tech = dispersed_industry
+				has_tech = decentralized_industry
 			}
 			
 			modifier = {
 				factor = 0
-				is_researching_technology = dispersed_industry
+				is_researching_technology = decentralized_industry
 			}
 						
 			modifier = {
@@ -353,7 +452,7 @@ technologies = {
 		
 		categories = {
 			industry
-			concentrated_industry_category
+			centralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -361,14 +460,30 @@ technologies = {
 		}
 	}
 	
-	concentrated_industry2 = {
+	centralized_industry2 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
 		
 		path = {
-			leads_to_tech = concentrated_industry3 
+			leads_to_tech = centralized_industry3 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dod_arms_factory_improvements
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dockyard_improvements
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements
 			research_cost_coeff = 1
 		}
 		
@@ -377,7 +492,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 4 }
+			position = { x = 0 y = 2 }
 		}
 		
 		ai_will_do = {
@@ -392,7 +507,7 @@ technologies = {
 		
 		categories = {
 			industry
-			concentrated_industry_category
+			centralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -400,14 +515,68 @@ technologies = {
 		}
 	}
 	
-	concentrated_industry3 = {
+	arms_factory_improvements = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+
+		allow_branch = {
+			NOT = { has_dlc = "Death or Dishonor" }
+		}
+
+		research_cost = 0.3
+		start_year = 1931
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 3 }
+		}
+	}
+	dod_arms_factory_improvements = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		equipment_conversion_speed = 0.4
+
+		allow_branch = {
+			has_dlc = "Death or Dishonor"
+		}
+
+		research_cost = 0.4
+		start_year = 1931
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 3 }
+		}
+	}
+	dockyard_improvements = {
+		refit_speed = 0.1
+
+		research_cost = 0.3
+		start_year = 1931
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 3 }
+		}
+	}
+	civilian_factory_improvements = {
+		cic_construction_boost = 0.1
+
+		research_cost = 0.3
+		start_year = 1931
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 3 }
+		}
+	}
+	
+	centralized_industry3 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
 		
 		path = {
-			leads_to_tech = concentrated_industry4 
+			leads_to_tech = centralized_industry4 
 			research_cost_coeff = 1
 		}
 		
@@ -416,7 +585,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 6 }
+			position = { x = 0 y = 4 }
 		}
 		
 		ai_will_do = {
@@ -430,7 +599,7 @@ technologies = {
 		
 		categories = {
 			industry
-			concentrated_industry_category
+			centralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -438,14 +607,30 @@ technologies = {
 		}
 	}
 	
-	concentrated_industry4 = {
+	centralized_industry4 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
 		
 		path = {
-			leads_to_tech = concentrated_industry5
+			leads_to_tech = centralized_industry5
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dod_arms_factory_improvements2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dockyard_improvements2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements2
 			research_cost_coeff = 1
 		}
 		
@@ -454,7 +639,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 8 }
+			position = { x = 0 y = 6 }
 		}
 		
 		ai_will_do = {
@@ -468,26 +653,85 @@ technologies = {
 		
 		categories = {
 			industry
-			concentrated_industry_category
+			centralized_industry_category
 		}
 		
 		ai_research_weights = {
 			offensive = -1.0
 		}
 	}
+
+	arms_factory_improvements2 = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+
+		allow_branch = {
+			not = { has_dlc = "Death or Dishonor" }
+		}
+
+		research_cost = 0.3
+		start_year = 1935
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 7 }
+		}
+	}
+	dod_arms_factory_improvements2 = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		equipment_conversion_speed = 0.4
+
+		allow_branch = {
+			has_dlc = "Death or Dishonor"
+		}
+
+		research_cost = 0.4
+		start_year = 1935
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 7 }
+		}
+	}
+	dockyard_improvements2 = {
+		refit_speed = 0.1
+
+		research_cost = 0.3
+		start_year = 1935
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 7 }
+		}
+	}
+	civilian_factory_improvements2 = {
+		cic_construction_boost = 0.1
+
+		research_cost = 0.3
+		start_year = 1935
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 7 }
+		}
+	}
 	
-	concentrated_industry5 = {
+	centralized_industry5 = {
 
 		industrial_capacity_factory = 0.15
 		industrial_capacity_dockyard = 0.1
 		global_building_slots_factor = 0.20
+
+		path = {
+			leads_to_tech = centralized_industry6
+			research_cost_coeff = 1
+		}
 		
 		research_cost = 2
 		start_year = 1937
 		
 		folder = {
 			name = industry_folder
-			position = { x = 4 y = 10 }
+			position = { x = 0 y = 8 }
 		}
 		
 		ai_will_do = {
@@ -506,7 +750,7 @@ technologies = {
 		
 		categories = {
 			industry
-			concentrated_industry_category
+			centralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -514,7 +758,271 @@ technologies = {
 		}
 	}
 	
-	dispersed_industry = {
+	centralized_industry6 = {
+
+		industrial_capacity_factory = 0.15
+		industrial_capacity_dockyard = 0.1
+		global_building_slots_factor = 0.20
+
+		path = {
+			leads_to_tech = centralized_industry7
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dod_arms_factory_improvements3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dockyard_improvements3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements3
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1939
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 5
+				date > "1939.1.9"
+			}
+			
+			modifier = {
+				factor = 20
+				date > "1939.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			centralized_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+
+	arms_factory_improvements3 = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+
+		research_cost = 0.3
+		start_year = 1939
+
+		allow_branch = {
+			NOT = { has_dlc = "Death or Dishonor" }
+		}
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 11 }
+		}
+	}
+	dod_arms_factory_improvements3 = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		equipment_conversion_speed = 0.4
+
+		allow_branch = {
+			has_dlc = "Death or Dishonor"
+		}
+
+		research_cost = 0.4
+		start_year = 1939
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 11 }
+		}
+	}
+	dockyard_improvements3 = {
+		refit_speed = 0.1
+
+		research_cost = 0.3
+		start_year = 1939
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 11 }
+		}
+	}
+	civilian_factory_improvements3 = {
+		cic_construction_boost = 0.1
+
+		research_cost = 0.3
+		start_year = 1939
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 11 }
+		}
+	}
+	
+	centralized_industry7 = {
+
+		industrial_capacity_factory = 0.15
+		industrial_capacity_dockyard = 0.1
+		global_building_slots_factor = 0.20
+
+		path = {
+			leads_to_tech = centralized_industry8
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1941
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 5
+				date > "1941.1.9"
+			}
+			
+			modifier = {
+				factor = 20
+				date > "1941.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			centralized_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+	
+	centralized_industry8 = {
+
+		industrial_capacity_factory = 0.15
+		industrial_capacity_dockyard = 0.1
+		global_building_slots_factor = 0.20
+		
+		research_cost = 2
+		start_year = 1943
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 14 }
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements4
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dod_arms_factory_improvements4
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dockyard_improvements4
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements4
+			research_cost_coeff = 1
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 5
+				date > "1943.1.9"
+			}
+			
+			modifier = {
+				factor = 20
+				date > "1943.1.1"
+			}			
+		}
+		
+		categories = {
+			industry
+			centralized_industry_category
+		}
+		
+		ai_research_weights = {
+			offensive = -1.0
+		}
+	}
+
+	arms_factory_improvements4 = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+
+		research_cost = 0.3
+		start_year = 1943
+
+		allow_branch = {
+			NOT = { has_dlc = "Death or Dishonor" }
+		}
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 15 }
+		}
+	}
+	dod_arms_factory_improvements4 = {
+		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		equipment_conversion_speed = 0.4
+
+		allow_branch = {
+			has_dlc = "Death or Dishonor"
+		}
+
+		research_cost = 0.4
+		start_year = 1943
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 15 }
+		}
+	}
+	dockyard_improvements4 = {
+		refit_speed = 0.1
+
+		research_cost = 0.3
+		start_year = 1943
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 15 }
+		}
+	}
+	civilian_factory_improvements4 = {
+		cic_construction_boost = 0.1
+
+		research_cost = 0.3
+		start_year = 1943
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 15 }
+		}
+	}
+	
+	decentralized_industry = {
 
 		industrial_capacity_factory = 0.1
 		industrial_capacity_dockyard = 0.1
@@ -524,19 +1032,19 @@ technologies = {
 		global_building_slots_factor = 0.2
 		
 		path = {
-			leads_to_tech = dispersed_industry2 
+			leads_to_tech = decentralized_industry2
 			research_cost_coeff = 1
 		}
 		
 		research_cost = 2
 		
 		XOR = {
-			concentrated_industry
+			centralized_industry
 		}
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 2 }
+			position = { x = 4 y = 0 }
 		}
 		
 		ai_will_do = {
@@ -564,12 +1072,12 @@ technologies = {
 
 			modifier = {
 				factor = 0
-				has_tech = concentrated_industry
+				has_tech = centralized_industry
 			}
 			
 			modifier = {
 				factor = 0
-				is_researching_technology = concentrated_industry
+				is_researching_technology = centralized_industry
 			}
 
 			modifier = {
@@ -580,7 +1088,7 @@ technologies = {
 		
 		categories = {
 			industry
-			dispersed_industry_category
+			decentralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -588,7 +1096,7 @@ technologies = {
 		}
 	}
 	
-	dispersed_industry2 = {
+	decentralized_industry2 = {
 
 		industrial_capacity_factory = 0.1
 		industrial_capacity_dockyard = 0.1
@@ -598,8 +1106,23 @@ technologies = {
 		global_building_slots_factor = 0.2
 		
 		path = {
-			leads_to_tech = dispersed_industry3 
+			leads_to_tech = decentralized_industry3 
 			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements
+			research_cost_coeff = 1
+			#ignore_for_layout = yes
+		}
+		path = {
+			leads_to_tech = dockyard_improvements
+			research_cost_coeff = 1
+			#ignore_for_layout = yes
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements
+			research_cost_coeff = 1
+			#ignore_for_layout = yes
 		}
 		
 		research_cost = 2
@@ -607,7 +1130,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 4 }
+			position = { x = 4 y = 2 }
 		}
 		
 		ai_will_do = {
@@ -621,7 +1144,7 @@ technologies = {
 		
 		categories = {
 			industry
-			dispersed_industry_category
+			decentralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -629,7 +1152,7 @@ technologies = {
 		}
 	}
 	
-	dispersed_industry3 = {
+	decentralized_industry3 = {
 
 		industrial_capacity_factory = 0.1
 		industrial_capacity_dockyard = 0.1
@@ -639,7 +1162,7 @@ technologies = {
 		global_building_slots_factor = 0.2
 		
 		path = {
-			leads_to_tech = dispersed_industry4 
+			leads_to_tech = decentralized_industry4 
 			research_cost_coeff = 1
 		}
 		
@@ -648,7 +1171,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 6 }
+			position = { x = 4 y = 4 }
 		}
 		
 		ai_will_do = {
@@ -662,7 +1185,7 @@ technologies = {
 		
 		categories = {
 			industry
-			dispersed_industry_category
+			decentralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -670,7 +1193,7 @@ technologies = {
 		}
 	}
 	
-	dispersed_industry4 = {
+	decentralized_industry4 = {
 
 		industrial_capacity_factory = 0.1
 		industrial_capacity_dockyard = 0.1
@@ -680,7 +1203,19 @@ technologies = {
 		global_building_slots_factor = 0.2
 		
 		path = {
-			leads_to_tech = dispersed_industry5 
+			leads_to_tech = decentralized_industry5 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dockyard_improvements2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements2
 			research_cost_coeff = 1
 		}
 		
@@ -689,7 +1224,7 @@ technologies = {
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 8 }
+			position = { x = 4 y = 6 }
 		}
 		
 		ai_will_do = {
@@ -703,7 +1238,7 @@ technologies = {
 		
 		categories = {
 			industry
-			dispersed_industry_category
+			decentralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -711,7 +1246,7 @@ technologies = {
 		}
 	}
 	
-	dispersed_industry5 = {
+	decentralized_industry5 = {
 
 		industrial_capacity_factory = 0.1
 		industrial_capacity_dockyard = 0.1
@@ -719,14 +1254,18 @@ technologies = {
 		production_factory_start_efficiency_factor = 0.05
 		industry_air_damage_factor = -0.10
 		global_building_slots_factor = 0.2
-		
+
+		path = {
+			leads_to_tech = decentralized_industry6
+			research_cost_coeff = 1	
+		}
 		
 		research_cost = 2
 		start_year = 1937
 		
 		folder = {
 			name = industry_folder
-			position = { x = 6 y = 10 }
+			position = { x = 4 y = 8 }
 		}
 		
 		ai_will_do = {
@@ -741,7 +1280,7 @@ technologies = {
 		
 		categories = {
 			industry
-			dispersed_industry_category
+			decentralized_industry_category
 		}
 		
 		ai_research_weights = {
@@ -749,876 +1288,1020 @@ technologies = {
 		}
 	}
 
-	fuel_silos = {
+	decentralized_industry6 = {
 
-		enable_building = {
-			building = fuel_silo
-			level = 3
-		}
-				
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.1
+		line_change_production_efficiency_factor = 0.1
+		production_factory_start_efficiency_factor = 0.05
+		industry_air_damage_factor = -0.10
+		global_building_slots_factor = 0.2
+
 		path = {
-			leads_to_tech = synth_oil_experiments 
+			leads_to_tech = decentralized_industry7
+			research_cost_coeff = 1	
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements3
 			research_cost_coeff = 1
 		}
 		path = {
-			leads_to_tech = fuel_refining 
+			leads_to_tech = dockyard_improvements3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements3
 			research_cost_coeff = 1
 		}
 		
-		research_cost = 1
-		start_year = 1930
+		research_cost = 2
+		start_year = 1939
+		
 		folder = {
 			name = industry_folder
-			position = { x = 1 y = 0 }
+			position = { x = 4 y = 10 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			
+			modifier = {
+				factor = 10
+				date > "1939.1.1"
+			}
 		}
 		
 		categories = {
 			industry
-			synth_resources
+			decentralized_industry_category
 		}
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				factor = 2
-				oil > 10
-			}
-			modifier = {
-				factor = 3
-				oil > 20
-			}	
-			modifier = {
-				factor = 4
-				oil > 30
-			}	
-			
-			modifier = {
-				factor = 2
-				num_of_military_factories > 10
-			}	
-			modifier = {
-				factor = 3
-				num_of_military_factories > 20
-			}	
-			modifier = {
-				factor = 4
-				num_of_military_factories > 30
-			}	
-			modifier = {
-				factor = 4
-				num_of_military_factories > 40
-			}	
-			modifier = {
-				factor = 4
-				num_of_military_factories > 50
-			}	
-
-			modifier = {
-				factor = 2
-				num_of_naval_factories > 10
-			}	
-			modifier = {
-				factor = 3
-				num_of_naval_factories > 20
-			}	
-			modifier = {
-				factor = 4
-				num_of_naval_factories > 30
-			}	
-			modifier = {
-				factor = 4
-				num_of_naval_factories > 40
-			}
-			modifier = {
-				factor = 4
-				num_of_naval_factories > 50
-			}
-			
-			modifier = {
-				factor = 0.2
-				date < "1931.1.1"
-			}
-			modifier = {
-				factor = 0.4
-				date < "1931.1.1"
-			}
+		ai_research_weights = {
+			defensive = -1.0
 		}
 	}
 
-	fuel_refining = {
+	decentralized_industry7 = {
 
-		fuel_gain_factor = 0.2
-		fuel_gain_factor_from_states = 0.1
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.1
+		line_change_production_efficiency_factor = 0.1
+		production_factory_start_efficiency_factor = 0.05
+		industry_air_damage_factor = -0.10
+		global_building_slots_factor = 0.2
+
+		path = {
+			leads_to_tech = decentralized_industry8
+			research_cost_coeff = 1	
+		}
+		path = {
+			leads_to_tech = arms_factory_improvements3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = dockyard_improvements3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = civilian_factory_improvements3
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1941
+		
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			
+			modifier = {
+				factor = 10
+				date > "1941.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			decentralized_industry_category
+		}
+		
+		ai_research_weights = {
+			defensive = -1.0
+		}
+	}
+
+	decentralized_industry8 = {
+
+		industrial_capacity_factory = 0.1
+		industrial_capacity_dockyard = 0.1
+		line_change_production_efficiency_factor = 0.1
+		production_factory_start_efficiency_factor = 0.05
+		industry_air_damage_factor = -0.10
+		global_building_slots_factor = 0.2
+		
+		research_cost = 2
+		start_year = 1943
+		
+		folder = {
+			name = industry_folder
+			position = { x = 4 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 15
+			
+			
+			modifier = {
+				factor = 10
+				date > "1943.1.1"
+			}
+		}
+		
+		categories = {
+			industry
+			decentralized_industry_category
+		}
+		
+		ai_research_weights = {
+			defensive = -1.0
+		}
+	}
+
+	# fuel_silos = {
+
+	# 	enable_building = {
+	# 		building = fuel_silo
+	# 		level = 3
+	# 	}
+				
+	# 	path = {
+	# 		leads_to_tech = synth_oil_experiments 
+	# 		research_cost_coeff = 1
+	# 	}
+	# 	path = {
+	# 		leads_to_tech = fuel_refining 
+	# 		research_cost_coeff = 1
+	# 	}
+		
+	# 	research_cost = 1
+	# 	start_year = 1930
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 1 y = 0 }
+	# 	}
+		
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 1
+	# 		modifier = {
+	# 			factor = 2
+	# 			oil > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 3
+	# 			oil > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 4
+	# 			oil > 30
+	# 		}	
+			
+	# 		modifier = {
+	# 			factor = 2
+	# 			num_of_military_factories > 10
+	# 		}	
+	# 		modifier = {
+	# 			factor = 3
+	# 			num_of_military_factories > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 4
+	# 			num_of_military_factories > 30
+	# 		}	
+	# 		modifier = {
+	# 			factor = 4
+	# 			num_of_military_factories > 40
+	# 		}	
+	# 		modifier = {
+	# 			factor = 4
+	# 			num_of_military_factories > 50
+	# 		}	
+
+	# 		modifier = {
+	# 			factor = 2
+	# 			num_of_naval_factories > 10
+	# 		}	
+	# 		modifier = {
+	# 			factor = 3
+	# 			num_of_naval_factories > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 4
+	# 			num_of_naval_factories > 30
+	# 		}	
+	# 		modifier = {
+	# 			factor = 4
+	# 			num_of_naval_factories > 40
+	# 		}
+	# 		modifier = {
+	# 			factor = 4
+	# 			num_of_naval_factories > 50
+	# 		}
+			
+	# 		modifier = {
+	# 			factor = 0.2
+	# 			date < "1931.1.1"
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.4
+	# 			date < "1931.1.1"
+	# 		}
+	# 	}
+	# }
+
+	# fuel_refining = {
+
+	# 	fuel_gain_factor = 0.2
+	# 	fuel_gain_factor_from_states = 0.1
 					
-		path = {
-			leads_to_tech = fuel_refining2 
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		leads_to_tech = fuel_refining2 
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 3
-		start_year = 1930
-		folder = {
-			name = industry_folder
-			position = { x = 3 y = 2 }
-		}
+	# 	research_cost = 3
+	# 	start_year = 1930
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 3 y = 2 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 	}
 		
-		ai_will_do = {
-			factor = 5
-			modifier = {
-				tag = USA
-				factor = 0.5
-			}
-			modifier = {
-				has_war = yes
-				factor = 2
-			}
-			modifier = {
-				is_major = no
-				factor = 0.25
-			}
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 10
-			}	
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 20
-			}	
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 30
-			}	
+	# 	ai_will_do = {
+	# 		factor = 5
+	# 		modifier = {
+	# 			tag = USA
+	# 			factor = 0.5
+	# 		}
+	# 		modifier = {
+	# 			has_war = yes
+	# 			factor = 2
+	# 		}
+	# 		modifier = {
+	# 			is_major = no
+	# 			factor = 0.25
+	# 		}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 10
+	# 		}	
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 30
+	# 		}	
 
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 10
-			}	
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 20
-			}	
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 30
-			}
-		}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 10
+	# 		}	
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 30
+	# 		}
+	# 	}
 		
-	}
+	# }
 
-	fuel_refining2 = {
+	# fuel_refining2 = {
 		
-		fuel_gain_factor = 0.2
-		fuel_gain_factor_from_states = 0.1
+	# 	fuel_gain_factor = 0.2
+	# 	fuel_gain_factor_from_states = 0.1
 
-		path = {
-			leads_to_tech = fuel_refining3 
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		leads_to_tech = fuel_refining3 
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 3
-		start_year = 1931
-		folder = {
-			name = industry_folder
-			position = { x = 3 y = 4 }
-		}
+	# 	research_cost = 3
+	# 	start_year = 1931
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 3 y = 4 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 	}
 		
-		ai_will_do = {
-			factor = 5
-			modifier = {
-				tag = USA
-				factor = 0.5
-			}	
-			modifier = {
-				has_war = yes
-				factor = 2
-			}
-			modifier = {
-				is_major = no
-				factor = 0.25
-			}
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 20
-			}	
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 30
-			}	
+	# 	ai_will_do = {
+	# 		factor = 5
+	# 		modifier = {
+	# 			tag = USA
+	# 			factor = 0.5
+	# 		}	
+	# 		modifier = {
+	# 			has_war = yes
+	# 			factor = 2
+	# 		}
+	# 		modifier = {
+	# 			is_major = no
+	# 			factor = 0.25
+	# 		}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 30
+	# 		}	
 
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 20
-			}	
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 30
-			}			
-		}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 30
+	# 		}			
+	# 	}
 		
-	}
+	# }
 
-	fuel_refining3 = {
+	# fuel_refining3 = {
 		
-		fuel_gain_factor = 0.2
-		fuel_gain_factor_from_states = 0.1
+	# 	fuel_gain_factor = 0.2
+	# 	fuel_gain_factor_from_states = 0.1
 
-		path = {
-			leads_to_tech = fuel_refining4 
-			research_cost_coeff = 1
-		}
-		research_cost = 3
-		start_year = 1933
-		folder = {
-			name = industry_folder
-			position = { x = 3 y = 6 }
-		}
+	# 	path = {
+	# 		leads_to_tech = fuel_refining4 
+	# 		research_cost_coeff = 1
+	# 	}
+	# 	research_cost = 3
+	# 	start_year = 1933
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 3 y = 6 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 	}
 		
-		ai_will_do = {
-			factor = 5
-			modifier = {
-				tag = USA
-				factor = 0.5
-			}	
-			modifier = {
-				has_war = yes
-				factor = 2
-			}
-			modifier = {
-				is_major = no
-				factor = 0.25
-			}
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 30
-			}	
+	# 	ai_will_do = {
+	# 		factor = 5
+	# 		modifier = {
+	# 			tag = USA
+	# 			factor = 0.5
+	# 		}	
+	# 		modifier = {
+	# 			has_war = yes
+	# 			factor = 2
+	# 		}
+	# 		modifier = {
+	# 			is_major = no
+	# 			factor = 0.25
+	# 		}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 30
+	# 		}	
 
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 30
-			}				
-		}		
-	}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 30
+	# 		}				
+	# 	}		
+	# }
 
-	fuel_refining4 = {
+	# fuel_refining4 = {
 		
-		fuel_gain_factor = 0.20
-		fuel_gain_factor_from_states = 0.1
+	# 	fuel_gain_factor = 0.20
+	# 	fuel_gain_factor_from_states = 0.1
 
-		path = {
-			leads_to_tech = fuel_refining5
-			research_cost_coeff = 1
-		}
-		research_cost = 3
-		start_year = 1935
-		folder = {
-			name = industry_folder
-			position = { x = 3 y = 8 }
-		}
+	# 	path = {
+	# 		leads_to_tech = fuel_refining5
+	# 		research_cost_coeff = 1
+	# 	}
+	# 	research_cost = 3
+	# 	start_year = 1935
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 3 y = 8 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 	}
 		
-		ai_will_do = {
-			factor = 5
-			modifier = {
-				tag = USA
-				factor = 0.5
-			}	
-			modifier = {
-				has_war = yes
-				factor = 2
-			}
-			modifier = {
-				is_major = no
-				factor = 0.25
-			}
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 30
-			}	
+	# 	ai_will_do = {
+	# 		factor = 5
+	# 		modifier = {
+	# 			tag = USA
+	# 			factor = 0.5
+	# 		}	
+	# 		modifier = {
+	# 			has_war = yes
+	# 			factor = 2
+	# 		}
+	# 		modifier = {
+	# 			is_major = no
+	# 			factor = 0.25
+	# 		}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 30
+	# 		}	
 
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 30
-			}				
-		}		
-	}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 30
+	# 		}				
+	# 	}		
+	# }
 
-	fuel_refining5 = {
+	# fuel_refining5 = {
 		
-		fuel_gain_factor = 0.20
-		fuel_gain_factor_from_states = 0.1
+	# 	fuel_gain_factor = 0.20
+	# 	fuel_gain_factor_from_states = 0.1
 
-		research_cost = 3
-		start_year = 1937
-		folder = {
-			name = industry_folder
-			position = { x = 3 y = 10 }
-		}
+	# 	research_cost = 3
+	# 	start_year = 1937
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 3 y = 10 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 	}
 		
-		ai_will_do = {
-			factor = 5
-			modifier = {
-				tag = USA
-				factor = 0.5
-			}
-			modifier = {
-				has_war = yes
-				factor = 2
-			}
-			modifier = {
-				is_major = no
-				factor = 0.25
-			}
-			modifier = {
-				factor = 1.5
-				num_of_military_factories > 40
-			}	
+	# 	ai_will_do = {
+	# 		factor = 5
+	# 		modifier = {
+	# 			tag = USA
+	# 			factor = 0.5
+	# 		}
+	# 		modifier = {
+	# 			has_war = yes
+	# 			factor = 2
+	# 		}
+	# 		modifier = {
+	# 			is_major = no
+	# 			factor = 0.25
+	# 		}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_military_factories > 40
+	# 		}	
 
-			modifier = {
-				factor = 1.5
-				num_of_naval_factories > 40
-			}				
-		}		
-	}
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			num_of_naval_factories > 40
+	# 		}				
+	# 	}		
+	# }
 	
-	synth_oil_experiments = {
+	# synth_oil_experiments = {
 
-		enable_building = {
-			building = synthetic_refinery
-			level = 3
-		}
+	# 	enable_building = {
+	# 		building = synthetic_refinery
+	# 		level = 3
+	# 	}
 				
-		path = {
-			leads_to_tech = oil_processing 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = rubber_processing 
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		leads_to_tech = oil_processing 
+	# 		research_cost_coeff = 1
+	# 	}
+	# 	path = {
+	# 		leads_to_tech = rubber_processing 
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 3
-		start_year = 1930
-		folder = {
-			name = industry_folder
-			position = { x = 0 y = 2 }
-		}
+	# 	research_cost = 3
+	# 	start_year = 1930
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 0 y = 2 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_oil
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_oil
+	# 	}
 
-		on_research_complete = {
-		}
+	# 	on_research_complete = {
+	# 	}
 		
-		ai_will_do = {
-			factor = 5
-			modifier = {
-				OR = {
-					tag = GER
-					tag = ITA
-					tag = JAP
-				}
-				has_war = yes
-				factor = 5
-			}
-			modifier = {
-				factor = 0.5
-				oil > 10
-			}
-			modifier = {
-				factor = 0.5
-				oil > 20
-			}	
-			modifier = {
-				factor = 0.5
-				oil > 30
-			}			
-		}
+	# 	ai_will_do = {
+	# 		factor = 5
+	# 		modifier = {
+	# 			OR = {
+	# 				tag = GER
+	# 				tag = ITA
+	# 				tag = JAP
+	# 			}
+	# 			has_war = yes
+	# 			factor = 5
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 30
+	# 		}			
+	# 	}
 		
-		ai_research_weights = {
-			oil = -2.0
-		}
-	}
+	# 	ai_research_weights = {
+	# 		oil = -2.0
+	# 	}
+	# }
 	
-	oil_processing = {
+	# oil_processing = {
 		
-		fuel_gain_factor_from_states = 0.5
+	# 	fuel_gain_factor_from_states = 0.5
 
-		start_year = 1931
+	# 	start_year = 1931
 
-		path = {
-			leads_to_tech = improved_oil_processing
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		leads_to_tech = improved_oil_processing
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 1.5
+	# 	research_cost = 1.5
 		
-		folder = {
-			name = industry_folder
-			position = { x = -1 y = 4 }
-		}
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = -1 y = 4 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_oil
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_oil
+	# 	}
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = GER
-					tag = ITA
-					tag = JAP
-				}
-				has_war = yes
-				factor = 25
-			}
-			modifier = {
-				factor = 0.5
-				oil > 10
-			}
-			modifier = {
-				factor = 0.5
-				oil > 20
-			}	
-			modifier = {
-				factor = 0.5
-				oil > 30
-			}			
-			modifier = {
-				factor = 25
-				original_tag = GER	
-				date > "1931.1.1"	
-			}
-		}
+	# 	ai_will_do = {
+	# 		factor = 1
+	# 		modifier = {
+	# 			OR = {
+	# 				tag = GER
+	# 				tag = ITA
+	# 				tag = JAP
+	# 			}
+	# 			has_war = yes
+	# 			factor = 25
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 30
+	# 		}			
+	# 		modifier = {
+	# 			factor = 25
+	# 			original_tag = GER	
+	# 			date > "1931.1.1"	
+	# 		}
+	# 	}
 		
-		ai_research_weights = {
-			oil = -2.0
-		}
+	# 	ai_research_weights = {
+	# 		oil = -2.0
+	# 	}
 		
-		show_effect_as_desc = yes
-	}
+	# 	show_effect_as_desc = yes
+	# }
 	
-	improved_oil_processing = {
+	# improved_oil_processing = {
 		
-		fuel_gain_factor_from_states = 0.5
+	# 	fuel_gain_factor_from_states = 0.5
 
-		path = {
-			leads_to_tech = advanced_oil_processing
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		leads_to_tech = advanced_oil_processing
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 1.5
-		start_year = 1933
+	# 	research_cost = 1.5
+	# 	start_year = 1933
 		
-		folder = {
-			name = industry_folder
-			position = { x = -1 y = 6 }
-		}
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = -1 y = 6 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_oil
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_oil
+	# 	}
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = GER
-					tag = ITA
-					tag = JAP
-				}
-				has_war = yes
-				factor = 25
-			}
-			modifier = {
-				factor = 0.5
-				oil > 10
-			}
-			modifier = {
-				factor = 0.5
-				oil > 20
-			}	
-			modifier = {
-				factor = 0.5
-				oil > 30
-			}	
-			modifier = {
-				original_tag = GER			
-				has_war = yes
-				factor = 3
-			}		
-		}
+	# 	ai_will_do = {
+	# 		factor = 1
+	# 		modifier = {
+	# 			OR = {
+	# 				tag = GER
+	# 				tag = ITA
+	# 				tag = JAP
+	# 			}
+	# 			has_war = yes
+	# 			factor = 25
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 30
+	# 		}	
+	# 		modifier = {
+	# 			original_tag = GER			
+	# 			has_war = yes
+	# 			factor = 3
+	# 		}		
+	# 	}
 		
-		ai_research_weights = {
-			oil = -2.0
-		}
+	# 	ai_research_weights = {
+	# 		oil = -2.0
+	# 	}
 		
-		show_effect_as_desc = yes
-	}
+	# 	show_effect_as_desc = yes
+	# }
 	
-	advanced_oil_processing = {
+	# advanced_oil_processing = {
 
-		fuel_gain_factor_from_states = 0.5
+	# 	fuel_gain_factor_from_states = 0.5
 
-		path = {
-			leads_to_tech = modern_oil_processing
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		leads_to_tech = modern_oil_processing
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 1.5
-		start_year = 1935
+	# 	research_cost = 1.5
+	# 	start_year = 1935
 		
-		folder = {
-			name = industry_folder
-			position = { x = -1 y = 8 }
-		}
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = -1 y = 8 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_oil
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_oil
+	# 	}
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = GER
-					tag = ITA
-					tag = JAP
-				}
-				has_war = yes
-				factor = 25
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 10
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 20
-			}	
-			modifier = {
-				factor = 0.5
-				rubber > 30
-			}			
-		}
+	# 	ai_will_do = {
+	# 		factor = 1
+	# 		modifier = {
+	# 			OR = {
+	# 				tag = GER
+	# 				tag = ITA
+	# 				tag = JAP
+	# 			}
+	# 			has_war = yes
+	# 			factor = 25
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 30
+	# 		}			
+	# 	}
 		
-		ai_research_weights = {
-			rubber = -2.0
-		}
+	# 	ai_research_weights = {
+	# 		rubber = -2.0
+	# 	}
 		
-		show_effect_as_desc = yes
-	}
+	# 	show_effect_as_desc = yes
+	# }
 
-	modern_oil_processing = {
+	# modern_oil_processing = {
 
-		fuel_gain_factor_from_states = 0.5
+	# 	fuel_gain_factor_from_states = 0.5
 		
-		research_cost = 1.5
-		start_year = 1937
+	# 	research_cost = 1.5
+	# 	start_year = 1937
 		
-		folder = {
-			name = industry_folder
-			position = { x = -1 y = 10 }
-		}
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = -1 y = 10 }
+	# 	}
 		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_oil
-		}
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_oil
+	# 	}
 		
-		ai_will_do = {
-			factor = 0.5
-			modifier = {
-				factor = 0.5
-				oil > 10
-			}
-			modifier = {
-				factor = 0.5
-				oil > 20
-			}	
-			modifier = {
-				factor = 0.5
-				oil > 30
-			}			
-		}
+	# 	ai_will_do = {
+	# 		factor = 0.5
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			oil > 30
+	# 		}			
+	# 	}
 		
-		ai_research_weights = {
-			oil = -2.0
-		}
+	# 	ai_research_weights = {
+	# 		oil = -2.0
+	# 	}
 		
-		show_effect_as_desc = yes
-	}
+	# 	show_effect_as_desc = yes
+	# }
 
+	# #####################################
+	# rubber_processing = {
+
+	# 	on_research_complete = {
+	# 		modify_building_resources = {
+	# 			building = synthetic_refinery
+	# 			resource = rubber
+	# 			amount = 1
+	# 		}
+	# 	}
+
+	# 	path = {
+	# 		leads_to_tech = improved_rubber_processing
+	# 		research_cost_coeff = 1
+	# 	}
+		
+	# 	research_cost = 1.5
+	# 	start_year = 1931
+		
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 1 y = 4 }
+	# 	}
+		
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_rubber
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 1
+	# 		modifier = {
+	# 			OR = {
+	# 				tag = GER
+	# 				tag = ITA
+	# 			}
+	# 			has_war = yes
+	# 			factor = 15
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 30
+	# 		}			
+	# 		modifier = {
+	# 			factor = 25
+	# 			original_tag = GER	
+	# 			date > "1931.1.1"	
+	# 		}
+	# 	}
+		
+	# 	ai_research_weights = {
+	# 		rubber = -2.0
+	# 	}
+		
+	# 	show_effect_as_desc = yes
+	# }
+	
+	# improved_rubber_processing = {
+
+	# 	on_research_complete = {
+	# 		modify_building_resources = {
+	# 			building = synthetic_refinery
+	# 			resource = rubber
+	# 			amount = 1
+	# 		}
+	# 	}
+
+	# 	path = {
+	# 		leads_to_tech = advanced_rubber_processing
+	# 		research_cost_coeff = 1
+	# 	}
+		
+	# 	research_cost = 1.5
+	# 	start_year = 1933
+		
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 1 y = 6 }
+	# 	}
+		
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_rubber
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 1
+	# 		modifier = {
+	# 			OR = {
+	# 				tag = GER
+	# 				tag = ITA
+	# 			}
+	# 			has_war = yes
+	# 			factor = 15
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 30
+	# 		}			
+	# 	}
+		
+	# 	ai_research_weights = {
+	# 		rubber = -2.0
+	# 	}
+		
+	# 	show_effect_as_desc = yes
+	# }
+	
+	# advanced_rubber_processing = {
+
+	# 	on_research_complete = {
+	# 		modify_building_resources = {
+	# 			building = synthetic_refinery
+	# 			resource = rubber
+	# 			amount = 1
+	# 		}
+	# 	}
+
+	# 	path = {
+	# 		leads_to_tech = modern_rubber_processing
+	# 		research_cost_coeff = 1
+	# 	}
+		
+	# 	research_cost = 1.5
+	# 	start_year = 1935
+		
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 1 y = 8 }
+	# 	}
+		
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_rubber
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 1
+	# 		modifier = {
+	# 			OR = {
+	# 				tag = GER
+	# 				tag = ITA
+	# 			}
+	# 			has_war = yes
+	# 			factor = 15
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 30
+	# 		}			
+	# 	}
+		
+	# 	ai_research_weights = {
+	# 		rubber = -2.0
+	# 	}
+		
+	# 	show_effect_as_desc = yes
+	# }
+
+	# modern_rubber_processing = {
+
+	# 	on_research_complete = {
+	# 		modify_building_resources = {
+	# 			building = synthetic_refinery
+	# 			resource = rubber
+	# 			amount = 1
+	# 		}
+	# 	}
+		
+	# 	research_cost = 1.5
+	# 	start_year = 1937
+		
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 1 y = 10 }
+	# 	}
+		
+	# 	categories = {
+	# 		industry
+	# 		synth_resources
+	# 		cat_synth_rubber
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 0.5
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 10
+	# 		}
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 20
+	# 		}	
+	# 		modifier = {
+	# 			factor = 0.5
+	# 			rubber > 30
+	# 		}			
+	# 	}
+		
+	# 	ai_research_weights = {
+	# 		rubber = -2.0
+	# 	}
+		
+	# 	show_effect_as_desc = yes
+	# }
 	#####################################
-	rubber_processing = {
-
-		on_research_complete = {
-			modify_building_resources = {
-				building = synthetic_refinery
-				resource = rubber
-				amount = 1
-			}
-		}
-
-		path = {
-			leads_to_tech = improved_rubber_processing
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 1.5
-		start_year = 1931
-		
-		folder = {
-			name = industry_folder
-			position = { x = 1 y = 4 }
-		}
-		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_rubber
-		}
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = GER
-					tag = ITA
-				}
-				has_war = yes
-				factor = 15
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 10
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 20
-			}	
-			modifier = {
-				factor = 0.5
-				rubber > 30
-			}			
-			modifier = {
-				factor = 25
-				original_tag = GER	
-				date > "1931.1.1"	
-			}
-		}
-		
-		ai_research_weights = {
-			rubber = -2.0
-		}
-		
-		show_effect_as_desc = yes
-	}
 	
-	improved_rubber_processing = {
-
-		on_research_complete = {
-			modify_building_resources = {
-				building = synthetic_refinery
-				resource = rubber
-				amount = 1
-			}
-		}
-
-		path = {
-			leads_to_tech = advanced_rubber_processing
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 1.5
-		start_year = 1933
-		
-		folder = {
-			name = industry_folder
-			position = { x = 1 y = 6 }
-		}
-		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_rubber
-		}
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = GER
-					tag = ITA
-				}
-				has_war = yes
-				factor = 15
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 10
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 20
-			}	
-			modifier = {
-				factor = 0.5
-				rubber > 30
-			}			
-		}
-		
-		ai_research_weights = {
-			rubber = -2.0
-		}
-		
-		show_effect_as_desc = yes
-	}
-	
-	advanced_rubber_processing = {
-
-		on_research_complete = {
-			modify_building_resources = {
-				building = synthetic_refinery
-				resource = rubber
-				amount = 1
-			}
-		}
-
-		path = {
-			leads_to_tech = modern_rubber_processing
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 1.5
-		start_year = 1935
-		
-		folder = {
-			name = industry_folder
-			position = { x = 1 y = 8 }
-		}
-		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_rubber
-		}
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				OR = {
-					tag = GER
-					tag = ITA
-				}
-				has_war = yes
-				factor = 15
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 10
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 20
-			}	
-			modifier = {
-				factor = 0.5
-				rubber > 30
-			}			
-		}
-		
-		ai_research_weights = {
-			rubber = -2.0
-		}
-		
-		show_effect_as_desc = yes
-	}
-
-	modern_rubber_processing = {
-
-		on_research_complete = {
-			modify_building_resources = {
-				building = synthetic_refinery
-				resource = rubber
-				amount = 1
-			}
-		}
-		
-		research_cost = 1.5
-		start_year = 1937
-		
-		folder = {
-			name = industry_folder
-			position = { x = 1 y = 10 }
-		}
-		
-		categories = {
-			industry
-			synth_resources
-			cat_synth_rubber
-		}
-		
-		ai_will_do = {
-			factor = 0.5
-			modifier = {
-				factor = 0.5
-				rubber > 10
-			}
-			modifier = {
-				factor = 0.5
-				rubber > 20
-			}	
-			modifier = {
-				factor = 0.5
-				rubber > 30
-			}			
-		}
-		
-		ai_research_weights = {
-			rubber = -2.0
-		}
-		
-		show_effect_as_desc = yes
-	}
-	#####################################
-	
-	construction1 = {
-		
+	construction = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 
@@ -1627,12 +2310,20 @@ technologies = {
 			research_cost_coeff = 1
 		}
 		path = {
-			leads_to_tech = excavation1
+			leads_to_tech = excavation
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber
 			research_cost_coeff = 1
 		}
 		
 		research_cost = 2
-		start_year = 1930
+		start_year = 1920
 		categories = {
 			industry
 			construction_tech
@@ -1653,67 +2344,87 @@ technologies = {
 		}
 	}
 
-	excavation1 = {
-		
-		local_resources_factor = 0.10
-		
-		path = {
-			research_cost_coeff = 1
-		}
-		
-		research_cost = 2
-		
-		categories = {
-			industry
-			construction_tech
-			excavation_tech
-		}
-		
+	excavation = {
+		research_cost = 0.4
+
 		folder = {
 			name = industry_folder
-			position = { x = 2 y = 0 }
-		}
-		
-		ai_will_do = {
-			factor = 1
-			
-			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					chromium > 0
-				}
-			}
-			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					chromium > 8
-				}
-			}
+			position = { x = 1 y = 1 }
 		}
 	}
+	synthetic_oil = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 1 }
+		}
+	}
+	synthetic_rubber = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 1 }
+		}
+	}
+
+	# excavation1 = {
+		
+	# 	local_resources_factor = 0.10
+		
+	# 	path = {
+	# 		research_cost_coeff = 1
+	# 	}
+		
+	# 	research_cost = 2
+		
+	# 	categories = {
+	# 		industry
+	# 		construction_tech
+	# 		excavation_tech
+	# 	}
+		
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 2 y = 0 }
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 1
+			
+	# 		modifier = {
+	# 			factor = 5.0
+	# 			OR = {
+	# 				oil > 0
+	# 				aluminium > 0
+	# 				rubber > 0
+	# 				tungsten > 0
+	# 				steel > 0
+	# 				chromium > 0
+	# 			}
+	# 		}
+			
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			OR = {
+	# 				oil > 8
+	# 				aluminium > 8
+	# 				rubber > 8
+	# 				tungsten > 8
+	# 				steel > 8
+	# 				chromium > 8
+	# 			}
+	# 		}
+	# 	}
+	# }
 	
 	construction2 = {
-
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 		
 		path = {
 			leads_to_tech = construction3 
-			research_cost_coeff = 1
-		}		
-		path = {
-			leads_to_tech = excavation2 
 			research_cost_coeff = 1
 		}
 		
@@ -1740,69 +2451,63 @@ technologies = {
 		}
 	}
 
-	excavation2 = {
+	# excavation2 = {
 		
-		local_resources_factor = 0.10
+	# 	local_resources_factor = 0.10
 		
-		path = {
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 2
-		start_year = 1931
+	# 	research_cost = 2
+	# 	start_year = 1931
 		
-		categories = {
-			industry
-			construction_tech
-			excavation_tech
-		}
+	# 	categories = {
+	# 		industry
+	# 		construction_tech
+	# 		excavation_tech
+	# 	}
 
 		
-		folder = {
-			name = industry_folder
-			position = { x = 2 y = 2 }
-		}
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 2 y = 2 }
+	# 	}
 		
-		ai_will_do = {
-			factor = 1
+	# 	ai_will_do = {
+	# 		factor = 1
 			
-			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					chromium > 0
-				}
-			}
+	# 		modifier = {
+	# 			factor = 5.0
+	# 			OR = {
+	# 				oil > 0
+	# 				aluminium > 0
+	# 				rubber > 0
+	# 				tungsten > 0
+	# 				steel > 0
+	# 				chromium > 0
+	# 			}
+	# 		}
 			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					chromium > 8
-				}
-			}
-		}
-	}	
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			OR = {
+	# 				oil > 8
+	# 				aluminium > 8
+	# 				rubber > 8
+	# 				tungsten > 8
+	# 				steel > 8
+	# 				chromium > 8
+	# 			}
+	# 		}
+	# 	}
+	# }	
 	
 	construction3 = {
-
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 		path = {
 			leads_to_tech = construction4 
-			research_cost_coeff = 1
-		}
-				
-		path = {
-			leads_to_tech = excavation3
 			research_cost_coeff = 1
 		}
 		
@@ -1840,59 +2545,58 @@ technologies = {
 	}
 
 
-	excavation3 = {
+	# excavation3 = {
 		
-		local_resources_factor = 0.10
+	# 	local_resources_factor = 0.10
 		
-		path = {
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 2
-		start_year = 1933
+	# 	research_cost = 2
+	# 	start_year = 1933
 		
-		categories = {
-			industry
-			construction_tech
-			excavation_tech
-		}
+	# 	categories = {
+	# 		industry
+	# 		construction_tech
+	# 		excavation_tech
+	# 	}
 		
-		folder = {
-			name = industry_folder
-			position = { x = 2 y = 4 }
-		}
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 2 y = 4 }
+	# 	}
 		
-		ai_will_do = {
-			factor = 1
+	# 	ai_will_do = {
+	# 		factor = 1
 			
-			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					chromium > 0
-				}
-			}
+	# 		modifier = {
+	# 			factor = 5.0
+	# 			OR = {
+	# 				oil > 0
+	# 				aluminium > 0
+	# 				rubber > 0
+	# 				tungsten > 0
+	# 				steel > 0
+	# 				chromium > 0
+	# 			}
+	# 		}
 			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					chromium > 8
-				}
-			}
-		}
-	}		
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			OR = {
+	# 				oil > 8
+	# 				aluminium > 8
+	# 				rubber > 8
+	# 				tungsten > 8
+	# 				steel > 8
+	# 				chromium > 8
+	# 			}
+	# 		}
+	# 	}
+	# }		
 	
 	construction4 = {
-
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 
@@ -1905,10 +2609,6 @@ technologies = {
 		
 		path = {
 			leads_to_tech = construction5 
-			research_cost_coeff = 1
-		}
-		path = {
-			leads_to_tech = excavation4
 			research_cost_coeff = 1
 		}
 		
@@ -1935,64 +2635,63 @@ technologies = {
 		}
 	}
 
-	excavation4 = {
+	# excavation4 = {
 		
-		local_resources_factor = 0.10
+	# 	local_resources_factor = 0.10
 		
-		path = {
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		research_cost_coeff = 1
+	# 	}
 		
-		research_cost = 2
-		start_year = 1935
+	# 	research_cost = 2
+	# 	start_year = 1935
 		
-		categories = {
-			industry
-			construction_tech
-			excavation_tech
-		}
+	# 	categories = {
+	# 		industry
+	# 		construction_tech
+	# 		excavation_tech
+	# 	}
 		
-		folder = {
-			name = industry_folder
-			position = { x = 2 y = 6 }
-		}
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 2 y = 6 }
+	# 	}
 		
-		ai_will_do = {
-			factor = 1
+	# 	ai_will_do = {
+	# 		factor = 1
 			
-			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					chromium > 0
-				}
-			}
+	# 		modifier = {
+	# 			factor = 5.0
+	# 			OR = {
+	# 				oil > 0
+	# 				aluminium > 0
+	# 				rubber > 0
+	# 				tungsten > 0
+	# 				steel > 0
+	# 				chromium > 0
+	# 			}
+	# 		}
 			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					chromium > 8
-				}
-			}
-		}
-	}			
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			OR = {
+	# 				oil > 8
+	# 				aluminium > 8
+	# 				rubber > 8
+	# 				tungsten > 8
+	# 				steel > 8
+	# 				chromium > 8
+	# 			}
+	# 		}
+	# 	}
+	# }			
 	
 	construction5 = {
-
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 		
 		path = {
-			leads_to_tech = excavation5
+			leads_to_tech = construction6
 			research_cost_coeff = 1
 		}
 
@@ -2021,54 +2720,177 @@ technologies = {
 	}
 
 
-	excavation5 = {
+	# excavation5 = {
 		
-		local_resources_factor = 0.10
+	# 	local_resources_factor = 0.10
+		
+	# 	path = {
+	# 		research_cost_coeff = 1
+	# 	}
+		
+	# 	research_cost = 2
+	# 	start_year = 1937
+		
+	# 	categories = {
+	# 		industry
+	# 		construction_tech
+	# 		excavation_tech
+	# 	}
+		
+	# 	folder = {
+	# 		name = industry_folder
+	# 		position = { x = 2 y = 8 }
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 2
+			
+	# 		modifier = {
+	# 			factor = 5.0
+	# 			OR = {
+	# 				oil > 0
+	# 				aluminium > 0
+	# 				rubber > 0
+	# 				tungsten > 0
+	# 				steel > 0
+	# 				chromium > 0
+	# 			}
+	# 		}
+			
+	# 		modifier = {
+	# 			factor = 1.5
+	# 			OR = {
+	# 				oil > 8
+	# 				aluminium > 8
+	# 				rubber > 8
+	# 				tungsten > 8
+	# 				steel > 8
+	# 				chromium > 8
+	# 			}
+	# 		}
+	# 	}
+	# }
+	
+	construction6 = {
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
 		
 		path = {
+			leads_to_tech = construction7
 			research_cost_coeff = 1
 		}
 		
 		research_cost = 2
-		start_year = 1937
+		start_year = 1939
 		
 		categories = {
 			industry
 			construction_tech
-			excavation_tech
 		}
 		
 		folder = {
 			name = industry_folder
-			position = { x = 2 y = 8 }
+			position = { x = 0 y = 10 }
 		}
 		
 		ai_will_do = {
-			factor = 2
+			factor = 4
 			
 			modifier = {
-				factor = 5.0
-				OR = {
-					oil > 0
-					aluminium > 0
-					rubber > 0
-					tungsten > 0
-					steel > 0
-					chromium > 0
-				}
-			}
-			
-			modifier = {
-				factor = 1.5
-				OR = {
-					oil > 8
-					aluminium > 8
-					rubber > 8
-					tungsten > 8
-					steel > 8
-					chromium > 8
-				}
+				factor = 10
+				date > "1939.1.1"
 			}
 		}
-	}			
+	}
+
+	construction7 = {
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+		
+		path = {
+			leads_to_tech = construction8
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1941
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 12 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "1941.1.1"
+			}
+		}
+	}
+
+	construction8 = {
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+		
+		path = {
+			leads_to_tech = construction9
+			research_cost_coeff = 1
+		}
+		
+		research_cost = 2
+		start_year = 1943
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 14 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "1943.1.1"
+			}
+		}
+	}
+
+	construction9 = {
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+		
+		research_cost = 2
+		start_year = 1945
+		
+		categories = {
+			industry
+			construction_tech
+		}
+		
+		folder = {
+			name = industry_folder
+			position = { x = 0 y = 16 }
+		}
+		
+		ai_will_do = {
+			factor = 4
+			
+			modifier = {
+				factor = 10
+				date > "1945.1.1"
+			}
+		}
+	}
 }

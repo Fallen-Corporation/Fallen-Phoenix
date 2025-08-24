@@ -2634,7 +2634,6 @@ guiTypes = {
 			}
 		}
 
-
 		containerWindowType = {
 			name = "bba_air_techs_folder"
 			position = { x=0 y=47 }
@@ -3023,34 +3022,21 @@ guiTypes = {
 					orientation = upper_left
 
 					instantTextBoxType = {
-						name = "industry_year2"
-						position = { x = 0 y = 140 }
+						name = "industry_year"
+						position = { x = 0 y = 140 } # 140
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1930"
+						text = "1920"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
 						Orientation = "UPPER_LEFT"
 					}
 
-					# instantTextBoxType = {
-					# 	name = "industry_year3"
-					# 	position = { x = 0 y = 280 }
-					# 	textureFile = ""
-					# 	font = "hoi_36header"
-					# 	borderSize = {x = 0 y = 4}
-					# 	text = "1929"
-					# 	maxWidth = 130
-					# 	maxHeight = 32
-					# 	format = left
-					# 	Orientation = "UPPER_LEFT"
-					# }
-
 					instantTextBoxType = {
-						name = "industry_year4"
-						position = { x = 0 y = 420 }
+						name = "industry_year2"
+						position = { x = 0 y = 280 } # 140
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3062,8 +3048,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "industry_year5"
-						position = { x = 0 y = 560 }
+						name = "industry_year3"
+						position = { x = 0 y = 420 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3075,8 +3061,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "industry_year6"
-						position = { x = 0 y = 700 }
+						name = "industry_year4"
+						position = { x = 0 y = 560 } # 420
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3088,8 +3074,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "industry_year7"
-						position = { x = 0 y = 840 }
+						name = "industry_year5"
+						position = { x = 0 y = 700 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3100,19 +3086,57 @@ guiTypes = {
 						Orientation = "UPPER_LEFT"
 					}
 
-					# instantTextBoxType = {
-					# 	name = "industry_year8"
-					# 	position = { x = 0 y = 980 }
-					# 	textureFile = ""
-					# 	font = "hoi_36header"
-					# 	borderSize = {x = 0 y = 4}
-					# 	text = "1937"
-					# 	maxWidth = 130
-					# 	maxHeight = 32
-					# 	format = left
-					# 	Orientation = "UPPER_LEFT"
-					# }
+					instantTextBoxType = {
+						name = "industry_year6"
+						position = { x = 0 y = 840 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1939"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
 
+					instantTextBoxType = {
+						name = "industry_year7"
+						position = { x = 0 y = 980 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1941"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "industry_year8"
+						position = { x = 0 y = 1120 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1943"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "industry_year9"
+						position = { x = 0 y = 1260 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1945"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
 				}
 
 				containerWindowType = {
@@ -3122,34 +3146,21 @@ guiTypes = {
 					orientation = upper_right
 
 					instantTextBoxType = {
-						name = "industry_year2"
-						position = { x = 0 y = 140 }
+						name = "industry_year"
+						position = { x = 0 y = 140 } # 140
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
-						text = "1930"
+						text = "1920"
 						maxWidth = 130
 						maxHeight = 32
 						format = left
 						Orientation = "UPPER_LEFT"
 					}
 
-					# instantTextBoxType = {
-					# 	name = "industry_year3"
-					# 	position = { x = 0 y = 280 }
-					# 	textureFile = ""
-					# 	font = "hoi_36header"
-					# 	borderSize = {x = 0 y = 4}
-					# 	text = "1929"
-					# 	maxWidth = 130
-					# 	maxHeight = 32
-					# 	format = left
-					# 	Orientation = "UPPER_LEFT"
-					# }
-
 					instantTextBoxType = {
-						name = "industry_year4"
-						position = { x = 0 y = 420 }
+						name = "industry_year2"
+						position = { x = 0 y = 280 } # 140
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3161,8 +3172,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "industry_year5"
-						position = { x = 0 y = 560 }
+						name = "industry_year3"
+						position = { x = 0 y = 420 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3174,8 +3185,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "industry_year6"
-						position = { x = 0 y = 700 }
+						name = "industry_year4"
+						position = { x = 0 y = 560 } # 420
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3187,8 +3198,8 @@ guiTypes = {
 					}
 
 					instantTextBoxType = {
-						name = "industry_year7"
-						position = { x = 0 y = 840 }
+						name = "industry_year5"
+						position = { x = 0 y = 700 }
 						textureFile = ""
 						font = "hoi_36header"
 						borderSize = {x = 0 y = 4}
@@ -3199,114 +3210,163 @@ guiTypes = {
 						Orientation = "UPPER_LEFT"
 					}
 
-					# instantTextBoxType = {
-					# 	name = "industry_year8"
-					# 	position = { x = 0 y = 980 }
-					# 	textureFile = ""
-					# 	font = "hoi_36header"
-					# 	borderSize = {x = 0 y = 4}
-					# 	text = "1937"
-					# 	maxWidth = 130
-					# 	maxHeight = 32
-					# 	format = left
-					# 	Orientation = "UPPER_LEFT"
-					# }
+					instantTextBoxType = {
+						name = "industry_year6"
+						position = { x = 0 y = 840 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1939"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "industry_year7"
+						position = { x = 0 y = 980 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1941"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "industry_year8"
+						position = { x = 0 y = 1120 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1943"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
+
+					instantTextBoxType = {
+						name = "industry_year9"
+						position = { x = 0 y = 1260 }
+						textureFile = ""
+						font = "hoi_36header"
+						borderSize = {x = 0 y = 4}
+						text = "1945"
+						maxWidth = 130
+						maxHeight = 32
+						format = left
+						Orientation = "UPPER_LEFT"
+					}
 				}
 			}
 
+			instantTextBoxType = {
+				name = "industry_subtitle"
+				position = { x = 752 y = 115 }
+				textureFile = ""
+				font = "hoi_22tech"
+				borderSize = {x = 0 y = 4}
+				text = "INDUSTRY_TITLE"
+				maxWidth = 200
+				maxHeight = 62
+				format = center
+				Orientation = "UPPER_LEFT"
+			}
 
+			instantTextBoxType = {
+				name = "industry_subtitle_production"
+				position = { x = 260 y = 115  }
+				textureFile = ""
+				font = "hoi_22tech"
+				borderSize = {x = 0 y = 4}
+				text = "INDUSTRY_TITLE_PRODUCTION"
+				maxWidth = 200
+				maxHeight = 62
+				format = center
+				Orientation = "UPPER_LEFT"
+			}
 
-				instantTextBoxType = {
-					name = "industry_subtitle"
-					position = { x = 610 y = 210 }
-					textureFile = ""
-					font = "hoi_22tech"
-					borderSize = {x = 0 y = 4}
-					text = "INDUSTRY_TITLE"
-					maxWidth = 200
-					maxHeight = 62
-					format = center
-					Orientation = "UPPER_LEFT"
-				}
-
-				instantTextBoxType = {
-					name = "industry_subtitle_production"
-					position = { x = 260 y = 115  }
-					textureFile = ""
-					font = "hoi_22tech"
-					borderSize = {x = 0 y = 4}
-					text = "INDUSTRY_TITLE_PRODUCTION"
-					maxWidth = 200
-					maxHeight = 62
-					format = center
-					Orientation = "UPPER_LEFT"
-				}
-
-				instantTextBoxType = {
-					name = "industry_subtitle_synthetic_oil"
-					position = { x = 1308 y = 115  }
-					textureFile = ""
-					font = "hoi_22tech"
-					borderSize = {x = 0 y = 4}
-					text = "INDUSTRY_TITLE_OIL"
-					maxWidth = 150
-					maxHeight = 62
-					format = center
-					Orientation = "UPPER_LEFT"
-				}
-
-				instantTextBoxType = {
-					name = "industry_subtitle_construction"
-					position = { x = 871 y = 255  }
-					textureFile = ""
-					font = "hoi_22tech"
-					borderSize = {x = 0 y = 4}
-					text = "INDUSTRY_TITLE_CONSTRUCTION"
-					maxWidth = 250
-					maxHeight = 62
-					format = center
-					Orientation = "UPPER_LEFT"
-				}
+			instantTextBoxType = {
+				name = "industry_subtitle_construction"
+				position = { x = 471 y = 115  }
+				textureFile = ""
+				font = "hoi_22tech"
+				borderSize = {x = 0 y = 4}
+				text = "INDUSTRY_TITLE_CONSTRUCTION"
+				maxWidth = 250
+				maxHeight = 62
+				format = center
+				Orientation = "UPPER_LEFT"
+			}
 
 			gridboxtype = {
-				name = "basic_machine_tools_tree"
-				position = { x = 100 y = 172 }
+				name = "gw_machine_tooling_tree"
+				position = { x = 30 y = 172 }
 				size = { width = 520 height = 800 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
-			iconType = {
-				name = "highlight_industry_1"
-				spriteType = "GFX_tutorial_research_small_item_icon_glow"
-				position = { x=320 y=172}
-				hide = yes
-				alwaystransparent = yes
-			}
+			# iconType = {
+			# 	name = "highlight_industry_1"
+			# 	spriteType = "GFX_tutorial_research_small_item_icon_glow"
+			# 	position = { x=320 y=172}
+			# 	hide = yes
+			# 	alwaystransparent = yes
+			# }
 
 			gridboxtype = {
-				name = "fuel_silos_tree"
-				position = { x = 1250 y = 172 }
-				size = { width =72 height = 650 }
-				slotsize = { width = 70 height = 70 }
-				format = "UP"
-			}
-
-			gridboxtype = {
-				name = "construction1_tree"
-				position = { x = 894 y = 312 }
+				name = "construction_tree"
+				position = { x = 464 y = 172 } # 1250
 				size = { width = 72 height = 650 }
 				slotsize = { width = 70 height = 70 }
 				format = "UP"
 			}
 
-			iconType = {
-				name = "highlight_industry_2"
-				spriteType = "GFX_tutorial_research_small_item_icon_glow"
-				position = { x=890 y=312}
-				hide = yes
-				alwaystransparent = yes
+			gridboxtype = {
+				name = "decentralized_industry_tree"
+				position = { x = 814 y = 172 }
+				size = { width = 72 height = 650 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
 			}
+
+			gridboxtype = {
+				name = "centralized_industry_tree"
+				position = { x = 814 y = 172 }
+				size = { width = 72 height = 650 }
+				slotsize = { width = 70 height = 70 }
+				format = "UP"
+			}
+
+			containerWindowType = {
+				name = "cd_industry_xor"
+				position = { x = 962 y = 182 } # x = x of centralized_industry_tree + 148
+				size = { width = 60 height = 60 }
+				
+				iconType = {
+					name = "cd_industry_xor_left"
+					position = { x = 0 y = 0 }
+					spriteType = "GFX_techtree_xor_left"
+				}
+				iconType = {
+					name = "cd_industry_xor_right"
+					position = { x = 0 y = 0 }
+					spriteType = "GFX_techtree_xor_right"
+				}
+			}
+
+			# iconType = {
+			# 	name = "highlight_industry_2"
+			# 	spriteType = "GFX_tutorial_research_small_item_icon_glow"
+			# 	position = { x=890 y=312}
+			# 	hide = yes
+			# 	alwaystransparent = yes
+			# }
 		}
 
 		containerWindowType = {
