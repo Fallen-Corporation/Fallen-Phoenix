@@ -309,7 +309,7 @@ country_event = {
 		set_country_flag = CAN_event_6b
 		trigger = {}
 		
-		add_political_power =-100
+		add_political_power = 50
 		every_owned_state = {
 			limit = { is_core_of = USA }
 			add_resistance = 50
