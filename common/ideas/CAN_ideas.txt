@@ -19,6 +19,9 @@ ideas = {
 			
 			removal_cost = -1
 			
+			on_add = { set_country_flag = cannot_change_economy_law }
+			on_remove = { clr_country_flag = cannot_change_economy_law }
+			
 			modifier = {
 				consumer_goods_factor = 0.35
 				industrial_capacity_factory = -0.15
@@ -118,9 +121,8 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				monthly_population = 0.15
-				research_speed_factor = 0.15
-				recruitable_population = 0.02
+				political_power_factor = 0.3
+				consumer_goods_factor = -0.05
 			}
 		}
 		CAN_refugees_of_terror_5b = {

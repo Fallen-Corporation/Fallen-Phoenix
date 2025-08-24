@@ -55,6 +55,21 @@ set_stability = 0.8
 set_war_support = 0.1
 
 recruit_character = CAN_W_L_Mackenzie_King
+recruit_character = CAN_Ernest_Lapointe
+recruit_character = CAN_Charles_Dunning
+recruit_character = CAN_Raoul_Dandurand
+recruit_character = CAN_Lucien_Cannon
+recruit_character = CAN_James_Malcolm
+recruit_character = CAN_Paul_Joseph_Martin
+recruit_character = CAN_Hugh_Guthrie
+recruit_character = CAN_Henry_Stevens
+recruit_character = CAN_Robert_Manion
+recruit_character = CAN_Edgar_Rhodes
+recruit_character = CAN_Gordon_Ferguson
+recruit_character = CAN_Arthur_Meighen
+
+set_country_flag = cannot_change_economy_law
+
 set_politics = {
 	ruling_party = liberal_democracy
 	last_election = "1926.9.14"

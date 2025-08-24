@@ -224,6 +224,10 @@ country_event = {
 			remove_idea = CAN_refugees_of_terror
 			add_idea = CAN_locked_nation
 		}
+		add_popularity = {
+			ideology = conservative_democracy
+			popularity = 0.06
+		}
 
 		ai_chance = {
 			base = 10

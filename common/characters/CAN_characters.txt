@@ -1,0 +1,195 @@
+characters = {
+	CAN_W_L_Mackenzie_King = {
+		name = CAN_W_L_Mackenzie_King
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/CAN_W_L_Mackenzie_King.png"
+			}
+		}
+		country_leader = {
+			ideology = liberal_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+
+	CAN_Ernest_Lapointe = {
+		name = CAN_Ernest_Lapointe
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Ernest_Lapointe.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Ernest_Lapointe_idea
+			traits = { CAN_minister_of_justice }
+			available = { has_country_flag = CAN_liberal_democracy_victory }
+		}
+	}
+
+	CAN_Charles_Dunning = {
+		name = CAN_Charles_Dunning
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Charles_Dunning.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Charles_Dunning_idea
+			traits = { CAN_minister_of_finance }
+			available = { has_country_flag = CAN_liberal_democracy_victory }
+		}
+	}
+
+	CAN_Raoul_Dandurand = {
+		name = CAN_Raoul_Dandurand
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Raoul_Dandurand.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Raoul_Dandurand_idea
+			traits = { CAN_party_strategist }
+			available = { has_country_flag = CAN_liberal_democracy_victory }
+		}
+	}
+
+	CAN_Lucien_Cannon = {
+		name = CAN_Lucien_Cannon
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Lucien_Cannon.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Lucien_Cannon_idea
+			traits = { CAN_soliticor_general_of_canada }
+			available = { has_country_flag = CAN_liberal_democracy_victory }
+		}
+	}
+
+	CAN_James_Malcolm = {
+		name = CAN_James_Malcolm
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_James_Malcolm.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_James_Malcolm_idea
+			traits = { CAN_minister_of_trade }
+			available = { has_country_flag = CAN_liberal_democracy_victory }
+		}
+	}
+
+	CAN_Paul_Joseph_Martin = {
+		name = CAN_Paul_Joseph_Martin
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Paul_Joseph_Martin.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Paul_Joseph_Martin_idea
+			traits = { CAN_upcoming_liberal }
+			available = { has_country_flag = CAN_liberal_democracy_victory }
+		}
+	}
+
+	CAN_Hugh_Guthrie = {
+		name = CAN_Hugh_Guthrie
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Hugh_Guthrie.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Hugh_Guthrie_idea
+			traits = { CAN_walker_of_two_sides }
+			available = { has_country_flag = CAN_conservative_democracy_victory }
+		}
+	}
+
+	CAN_Henry_Stevens = {
+		name = CAN_Henry_Stevens
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Henry_Stevens.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Henry_Stevens_idea
+			traits = { CAN_hardline_tariff_maker }
+			available = { has_country_flag = CAN_conservative_democracy_victory }
+		}
+	}
+
+	CAN_Robert_Manion = {
+		name = CAN_Robert_Manion
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Robert_Manion.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Robert_Manion_idea
+			traits = { CAN_man_of_the_soldiers }
+			available = { has_country_flag = CAN_conservative_democracy_victory }
+		}
+	}
+
+	CAN_Edgar_Rhodes = {
+		name = CAN_Edgar_Rhodes
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Edgar_Rhodes.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Edgar_Rhodes_idea
+			traits = { CAN_minister_of_finance }
+			available = { has_country_flag = CAN_conservative_democracy_victory }
+		}
+	}
+
+	CAN_Gordon_Ferguson = {
+		name = CAN_Gordon_Ferguson
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Gordon_Ferguson.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Gordon_Ferguson_idea
+			traits = { CAN_minister_of_agriculture }
+			available = { has_country_flag = CAN_conservative_democracy_victory }
+		}
+	}
+
+	CAN_Arthur_Meighen = {
+		name = CAN_Arthur_Meighen
+		portraits = {
+			civilian = {
+				small = "gfx/characters/CAN/CAN_Arthur_Meighen.png"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CAN_Arthur_Meighen_idea
+			traits = { CAN_old_style_conservative }
+			available = { has_country_flag = CAN_conservative_democracy_victory }
+		}
+	}
+}

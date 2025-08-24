@@ -165,7 +165,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			country_event = canada_event.5
+			#country_event = canada_event.5 #TODO election results
 		}
 	}
 	focus = {
@@ -343,14 +343,14 @@ focus_tree = {
 					limit = { 
 						any_country = {
 							original_tag = AST
-							#is_my_canada = yes #TODO find out what this condition is
+							#is_my_ast = yes #TODO find out what this condition is
 							has_civil_war = yes
 						}
 					}
 					every_country = {
 						limit = {
 							original_tag = AST
-							#is_my_canada = no
+							#is_my_ast = no
 						}
 						CAN = {
 							declare_war_on = {
@@ -359,6 +359,15 @@ focus_tree = {
 							}
 						}
 						country_event = canada_event.8
+					}
+					hidden_effect = {
+						every_country = {
+							limit = {
+								original_tag = AST
+								#is_my_ast = yes
+							}
+							load_oob = CAN_AST_civil_war
+						}
 					}
 				}
 			}
