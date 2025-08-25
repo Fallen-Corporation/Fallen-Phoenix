@@ -10,7 +10,7 @@ state={
 		owner = INR
 		add_core_of = INR
 		victory_points = {
-			12137 1
+			12137 20
 		}
 		buildings = {
 			infrastructure = 3 #was: 5

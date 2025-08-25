@@ -1,0 +1,65 @@
+
+RSS_hate_the_other_2 = {
+	allowed = {
+		original_tag = RSS
+		CPS = { exists = yes }
+		CIR = { exists = yes }
+	}
+	ai_strategy = {
+		type = front_control
+		tag = CPS
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_control
+		tag = CIR
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+}
+CPS_hate_the_other_2 = {
+	allowed = {
+		original_tag = CPS
+		RSS = { exists = yes }
+		CIR = { exists = yes }
+	}
+	ai_strategy = {
+		type = front_control
+		tag = RSS
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_control
+		tag = CIR
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+}
+
+CIR_hate_the_other_2 = {
+	allowed = {
+		original_tag = CIR
+		RSS = { exists = yes }
+		CPS = { exists = yes }
+	}
+	ai_strategy = {
+		type = front_control
+		tag = RSS
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_control
+		tag = CPS
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+}

@@ -2,7 +2,24 @@ ideas = {
 
 	
 	country = {
+		Armestice = {
 
+			picture = FIN_patriotic_peoples_movement
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_speed_factor = -1
+			}
+		}
 		Preparing_The_Northern_War = {
 
 			picture = FIN_patriotic_peoples_movement
@@ -21,6 +38,29 @@ ideas = {
 				conscription = 0.1
 				industrial_capacity_factory = 2
 				mobilization_speed = 2
+			}
+		}
+		Indian_Civil_War = {
+
+			picture = FIN_patriotic_peoples_movement
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				ai_focus_aggressive_factor = 1
+				ai_focus_defense_factor = -1
+				breakthrough_factor = 0.40
+				army_attack_factor = 0.40
+				army_speed_factor = 0.40
+				river_crossing_factor = -1
 			}
 		}
 		The_Northern_War = {

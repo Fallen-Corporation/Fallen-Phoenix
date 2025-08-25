@@ -1,13 +1,74 @@
-capital = 426
-
+capital = 427
+starting_train_buffer = 2
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_recon = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_military_police = 1
+	tech_mountaineers = 1
+	basic_train = 1
+	motorised_infantry = 1
+	paratroopers = 1
+	gw_artillery = 1
+	mass_assault = 1
+	fleet_in_being = 1
 }
-
+if = {
+	limit = {
+		NOT = { has_dlc = "No Step Back" }
+	}
+	set_technology = {
+		gwtank = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	set_technology = {
+		gwtank_chassis = 1
+		armor_tech_1 = 1
+		engine_tech_1 = 1
+	}
+}
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	create_equipment_variant = {
+		name = "Scrap Tank"
+		type = light_tank_chassis_0
+		parent_version = 0
+		modules = {
+			main_armament_slot = tank_heavy_machine_gun
+			turret_type_slot = tank_light_one_man_tank_turret
+			suspension_type_slot = tank_bogie_suspension
+			armor_type_slot = tank_riveted_armor
+			engine_type_slot = tank_gasoline_engine
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 1
+			tank_nsb_armor_upgrade = 2
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = light_tank_chassis_0
+		amount = 56
+		variant_name = "Scrap Tank"
+	}
+}
+oob = "RSS_1930"
 set_convoys = 20
-
-
+add_timed_idea = {
+    idea = Armestice
+    days = 25
+}
+add_ideas = {
+	Indian_Civil_War
+}
 recruit_character = RSS_K_B_Hedgewar
 recruit_character = RSS_Golwakar
 
@@ -29,15 +90,15 @@ every_state = {
 }
 
 set_politics = {
-	ruling_party = extreme_nationalism
+	ruling_party = national_socialism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	national_socialism = 15
-	extreme_nationalism = 75
+	national_socialism = 75
+	extreme_nationalism = 15
 	despotism = 5
 	authoritarian_democracy = 5
 	conservative_democracy = 0
