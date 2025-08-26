@@ -1,5 +1,3 @@
-
-	
 RSS_hate_the_other_CPS = {
 	enable = {
 		original_tag = RSS
@@ -12,7 +10,11 @@ RSS_hate_the_other_CPS = {
 		tag = CPS
 		ordertype = front
 		execution_type = rush
-		manual_attack = no
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = ignore_army_incompetence
+		value = 100
 	}
 }
 RSS_hate_the_other_CIR = {
@@ -27,7 +29,11 @@ RSS_hate_the_other_CIR = {
 		tag = CIR
 		ordertype = front
 		execution_type = rush
-		manual_attack = no
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = ignore_army_incompetence
+		value = 100
 	}
 }
 	
@@ -43,7 +49,11 @@ CPS_hate_the_other_RSS = {
 		tag = RSS
 		ordertype = front
 		execution_type = rush
-		manual_attack = no
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = ignore_army_incompetence
+		value = 100
 	}
 }
 CPS_hate_the_other_CIR = {
@@ -58,7 +68,11 @@ CPS_hate_the_other_CIR = {
 		tag = CIR
 		ordertype = front
 		execution_type = rush
-		manual_attack = no
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = ignore_army_incompetence
+		value = 100
 	}
 }
 CIR_hate_the_other_RSS = {
@@ -72,7 +86,11 @@ CIR_hate_the_other_RSS = {
 		tag = RSS
 		ordertype = front
 		execution_type = rush
-		manual_attack = no
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = ignore_army_incompetence
+		value = 100
 	}
 }
 CIR_hate_the_other_CPS = {
@@ -86,7 +104,11 @@ CIR_hate_the_other_CPS = {
 		tag = CPS
 		ordertype = front
 		execution_type = rush
-		manual_attack = no
+		manual_attack = yes
+	}
+	ai_strategy = {
+		type = ignore_army_incompetence
+		value = 100
 	}
 }
 

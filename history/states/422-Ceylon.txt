@@ -14,7 +14,7 @@ state=
 		add_core_of = CIR
 		owner = CIR
 		victory_points = {
-			10201 3 
+			10201 1
 		}
 		buildings = {
 			infrastructure = 2

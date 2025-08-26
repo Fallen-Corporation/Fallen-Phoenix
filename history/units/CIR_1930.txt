@@ -53,19 +53,13 @@ units = {
 		start_experience_factor = 0.1
 		start_equipment_factor = 1
 	}
-	division= {
-		location = 12146
-		division_template = "Armored-Division"
-		start_experience_factor = 0.1
-		start_equipment_factor = 1
-	}
-	division= {
-		location = 12146
-		division_template = "Armored-Division"
-		start_experience_factor = 0.1
-		start_equipment_factor = 1
-	}
 	
+	division= {
+		location = 12146
+		division_template = "Infantry Division"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
 	division= {
 		location = 12146
 		division_template = "Infantry Division"

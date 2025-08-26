@@ -119,6 +119,7 @@ country_event = {
 				type = annex_everything
 			}
 			CIR = { remove_ideas = Indian_Civil_War }
+			CIR = { remove_ideas = this_side_needs_to_fucking_win }
 		}
 		if = {
 			limit = {
@@ -129,6 +130,7 @@ country_event = {
 				type = annex_everything
 			}
 			RSS = { remove_ideas = Indian_Civil_War }
+			RSS = { remove_ideas = this_side_needs_to_fucking_win }
 		}
 		if = {
 			limit = {
@@ -139,6 +141,21 @@ country_event = {
 				type = annex_everything
 			}
 			CPS = { remove_ideas = Indian_Civil_War }
+			CPS = { remove_ideas = this_side_needs_to_fucking_win }
+		}
+		if = {
+			limit = {
+				INR = { is_ai = yes }
+				427 = { controller = { is_ai = yes } }
+			}
+			random_list = {  # decides who in india fucking wins
+				1 = {
+					INR = { add_ideas = this_side_needs_to_fucking_win }
+				}
+				1 = {
+					427 = { controller = { add_ideas = this_side_needs_to_fucking_win } }
+				}
+			}
 		}
 	}
 }

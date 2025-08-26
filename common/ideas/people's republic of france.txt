@@ -17,17 +17,17 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				weekly_manpower = 1000
+				weekly_manpower = 450
 				military_factory_donations = 5
-				dockyard_donations = 5
-				army_attack_factor = 0.1 
+				dockyard_donations = 2
+				army_attack_factor = 0.05
 				naval_invasion_prep_speed = 0.33
 				naval_invasion_capacity = 5
 			}
 			targeted_modifier = {
 				tag = FRA
-				attack_bonus_against = 0.2
-				defense_bonus_against = 0.2
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
 			}
 		}
 		
