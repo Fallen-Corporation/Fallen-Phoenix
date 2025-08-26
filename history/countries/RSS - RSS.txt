@@ -34,6 +34,13 @@ if = {
 		engine_tech_1 = 1
 	}
 }
+SOV = {
+	add_ai_strategy= {
+		type = send_volunteers_desire
+		id = "RSS"
+		value = 20000
+	}
+}
 if = {
 	limit = {
 		has_dlc = "No Step Back"
@@ -62,10 +69,7 @@ if = {
 }
 oob = "RSS_1930"
 set_convoys = 20
-add_timed_idea = {
-    idea = Armestice
-    days = 25
-}
+
 add_ideas = {
 	Indian_Civil_War
 }

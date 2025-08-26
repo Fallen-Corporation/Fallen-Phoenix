@@ -1,0 +1,144 @@
+﻿
+
+add_namespace = India
+
+country_event = {
+	id = India.1
+	title = India.1.t
+	desc = India.1.d
+	picture = GFX_report_event_FIN_helsinki_bombed
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = India.1.a
+		transfer_state = 1132
+		transfer_state = 431
+		1132 = {
+			add_compliance = 25
+		}
+		431 = {
+			add_compliance = 25
+		}
+	}
+}
+
+country_event = {
+	id = India.2
+	title = India.2.t
+	desc = India.2.d
+	picture = GFX_report_event_FIN_helsinki_bombed
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = India.2.a
+		transfer_state = 1131
+		transfer_state = 430
+		transfer_state = 1125
+		transfer_state = 1129
+		1131 = {
+			add_compliance = 25
+		}
+		430 = {
+			add_compliance = 25
+		}
+		1125 = {
+			add_compliance = 25
+		}
+		1129 = {
+			add_compliance = 25
+		}
+	}
+}
+
+country_event = {
+	id = India.3
+	title = India.3.t
+	desc = India.3.d
+	picture = GFX_report_event_FIN_helsinki_bombed
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = India.3.a
+		transfer_state = 434
+		transfer_state = 432
+		434 = {
+			add_compliance = 25
+		}
+		432 = {
+			add_compliance = 25
+		}
+	}
+}
+
+country_event = {
+	id = India.4
+	title = India.4.t
+	desc = India.4.d
+	picture = GFX_report_event_FIN_helsinki_bombed
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = India.4.a
+		annex_country = {
+			target = BNG
+			transfer_troops = yes
+		}
+		1128 = {
+			add_compliance = 25
+		}
+		1126 = {
+			add_compliance = 25
+		}
+		1130 = {
+			add_compliance = 25
+		}
+		
+	}
+}
+
+country_event = {
+	id = India.5
+	title = India.5.t
+	desc = India.5.d
+	picture = GFX_report_event_FIN_helsinki_bombed
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = India.5.a
+		if = {
+			limit = {
+				CIR = { exists = yes }
+			}
+			declare_war_on = {
+				target = CIR
+				type = annex_everything
+			}
+			CIR = { remove_ideas = Indian_Civil_War }
+		}
+		if = {
+			limit = {
+				RSS = { exists = yes }
+			}
+			declare_war_on = {
+				target = RSS
+				type = annex_everything
+			}
+			RSS = { remove_ideas = Indian_Civil_War }
+		}
+		if = {
+			limit = {
+				CPS = { exists = yes }
+			}
+			declare_war_on = {
+				target = CPS
+				type = annex_everything
+			}
+			CPS = { remove_ideas = Indian_Civil_War }
+		}
+	}
+}

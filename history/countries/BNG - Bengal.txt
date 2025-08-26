@@ -8,7 +8,7 @@ set_technology = {
 
 set_convoys = 20
 
-
+oob = "BNG_1930"
 recruit_character = BNG_leader_Sam_Manekshaw
 recruit_character = BNG_Savriti_Devi
 

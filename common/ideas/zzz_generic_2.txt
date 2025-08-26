@@ -57,10 +57,11 @@ ideas = {
 			modifier = {
 				ai_focus_aggressive_factor = 1
 				ai_focus_defense_factor = -1
-				breakthrough_factor = 0.40
-				army_attack_factor = 0.40
-				army_speed_factor = 0.40
-				river_crossing_factor = -1
+				breakthrough_factor = 0.25
+				army_attack_factor = 0.85
+				army_speed_factor = 0.85
+				supply_node_range = 1
+				supply_consumption_factor = -0.5
 			}
 		}
 		The_Northern_War = {

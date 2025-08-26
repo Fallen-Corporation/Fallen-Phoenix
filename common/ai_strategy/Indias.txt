@@ -1,10 +1,12 @@
 
-RSS_hate_the_other_2 = {
-	allowed = {
+	
+RSS_hate_the_other_CPS = {
+	enable = {
 		original_tag = RSS
 		CPS = { exists = yes }
-		CIR = { exists = yes }
+		
 	}
+	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_control
 		tag = CPS
@@ -12,6 +14,14 @@ RSS_hate_the_other_2 = {
 		execution_type = rush
 		manual_attack = no
 	}
+}
+RSS_hate_the_other_CIR = {
+	enable = {
+		original_tag = RSS
+		CIR = { exists = yes }
+		
+	}
+	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_control
 		tag = CIR
@@ -20,12 +30,14 @@ RSS_hate_the_other_2 = {
 		manual_attack = no
 	}
 }
-CPS_hate_the_other_2 = {
-	allowed = {
+	
+CPS_hate_the_other_RSS = {
+	enable = {
 		original_tag = CPS
 		RSS = { exists = yes }
-		CIR = { exists = yes }
+		
 	}
+	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_control
 		tag = RSS
@@ -33,33 +45,84 @@ CPS_hate_the_other_2 = {
 		execution_type = rush
 		manual_attack = no
 	}
+}
+CPS_hate_the_other_CIR = {
+	enable = {
+		original_tag = CPS
+		CIR = { exists = yes }
+		
+	}
+	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_control
 		tag = CIR
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+}
+CIR_hate_the_other_RSS = {
+	enable = {
+		original_tag = CIR
+		RSS = { exists = yes }
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = front_control
+		tag = RSS
+		ordertype = front
+		execution_type = rush
+		manual_attack = no
+	}
+}
+CIR_hate_the_other_CPS = {
+	enable = {
+		original_tag = CIR
+		CPS = { exists = yes }
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = front_control
+		tag = CPS
 		ordertype = front
 		execution_type = rush
 		manual_attack = no
 	}
 }
 
-CIR_hate_the_other_2 = {
-	allowed = {
-		original_tag = CIR
-		RSS = { exists = yes }
+INR_Guard_CPS = {
+	enable = {
+		original_tag = INR
 		CPS = { exists = yes }
 	}
-	ai_strategy = {
-		type = front_control
-		tag = RSS
-		ordertype = front
-		execution_type = rush
-		manual_attack = no
-	}
-	ai_strategy = {
-		type = front_control
+	abort_when_not_enabled = yes
+		ai_strategy = {
+		type = front_unit_request
 		tag = CPS
-		ordertype = front
-		execution_type = rush
-		manual_attack = no
+		value = 100
+	}
+}
+INR_Guard_RSS = {
+	enable = {
+		original_tag = INR
+		RSS = { exists = yes }
+	}
+	abort_when_not_enabled = yes
+		ai_strategy = {
+		type = front_unit_request
+		tag = RSS
+		value = 100
+	}
+}
+INR_Guard_CIR = {
+	enable = {
+		original_tag = INR
+		CIR = { exists = yes }
+	}
+	abort_when_not_enabled = yes
+		ai_strategy = {
+		type = front_unit_request
+		tag = CIR
+		value = 100
 	}
 }

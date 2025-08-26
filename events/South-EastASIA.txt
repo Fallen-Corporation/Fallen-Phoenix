@@ -236,6 +236,10 @@ country_event = { #SIAM PEACEDEAL
 		SIA = {
 			dismantle_faction = yes
 		}
+		INR = {
+			dismantle_faction = yes
+			white_peace = GXC
+		}
 		GXC = {
 			dismantle_faction = yes
 			JAP = { add_to_faction = GXC }

@@ -16,6 +16,13 @@ set_technology = {
 	mass_assault = 1
 	fleet_in_being = 1
 }
+JAP = {
+	add_ai_strategy= {
+		type = send_volunteers_desire
+		id = "CIR"
+		value = 20000
+	}
+}
 if = {
 	limit = {
 		NOT = { has_dlc = "No Step Back" }
@@ -65,10 +72,7 @@ set_convoys = 20
 add_ideas = {
 	Indian_Civil_War
 }
-add_timed_idea = {
-    idea = Armestice
-    days = 25
-}
+
 declare_war_on = {
 	target = RSS
 	type = annex_everything

@@ -147,38 +147,6 @@ on_actions = {
 			}
 		}
 	}
-	on_peaceconference_ended = { 
-		effect = { 
-			if = {
-				limit = {
-					and = {
-						or = {
-							from = { tag = CIR }
-							from = { tag = RSS }
-							from = { tag = CPS }
-						}
-						or = {
-							or = {
-								CPS = { exists = no }
-								CIR = { exists = no }
-							}
-							or = {
-								CIR = { exists = no }
-								RSS = { exists = no }
-							}
-							or = {
-								CPS = { exists = no }
-								RSS = { exists = no }
-							}
-						}
-					}
-				}
-				CIR = { remove_ideas = Indian_Civil_War }
-				RSS = { remove_ideas = Indian_Civil_War }
-				CPS = { remove_ideas = Indian_Civil_War }
-			}
-		}
-	}
 	on_monthly = {
         effect = {
             for_each_scope_loop = {
