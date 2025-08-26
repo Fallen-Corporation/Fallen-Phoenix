@@ -1,0 +1,22 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_idea_HUN_switzerland_of_the_east
+		textureFile = "gfx/interface/ideas/HUN/HUN_switzerland_of_the_east.png"
+	}
+	spriteType = {
+		name = GFX_idea_HUN_agricultural_society
+		textureFile = "gfx/interface/ideas/HUN/HUN_agricultural_society.png"
+	}
+	spriteType = {
+		name = GFX_idea_HUN_disloyal_military
+		textureFile = "gfx/interface/ideas/HUN/HUN_disloyal_military.png"
+	}
+	spriteType = {
+		name = GFX_idea_HUN_ethnical_differences
+		textureFile = "gfx/interface/ideas/HUN/HUN_ethnical_differences.png"
+	}
+	spriteType = {
+		name = GFX_idea_HUN_lost_legacy
+		textureFile = "gfx/interface/ideas/HUN/HUN_lost_legacy.png"
+	}
+}

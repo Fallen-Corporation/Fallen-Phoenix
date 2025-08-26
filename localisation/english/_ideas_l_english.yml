@@ -74,4 +74,14 @@
  DBR_fight_desc:0 ""
  ABR_anarchy:0 "Anarchy"
  ABR_anarchy_desc:0 ""
-
+ 
+ HUN_switzerland_of_the_east:0 "Switzerland of the East"
+ HUN_switzerland_of_the_east_desc:0 "By the design of Károlyi himself, Hungary has done its best to evolve from a backwards and oppressive nation to one akin to Switzerland, with its wide ranging ethnic rights. While highly popular amongst minorities, most Hungarians feel we gave too much for too little, as well as being a bureaucratic nightmare to manage."
+ HUN_ethnical_differences:0 "Ethnical Differences"
+ HUN_ethnical_differences_desc:0 "Even with ethnic freedoms, many minorities are done with Hungarian rule. Romanians, Serbs, Slovaks, Ruthenians, Germans, they all seek union with their respective nations or simply independence. While people close to our heartland are not problematic, the further we go from Budapest, the less liked our rule is. Many still remember our Magyarisation…"
+ HUN_disloyal_military:0 "Disloyal Military"
+ HUN_disloyal_military_desc:0 "The conservative military high command never saw eye to eye with Károlyi, as most of them felt that, yes, an independent Hungary is a must, his ways are not the direction which we should march towards. While the military is extremely disloyal, at least we can rest easy that, as long as the threats such as Romania and Yugoslavia exist, the military, even if with a few grunts, will stay mostly in line."
+ HUN_agricultural_society:0 "Agricultural Society"
+ HUN_agricultural_society_desc:0 "Hungary has always been the breadbasket of the Austrian Empire, as our vast plains and fertile lands made well for agricultural activities. Even today, most of our people are peasants, working in fields while only in big cities such as Budapest, Debrecen, Pozsony can any large-scale industrial activity be found."
+ HUN_lost_legacy:0 "Lost Legacy"
+ HUN_lost_legacy_desc:0 "Our sacred crown, a symbol of Hungary for 1000 years, has been put away into our museum and with it, a long, long chapter of our history. But as we placed it down, calls for it to be picked up again arose; Many within Hungary actively denounced our efforts for ethnic compromise and democracy, demanding an immediate return of the monarchy and Greater Hungary, no matter the cost."

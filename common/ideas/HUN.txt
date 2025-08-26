@@ -1,0 +1,59 @@
+ideas = {
+	country = {
+		HUN_switzerland_of_the_east = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = HUN
+			}
+
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		HUN_ethnical_differences = {
+			picture = HUN_ethnical_differences
+
+			allowed = {
+				original_tag = HUN
+			}
+
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		HUN_lost_legacy = {
+			picture = HUN_lost_legacy
+
+			allowed = {
+				original_tag = HUN
+			}
+
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		HUN_disloyal_military = {
+			picture = HUN_disloyal_military
+
+			allowed = {
+				original_tag = HUN
+			}
+
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		HUN_agricultural_society = {
+			picture = HUN_agricultural_society
+
+			allowed = {
+				original_tag = HUN
+			}
+
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+	}
+}

@@ -3,7 +3,11 @@
 oob = "HUN_1936"
 
 add_ideas = {
-	
+	HUN_switzerland_of_the_east
+	HUN_ethnical_differences
+	HUN_disloyal_military
+	HUN_agricultural_society
+	HUN_lost_legacy
 }
 #recruit_character = HUN_Karoly_Wolff
 #recruit_character = HUN_provisional_governament
