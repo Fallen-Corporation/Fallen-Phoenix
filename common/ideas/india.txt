@@ -13,7 +13,7 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-			  stability_factor = -0.05
+			  stability_factor = -0.15
 
 			}
 	    }
@@ -28,9 +28,9 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-			  research_speed_factor = -0.05
-			  production_speed_buildings_factor = -0.05
-
+				research_speed_factor = -0.10
+				production_speed_buildings_factor = -0.65
+				industrial_capacity_factory = -0.65
 			}
 	    }
 		INR_risk_of_famine= {
@@ -44,9 +44,9 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-			  stability_factor = -0.05
-				conscription_factor = -0.02
-				war_support_factor = -0.05
+			  stability_factor = -0.15
+				conscription_factor = -0.85
+				war_support_factor = -0.15
 
 			}
 	    }

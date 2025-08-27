@@ -63,9 +63,18 @@ if = {
 oob = "INR_1930"
 add_ideas = {	
     INR_troubled_south
-    INR_mass_illeteracy
     INR_risk_of_famine
-
+}
+add_timed_idea = {
+    idea = INR_mass_illeteracy
+    days = 1000
+}
+CAN = {
+	add_ai_strategy= {
+		type = send_volunteers_desire
+		id = "INR"
+		value = 20000
+	}
 }
 country_event = { id = India.1 days = 200 }
 country_event = { id = India.2 days = 400 }

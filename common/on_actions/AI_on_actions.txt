@@ -9,6 +9,24 @@ on_actions = {
 					set_global_flag = AI_VENEZUELA_RESIST_INTEGRATION
 				}
 			}
+			IF = {
+				limit = {
+					RSS = { is_ai = yes }
+					CIR = { is_ai = yes }
+					CPS = { is_ai = yes }
+				}
+				random_list = {  # decides who in india fucking wins
+					1 = {
+						RSS = { add_ideas = this_side_needs_to_fucking_win }
+					}
+					1 = {
+						CIR = { add_ideas = this_side_needs_to_fucking_win }
+					}
+					1 = {
+						CPS = { add_ideas = this_side_needs_to_fucking_win }
+					}
+				}
+			}
         }
 	}
 }
