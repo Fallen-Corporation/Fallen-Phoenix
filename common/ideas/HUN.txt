@@ -8,7 +8,10 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = -0.05
+				resistance_growth_on_our_occupied_states = -0.2
+				compliance_growth_on_our_occupied_states = 0.05
+				land_bunker_effectiveness_factor = 0.1
+				political_power_gain = -0.15
 			}
 		}
 		HUN_ethnical_differences = {
@@ -19,7 +22,8 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = -0.05
+				political_power_factor = -0.2
+				local_non_core_manpower = -0.75
 			}
 		}
 		HUN_lost_legacy = {
@@ -30,7 +34,9 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = -0.05
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				extreme_nationalism_drift = 0.02
 			}
 		}
 		HUN_disloyal_military = {
@@ -41,7 +47,8 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = -0.05
+				army_org_factor  = -0.1
+				army_morale_factor = -0.12
 			}
 		}
 		HUN_agricultural_society = {
@@ -52,7 +59,9 @@ ideas = {
 			}
 
 			modifier = {
-				stability_factor = -0.05
+			    monthly_population = 0.1
+				conscription = 0.015
+				mobilization_speed = -0.2
 			}
 		}
 	}

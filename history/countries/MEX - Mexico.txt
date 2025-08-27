@@ -2,6 +2,8 @@
 
 OOB = "MEX_1936"
 
+set_research_slots = 3
+
 set_country_flag = MEX_bandits
 
  every_state = {
@@ -26,9 +28,12 @@ set_technology = {
 }
 
 add_ideas = {
-	communist_international_council
-	MEX_loose_party_alliance
-	MEX_banditry
+	#communist_international_council
+	#MEX_loose_party_alliance
+	#MEX_banditry
+	MEX_Christian_Socialism
+	MEX_resisted_land_reform
+	MEX_lacking_industry
 }
 
 set_politics = {
