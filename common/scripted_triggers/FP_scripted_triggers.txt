@@ -1,3 +1,37 @@
+# Econmic Bloc checks | Please update the latter two for any new EBs - STupidLord
+is_in_economic_bloc = {
+	OR = {
+		is_economic_bloc_leader = yes
+		is_economic_bloc_member = yes
+	}
+}
+is_economic_bloc_leader = {
+	OR = {
+		has_idea = german_customs_union_leader
+
+		has_idea = french_phoenix_leader
+
+		has_idea = communist_international_council_leader
+
+		has_idea = east_asia_trade_leader
+
+		has_idea = EEC_leader
+	}
+}
+is_economic_bloc_member = {
+	OR = {
+		has_idea = german_customs_union_member
+
+		has_idea = french_phoenix_membership
+
+		has_idea = communist_international_council
+
+		has_idea = east_asia_trade_membership
+
+		has_idea = EEC_member
+	}
+}
+
 
 #### russia shit don't touch - glitch
 

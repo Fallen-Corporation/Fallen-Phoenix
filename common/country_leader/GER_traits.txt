@@ -1,0 +1,10 @@
+leader_traits = {
+	# Military
+	GER_asian_strategist = {
+		random = no
+		sprite = 5
+		initiative_factor = 0.5
+		org_loss_when_moving = -0.2
+		planning_speed = 0.2
+	}
+}

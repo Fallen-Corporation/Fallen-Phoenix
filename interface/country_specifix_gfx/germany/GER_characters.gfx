@@ -1,0 +1,129 @@
+spriteTypes = {
+	# Leaders
+	spriteType = {
+		name = GFX_portrait_GER_otto_wels
+		textureFile = "gfx/leaders/GER/portrait_germany_otto_wels.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_erich_ludendorff
+		textureFile = "gfx/leaders/GER/GER_Erich_Ludendorff.png"
+	}
+
+	# Field Marshals
+	spriteType = {
+		name = GFX_portrait_GER_gunther_von_kluge
+		textureFile = "gfx/characters/GER/portrait_GER_gunther_von_kluge.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_werner_von_blomberg
+		textureFile = "gfx/characters/GER/portrait_GER_werner_von_blomberg.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_crown_prince_wilhelm
+		textureFile = "gfx/characters/GER/portrait_GER_crown_prince_wilhelm.png"
+	}
+
+	# Generals
+	spriteType = {
+		name = GFX_portrait_GER_erwin_rommel
+		textureFile = "gfx/characters/GER/portrait_GER_erwin_rommel.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_gerd_von_rundstedt
+		textureFile = "gfx/characters/GER/portrait_GER_gerd_von_rundstedt.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_erich_von_manstein
+		textureFile = "gfx/characters/GER/portrait_GER_erich_von_manstein.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_wilhelm_keitel
+		textureFile = "gfx/characters/GER/portrait_GER_wilhelm_keitel.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_wilhelm_adam
+		textureFile = "gfx/characters/GER/portrait_GER_wilhelm_adam.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_wilhelm_list
+		textureFile = "gfx/characters/GER/portrait_GER_wilhelm_list.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_alexander_von_falkenhausen
+		textureFile = "gfx/characters/GER/portrait_GER_alexander_von_falkenhausen.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_ludwig_beck
+		textureFile = "gfx/characters/GER/portrait_GER_ludwig_beck.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_fedor_von_bock
+		textureFile = "gfx/characters/GER/portrait_GER_fedor_von_bock.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_werner_von_fritsch
+		textureFile = "gfx/characters/GER/portrait_GER_werner_von_fritsch.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_oswald_lutz
+		textureFile = "gfx/characters/GER/portrait_GER_oswald_lutz.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_erwin_von_witzleben
+		textureFile = "gfx/characters/GER/portrait_GER_erwin_von_witzleben.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_franz_halder
+		textureFile = "gfx/characters/GER/portrait_GER_franz_halder.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_walter_von_reichenau
+		textureFile = "gfx/characters/GER/portrait_GER_walter_von_reichenau.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_lothar_rendulic
+		textureFile = "gfx/characters/GER/portrait_GER_lothar_rendulic.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_heinz_guderian
+		textureFile = "gfx/characters/GER/portrait_GER_heinz_guderian.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_walter_heitz
+		textureFile = "gfx/characters/GER/portrait_GER_walter_heitz.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_walther_von_brauchitsch
+		textureFile = "gfx/characters/GER/portrait_GER_walther_von_brauchitsch.png"
+	}
+
+	# Unit Traits
+	spriteType = {
+		name = GFX_trait_GER_national_german_army_trait
+		textureFile = "gfx/interface/traits/GER/trait_GER_national_german_army.png"
+	}
+	spriteType = {
+		name = GFX_trait_GER_royal_prussian_army_trait
+		textureFile = "gfx/interface/traits/GER/trait_GER_royal_prussian_army.png"
+	}
+	spriteType = {
+		name = GFX_trait_GER_royal_bavarian_army_trait
+		textureFile = "gfx/interface/traits/GER/trait_GER_royal_bavarian_army.png"
+	}
+	spriteType = {
+		name = GFX_trait_GER_royal_saxon_army_trait
+		textureFile = "gfx/interface/traits/GER/trait_GER_royal_saxon_army.png"
+	}
+	spriteType = {
+		name = GFX_trait_GER_royal_wurttemberg_army_trait
+		textureFile = "gfx/interface/traits/GER/trait_GER_royal_wurttemberg_army.png"
+	}
+	spriteType = {
+		name = GFX_trait_GER_royal_austrian_army_trait
+		textureFile = "gfx/interface/traits/GER/trait_GER_royal_austrian_army.png"
+	}
+	spriteType = {
+		name = GFX_trait_GER_bavarian_butcher_trait
+		textureFile = "gfx/interface/traits/GER/trait_GER_bavarian_butcher.png"
+	}
+}

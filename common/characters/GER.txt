@@ -1,10 +1,10 @@
-characters={
-
-	GER_otto_wels={
-		name=GER_otto_wels
-		portraits={
-			civilian={
-				large="gfx/leaders/GER/portrait_germany_otto_wels.png"
+characters = {
+	# Leaders
+	GER_otto_wels = {
+		name = GER_otto_wels
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_otto_wels
 			}
 		}
 		country_leader = {
@@ -13,18 +13,409 @@ characters={
 			traits = { resolute_social_democrat }
 		}
 	}
-	
-	GER_Erich_Ludendorff ={
-		name=GER_Erich_Ludendorff
-		portraits={
-			civilian={
-				large="gfx/leaders/GER/GER_Erich_Ludendorff.png"
+	GER_Erich_Ludendorff = {
+		name = GER_Erich_Ludendorff
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_erich_ludendorff
 			}
 		}
 		country_leader = {
 			ideology = authoritarian_democracy_subtype
 			expire = "1965.1.1.1"
 			traits = { }
+		}
+	}
+
+	# Field Marshals
+	GER_gunther_von_kluge = {
+		name = GER_gunther_von_kluge
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_gunther_von_kluge
+				small = GFX_idea_GER_gunther_von_kluge
+			}
+		}
+		field_marshal = {
+			skill = 6
+			attack_skill = 6
+			defense_skill = 1
+			planning_skill = 5
+			logistics_skill = 4
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_werner_von_blomberg = {
+		name = GER_werner_von_blomberg
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_werner_von_blomberg
+				small = GFX_idea_GER_werner_von_blomberg
+			}
+		}
+		field_marshal = {
+			skill = 5
+			attack_skill = 2
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_crown_prince_wilhelm = {
+		name = GER_crown_prince_wilhelm
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_crown_prince_wilhelm
+				small = GFX_idea_GER_crown_prince_wilhelm
+			}
+		}
+		field_marshal = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+
+	# Generals
+	GER_erwin_rommel = {
+		name = GER_erwin_rommel
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_erwin_rommel
+				small = GFX_idea_GER_erwin_rommel
+			}
+		}
+		# corps_commander = { # Not a gs general
+		# 	skill = 2
+		# 	attack_skill = 2
+		# 	defense_skill = 0
+		# 	planning_skill = 1
+		# 	logistics_skill = 1
+		#	traits = { GER_national_german_army_trait }
+		# }
+	}
+	GER_gerd_von_rundstedt = {
+		name = GER_gerd_von_rundstedt
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_gerd_von_rundstedt
+				small = GFX_idea_GER_gerd_von_rundstedt
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_erich_von_manstein = {
+		name = GER_erich_von_manstein
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_erich_von_manstein
+				small = GFX_idea_GER_erich_von_manstein
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_wilhelm_keitel = {
+		name = GER_wilhelm_keitel
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_wilhelm_keitel
+				small = GFX_idea_GER_wilhelm_keitel
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_wilhelm_adam = {
+		name = GER_wilhelm_adam
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_wilhelm_adam
+				small = GFX_idea_GER_wilhelm_adam
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_wilhelm_list = {
+		name = GER_wilhelm_list
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_wilhelm_list
+				small = GFX_idea_GER_wilhelm_list
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+			traits = { GER_royal_bavarian_army_trait GER_bavarian_butcher_trait }
+		}
+	}
+	GER_alexander_von_falkenhausen = {
+		name = GER_alexander_von_falkenhausen
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_alexander_von_falkenhausen
+				small = GFX_idea_GER_alexander_von_falkenhausen
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 4
+			traits = { GER_royal_prussian_army_trait }
+			visible = { GER = { has_variable = GER_falkenhausen_recalled } }
+		}
+		advisor = {
+			slot = high_command
+			traits = { GER_asian_strategist }
+			cost = 150
+			visible = { GER = { has_variable = GER_falkenhausen_recalled } }
+		}
+	}
+	CHI_alexander_von_falkenhausen = {
+		name = GER_alexander_von_falkenhausen
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_alexander_von_falkenhausen
+				small = GFX_idea_GER_alexander_von_falkenhausen
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 4
+			traits = { GER_royal_prussian_army_trait } # GER_royal_prussian_army_trait doesn't really matter to CHI, but :man_shrugging:
+			visible = { NOT = { GER = { has_variable = GER_falkenhausen_recalled } } }
+		}
+		advisor = {
+			slot = high_command
+			traits = { GER_asian_strategist }
+			cost = 150
+			visible = { NOT = { GER = { has_variable = GER_falkenhausen_recalled } } }
+		}
+	}
+	GER_ludwig_beck = {
+		name = GER_ludwig_beck
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_ludwig_beck
+				small = GFX_idea_GER_ludwig_beck
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_fedor_von_bock = {
+		name = GER_fedor_von_bock
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_fedor_von_bock
+				small = GFX_idea_GER_fedor_von_bock
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_werner_von_fritsch = {
+		name = GER_werner_von_fritsch
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_werner_von_fritsch
+				small = GFX_idea_GER_werner_von_fritsch
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_oswald_lutz = {
+		name = GER_oswald_lutz
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_oswald_lutz
+				small = GFX_idea_GER_oswald_lutz
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_erwin_von_witzleben = {
+		name = GER_erwin_von_witzleben
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_erwin_von_witzleben
+				small = GFX_idea_GER_erwin_von_witzleben
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_franz_halder = {
+		name = GER_franz_halder
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_franz_halder
+				small = GFX_idea_GER_franz_halder
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_walter_von_reichenau = {
+		name = GER_walter_von_reichenau
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_walter_von_reichenau
+				small = GFX_idea_GER_walter_von_reichenau
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_lothar_rendulic = {
+		name = GER_lothar_rendulic
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_lothar_rendulic
+				small = GFX_idea_GER_lothar_rendulic
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_austrian_army_trait }
+		}
+	}
+	GER_heinz_guderian = {
+		name = GER_heinz_guderian
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_heinz_guderian
+				small = GFX_idea_GER_heinz_guderian
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_walter_heitz = {
+		name = GER_walter_heitz
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_walter_heitz
+				small = GFX_idea_GER_walter_heitz
+			}
+		}
+		corps_commander = {
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_walther_von_brauchitsch = {
+		name = GER_walther_von_brauchitsch
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_walther_von_brauchitsch
+				small = GFX_idea_GER_walther_von_brauchitsch
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
 		}
 	}
 }

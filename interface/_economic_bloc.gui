@@ -1,0 +1,47 @@
+guiTypes = {
+	containerWindowType = {
+		name = "economic_bloc_view"
+		position = { x = 6 y = 385 }
+		size = { width = 330 height = 100 }
+		background = {
+			name = "Background"
+			quadTextureSprite ="GFX_tiled_window_small"
+		}
+		instantTextBoxType = {
+			name = "economic_bloc_view_name"
+			text = "economic_bloc_view_name_loc"
+			position = { x = 80 y = 10 }
+			orientation = left
+			format = center
+			maxWidth = 240
+			font = "hoi_16mbs"
+		}
+		instantTextBoxType = {
+			name = "economic_bloc_view_civ_count"
+			text = "economic_bloc_view_civ_count_loc"
+			position = { x = 100 y = 30 }
+			orientation = left
+			font = "hoi_16mbs"
+		}
+		instantTextBoxType = {
+			name = "economic_bloc_view_mil_count"
+			text = "economic_bloc_view_mil_count_loc"
+			position = { x = 100 y = 50 }
+			orientation = left
+			font = "hoi_16mbs"
+		}
+		instantTextBoxType = {
+			name = "economic_bloc_view_dock_count"
+			text = "economic_bloc_view_dock_count_loc"
+			position = { x = 100 y = 70 }
+			orientation = left
+			font = "hoi_16mbs"
+		}
+		iconType = {
+			name = "economic_bloc_view_icon"
+			position = { x = 15 y = 18 }
+			spriteType = GFX_idea_unknown
+			pdx_tooltip = "economic_bloc_view_tt"
+		}
+	}
+}

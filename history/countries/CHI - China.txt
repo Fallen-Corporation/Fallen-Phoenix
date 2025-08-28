@@ -3,6 +3,7 @@
 oob = "CHI_1936"
 
 recruit_character = CHI_Wang_chonghui
+recruit_character = CHI_alexander_von_falkenhausen
 
 add_ideas= China_FIght_For_The_Country
 add_ideas= China_Outdated_Military

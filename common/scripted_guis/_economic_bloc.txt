@@ -1,0 +1,17 @@
+scripted_gui = {
+	economic_bloc_scripted_gui = {
+		context_type = player_context
+
+		window_name = "economic_bloc_view"
+		parent_window_name = countrypoliticsview
+		visible = {
+			is_in_economic_bloc = yes
+		}
+
+		properties = {
+			economic_bloc_view_icon = {
+				image = "[GetEconomicBlocIcon]"
+			}
+		}
+	}
+}

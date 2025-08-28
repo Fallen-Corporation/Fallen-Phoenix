@@ -1,0 +1,368 @@
+defined_text = {
+	name = GetEconomicBlocName
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = german_customs_union_name
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_name
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_name
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_name
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = EEC_name
+	}
+	text = {
+		localization_key = FallbackEconomicBlocName
+	}
+}
+defined_text = {
+	name = GetEconomicBlocIcon
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = GFX_idea_german_customs_union_member
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = GFX_idea_french_poenix
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = GFX_idea_communist_international_council
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = GFX_idea_japan_economic_union
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = GFX_idea_eurasian_concord
+	}
+	text = {
+		localization_key = GFX_idea_unknown
+	}
+}
+defined_text = {
+	name = GetEconomicBlocModifiers
+	text = {
+		trigger = {
+			has_idea = german_customs_union_leader
+		}
+		localization_key = german_customs_union_leader_modifiers
+	}
+	text = {
+		trigger = {
+			has_idea = german_customs_union_member
+		}
+		localization_key = german_customs_union_modifiers
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+			has_dynamic_modifier = {
+				modifier = FRA_Phoenix_Dynamic_Modifier
+			}
+		}
+		localization_key = french_phoenix_dny_mod_modifiers
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_modifiers
+	}
+	text = {
+		localization_key = FallbackEconomicBlocModifiers
+	}
+}
+defined_text = {
+	name = GetEconomicBlocCivCount
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = german_customs_union_civ_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_civ_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_civ_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_civ_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = eurasian_economic_concord_civ_count
+	}
+}
+defined_text = {
+	name = GetEconomicBlocMilCount
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = german_customs_union_mil_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_mil_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_mil_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_mil_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = eurasian_economic_concord_mil_count
+	}
+}
+defined_text = {
+	name = GetEconomicBlocDockCount
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = german_customs_union_dock_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_dock_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_dock_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_dock_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = eurasian_economic_concord_dock_count
+	}
+}
+
+# French Gabagool
+defined_text = {
+	name = GetFrenchcgf
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_cgf
+		}
+		localization_key = french_phoenix_cgf
+	}
+}
+defined_text = {
+	name = GetFrenchppf
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_ppf
+		}
+		localization_key = french_phoenix_ppf
+	}
+}
+defined_text = {
+	name = GetFrenchwsf
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_wsf
+		}
+		localization_key = french_phoenix_wsf
+	}
+}
+defined_text = {
+	name = GetFrenchaaf
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_aaf
+		}
+		localization_key = french_phoenix_aaf
+	}
+}
+defined_text = {
+	name = GetFrenchpsbf
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_psbf
+		}
+		localization_key = french_phoenix_psbf
+	}
+}
+defined_text = {
+	name = GetFrenchicf
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_icf
+		}
+		localization_key = french_phoenix_icf
+	}
+}
+defined_text = {
+	name = GetFrenchsnr
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_snr
+		}
+		localization_key = french_phoenix_snr
+	}
+}
+defined_text = {
+	name = GetFrenchpsaff
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_psaff
+		}
+		localization_key = french_phoenix_psaff
+	}
+}
+defined_text = {
+	name = GetFrenchpsicf
+	text = {
+		trigger = {
+			has_variable = global.Phoenix_Dynamic_Modifier_psicf
+		}
+		localization_key = french_phoenix_psicf
+	}
+}

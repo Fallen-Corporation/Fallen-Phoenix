@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_dockyard_texticon"
+		textureFile = "gfx/texticons/dockyard.png"
+		legacy_lazy_load = no
+	}
+}

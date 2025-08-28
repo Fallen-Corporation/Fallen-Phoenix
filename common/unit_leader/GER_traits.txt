@@ -1,0 +1,76 @@
+leader_traits = {
+	# Allegiance
+	GER_national_german_army_trait = {
+		type = { land navy }
+		trait_type = personality_trait
+
+		allowed = {
+			FROM = { original_tag = GER }
+		}
+
+		new_commander_weight = { base = 0 }
+	}
+	GER_royal_prussian_army_trait = {
+		type = { land navy }
+		trait_type = personality_trait
+
+		allowed = {
+			FROM = { original_tag = GER }
+		}
+
+		new_commander_weight = { base = 0 }
+	}
+	GER_royal_bavarian_army_trait = {
+		type = { land navy }
+		trait_type = personality_trait
+
+		allowed = {
+			FROM = { original_tag = GER }
+		}
+
+		new_commander_weight = { base = 0 }
+	}
+	GER_royal_saxon_army_trait = {
+		type = { land navy }
+		trait_type = personality_trait
+
+		allowed = {
+			FROM = { original_tag = GER }
+		}
+
+		new_commander_weight = { base = 0 }
+	}
+	GER_royal_wurttemberg_army_trait = {
+		type = { land navy }
+		trait_type = personality_trait
+
+		allowed = {
+			FROM = { original_tag = GER }
+		}
+
+		new_commander_weight = { base = 0 }
+	}
+	GER_royal_austrian_army_trait = {
+		type = { land navy }
+		trait_type = personality_trait
+
+		allowed = {
+			FROM = { original_tag = GER }
+		}
+
+		new_commander_weight = { base = 0 }
+	}
+
+	# Combat
+	GER_bavarian_butcher_trait = {
+		type = land
+		trait_type = personality_trait
+
+		modifier = {
+			army_attack_factor = 0.1
+			max_planning_factor = -0.5
+		}
+
+		new_commander_weight = { base = 0 }
+	}
+}

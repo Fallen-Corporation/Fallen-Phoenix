@@ -1,0 +1,336 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			GER = {
+				set_variable = {
+					var = global.german_customs_union_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.german_customs_union_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.german_customs_union_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = german_customs_union_member
+					}
+					add_to_variable = {
+						var = global.german_customs_union_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.german_customs_union_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.german_customs_union_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			FRA = {
+				set_variable = {
+					var = global.french_phoenix_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.french_phoenix_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.french_phoenix_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = french_phoenix_membership
+					}
+					add_to_variable = {
+						var = global.french_phoenix_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.french_phoenix_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.french_phoenix_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			ENG = {
+				set_variable = {
+					var = global.communist_international_council_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.communist_international_council_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.communist_international_council_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = communist_international_council
+					}
+					add_to_variable = {
+						var = global.communist_international_council_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.communist_international_council_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.communist_international_council_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			JAP = {
+				set_variable = {
+					var = global.east_asia_trade_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.east_asia_trade_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.east_asia_trade_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = east_asia_trade_membership
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			SOV = {
+				set_variable = {
+					var = global.eurasian_economic_concord_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = EEC_member
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+		}
+	}
+
+	on_daily = {
+		effect = {
+			if = { # Is this necessary? No, but I like redundancy.
+				limit = {
+					has_idea = german_customs_union_leader
+				}
+				set_variable = {
+					var = global.german_customs_union_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.german_customs_union_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.german_customs_union_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = german_customs_union_member
+					}
+					add_to_variable = {
+						var = global.german_customs_union_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.german_customs_union_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.german_customs_union_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_idea = french_phoenix_leader
+				}
+				set_variable = {
+					var = global.french_phoenix_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.french_phoenix_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.french_phoenix_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = french_phoenix_membership
+					}
+					add_to_variable = {
+						var = global.french_phoenix_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.french_phoenix_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.french_phoenix_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_idea = communist_international_council_leader
+				}
+				set_variable = {
+					var = global.communist_international_council_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.communist_international_council_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.communist_international_council_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = communist_international_council
+					}
+					add_to_variable = {
+						var = global.communist_international_council_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.communist_international_council_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.communist_international_council_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_idea = east_asia_trade_leader
+				}
+				set_variable = {
+					var = global.east_asia_trade_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.east_asia_trade_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.east_asia_trade_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = east_asia_trade_membership
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_idea = EEC_leader
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				every_other_country = {
+					limit = {
+						has_idea = EEC_member
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_dock_count
+						value = THIS.num_of_naval_factories
+					}
+				}
+			}
+		}
+	}
+}

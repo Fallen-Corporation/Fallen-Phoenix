@@ -1,5 +1,92 @@
 spriteTypes = {
-SpriteType = {
+	# Advisors
+	spriteType = {
+		name = GFX_idea_GER_gunther_von_kluge
+		textureFile = "gfx/characters/GER/idea_GER_gunther_von_kluge.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_werner_von_blomberg
+		textureFile = "gfx/characters/GER/idea_GER_werner_von_blomberg.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_crown_prince_wilhelm
+		textureFile = "gfx/characters/GER/idea_GER_crown_prince_wilhelm.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_erwin_rommel
+		textureFile = "gfx/characters/GER/idea_GER_erwin_rommel.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_gerd_von_rundstedt
+		textureFile = "gfx/characters/GER/idea_GER_gerd_von_rundstedt.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_erich_von_manstein
+		textureFile = "gfx/characters/GER/idea_GER_erich_von_manstein.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_wilhelm_keitel
+		textureFile = "gfx/characters/GER/idea_GER_wilhelm_keitel.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_wilhelm_adam
+		textureFile = "gfx/characters/GER/idea_GER_wilhelm_adam.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_wilhelm_list
+		textureFile = "gfx/characters/GER/idea_GER_wilhelm_list.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_alexander_von_falkenhausen
+		textureFile = "gfx/characters/GER/idea_GER_alexander_von_falkenhausen.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_ludwig_beck
+		textureFile = "gfx/characters/GER/idea_GER_ludwig_beck.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_fedor_von_bock
+		textureFile = "gfx/characters/GER/idea_GER_fedor_von_bock.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_werner_von_fritsch
+		textureFile = "gfx/characters/GER/idea_GER_werner_von_fritsch.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_oswald_lutz
+		textureFile = "gfx/characters/GER/idea_GER_oswald_lutz.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_erwin_von_witzleben
+		textureFile = "gfx/characters/GER/idea_GER_erwin_von_witzleben.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_franz_halder
+		textureFile = "gfx/characters/GER/idea_GER_franz_halder.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_walter_von_reichenau
+		textureFile = "gfx/characters/GER/idea_GER_walter_von_reichenau.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_lothar_rendulic
+		textureFile = "gfx/characters/GER/idea_GER_lothar_rendulic.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_heinz_guderian
+		textureFile = "gfx/characters/GER/idea_GER_heinz_guderian.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_walter_heitz
+		textureFile = "gfx/characters/GER/idea_GER_walter_heitz.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_walther_von_brauchitsch
+		textureFile = "gfx/characters/GER/idea_GER_walther_von_brauchitsch.png"
+	}
+
+	# Old shit or whatevs
+	SpriteType = {
 		name = "GFX_idea_changing_to_oil"
 		texturefile = "gfx/interface/ideas/GER/changing_to_oil.png"
 	}

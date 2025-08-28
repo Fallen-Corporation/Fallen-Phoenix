@@ -227,7 +227,6 @@ set_popularities = {
 
 create_faction = GER_central_powers
 add_to_faction = GER
-add_to_faction = UBD
 add_to_faction = POL
 add_to_faction = BEL
 add_to_faction = UKR
@@ -262,6 +261,27 @@ add_ideas = {
 
 recruit_character = GER_otto_wels
 recruit_character = GER_Erich_Ludendorff
+recruit_character = GER_gunther_von_kluge
+recruit_character = GER_werner_von_blomberg
+recruit_character = GER_crown_prince_wilhelm
+recruit_character = GER_erwin_rommel
+recruit_character = GER_gerd_von_rundstedt
+recruit_character = GER_erich_von_manstein
+recruit_character = GER_wilhelm_keitel
+recruit_character = GER_wilhelm_adam
+recruit_character = GER_wilhelm_list
+recruit_character = GER_alexander_von_falkenhausen
+recruit_character = GER_ludwig_beck
+recruit_character = GER_fedor_von_bock
+recruit_character = GER_werner_von_fritsch
+recruit_character = GER_oswald_lutz
+recruit_character = GER_erwin_von_witzleben
+recruit_character = GER_franz_halder
+recruit_character = GER_walter_von_reichenau
+recruit_character = GER_lothar_rendulic
+recruit_character = GER_heinz_guderian
+recruit_character = GER_walter_heitz
+recruit_character = GER_walther_von_brauchitsch
 
 if = {
 	limit = {

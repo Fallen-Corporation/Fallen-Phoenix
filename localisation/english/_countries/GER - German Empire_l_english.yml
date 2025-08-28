@@ -21,10 +21,59 @@
  # GER_national_communism_party: "National Communism"
  # GER_national_communism_party_long: "National Communism"
 
+ ## CHARACTERS ##
+ GER_Erich_Ludendorff: "Erich Ludendorff"
+ GER_otto_wels: "Otto Wels"
+ GER_gunther_von_kluge: "Günther von Kluge"
+ GER_werner_von_blomberg: "Werner von Blomberg"
+ GER_crown_prince_wilhelm: "Wilhelm, German Crown Prince"
+ GER_erwin_rommel: "Erwin Rommel"
+ GER_gerd_von_rundstedt: "Gerd von Rundstedt"
+ GER_erich_von_manstein: "Erich von Manstein"
+ GER_wilhelm_keitel: "Wilhelm Keitel"
+ GER_wilhelm_adam: "Wilhelm Adam"
+ GER_wilhelm_list: "Wilhelm List"
+ GER_alexander_von_falkenhausen: "Alexander von Falkenhausen"
+ GER_ludwig_beck: "Ludwig Beck"
+ GER_fedor_von_bock: "Fedor von Bock"
+ GER_werner_von_fritsch: "Werner von Fritsch"
+ GER_oswald_lutz: "Oswald Lutz"
+ GER_erwin_von_witzleben: "Erwin von Witzleben"
+ GER_franz_halder: "Franz Halder"
+ GER_walter_von_reichenau: "Walter von Reichenau"
+ GER_lothar_rendulic: "Lothar Rendulic"
+ GER_heinz_guderian: "Heinz Guderian"
+ GER_walter_heitz: "Walter Heitz"
+ GER_walther_von_brauchitsch: "Walther von Brauchitsch"
+    
  ## IDEAS ##
+ german_customs_union_leader: "German Customs Union (Leader)"
+ german_customs_union_member: "German Customs Union (Member)"
+ GER_cheaper_stuff: "§GTrade with members of our trade union is cheaper.§!"
  german_workers_economy: "Worker's Economy"
 
  GER_the_dormant_eagle: "The Dormant Eagle"
+
+ ## LEADER TRAITS ##
+
+ ## ADVISOR TRAITS ## Technically leader smh
+ GER_asian_strategist: "Asian Strategist"
+
+ ## UNIT TRAITS ##
+ GER_national_german_army_trait: "National German Army"
+ GER_national_german_army_trait_desc: "This general owes their allegiance to the National German Army."
+ GER_royal_prussian_army_trait: "Royal Prussian Army"
+ GER_royal_prussian_army_trait_desc: "This general owes their allegiance to the Royal Prussian Army."
+ GER_royal_bavarian_army_trait: "Royal Bavarian Army"
+ GER_royal_bavarian_army_trait_desc: "This general owes their allegiance to the Royal Bavarian Army."
+ GER_royal_saxon_army_trait: "Royal Saxon Army"
+ GER_royal_saxon_army_trait_desc: "This general owes their allegiance to the Royal Saxon Army."
+ GER_royal_wurttemberg_army_trait: "Royal Württembergian Army"
+ GER_royal_wurttemberg_army_trait_desc: "This general owes their allegiance to the Royal Württembergian Army."
+ GER_royal_austrian_army_trait: "Royal Austrian Army"
+ GER_royal_austrian_army_trait_desc: "This general owes their allegiance to the Royal Austrian Army."
+ GER_bavarian_butcher_trait: "The Bavarian Butcher"
+ GER_bavarian_butcher_trait_desc: "The men in his unit called him 'The Bavarian Butcher'."
 
  ## MISC ##
  GER_central_powers: "WeltBund"
