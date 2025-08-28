@@ -407,3 +407,42 @@
  slot2used:0 "Right Row Propaganda Must Be Empty"
  slot3used:0 "Middle Row Propaganda Must Be Empty"
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ FP_france_flavour.1.t:0 "That Night"
+ FP_france_flavour.1.d:0 "The air was cold. Too cold for such a place in France, at least I don’t remember any day like this in my entire childhood. Then again, those were turbulent times...\n\nA single cigarette lights the night as I wait for my comrades. There has been a recent report by the locals of Anti-French activities by some traitors in this village. We shall investigate this and hand out a fitting punishment for those who dare stab the motherland in the back in its time of need. Finally, as midnight crawls, a single truck pulls up and a few men emerge from it.\n\n“That’s the house?”\n\nThe lieutenant asks as he reaches into his pocket. From it, emerges an old, aristocratic style pipe, with a porcelain top. On it lies a face engraving of Valois himself. He lights his pipe as I nod, shaking his hand to extinguish the match he used, throwing it on the ground and strapping on it. He turns to his man, spreading his arms.\n\n“Well then. Shall we?”\n\nThe soldiers don’t speak. Like motionless, soulless statues, they begin to march towards the house. In the dark, I could swear on the Lord that they had no eyes, as the darkness from the night hid them. The lieutenant scoffs, placing the pipe back in his mouth. As he does, a shot echoes from the house, followed by screaming and shouting. In the dark of night, I can see a small figure run out of the house, towards the fields surrounding the small village. The lieutenant claps his hands together joyfully."
+ FP_france_flavour.1.a:0 "..."
+ 
+ FP_france_flavour.2.t:0 "That Night"
+ FP_france_flavour.2.d:0 "“Rabbit hunting, rabbit hunting!”\n\nHe looks at me and then points at the shadow.\n\n“Get him for me, soldier.”\n\nI aim my rifle and fire a single shot, collapsing the enemy of France. The lieutenant, with a satisfied yet small smile, places a hand on my shoulder as he puffs his pipe.\n\n“You made France proud. Let’s see your trophy.”\n\nWe walked up to the dead. As we approached closer, I saw how small he was. That he was... A young boy. The lieutenant simply shrugs, like a piece of food just fell off his table, like a little pea rolled under his chair.\n\n“His parents betrayed France. He would have too.”\n\nWith that, he leaves. I glare at the dead, waiting for the crimson dawn to come, so that maybe, maybe."
+ FP_france_flavour.2.a:0 "I can wake up..."
+ 
+ FP_france_flavour.3.t:0 "Sector 384"
+ FP_france_flavour.3.d:0 "“Headquarters, do you copy? This is sector 384, do you copy?”\n\n“Copy.”\n\n“We have had an issue.”\n\n“Issue? What type?”\n\n“A traitor.”\n\n“Gender?”\n\n“Male.”\n\n“Identification?”\n\n“Negative.”"
+ FP_france_flavour.3.a:0 "..."
+ 
+ FP_france_flavour.4.t:0 "Sector 384"
+ FP_france_flavour.4.d:0 "“Presumed class?”\n\n“Poor. Betrayed both France and the workers.”\n\n“How far did he get?”\n\n“Around two kilometers from the border.”\n\n“Make sure no such thing happens again.”\n\n“Understood.”\n\n“Dig up a new hole. Make sure the civilians don't see you.”\n\n“Yes.”\n\n“Return to work.”\n\n“Yes, commander.”\n\n“Long Live France. Long Live the Legacy of Valois!”"
+ FP_france_flavour.4.a:0 "“Long live!”"
+ 
+ FP_france_flavour.5.t:0 "The Algerian Waters"
+ FP_france_flavour.5.d:0 "The water is cold, too cold for a swim this early in the borning, but Gabriel wouldn’t leave me be. The boy is too active for his age, most would assume I am the older one since I’m the smarter of the two of us. Nonetheless, he demanded that we go swimming, so I had to give in. After dipping in the water, he too came to the realisation that it was not the right decision.\n\nNow, the two of us just sit on the sandy beach. We purchased a fresh loaf of bread from mom’s favourite baker. I heard that he is a Moroccan from Spanish Morocco, that would explain why struggles to pronounce some words. He makes heavenly soft bread, great with some jam or honey. After a few hours, we got up to head home.\n\nThe sun has finally risen, burning our skin as we make our way home, but at least at home there is some cold water to save us from the passionate sun’s engravings. As we turn the corner to our house, I hold a hand out. Gabriel stops and so do I. Our home is surrounded by police officers and members of the GAR, with firm batons in hands. One of them looks up at us and with his baton, points at us then at the ground.\n\n“Your names are..?”\n\n“Gabriel.”\n\n“Leon.”\n\nHe slowly nods to himself, turning away from us to face a handful of other policemen. Among the police crowd is one of our neighbours who immediately points at us and whispers at a police officer near him. They rush us, grabbing us and pinning us to the ground, the soft bread being consumed by the dirt of the street as they drag us away...\n\n“For treachery against the state and nation, the importing of German papers, books and ideas the high court declares the two of you guilty and sentences you two to death. But by the grace of  Valois and his ideas of eternal mercy and forgiveness, the sentence is commuted to..."
+ FP_france_flavour.5.a:0 "40 Years of Hard Labour"
+ 
+ FP_france_flavour.6.t:0 "Flavour Events"
+ FP_france_flavour.6.d:0 "As you, the player, know, the mod uses a lot of flavor events; this is to describe the situation of the nation you are playing. But as a player myself, this might not be your first time playing the country you are currently playing. Turn them on if it is your first time playing the mod, to understand the lore not just of the mod, but of the country you are playing, and to immerse yourself in it. But if you don’t care about the lore of your nation or country, feel free to just turn them off."
+ FP_france_flavour.6.a:0 "Let flavor events appear."
+ FP_france_flavour.6.b:0 "I don't care, don't show them to me."

@@ -588,6 +588,7 @@ FRA_balanceofpower = {
 			retire_character = FRA_chaos
 			## COALITION
 			clear_array = CurrentCoalitionMembers   ## NEEDS TO BE CLEARED SO ALL PARTIES BECOME NEUTRAL
+			
 			if = {
 				limit = {
 					is_ai = no
@@ -690,6 +691,7 @@ FRA_balanceofpower = {
 					}
 				}
 			}
+			mark_focus_tree_layout_dirty = yes
 		}	
 	}
 	FRA_reset_ps_move_y = {
@@ -756,6 +758,29 @@ FRA_debug_decisions = {
 			factor = 0
 		}
 	}
+	FRA_reload_tree = {
+
+		icon = GFX_decision_SOV_exiles_state
+		allowed = {
+			 
+		}
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = { 
+			tag = fra
+			is_debug = yes
+		}
+		complete_effect = {
+			mark_focus_tree_layout_dirty = yes
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	
 	FRA_commiepointdebug = {
 
 		icon = GFX_decision_SOV_exiles_state

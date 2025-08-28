@@ -1,9 +1,132 @@
 #Hon Hon
 add_namespace = FP_france_foreign_policy
 add_namespace = FP_france_cosmetic
+add_namespace = FP_france_flavour
 add_namespace = FP_france_internal_politics
 add_namespace = FP_France_Industry
 add_namespace = FP_Handling_Communists
+
+country_event = {
+	id = FP_france_flavour.1 # That Night N.1
+	title = FP_france_flavour.1.t
+	desc = FP_france_flavour.1.d
+	picture = GFX_event_that_night
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_flavour.1.a 
+		country_event = FP_france_flavour.2
+	}
+}
+
+country_event = {
+	id = FP_france_flavour.2 # That Night N.2
+	title = FP_france_flavour.2.t
+	desc = FP_france_flavour.2.d
+	picture = GFX_event_that_night
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_flavour.2.a 
+	}
+}
+
+country_event = {
+	id = FP_france_flavour.3 # Sector 384 N.1
+	title = FP_france_flavour.3.t
+	desc = FP_france_flavour.3.d
+	picture = GFX_event_the_border
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_flavour.3.a 
+		country_event = FP_france_flavour.4
+	}
+}
+
+country_event = {
+	id = FP_france_flavour.4 # Sector 384 N.2
+	title = FP_france_flavour.4.t
+	desc = FP_france_flavour.4.d
+	picture = GFX_event_the_border
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_flavour.4.a 
+	}
+}
+
+country_event = {
+	id = FP_france_flavour.5 # The Algerian Waters
+	title = FP_france_flavour.5.t
+	desc = FP_france_flavour.5.d
+	picture = GFX_event_algerian_sand
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_flavour.5.a 
+	}
+}
+
+country_event = {
+	id = FP_france_flavour.6 # Do You want flavour events
+	title = FP_france_flavour.6.t
+	desc = FP_france_flavour.6.d
+	picture = GFX_report_event_generic_sign_treaty2
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_flavour.6.a 
+	}
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		name = FP_france_flavour.6.b 
+	}
+}
 
 country_event = {
 	id = FP_france_cosmetic.1 #

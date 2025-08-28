@@ -21,7 +21,12 @@
 		y = 0
 		
 		allow_branch = {
-
+			NOT = {
+				or = {
+					has_completed_focus = FRA_radicalist_victory
+					has_completed_focus = FRA_moderate_victory
+				}
+			}
 		}
 		available = {
 			custom_override_tooltip = {
@@ -1082,7 +1087,12 @@
 		y = 0
 		
 		allow_branch = {
-
+			NOT = {
+				or = {
+					has_completed_focus = FRA_radicalist_victory
+					has_completed_focus = FRA_royaliste_victory
+				}
+			}
 		}
 		available = {
 			custom_override_tooltip = {
@@ -1952,7 +1962,12 @@
 		y = 0
 		
 		allow_branch = {
-
+			NOT = {
+				or = {
+					has_completed_focus = FRA_moderate_victory
+					has_completed_focus = FRA_royaliste_victory
+				}
+			}
 		}
 		available = {
 			custom_override_tooltip = {
@@ -2559,7 +2574,18 @@
 	}
 	focus = {
 		id = FRA_the_economy_of_france
-		icon = GFX_
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_economy_of_france
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_economy_of_france
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_economy_of_france
+		}
+		dynamic = yes
 		x = 30
 		y = 11
 		
@@ -2643,6 +2669,7 @@
 		y = 7
 		
 		available = {
+			
 		}
 
 		#prerequisite = { focus = FRA_darnaud}
@@ -3038,7 +3065,7 @@
 	}
 	focus = {
 		id = FRA_final_battle
-		icon = GFX_
+		icon = GFX_goal_FRA_destroy_germany
 		x = 1
 		y = 2
 		
@@ -3209,8 +3236,18 @@
 		}
 	}
 	focus = {
-		id = FRA_develop_northern_industries
-		icon = GFX_
+		id = FRA_develop_agricolture
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_develop_northern_industries
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_develop_northern_industries
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_develop_northern_industries
+		}
 		x = 1
 		y = 1
 		
@@ -3285,7 +3322,17 @@
 	}
 	focus = {
 		id = FRA_southern_military_factiories
-		icon = GFX_
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_southern_military_factiories
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_southern_military_factiories
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_southern_military_factiories
+		}
 		x = -1
 		y = 1
 		
@@ -3361,7 +3408,17 @@
 	
 	focus = {
 		id = FRA_choose_economic_ministerss
-		icon = GFX_
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_choose_economic_ministerss
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_choose_economic_ministerss
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_choose_economic_ministerss
+		}
 		x = 1
 		y = 1
 		
@@ -3369,7 +3426,7 @@
 		}
 
 		prerequisite = { focus = FRA_southern_military_factiories}
-		prerequisite = { focus = FRA_develop_northern_industries}
+		prerequisite = { focus = FRA_develop_agricolture}
 		relative_position_id = FRA_southern_military_factiories
 
 		allow_branch = { 
@@ -3787,7 +3844,17 @@
 	}
 	focus = {
 		id = FRA_military_industries_focus
-		icon = GFX_
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_military_factiories
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_military_factiories
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_military_factiories
+		}
 		x = -5
 		y = 1
 		
@@ -4135,7 +4202,17 @@
 	}
 	focus = {
 		id = FRA_the_french_phoenix
-		icon = GFX_
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_the_french_phoenix
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_the_french_phoenix
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_the_french_phoenix
+		}
 		x = 0
 		y = 2
 		
