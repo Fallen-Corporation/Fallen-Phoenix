@@ -8,6 +8,7 @@ characters={
 			}
 			country_leader={
 				ideology=liberal_subtype
+				desc=HUN_Mihaly_Karolyi_desc
 				expire="1965.1.1.1"
 				id=500
 			}
@@ -22,6 +23,7 @@ characters={
 			}
 			country_leader={
 				ideology=social_conservative_subtype
+				traits={}
 				expire="1965.1.1.1"
 				id=500
 			}

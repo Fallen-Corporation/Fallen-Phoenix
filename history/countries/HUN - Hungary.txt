@@ -14,6 +14,18 @@ add_ideas = {
 
 recruit_character = HUN_Mihaly_Karolyi
 
+clear_array = CurrentCoalitionMembers   ## NEEDS TO BE CLEARED SO ALL PARTIES BECOME NEUTRAL
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.1  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.2  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.3  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.4  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.5  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.6  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 1 } ## IDEOLOGY N.7  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.8  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.9  - 1 MEANS IN COALITION, 0 NOT
+add_to_array = { CurrentCoalitionMembers = 0 } ## IDEOLOGY N.10  - 1 MEANS IN COALITION, 0 NOT
+
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 		set_air_oob = "HUN_1936_air_bba"
@@ -102,9 +114,9 @@ if = {
 
 set_politics = {
 	ruling_party = liberal_democracy
-	last_election = "1936.1.1"
+	last_election = "1929.1.1"
 	election_frequency = 48
-	elections_allowed = no
+	elections_allowed = yes
 }
 
 set_popularities = {

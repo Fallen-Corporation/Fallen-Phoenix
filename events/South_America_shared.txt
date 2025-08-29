@@ -1,0 +1,28 @@
+add_namespace = SA
+
+country_event = {  # Argentina coup
+	id = SA.1
+	title = SA.1.t
+	desc = SA.1.d
+	#picture = 
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = SA.1.e
+		#remove_ideas =
+		set_politics = {
+	        ruling_party = extreme_nationalism
+	        elections_allowed = no
+        }
+	}
+}
