@@ -136,16 +136,6 @@ ideas = {
 			
 			modifier = {
 				local_resources = 0.10
-
-				consumer_goods_factor = 1
-    			political_power_factor = 1
-    			war_support_factor = 1
-    			army_attack_factor = 1
-    			production_speed_buildings_factor = 1
-    			industrial_capacity_factory = 1
-    			supply_node_range = 1
-    			production_speed_arms_factory_factor = 1
-    			production_speed_industrial_complex_factor = 1
 			}
 		}
 		french_phoenix_membership = {
