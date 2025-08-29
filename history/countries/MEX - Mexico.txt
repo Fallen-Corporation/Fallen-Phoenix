@@ -1,7 +1,9 @@
 ﻿capital = 277
 
 OOB = "MEX_1936"
-
+add_ideas = {
+	communist_international_council
+}
 set_research_slots = 3
 
 set_country_flag = MEX_bandits

@@ -3,7 +3,9 @@ capital = 14
 set_research_slots = 3
 
 set_oob = "BRT_1930"
-
+add_ideas = {
+	french_phoenix_membership
+}
 14 =  {
 	add_dynamic_modifier = {
 		modifier = FRA_britanny_reconquered

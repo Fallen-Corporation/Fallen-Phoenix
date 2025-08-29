@@ -16,11 +16,10 @@
 805 = {
 	possible_core = yes
 }
+add_ideas = {
+	EEC_member
+}
 capital = 47
-set_power_balance = {
-		id = GRE_power_balance
-		set_default = yes  # whether or not to reset the power balance to the initial value, default = no
-	}
 oob = "GRE_1936"
 if = {
 	limit = { has_dlc = "Man the Guns" }

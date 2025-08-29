@@ -4,8 +4,8 @@ state={
 	name="STATE_679"
 
 	history={
-		owner = HEJ
-		add_core_of = HEJ
+		owner = SAU
+		add_core_of = SAU
 		
 		victory_points = {
 			12883 10 

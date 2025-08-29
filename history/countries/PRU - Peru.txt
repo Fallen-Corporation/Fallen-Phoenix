@@ -1,5 +1,7 @@
 ﻿capital = 303
-
+add_ideas = {
+	EEC_member
+}
 set_research_slots = 2
 
 oob = "PRU_1936"

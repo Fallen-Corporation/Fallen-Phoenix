@@ -6,7 +6,9 @@ recruit_character = ARG_Leopoldo_Melo
 recruit_character = ARG_Leopoldo_Lugones
 
 oob = "ARG_1936"
-
+add_ideas = {
+	french_phoenix_membership
+}
 set_technology = {
 	tech_support = 1		
 	tech_engineers = 1

@@ -7,10 +7,10 @@ state = {
 
 	history = {
 		victory_points = {
-			5037 20
+			5037 10
 		}
-		owner = HEJ
-		add_core_of = HEJ
+		owner = SAU
+		add_core_of = SAU
 		
 		buildings = {
 			infrastructure = 5

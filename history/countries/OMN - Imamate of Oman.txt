@@ -14,7 +14,9 @@ set_technology = {
 	tech_engineers = 1
 	basic_train = 1
 }
-
+add_ideas = {
+	french_phoenix_membership
+}
 set_politics = {
 	ruling_party = authoritarian_democracy
 	last_election = "1936.1.1"

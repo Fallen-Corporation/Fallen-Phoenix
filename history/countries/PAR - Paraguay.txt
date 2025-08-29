@@ -1,5 +1,7 @@
 ﻿capital = 301
-
+add_ideas = {
+	french_phoenix_membership
+}
 957 = {
 	possible_core = yes
 }

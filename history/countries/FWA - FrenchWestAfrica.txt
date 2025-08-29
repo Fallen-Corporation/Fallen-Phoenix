@@ -5,7 +5,9 @@ OOB = "FWA"
 set_research_slots = 2
 set_stability = 0.35
 set_war_support = 0.1
-
+add_ideas = {
+	french_phoenix_membership
+}
 set_convoys = 20
 
 set_technology = {

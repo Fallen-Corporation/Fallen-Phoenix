@@ -1,5 +1,7 @@
 ﻿capital = 49
-
+add_ideas = {
+	EEC_member
+}
 set_oob = "TUR_1936"
 339 = {
 	possible_core = yes

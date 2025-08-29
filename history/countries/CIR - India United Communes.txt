@@ -1,4 +1,7 @@
 capital = 425
+add_ideas = {
+	east_asia_trade_membership
+}
 starting_train_buffer = 2
 # Starting tech
 set_technology = {

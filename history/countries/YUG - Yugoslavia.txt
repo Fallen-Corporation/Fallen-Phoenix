@@ -75,5 +75,7 @@ set_popularities = {
 	communism = 0
 	national_communism = 0
 }
-
+add_ideas = {
+	EEC_member
+}
 set_stability = 0.6

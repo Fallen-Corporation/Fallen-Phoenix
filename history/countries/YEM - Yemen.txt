@@ -7,7 +7,7 @@ oob = "YEM_1936"
 set_research_slots = 3
 
 add_ideas = {
-    
+	french_phoenix_membership
 }
 
 # Starting tech

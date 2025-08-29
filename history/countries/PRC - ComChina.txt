@@ -4,7 +4,9 @@ oob = "PRC_1936"
 
 add_ideas= China_FIght_For_The_Country
 add_ideas= China_Outdated_Military
-
+add_ideas = {
+	EEC_member
+}
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
