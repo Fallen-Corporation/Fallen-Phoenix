@@ -384,7 +384,9 @@ FRA_Managing_communists = {
 			tag = fra
 		}
 		timeout_effect = {
-			country_event = FP_Handling_Communists.1
+			fra = {
+				country_event = FP_Handling_Communists.1
+			}
 			hidden_effect = {
 				every_country = { 
 					limit = {

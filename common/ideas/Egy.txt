@@ -1,0 +1,65 @@
+ideas = {
+	
+	country = {
+		EGY_the_arab_republic_1 = {
+
+			picture = EGY_arab_republic
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.025
+				industrial_capacity_factory = 0.025
+				army_org_factor = 0.025
+			}
+		}
+		EGY_the_arab_republic_2 = {
+
+			picture = EGY_arab_republic
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.05
+				army_org_factor = 0.05
+			}
+		}
+		EGY_the_arab_republic_3 = {
+
+			picture = EGY_arab_republic
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.075
+				industrial_capacity_factory = 0.075
+				army_org_factor = 0.075
+			}
+		}
+	}
+}

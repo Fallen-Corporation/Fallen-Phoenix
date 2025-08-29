@@ -3,7 +3,7 @@ state = {
 	name = STATE_1187
 
 	manpower = 313344 # Was 403888
-	state_category = wasteland
+	state_category = rural
 
 	history = {
 		owner = EA5
@@ -19,6 +19,7 @@ state = {
 
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 		}
 	}
 
