@@ -7,4 +7,6 @@ invasion_of_siam_category = {
 	visible = {
 		has_war_with = SIA
 	}
+
+	priority = 200
 }
