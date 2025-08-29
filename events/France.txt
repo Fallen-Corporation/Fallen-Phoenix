@@ -353,7 +353,7 @@ news_event = {
 		name = FP_france_foreign_policy.6.a
 	}
 }
-news_event = {
+news_event = { 
 	id = FP_france_foreign_policy.8 #Radicalists Win
 	title = FP_france_foreign_policy.8.t
 	desc = FP_france_foreign_policy.8.d

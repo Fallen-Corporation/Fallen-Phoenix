@@ -1,12 +1,12 @@
 capital = 505
 
 
-#oob = "BRA_1936"
+oob = "BRA_1936"
 
 set_research_slots = 3
 
 add_ideas = {
-    
+    communist_international_council
 }
 
 # Starting tech
