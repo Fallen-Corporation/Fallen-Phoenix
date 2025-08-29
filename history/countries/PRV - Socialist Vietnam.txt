@@ -80,3 +80,5 @@ set_popularities = {
 	communism = 50
 	national_communism = 20
 }
+
+oob = "PRV"

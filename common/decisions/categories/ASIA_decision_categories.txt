@@ -1,0 +1,10 @@
+invasion_of_siam_category = {
+	allowed = {
+		original_tag = PRV
+		original_tag = GXC
+	}
+
+	visible = {
+		has_war_with = SIA
+	}
+}

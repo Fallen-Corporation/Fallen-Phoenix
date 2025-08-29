@@ -114,5 +114,5 @@ set_popularities = {
 	national_communism = 0
 }
 
-
+oob = "VIN"
 

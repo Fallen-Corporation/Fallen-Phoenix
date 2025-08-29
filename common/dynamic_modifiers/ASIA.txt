@@ -1,0 +1,9 @@
+invasion_of_siam = {
+	icon = GFX_idea_chi_army_corruption3
+
+	remove_trigger = {
+		has_war = no
+	}
+
+	army_org_factor = global.invasion_of_siam_org
+}

@@ -2,7 +2,6 @@
 
 set_cosmetic_tag = SIA_BRM
 recruit_character = BRM_Aung_San
-#oob = ""
 
 add_ideas = {
 	new_york_agreement_member
@@ -43,3 +42,5 @@ set_popularities = {
 	communism = 0
 	national_communism = 0
 }
+
+oob = "BRM"

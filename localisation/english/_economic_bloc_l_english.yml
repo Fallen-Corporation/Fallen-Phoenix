@@ -73,6 +73,5 @@
  new_york_agreement_ship_count: "[?global.new_york_agreement_ship_count] - £GFX_manpower_texticon [?global.new_york_agreement_navy_manpower_count|Y]§HK§!"
  new_york_agreement_plane_count: "[?global.new_york_agreement_plane_count] - £GFX_manpower_texticon [?global.new_york_agreement_airforce_manpower_count|Y]§HK§!"
 
-
  FallbackEconomicBlocName: "Fallback"
  FallbackEconomicBlocModifiers: "This is a fallback, if you're seeing this something is wrong."

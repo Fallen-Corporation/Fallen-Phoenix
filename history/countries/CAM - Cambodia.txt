@@ -1,6 +1,5 @@
 ﻿capital = 741
 
-oob = "CAM_1936"
 set_cosmetic_tag = SIA_CAM
 recruit_character = CAM_Sisowath__Monivong
 set_research_slots = 3
@@ -31,3 +30,5 @@ set_politics = {
 set_popularities = {
 	authoritarian_democracy = 100
 }
+
+oob = "CAM"

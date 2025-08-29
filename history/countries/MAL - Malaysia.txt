@@ -116,3 +116,5 @@ set_popularities = {
 	communism = 0
 	national_communism = 0
 }
+
+oob = "MAL"

@@ -1,0 +1,14 @@
+invasion_of_siam_category = {
+	invasion_of_siam_mission = {
+		days_mission_timeout = 30
+		allowed = { always = no }
+		timeout_effect = {
+			add_to_variable = {
+				var = global.invasion_of_siam_org
+				value = -0.05
+				tooltip = army_org_factor_tt
+			}
+			activate_mission = invasion_of_siam_mission
+		}
+	}
+}

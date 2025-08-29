@@ -32,6 +32,9 @@ country_event = { #war-starts
 					target = CAM
 					type = annex_everything
 				}
+				set_variable = { global.invasion_of_siam_org = 0.15 }
+				add_dynamic_modifier = { modifier = invasion_of_siam }
+				activate_mission = invasion_of_siam_mission
 				division_template = {
 					name = "Indochinese Liberation Volunteers"
 					priority = 1
@@ -71,6 +74,8 @@ country_event = { #war-starts
 					enemy = CAM
 					hostility_reason = asked_to_join
 				}
+				add_dynamic_modifier = { modifier = invasion_of_siam }
+				activate_mission = invasion_of_siam_mission
 			}
 			SIA = {
 				create_faction = "East Asian Protection Pact"
