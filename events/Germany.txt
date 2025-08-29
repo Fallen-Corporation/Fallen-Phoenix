@@ -164,8 +164,7 @@ country_event = {
 			factor = 100
 		}
 		ROOT = { add_ideas = german_customs_union_member }
-		hidden_effect = { remove_ideas = french_phoenix_membership
-		remove_ideas = no_customs_union }
+		hidden_effect = { remove_ideas = french_phoenix_membership }
 		GER = { add_offsite_building = { type = industrial_complex level = 1 } }
 	}
 	option = {
@@ -189,8 +188,7 @@ country_event = {
 			factor = 100
 		}
 		ROOT = { add_ideas = german_customs_union_member }
-		hidden_effect = { remove_ideas = french_phoenix_membership
-		remove_ideas = no_customs_union }
+		hidden_effect = { remove_ideas = french_phoenix_membership }
 		set_global_flag = SWE_accepted_ger_trade
 	}
 	option = {

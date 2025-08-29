@@ -283,7 +283,6 @@ country_event = {
 		name = austria.3.a
 		HUN = {
 			leave_faction = yes
-			add_ideas = no_customs_union
 			set_cosmetic_tag = HUN_free_hungary
 		}
 		end_puppet = HUN
