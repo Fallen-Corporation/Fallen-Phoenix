@@ -390,41 +390,7 @@ on_actions = {
 			}
 		}
 	}
-	
-	on_daily_GER = {
-		effect = {
-			every_country = { 
-				limit = {
-					any_allied_country = { 
-						has_idea = german_customs_union_leader
-					}
-				}
-				add_ideas = german_customs_union_member 
-			}
-		}
-	}
-	
-	on_daily_FRA = {
-		effect = {
-			every_country = {
-				limit = {
-					has_global_flag = TheFrenchPhoenix
-					has_idea = french_phoenix_membership
-				}
-				add_dynamic_modifier = {
-					modifier = FRA_Phoenix_Dynamic_Modifier
-				}
-			}
-			every_country = { 
-				limit = {
-					any_allied_country = { 
-						has_idea = french_phoenix_leader
-					}
-				}
-				add_ideas = french_phoenix_membership 
-			}
-		}
-	}
+
 	on_daily_SOV = {
 
 		# yall will kill me fr

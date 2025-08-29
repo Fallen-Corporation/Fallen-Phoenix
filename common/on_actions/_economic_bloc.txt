@@ -1,6 +1,6 @@
 on_actions = {
 	on_startup = {
-		effect = {
+		effect = { # Setup counters
 			GER = {
 				set_variable = {
 					var = global.german_customs_union_civ_count
@@ -479,7 +479,7 @@ on_actions = {
 	}
 
 	on_daily = {
-		effect = {
+		effect = { # Counters upkeep
 			if = { # Is this necessary? No, but I like redundancy.
 				limit = {
 					has_idea = german_customs_union_leader
@@ -972,6 +972,166 @@ on_actions = {
 					}
 				}
 			}
+		}
+
+		effect = { # Add customs union members
+			if = { # German Customs Union
+				limit = {
+					any_allied_country = {
+						has_idea = german_customs_union_leader
+						is_subject = no
+					}
+				}
+				add_ideas = german_customs_union_member
+			}
+			if = { # Union du Phénix Français
+				limit = {
+					any_allied_country = {
+						has_idea = french_phoenix_leader
+						is_subject = no
+					}
+				}
+				add_ideas = french_phoenix_membership
+				if = {
+					limit = {
+						has_global_flag = TheFrenchPhoenix
+					}
+					add_dynamic_modifier = {
+						modifier = FRA_Phoenix_Dynamic_Modifier
+					}
+				}
+			}
+			if = { # Grand Assembly of All Equals
+				limit = {
+					any_allied_country = {
+						has_idea = communist_international_council_leader
+						is_subject = no
+					}
+				}
+				add_ideas = communist_international_council
+			}
+			if = { # Dai Tōa Kyōeiken
+				limit = {
+					any_allied_country = {
+						has_idea = east_asia_trade_leader
+						is_subject = no
+					}
+				}
+				add_ideas = east_asia_trade_membership
+			}
+			if = { # Eurasian Economic Concord
+				limit = {
+					any_allied_country = {
+						has_idea = EEC_leader
+						is_subject = no
+					}
+				}
+				add_ideas = EEC_member
+			}
+			if = { # New York Agreement / Boston Accord
+				limit = {
+					any_allied_country = {
+						has_idea = new_york_agreement_leader
+						is_subject = no
+					}
+				}
+				add_ideas = new_york_agreement_member
+			}
+		}
+	}
+
+	on_peaceconference_ended = {
+		effect = { # Kill economic unions
+			if = { # German Customs Union
+				limit = {
+					FROM = {
+						has_idea = german_customs_union_leader
+					}
+				}
+				FROM = {
+					remove_ideas = german_customs_union_leader
+					every_other_country = {
+						limit = { has_idea = german_customs_union_member }
+						remove_ideas = german_customs_union_member
+					}
+				}
+			}
+			if = { # Union du Phénix Français
+				limit = {
+					FROM = {
+						has_idea = french_phoenix_leader
+					}
+				}
+				FROM = {
+					remove_ideas = french_phoenix_leader
+					remove_dynamic_modifier = {
+						modifier = FRA_Phoenix_Dynamic_Modifier
+					}
+					every_other_country = {
+						limit = { has_idea = french_phoenix_membership }
+						remove_ideas = french_phoenix_membership
+						remove_dynamic_modifier = {
+							modifier = FRA_Phoenix_Dynamic_Modifier
+						}
+					}
+				}
+			}
+			if = { # Grand Assembly of All Equals
+				limit = {
+					FROM = {
+						has_idea = communist_international_council_leader
+					}
+				}
+				FROM = {
+					remove_ideas = communist_international_council_leader
+					every_other_country = {
+						limit = { has_idea = communist_international_council }
+						remove_ideas = communist_international_council
+					}
+				}
+			}
+			if = { # Dai Tōa Kyōeiken
+				limit = {
+					FROM = {
+						has_idea = east_asia_trade_leader
+					}
+				}
+				FROM = {
+					remove_ideas = east_asia_trade_leader
+					every_other_country = {
+						limit = { has_idea = east_asia_trade_membership }
+						remove_ideas = east_asia_trade_membership
+					}
+				}
+			}
+			if = { # Eurasian Economic Concord
+				limit = {
+					FROM = {
+						has_idea = EEC_leader
+					}
+				}
+				FROM = {
+					remove_ideas = EEC_leader
+					every_other_country = {
+						limit = { has_idea = EEC_member }
+						remove_ideas = EEC_member
+					}
+				}
+			}
+			if = { # New York Agreement / Boston Accord
+				limit = {
+					FROM = {
+						has_idea = new_york_agreement_leader
+					}
+				}
+				FROM = {
+					remove_ideas = new_york_agreement_leader
+					every_other_country = {
+						limit = { has_idea = new_york_agreement_member }
+						remove_ideas = new_york_agreement_member
+					}
+				}
+			}		
 		}
 	}
 }
