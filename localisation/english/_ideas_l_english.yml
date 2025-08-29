@@ -47,6 +47,11 @@
  communist_international_council:0 "Grand Assembly of All Equals Member"
  communist_international_council_leader:0 "Grand Assembly of All Equals Leader"
  EEC_leader:0 "Eurasian Economic Concord Leader"
+
+ new_york_agreement_leader: "[GetUSACANFactionName] Leader"
+ new_york_agreement_member: "[GetUSACANFactionName] Member"
+ new_york_agreement_american: "New York Agreement"
+ new_york_agreement_canadian: "Boston Accord"
  
 
  JTS_balkan_zion:0 "Balkan Zion"

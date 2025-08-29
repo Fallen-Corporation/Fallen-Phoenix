@@ -150,6 +150,8 @@ set_popularities = {
 }
 
 add_ideas = {
+	new_york_agreement_leader
+
 	USA_outdatedarmy_mockup
 	USA_prohibition
 	USA_coporate_influence

@@ -54,11 +54,16 @@ country_event = { #corpos coup
 		deactivate_advisor = USA_Burton_Wheeler
 		remove_ideas = {
 			USA_coporate_influence
+			new_york_agreement_leader
 		}
 		remove_dynamic_modifier = { modifier = USA_outdatedarmy }
 		CAN = {
 			set_faction_leader = yes
 			set_faction_name = CAN_independent_nations
+			swap_ideas = {
+				remove_idea = new_york_agreement_member
+				add_idea = new_york_agreement_leader
+			}
 		}
 		USA = {
 			leave_faction = yes

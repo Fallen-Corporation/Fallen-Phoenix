@@ -7,6 +7,10 @@ set_technology = {
 	interwar_antiair = 1
 }
 
+add_ideas = {
+	new_york_agreement_member
+}
+
 set_cosmetic_tag = PHI_Insular_Government
 
 recruit_character = PHI_Crisanto_Evangelista 

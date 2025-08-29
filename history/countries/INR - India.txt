@@ -61,7 +61,9 @@ if = {
 	}
 }
 oob = "INR_1930"
-add_ideas = {	
+add_ideas = {
+	new_york_agreement_member
+
     INR_troubled_south
     INR_risk_of_famine
 }

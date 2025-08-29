@@ -4,4 +4,22 @@ spriteTypes = {
 		textureFile = "gfx/texticons/dockyard.png"
 		legacy_lazy_load = no
 	}
+	spriteType = {
+		name = "GFX_division_texticon"
+		textureFile = "gfx/texticons/division.png"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_ship_texticon"
+		textureFile = "gfx/texticons/ship.png"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_plane_texticon"
+		textureFile = "gfx/texticons/plane.png"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
 }

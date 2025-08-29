@@ -16,6 +16,8 @@ is_economic_bloc_leader = {
 		has_idea = east_asia_trade_leader
 
 		has_idea = EEC_leader
+
+		has_idea = new_york_agreement_leader
 	}
 }
 is_economic_bloc_member = {
@@ -29,6 +31,8 @@ is_economic_bloc_member = {
 		has_idea = east_asia_trade_membership
 
 		has_idea = EEC_member
+
+		has_idea = new_york_agreement_member
 	}
 }
 

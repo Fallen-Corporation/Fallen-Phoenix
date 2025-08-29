@@ -20,6 +20,10 @@ if = {
 	}
 }
 
+add_ideas = {
+	new_york_agreement_member
+}
+
 recruit_character = SIA_rama_VII
 
 # Starting tech

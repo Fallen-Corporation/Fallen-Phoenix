@@ -381,6 +381,74 @@ ideas = {
 				local_resources = 0.05
 			}
 		}
+
+		new_york_agreement_leader = {
+			#picture = german_customs_union_member
+
+			available = {
+				hidden_trigger = {
+					has_idea = new_york_agreement_leader
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				has_idea = new_york_agreement_leader
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				local_resources = 0.1
+			}
+			
+		}
+		new_york_agreement_member = {
+			#picture = tradeuniongermany
+			
+			available = {
+				hidden_trigger = {
+					has_idea = new_york_agreement_member
+				}
+			}
+
+			allowed_to_remove = {
+				hidden_trigger = {
+					always = no
+				}
+			}
+			
+			allowed = {
+				NOT = {
+					has_idea = new_york_agreement_leader
+				}
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			cancel_if_invalid = no
+			
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				local_resources = 0.1
+			}
+		}
 	}
 
 }

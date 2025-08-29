@@ -28,9 +28,9 @@ set_technology = {
 	radio = 1
 }
 
-# add_ideas = {
-#
-# }
+add_ideas = {
+	new_york_agreement_member
+}
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 		set_technology = {

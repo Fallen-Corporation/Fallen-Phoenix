@@ -90,6 +90,8 @@ set_popularities = {
 	national_communism = 0
 }
 add_ideas = {
+	new_york_agreement_member
+
 	CAN_poppies_of_france
 	CAN_american_debt
 	CAN_refugees_of_terror

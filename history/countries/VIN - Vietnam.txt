@@ -4,6 +4,10 @@ set_research_slots = 3
 set_cosmetic_tag = SIA_VIN
 recruit_character = VIN_bao_dai
 
+add_ideas = {
+	new_york_agreement_member
+}
+
 # Starting tech
 # clone of France
 set_technology = {

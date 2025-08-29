@@ -4,6 +4,10 @@ set_cosmetic_tag = SIA_BRM
 recruit_character = BRM_Aung_San
 #oob = ""
 
+add_ideas = {
+	new_york_agreement_member
+}
+
 # Starting tech
 set_technology = {
 	infantry_weapons = 1

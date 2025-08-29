@@ -4,6 +4,10 @@ oob = "AWI_1930"
 recruit_character = AWI_holland_smith
 set_research_slots = 3
 
+add_ideas = {
+	new_york_agreement_member
+}
+
 set_technology = {
 	infantry_weapons = 1
 	infantry_weapons1 = 1

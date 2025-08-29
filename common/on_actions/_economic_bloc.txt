@@ -14,6 +14,30 @@ on_actions = {
 					var = global.german_customs_union_dock_count
 					value = THIS.num_of_naval_factories
 				}
+				set_variable = {
+					var = global.german_customs_union_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.german_customs_union_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.german_customs_union_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.german_customs_union_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.german_customs_union_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.german_customs_union_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
 				every_other_country = {
 					limit = {
 						has_idea = german_customs_union_member
@@ -30,6 +54,30 @@ on_actions = {
 						var = global.german_customs_union_dock_count
 						value = THIS.num_of_naval_factories
 					}
+					add_to_variable = {
+						var = global.german_customs_union_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.german_customs_union_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.german_customs_union_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.german_customs_union_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.german_customs_union_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.german_customs_union_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
+					}
 				}
 			}
 			FRA = {
@@ -44,6 +92,30 @@ on_actions = {
 				set_variable = {
 					var = global.french_phoenix_dock_count
 					value = THIS.num_of_naval_factories
+				}
+				set_variable = {
+					var = global.french_phoenix_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.french_phoenix_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.french_phoenix_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.french_phoenix_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.french_phoenix_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.french_phoenix_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
 				}
 				every_other_country = {
 					limit = {
@@ -61,6 +133,30 @@ on_actions = {
 						var = global.french_phoenix_dock_count
 						value = THIS.num_of_naval_factories
 					}
+					add_to_variable = {
+						var = global.french_phoenix_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.french_phoenix_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.french_phoenix_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.french_phoenix_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.french_phoenix_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.french_phoenix_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
+					}
 				}
 			}
 			ENG = {
@@ -75,6 +171,30 @@ on_actions = {
 				set_variable = {
 					var = global.communist_international_council_dock_count
 					value = THIS.num_of_naval_factories
+				}
+				set_variable = {
+					var = global.communist_international_council_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.communist_international_council_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.communist_international_council_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.communist_international_council_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.communist_international_council_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.communist_international_council_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
 				}
 				every_other_country = {
 					limit = {
@@ -92,6 +212,30 @@ on_actions = {
 						var = global.communist_international_council_dock_count
 						value = THIS.num_of_naval_factories
 					}
+					add_to_variable = {
+						var = global.communist_international_council_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.communist_international_council_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.communist_international_council_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.communist_international_council_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.communist_international_council_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.communist_international_council_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
+					}
 				}
 			}
 			JAP = {
@@ -106,6 +250,30 @@ on_actions = {
 				set_variable = {
 					var = global.east_asia_trade_dock_count
 					value = THIS.num_of_naval_factories
+				}
+				set_variable = {
+					var = global.east_asia_trade_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.east_asia_trade_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.east_asia_trade_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.east_asia_trade_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.east_asia_trade_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.east_asia_trade_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
 				}
 				every_other_country = {
 					limit = {
@@ -123,6 +291,30 @@ on_actions = {
 						var = global.east_asia_trade_dock_count
 						value = THIS.num_of_naval_factories
 					}
+					add_to_variable = {
+						var = global.east_asia_trade_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
+					}
 				}
 			}
 			SOV = {
@@ -137,6 +329,30 @@ on_actions = {
 				set_variable = {
 					var = global.eurasian_economic_concord_dock_count
 					value = THIS.num_of_naval_factories
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
 				}
 				every_other_country = {
 					limit = {
@@ -153,6 +369,109 @@ on_actions = {
 					add_to_variable = {
 						var = global.eurasian_economic_concord_dock_count
 						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
+					}
+				}
+			}
+			USA = {
+				set_variable = {
+					var = global.new_york_agreement_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.new_york_agreement_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.new_york_agreement_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				set_variable = {
+					var = global.new_york_agreement_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.new_york_agreement_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.new_york_agreement_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.new_york_agreement_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.new_york_agreement_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.new_york_agreement_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
+				every_other_country = {
+					limit = {
+						has_idea = new_york_agreement_member
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_dock_count
+						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
 					}
 				}
 			}
@@ -177,6 +496,30 @@ on_actions = {
 					var = global.german_customs_union_dock_count
 					value = THIS.num_of_naval_factories
 				}
+				set_variable = {
+					var = global.german_customs_union_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.german_customs_union_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.german_customs_union_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.german_customs_union_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.german_customs_union_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.german_customs_union_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
 				every_other_country = {
 					limit = {
 						has_idea = german_customs_union_member
@@ -192,6 +535,30 @@ on_actions = {
 					add_to_variable = {
 						var = global.german_customs_union_dock_count
 						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.german_customs_union_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.german_customs_union_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.german_customs_union_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.german_customs_union_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.german_customs_union_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.german_customs_union_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
 					}
 				}
 			}
@@ -211,6 +578,30 @@ on_actions = {
 					var = global.french_phoenix_dock_count
 					value = THIS.num_of_naval_factories
 				}
+				set_variable = {
+					var = global.french_phoenix_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.french_phoenix_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.french_phoenix_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.french_phoenix_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.french_phoenix_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.french_phoenix_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
 				every_other_country = {
 					limit = {
 						has_idea = french_phoenix_membership
@@ -226,6 +617,30 @@ on_actions = {
 					add_to_variable = {
 						var = global.french_phoenix_dock_count
 						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.french_phoenix_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.french_phoenix_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.french_phoenix_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.french_phoenix_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.french_phoenix_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.french_phoenix_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
 					}
 				}
 			}
@@ -245,6 +660,30 @@ on_actions = {
 					var = global.communist_international_council_dock_count
 					value = THIS.num_of_naval_factories
 				}
+				set_variable = {
+					var = global.communist_international_council_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.communist_international_council_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.communist_international_council_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.communist_international_council_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.communist_international_council_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.communist_international_council_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
 				every_other_country = {
 					limit = {
 						has_idea = communist_international_council
@@ -260,6 +699,30 @@ on_actions = {
 					add_to_variable = {
 						var = global.communist_international_council_dock_count
 						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.communist_international_council_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.communist_international_council_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.communist_international_council_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.communist_international_council_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.communist_international_council_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.communist_international_council_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
 					}
 				}
 			}
@@ -279,6 +742,30 @@ on_actions = {
 					var = global.east_asia_trade_dock_count
 					value = THIS.num_of_naval_factories
 				}
+				set_variable = {
+					var = global.east_asia_trade_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.east_asia_trade_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.east_asia_trade_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.east_asia_trade_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.east_asia_trade_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.east_asia_trade_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
 				every_other_country = {
 					limit = {
 						has_idea = east_asia_trade_membership
@@ -294,6 +781,30 @@ on_actions = {
 					add_to_variable = {
 						var = global.east_asia_trade_dock_count
 						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.east_asia_trade_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
 					}
 				}
 			}
@@ -313,6 +824,30 @@ on_actions = {
 					var = global.eurasian_economic_concord_dock_count
 					value = THIS.num_of_naval_factories
 				}
+				set_variable = {
+					var = global.eurasian_economic_concord_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.eurasian_economic_concord_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
 				every_other_country = {
 					limit = {
 						has_idea = EEC_member
@@ -328,6 +863,112 @@ on_actions = {
 					add_to_variable = {
 						var = global.eurasian_economic_concord_dock_count
 						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.eurasian_economic_concord_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_idea = new_york_agreement_leader
+				}
+				set_variable = {
+					var = global.new_york_agreement_civ_count
+					value = THIS.num_of_civilian_factories
+				}
+				set_variable = {
+					var = global.new_york_agreement_mil_count
+					value = THIS.num_of_military_factories
+				}
+				set_variable = {
+					var = global.new_york_agreement_dock_count
+					value = THIS.num_of_naval_factories
+				}
+				set_variable = {
+					var = global.new_york_agreement_div_count
+					value = THIS.num_divisions
+				}
+				set_variable = {
+					var = global.new_york_agreement_ship_count
+					value = THIS.num_ships
+				}
+				set_variable = {
+					var = global.new_york_agreement_plane_count
+					value = THIS.num_deployed_planes
+				}
+				set_variable = {
+					var = global.new_york_agreement_army_manpower_count
+					value = THIS.deployed_army_manpower_k
+				}
+				set_variable = {
+					var = global.new_york_agreement_navy_manpower_count
+					value = THIS.deployed_navy_manpower_k
+				}
+				set_variable = {
+					var = global.new_york_agreement_airforce_manpower_count
+					value = THIS.deployed_airforce_manpower_k
+				}
+				every_other_country = {
+					limit = {
+						has_idea = new_york_agreement_member
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_civ_count
+						value = THIS.num_of_civilian_factories
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_mil_count
+						value = THIS.num_of_military_factories
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_dock_count
+						value = THIS.num_of_naval_factories
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_div_count
+						value = THIS.num_divisions
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_ship_count
+						value = THIS.num_ships
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_plane_count
+						value = THIS.num_deployed_planes
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_army_manpower_count
+						value = THIS.deployed_army_manpower_k
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_navy_manpower_count
+						value = THIS.deployed_navy_manpower_k
+					}
+					add_to_variable = {
+						var = global.new_york_agreement_airforce_manpower_count
+						value = THIS.deployed_airforce_manpower_k
 					}
 				}
 			}

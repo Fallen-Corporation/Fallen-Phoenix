@@ -46,6 +46,15 @@ defined_text = {
 		localization_key = EEC_name
 	}
 	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_name
+	}
+	text = {
 		localization_key = FallbackEconomicBlocName
 	}
 }
@@ -96,6 +105,15 @@ defined_text = {
 		}
 		localization_key = GFX_idea_eurasian_concord
 	}
+	# text = { # No icon yes :p
+	# 	trigger = {
+	# 		OR = {
+	# 			has_idea = new_york_agreement_leader
+	# 			has_idea = new_york_agreement_member
+	# 		}
+	# 	}
+	# 	localization_key = 
+	# }
 	text = {
 		localization_key = GFX_idea_unknown
 	}
@@ -186,6 +204,15 @@ defined_text = {
 		}
 		localization_key = eurasian_economic_concord_civ_count
 	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_civ_count
+	}
 }
 defined_text = {
 	name = GetEconomicBlocMilCount
@@ -234,6 +261,15 @@ defined_text = {
 		}
 		localization_key = eurasian_economic_concord_mil_count
 	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_mil_count
+	}
 }
 defined_text = {
 	name = GetEconomicBlocDockCount
@@ -281,6 +317,186 @@ defined_text = {
 			}
 		}
 		localization_key = eurasian_economic_concord_dock_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_dock_count
+	}
+}
+defined_text = {
+	name = GetEconomicBlocDivCount
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = german_customs_union_div_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_div_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_div_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_div_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = eurasian_economic_concord_div_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_div_count
+	}
+}
+defined_text = {
+	name = GetEconomicBlocShipCount
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = german_customs_union_ship_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_ship_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_ship_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_ship_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = eurasian_economic_concord_ship_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_ship_count
+	}
+}
+defined_text = {
+	name = GetEconomicBlocPlaneCount
+	text = {
+		trigger = {
+			OR = {
+				has_idea = german_customs_union_leader
+				has_idea = german_customs_union_member
+			}
+		}
+		localization_key = german_customs_union_plane_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = french_phoenix_leader
+				has_idea = french_phoenix_membership
+			}
+		}
+		localization_key = french_phoenix_plane_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_plane_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_plane_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = EEC_leader
+				has_idea = EEC_member
+			}
+		}
+		localization_key = eurasian_economic_concord_plane_count
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_plane_count
 	}
 }
 
@@ -364,5 +580,26 @@ defined_text = {
 			has_variable = global.Phoenix_Dynamic_Modifier_psicf
 		}
 		localization_key = french_phoenix_psicf
+	}
+}
+
+# American/Canadian Gabagool
+defined_text = {
+	name = GetUSACANFactionName
+	text = {
+		trigger = {
+			CAN = {
+				has_idea = new_york_agreement_leader
+			}
+		}
+		localization_key = new_york_agreement_canadian
+	}
+	text = {
+		trigger = {
+			USA = {
+				has_idea = new_york_agreement_leader
+			}
+		}
+		localization_key = new_york_agreement_american
 	}
 }
