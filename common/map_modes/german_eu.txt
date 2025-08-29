@@ -1,36 +1,36 @@
 scripted_map_modes = {
 	GERMAN_eu = {
 		top = {
-		type = state
-		color = {
-			FROM = {
-				if = {
-					limit = { 
-						owner = { has_idea = german_customs_union_leader } 
+			type = state
+			color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = { has_idea = german_customs_union_leader } 
+						}
+						set_temp_variable = { red = 0.1 }
+						set_temp_variable = { green = 0.1 }
+						set_temp_variable = { blue = 0.1 }
 					}
-					set_temp_variable = { red = 0.1 }
-					set_temp_variable = { green = 0.1 }
-					set_temp_variable = { blue = 0.1 }
 				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
 			}
-			set_temp_variable = { alpha = 1.0 }
-			set_temp_variable = { thickness = 10.0 }
-		}
-		color = {
-			FROM = {
-				if = {
-					limit = { 
-						owner = {has_idea = german_customs_union_member} 
+			color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = {has_idea = german_customs_union_member} 
+						}
+						set_temp_variable = { red = 0.3 }
+						set_temp_variable = { green = 0.3 }
+						set_temp_variable = { blue = 0.3 }
 					}
-					set_temp_variable = { red = 0.3 }
-					set_temp_variable = { green = 0.3 }
-					set_temp_variable = { blue = 0.3 }
 				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
 			}
-			set_temp_variable = { alpha = 1.0 }
-			set_temp_variable = { thickness = 10.0 }
-		}
-		color = {
+			color = {
 				FROM = {
 					if = {
 						limit = { 
@@ -54,7 +54,7 @@ scripted_map_modes = {
 				set_temp_variable = { alpha = 1.0 }
 				set_temp_variable = { thickness = 10.0 }
 			}
-		color = {
+			color = {
 				FROM = {
 					if = {
 						limit = { 
@@ -84,7 +84,7 @@ scripted_map_modes = {
 				set_temp_variable = { alpha = 1.0 }
 				set_temp_variable = { thickness = 10.0 }
 			}
-		color = {
+			color = {
 				FROM = {
 					if = {
 						limit = { 
@@ -99,7 +99,7 @@ scripted_map_modes = {
 				set_temp_variable = { alpha = 1.0 }
 				set_temp_variable = { thickness = 10.0 }
 			}
-		color = {
+			color = {
 				FROM = {
 					if = {
 						limit = { 
@@ -114,7 +114,35 @@ scripted_map_modes = {
 				set_temp_variable = { alpha = 1.0 }
 				set_temp_variable = { thickness = 10.0 }
 			}
-		color = {
+			color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = { has_idea = new_york_agreement_leader } 
+						}
+						set_temp_variable = { red = 0.07 }
+						set_temp_variable = { green = 0.07 }
+						set_temp_variable = { blue = 0.33 }
+					}
+				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
+			}
+			color = {
+				FROM = {
+					if = {
+						limit = { 
+							owner = {has_idea = new_york_agreement_member } 
+						}
+						set_temp_variable = { red = 0.1 }
+						set_temp_variable = { green = 0.1 }
+						set_temp_variable = { blue = 0.5 }
+					}
+				}
+				set_temp_variable = { alpha = 1.0 }
+				set_temp_variable = { thickness = 10.0 }
+			}
+			color = {
 				FROM = {
 					if = {
 						limit = {
@@ -151,6 +179,8 @@ scripted_map_modes = {
 										has_idea = communist_international_council_leader
 										has_idea = EEC_leader
 										has_idea = EEC_member
+										has_idea = new_york_agreement_leader
+										has_idea = new_york_agreement_member
 									} 
 								}
 							}

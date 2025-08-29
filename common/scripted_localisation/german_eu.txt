@@ -106,10 +106,23 @@ defined_text = {
 		trigger = { 
 			FROM  = { 
 				owner = { 
-					has_idea = no_customs_union
-					}  
-				}
+					has_idea = new_york_agreement_leader
+				} 
 			}
+		}
+		localization_key = NYA_leader_tt
+	}
+	text = {
+		trigger = { 
+			FROM  = { 
+				owner = { 
+					has_idea = new_york_agreement_member
+				} 
+			}
+		}
+		localization_key = NYA_member_tt
+	}
+	text = {
 		localization_key = NoCustoms
 	}
 }
@@ -144,5 +157,11 @@ defined_text = {
 			has_idea = french_phoenix_leader
 		} 
 		localization_key = "GFX_idea_french_poenix"
+	}
+	text = {
+		trigger = { 
+			has_idea = new_york_agreement_leader
+		} 
+		localization_key = "GFX_idea_unknown" # TODO: IEX, do ts
 	}
 }

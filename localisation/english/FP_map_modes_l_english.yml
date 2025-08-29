@@ -19,6 +19,8 @@
  CIC_leader:0 "§YLeader§! of the §RGrand Assembly of All Equals§!"
  EEC_leader_tt:0 "§YLeader§! of the §GEurasian Economic Concord§!"
  EEC_member_tt:0 "§YMember§! of the §GEurasian Economic Concord§!"
+ NYA_leader_tt: "§YLeader§! of the §1[GetUSACANFactionName]§!"
+ NYA_member_tt: "§YMember§! of the §1[GetUSACANFactionName]§!"
  NoCustoms:0 "Not a Member of any Customs Unions"
  
 

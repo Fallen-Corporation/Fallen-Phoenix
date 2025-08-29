@@ -1,36 +1,5 @@
 ideas = {
 	customs_union_laws = {
-		law = yes
-		no_customs_union = {
-
-			default = yes
-			
-			allowed = {
-				always = yes
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
-				}
-			}
-
-			available = {
-				hidden_trigger = {
-					always = yes
-				}
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-			
-			modifier = {
-				political_power_factor = 0.1
-			}
-		}
 		german_customs_union_leader = {
 
 			picture = german_customs_union_member
@@ -39,13 +8,7 @@ ideas = {
 				hidden_trigger = {
 					has_idea = german_customs_union_leader
 				}
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
-				}
-			}
+			y=78}
 			
 			allowed = {
 				has_idea = german_customs_union_leader
@@ -72,12 +35,6 @@ ideas = {
 			available = {
 				hidden_trigger = {
 					has_idea = german_customs_union_member
-				}
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
 				}
 			}
 			
@@ -115,12 +72,6 @@ ideas = {
 					has_idea = french_phoenix_leader
 				}
 			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
-				}
-			}
 			
 			allowed = {
 				has_idea = french_phoenix_leader
@@ -145,12 +96,6 @@ ideas = {
 			available = {
 				hidden_trigger = {
 					has_idea = french_phoenix_membership
-				}
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
 				}
 			}
 			
@@ -179,12 +124,6 @@ ideas = {
 					has_idea = communist_International_Council
 				}
 			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
-				}
-			}
 			
 			allowed = {
 				always = yes
@@ -211,12 +150,6 @@ ideas = {
 			available = {
 				hidden_trigger = {
 					has_idea = communist_international_council_leader
-				}
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
 				}
 			}
 			
@@ -248,12 +181,6 @@ ideas = {
 					has_idea = east_asia_trade_leader
 				}
 			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
-				}
-			}
 			
 			allowed = {
 				has_idea = east_asia_trade_leader
@@ -280,12 +207,6 @@ ideas = {
 			available = {
 				hidden_trigger = {
 					has_idea = east_asia_trade_membership
-				}
-			}
-			
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
 				}
 			}
 			
@@ -316,12 +237,6 @@ ideas = {
 			available = {
 				hidden_trigger = {
 					has_idea = EEC_leader
-				}
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
 				}
 			}
 			
@@ -359,12 +274,6 @@ ideas = {
 					has_idea = EEC_leader
 				}
 			}
-			
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
-				}
-			}
 
 			allowed_civil_war = {
 				always = yes
@@ -388,12 +297,6 @@ ideas = {
 			available = {
 				hidden_trigger = {
 					has_idea = new_york_agreement_leader
-				}
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
 				}
 			}
 			
@@ -421,12 +324,6 @@ ideas = {
 			available = {
 				hidden_trigger = {
 					has_idea = new_york_agreement_member
-				}
-			}
-
-			allowed_to_remove = {
-				hidden_trigger = {
-					always = no
 				}
 			}
 			
