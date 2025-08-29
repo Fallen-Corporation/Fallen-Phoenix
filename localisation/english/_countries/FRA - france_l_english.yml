@@ -69,13 +69,20 @@
  
  
  FRA_republican_collapse:0 "Collapse of the Republican Front"
- FRA_republican_collapse_desc:0 " "
+ FRA_republican_collapse_desc:0 "The orinial democratic parties of France shattered after our defeat in the Great War. Many people became dissilusioned with democracy and republicanism wanting a stronger government that would ensure that the disaster that occured will never happen again. This, however has left many hardline democrats enraged, as now there is barely any democratic movement alive in France."
   
+ FRA_failure_of_marseille:0 "Failure of the Marseilles Programm"
+ FRA_failure_of_marseille_desc:0 "The Marsaille programm was supposed to revive the French navy, but it ended in failure as not enough resources and not enough able bodies were relocated for the programm, causing it to go down as a painful failure for the government and people."
+ 
  FRA_waking_economy:0 "Waking Economy"
- FRA_waking_economy_desc:0 "The illegitimate state to the east will be put down once and for all."
+ FRA_waking_economy_desc:0 "Our economy suffered terribly both during and after the Great War. German reperations and the following political chaos caused a hyperinflation of 37% daily inflation, which was only ended after heavy austerity measures and currency reforms. Today, the French economy is still weak and lacking behind most of our neighbours, but with enough investments, our economy will outshine all of Europe. Maybe not today, maybe not tommorow, but France will be the master of all of Europe, sooner or later."
+ FRA_waking_economy_mockup_idea:0 "Waking Economy"
+ FRA_waking_economy_mockup_idea_desc:0 "Our economy suffered terribly both during and after the Great War. German reperations and the following political chaos caused a hyperinflation of 37% daily inflation, which was only ended after heavy austerity measures and currency reforms. Today, the French economy is still weak and lacking behind most of our neighbours, but with enough investments, our economy will outshine all of Europe. Maybe not today, maybe not tommorow, but France will be the master of all of Europe, sooner or later."
  
  FRA_FRA_RUS_collaboration:0 "Franco-Russian Collaboration"
+ FRA_FRA_RUS_collaboration_desc:0 "Our trade deals with Russia have benefited both of us greatly. We purchase raw resources needed for our factories and common goods and in return, Russia gains valuable French curreny and experts to improve their economy."
  FRA_FRA_RUS_collaboration_better:0 "Franco-Russian Collaboration"
+ FRA_FRA_RUS_collaboration_better_desc:0 "Our trade deals with Russia have benefited both of us greatly. We purchase raw resources needed for our factories and common goods and in return, Russia gains valuable French curreny and experts to improve their economy."
  
  FRA_algerian_region:0 "Algerian Department"
  FRA_algerian_region_desc:0 "While the region is tecnically part of france proper, most of the people living there are not treated as the people living in the mainland."
@@ -84,6 +91,23 @@
  FRA_the_air_of_the_Third_Empire:0 "Force Aérienne Du Troisième Empire"
  FRA_the_navy_of_the_Third_Empire:0 "Marine Du Troisième Empire"
  FRA_new_regime:0 "The Empire"
+
+ FRA_the_army_of_the_Third_Empire_desc:0 "The French army has gone trough noticable changes from the days of the Great War. For better or for worse, the army of the Empire still needs more funding for the changes we want to make, as withouth a proper army, our nation has no hope in beating the wretched Germans or the cowardly Brits."
+ FRA_the_air_of_the_Third_Empire_desc:0 "The Frech Airforce was born during the Great War, just like every other Airforce. Our soldiers performed as well as they could, but they couldn't stop the Germans. While we lost, our airforce was also weakened, but that doesn't mean that it will forever stay weak."
+ FRA_the_navy_of_the_Third_Empire_desc:0 "The French navy suffered many defeats during the Great War. Both the Germans and even their puppet, the Austro-Hungarians defeated us at many naval battles. Now, faith in the navy has collapsed and naval funding has never been lower, as both the government and civilians view the navy with distain and as a faste of much needed money."
+ FRA_new_regime_desc:0 "The French government is divided. Everyone within seeks a French empire, true to the likes of Napoleon himself, yet nobody can agree how to achieve such glories. The divisions cause distrust among the people, as everyone wants their visions to materialise and bring France into a new age."
+ 
+ FRA_the_army_of_the_Third_Empire_MOCKUP:0 "Armée Du Troisième Empire"
+ FRA_the_air_of_the_Third_Empire_MOCKUP:0 "Force Aérienne Du Troisième Empire"
+ FRA_the_navy_of_the_Third_Empire_MOCKUP:0 "Marine Du Troisième Empire"
+ FRA_new_regime_MOCKUP:0 "The Empire"
+
+ FRA_the_army_of_the_Third_Empire_MOCKUP_desc:0 "The French army has gone trough noticable changes from the days of the Great War. For better or for worse, the army of the Empire still needs more funding for the changes we want to make, as withouth a proper army, our nation has no hope in beating the wretched Germans or the cowardly Brits."
+ FRA_the_air_of_the_Third_Empire_MOCKUP_desc:0 "The Frech Airforce was born during the Great War, just like every other Airforce. Our soldiers performed as well as they could, but they couldn't stop the Germans. While we lost, our airforce was also weakened, but that doesn't mean that it will forever stay weak."
+ FRA_the_navy_of_the_Third_Empire_MOCKUP_desc:0 "The French navy suffered many defeats during the Great War. Both the Germans and even their puppet, the Austro-Hungarians defeated us at many naval battles. Now, faith in the navy has collapsed and naval funding has never been lower, as both the government and civilians view the navy with distain and as a faste of much needed money."
+ FRA_new_regime_MOCKUP_desc:0 "The French government is divided. Everyone within seeks a French empire, true to the likes of Napoleon himself, yet nobody can agree how to achieve such glories. The divisions cause distrust among the people, as everyone wants their visions to materialise and bring France into a new age."
+
+ 
  FRA_french_investement_idea:0 "French Investments"
  FRA_sent_mlitary_aid:0 "French Military Aid"
  FRA_french_turists:0 "French Turism"

@@ -12,6 +12,7 @@ on_actions = {
 					FRA_the_army_of_the_Third_Empire_MOCKUP
 					FRA_the_air_of_the_Third_Empire_MOCKUP
 					FRA_the_navy_of_the_Third_Empire_MOCKUP
+					FRA_new_regime_MOCKUP
 				}
 				country_event = { 
 					id = FP_france_foreign_policy.4 

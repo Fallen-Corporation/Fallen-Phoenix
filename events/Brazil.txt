@@ -49,6 +49,68 @@ country_event = {  # Brazil coup and collapse
 			    BRA_dead_nation
 				DBR_fight
 		    }
+			country_event = { 
+				id = Brazil.2
+				days = 45
+			}
+			division_template = {
+				name = "Brazilian Militias"
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+				}
+			}
+			501 = {
+				create_unit = {
+					division = "name = \"Brazilian Militias\" division_template = \"Brazilian Militias\" start_experience_factor = 0.5"
+					owner = PREV
+					count = 36
+				}
+			}
+			country_event = { 
+				id = Brazil.2
+				days = 45
+			}
+		}
+		BRA = {
+			set_political_power = 0
+			add_command_power = -999
+			army_experience = -999
+			navy_experience = -999
+			air_experience = -999
+			delete_unit = {} 
+			country_event = { 
+				id = Brazil.2
+				days = 45
+			}
+			division_template = {
+				name = "Brazilian Militias"
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+				}
+			}
+			500 = {
+				create_unit = {
+					division = "name = \"Brazilian Militias\" division_template = \"Brazilian Militias\" start_experience_factor = 0.5"
+					owner = PREV
+					count = 36
+				}
+			}
 		}
 		FBR = {
 		    transfer_state = 936
@@ -65,6 +127,35 @@ country_event = {  # Brazil coup and collapse
 			    BRA_dead_nation
 				FBR_secret_socities
 		    }
+			country_event = { 
+				id = Brazil.2
+				days = 45
+			}
+			country_event = { 
+				id = Brazil.2
+				days = 45
+			}
+			division_template = {
+				name = "Brazilian Militias"
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+				}
+			}
+			936 = {
+				create_unit = {
+					division = "name = \"Brazilian Militias\" division_template = \"Brazilian Militias\" start_experience_factor = 0.5"
+					owner = PREV
+					count = 36
+				}
+			}
 		}
 		CBR = {
 		    transfer_state = 497
@@ -82,10 +173,39 @@ country_event = {  # Brazil coup and collapse
 				}
 				add_core_of = CBR
 			}
+			country_event = { 
+				id = Brazil.2
+				days = 45
+			}
 			add_ideas = {
 			    BRA_dead_nation
 				CBR_red_front
 		    }
+			country_event = { 
+				id = Brazil.2
+				days = 45
+			}
+			division_template = {
+				name = "Brazilian Militias"
+				priority = 1
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+				support = {
+				}
+			}
+			505 = {
+				create_unit = {
+					division = "name = \"Brazilian Militias\" division_template = \"Brazilian Militias\" start_experience_factor = 0.5"
+					owner = PREV
+					count = 36
+				}
+			}
 		}
 		ABR = {
 		    transfer_state = 495
@@ -99,9 +219,47 @@ country_event = {  # Brazil coup and collapse
 			transfer_state = 967
 			transfer_state = 969
 			transfer_state = 310
-			transfer_state = 309
-			transfer_state = 687
+			
 		}
+		
+	}
+}
+
+country_event = {  # Brazil Civil War Explodes
+	id = Brazil.2
+	title = Brazil.2.t
+	desc = Brazil.2.d
+	#picture = 
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+	
+	}
+
+	immediate = {
+		declare_war_on = {
+			target = DBR
+			type = annex_everything
+		}
+		declare_war_on = {
+			target = CBR
+			type = annex_everything
+		}
+		declare_war_on = {
+			target = FBR
+			type = annex_everything
+		}
+		declare_war_on = {
+			target = BRA
+			type = annex_everything
+		}
+	}
+	
+	option = {
+		name = Brazil.2.e
+		
 	}
 }
 news_event = { #brazil collapse

@@ -489,7 +489,7 @@ add_ideas = {
 	
 	FRA_Grand_Council_Of_Fascism_idea
 	
-	
+	FRA_new_regime_MOCKUP
 	FRA_waking_economy_mockup_idea
 	FRA_the_army_of_the_Third_Empire_MOCKUP
 	FRA_the_air_of_the_Third_Empire_MOCKUP

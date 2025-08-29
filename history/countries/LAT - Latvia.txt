@@ -71,7 +71,7 @@ set_research_slots = 3
 
 set_convoys = 10
 set_politics = {
-	ruling_party = despotism
+	ruling_party = socialism
 	last_election = "1930.1.1"
 	election_frequency = 48
 	elections_allowed = no
@@ -80,14 +80,14 @@ set_politics = {
 set_popularities = {
 	national_socialism = 2
 	extreme_nationalism = 2
-	despotism = 30
+	despotism = 8
 	authoritarian_democracy = 12
-	conservative_democracy = 8
-	liberal_democracy = 11
-	socialism = 22 
+	conservative_democracy = 11
+	liberal_democracy = 22
+	socialism = 30
 	radical_socialist = 7
 	communism = 4
 	national_communism = 2
 }
 
-recruit_character = LAT_alberts_kviesis
+recruit_character = LAT_Pauls_Kalnins
