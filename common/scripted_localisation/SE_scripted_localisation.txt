@@ -2,6 +2,12 @@ defined_text = {
 	name = GetSupereventTitle
 	text = { 
 		trigger = {
+			has_global_flag = se_arab_federation
+		}
+		localization_key = se_arab_federation_T
+	}
+	text = { 
+		trigger = {
 			has_country_flag = se_test
 		}
 		localization_key = SE_TEST_T
@@ -72,6 +78,12 @@ defined_text = {
 	name = GetSupereventQuote
 	text = { 
 		trigger = {
+			has_global_flag = se_arab_federation
+		}
+		localization_key = se_arab_federation_Q
+	}
+	text = { 
+		trigger = {
 			has_country_flag = se_test
 		}
 		localization_key = SE_TEST_Q
@@ -139,6 +151,12 @@ defined_text = {
 }
 defined_text = { 
 	name = GetSupereventOption
+	text = { 
+		trigger = {
+			has_global_flag = se_arab_federation
+		}
+		localization_key = se_arab_federation_A
+	}
 	text = { 
 		trigger = {
 			has_country_flag = se_test

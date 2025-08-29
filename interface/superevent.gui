@@ -33,6 +33,11 @@ guiTypes = {
 			position = { x = 38 y = 80 }
 		}
 		iconType = {
+			name = "SE_arab_federation" 
+			spriteType = "GFX_SE_arab_federation" 
+			position = { x = 38 y = 80 }
+		}
+		iconType = {
 			name = "SE_USA_Unification" 
 			spriteType = "GFX_SE_USA_Unify" 
 			position = { x = 38 y = 80 }

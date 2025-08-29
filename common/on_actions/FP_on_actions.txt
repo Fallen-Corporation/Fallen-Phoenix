@@ -145,6 +145,32 @@ on_actions = {
 			}
 		}
 	}
+	on_peaceconference_ended = { 
+		effect = { 
+			if = {
+				limit = {
+					ROOT = { tag = EGY }
+					FROM = { tag = LEV }
+				}
+				EGY = {
+					declare_war_on = {
+						target = LBA
+						type = annex_everything
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { tag = EGY }
+					FROM = { tag = LBA }
+				}
+				EGY = {
+					set_cosmetic_tag = EGY_arab_federation
+					set_global_flag = se_arab_federation
+				}
+			}
+		}
+	}
 	on_monthly = {
         effect = {
             for_each_scope_loop = {

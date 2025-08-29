@@ -15,11 +15,15 @@ scripted_gui = {
 				has_global_flag = SE_USA_Unification
 				has_global_flag = SE_USA_Army_Unification
 				has_global_flag = SE_USA_Longists_Unification
+				has_global_flag = se_arab_federation
 			}
 		}
 		triggers = {
 			SE_test_visible = {
 				has_country_flag = se_test
+			}
+			SE_arab_federation_visible = {
+				has_global_flag = se_arab_federation
 			}
 			SE_austrian_collapse_visible = {
 				has_global_flag = se_austrian_collapse
@@ -60,6 +64,7 @@ scripted_gui = {
 				clr_global_flag = SE_USF_Unification
 				clr_global_flag = SE_USA_Unification
 				clr_global_flag = SE_USA_Longists_Unification
+				clr_global_flag = se_arab_federation
 			}
 		}		
 	}		

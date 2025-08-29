@@ -9,7 +9,6 @@ add_ideas = {
 }
 
 create_faction = SYR_acu
-add_to_faction = LEV
 add_to_faction = IRK
 add_to_faction = KRD
 

@@ -1,13 +1,13 @@
 characters = {
-	EGY_king = {
-		name = EGY_king
+	EGY_Michel_Aflaq = {
+		name = EGY_Michel_Aflaq
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/EGY/EGY_king.png"
+				large = "gfx/leaders/EGY/EGY_Michel_Aflaq.png"
 			}
 		}
 		country_leader = {
-			ideology = authoritarian_democracy_subtype
+			ideology = national_communism_subtype
 			expire = "1965.1.1.1"
 			traits = {  }
 			id = -1

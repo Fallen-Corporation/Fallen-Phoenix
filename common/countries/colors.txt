@@ -188,8 +188,8 @@ GER = {
 	color_ui = rgb { 115 115 115 }
 }
 ENG = {
-	color = rgb { 196 75 74 }
-	color_ui = rgb { 196 75 74 }
+	color = rgb { 148 29 18 }
+	color_ui = rgb { 148 29 18 }
 }
 SOV = {
 	color = rgb { 88 147 105 }
@@ -494,8 +494,8 @@ LBA = {
 }
 
 EGY = {
-	color = rgb { 236 206 85 }
-	color_ui = rgb { 236 206 85 }
+	color = rgb { 158 68 38 }
+	color_ui = rgb { 158 68 38 }
 }
 
 UKR = {

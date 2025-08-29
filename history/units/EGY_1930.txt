@@ -1,0 +1,162 @@
+division_template = {
+	name = "Infantry"		# 'Infantry Division' - Represents local tribal levies (militia)
+
+	division_names_group = LEV_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Camelry"		# Camel-mounted levies (militia)
+
+	division_names_group = LEV_CAV_01
+
+	regiments = {
+		camelry = { x = 0 y = 0 }
+		camelry = { x = 0 y = 1 }
+		camelry = { x = 1 y = 0 }
+		camelry = { x = 1 y = 1 }
+	}
+}
+division_template = {
+	name = "Arab Freedom Units"		# Strong Unit
+
+	division_names_group = LEV_ELT_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		camelry = { x = 2 y = 0 }
+	}
+	support = {
+	    engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+}
+
+
+units = {
+	division = {
+
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 12049
+		division_template = "Camelry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 9947
+		division_template = "Infantry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 11979
+		division_template = "Camelry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 4161
+		division_template = "Infantry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 9947
+		division_template = "Camelry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 11979
+		division_template = "Camelry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 4161
+		division_template = "Infantry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 11970
+		division_template = "Infantry"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 1015
+		division_template = "Arab Freedom Units"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 1015
+		division_template = "Arab Freedom Units"		
+		start_equipment_factor = 1
+
+	}
+	division = {
+
+		location = 1015
+		division_template = "Arab Freedom Units"		
+		start_equipment_factor = 1
+
+	}
+}
+
+	######## No notable air force ########
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "EGY"
+		}
+		requested_factories = 1
+		progress = 0.38
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = tech_support
+			creator = "EGY"
+		}
+		requested_factories = 1
+		progress = 0.38
+		efficiency = 50
+	}
+	add_equipment_production = {
+		equipment = {
+			type = gw_artillery
+			creator = "EGY"
+		}
+		requested_factories = 1
+		progress = 0.38
+		efficiency = 50
+	}
+}

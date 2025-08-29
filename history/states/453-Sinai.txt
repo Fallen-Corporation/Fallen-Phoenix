@@ -25,6 +25,10 @@ state = {
 				naval_base = 3
 			}	
 		}
+		EGY = {
+			set_province_controller = 11979
+			set_province_controller = 4161
+		}
 	}
 
 	provinces = {

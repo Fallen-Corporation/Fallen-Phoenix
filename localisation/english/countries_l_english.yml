@@ -72,8 +72,8 @@
  FNG_ADJ:0 "Manchurian"
  
  CHA:0 "Chamdo Army"
- FNG_DEF:0 "Tibetan Liberation Army"
- FNG_ADJ:0 "Tibetan"
+ CHA_DEF:0 "Tibetan Liberation Army"
+ CHA_ADJ:0 "Tibetan"
  
  WNA:0 "Western Command"
  WNA_DEF:0 "Western Command"
@@ -313,9 +313,19 @@
  BLR_DEF:0 "The Kingdom of White Ruthenia"
 
  BLR_ADJ:0 "Belarussian"
-
- EGY:0 "Kingdom of Egypt"
- EGY_DEF:0 "The Kingdom of Egypt"
+ 
+ 
+ EGY_national_communism:0 "Egyptian Socialist Arab Republic"
+ EGY_national_communism_DEF:0 "the Egyptian Socialist Arab Republic"
+ EGY_national_communism_ADJ:0 "Egyptian"
+ EGY_communism:0 "Egyptian Socialist Arab Republic"
+ EGY_communism_DEF:0 "the Egyptian Socialist Arab Republic"
+ EGY_communism_ADJ:0 "Egyptian"
+ EGY_radical_socialist:0 "Egyptian Socialist Arab Republic"
+ EGY_radical_socialist_DEF:0 "the Egyptian Socialist Arab Republic"
+ EGY_radical_socialist_ADJ:0 "Egyptian"
+ EGY:0 "Republic of Egypt"
+ EGY_DEF:0 "The Republic of Egypt"
  EGY_ADJ:0 "Egyptian"
  
  

@@ -17,11 +17,15 @@ state={
 			}
 
 		}
-		victory_points = {
-			1086 5 
+		EGY = {
+			set_province_controller = 11970
+			set_province_controller = 1015
 		}
 		victory_points = {
-			4206 3 
+			1086 10
+		}
+		victory_points = {
+			4206 5
 		}
 		victory_points = {
 			1065 2 

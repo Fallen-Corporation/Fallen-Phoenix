@@ -7,6 +7,10 @@
  HUN_AUS:0 "Kingdom of Hungary"
  AUS_collapse:0 "Archduchy Of Austria"
  
+ EGY_arab_federation:0 "United Arab Socialist Republics"
+ EGY_arab_federation_DEF:0 "United Arab Socialist Republics"
+ EGY_arab_federation_ADJ:0 "Arab"
+ 
  NEG_canadian_military_dictatorship:0 "New England Canadian Occupation Zone"
  NEG_canadian_military_dictatorship_DEF:0 "The New England Canadian Occupation Zone"
  NEG_canadian_military_dictatorship_ADJ:0 "New Englander"
