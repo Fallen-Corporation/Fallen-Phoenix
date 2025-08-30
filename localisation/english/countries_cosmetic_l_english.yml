@@ -61,9 +61,9 @@
  GER_BLR_DEF:0 "The Federal Republic of Ruthenia"
  GER_BLR_ADJ:0 "Belarussian"
 
- RAJ_BLF:0 "H.M.L.F"
- RAJ_BLF_DEF:0 "His Majesty's Loyalist Force"
- RAJ_BLF_ADJ:0 "Indian"
+ CFR_united:0 "French Socialist Republic"
+ CFR_united_DEF:0 "the French Socialist Republic"
+ CFR_united_ADJ:0 "French"
 
  # GER_MIT:0 "Koloniale Verwaltung von Mittelafrika" # Just commented out since not sure if I like the new one yet or not
  # GER_MIT_DEF:0 "Koloniale Verwaltung von Mittelafrika"

@@ -58,4 +58,68 @@ FRA_Managing_communists = {
 			factor = 300
 		}
 	}
+	CFR_end_the_exile = {
+
+		icon = GFX_decision_generic_military
+		days_remove = 10
+		allowed = {
+			 
+		}
+		
+		
+		visible = { 
+			tag = CFR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				is_controlled_by = ROOT
+				is_core_of = FRA
+			}
+			has_idea = CFR_Exiled_Governament
+			not = {
+				country_exists = FRA
+			}
+		}
+
+		available = {
+			tag = CFR
+			any_controlled_state = {
+				is_owned_by = ROOT
+				is_controlled_by = ROOT
+				is_core_of = FRA
+			}
+			19 = {
+				is_owned_by = ROOT
+				is_controlled_by = ROOT
+			}
+			not = {
+				country_exists = FRA
+			}
+		}
+		remove_effect = {
+			every_state = {
+				limit = {
+					has_dynamic_modifier = {
+						modifier = FRA_entranched_nationalism
+						scope = FRA
+					}
+				}
+				remove_dynamic_modifier = { 
+					modifier = FRA_entranched_nationalism
+					scope = FRA
+				}
+			}
+			set_capital = {
+				state = 19
+				remember_old_capital = no
+			}
+			remove_ideas = CFR_Exiled_Governament
+			set_cosmetic_tag = CFR_united
+			ENG = { 
+				transfer_state = 932
+			}
+		}
+		ai_will_do = {
+			factor = 35
+		}
+	}
 }

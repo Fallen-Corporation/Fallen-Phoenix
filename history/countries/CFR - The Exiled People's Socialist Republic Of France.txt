@@ -5,6 +5,7 @@ every_state = {
 	limit = {
 		OR = {
 			is_core_of = FRA
+			is_core_of = BRT
 		}
 	}
 	possible_core = yes

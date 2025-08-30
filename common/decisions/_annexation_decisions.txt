@@ -422,7 +422,10 @@ handling_annexed_territories = {
 					is_claimed_by = ROOT
 					country_exists = FRA
 					root = {
-						TAG = CFR
+						or = {
+							TAG = CFR
+							TAG = OFR
+						}
 					}
 				}
 			}
@@ -439,7 +442,10 @@ handling_annexed_territories = {
 					is_claimed_by = ROOT
 					country_exists = FRA
 					root = {
-						TAG = CFR
+						or = {
+							TAG = CFR
+							TAG = OFR
+						}
 					}
 				}
 			}

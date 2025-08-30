@@ -195,6 +195,11 @@ on_actions = {
                 
                 if = {
                     limit = {
+						root = {
+							not = {
+								has_idea = CFR_Exiled_Governament
+							}
+						}
                         compliance > 50
 						is_controlled_by = ROOT
                     }
