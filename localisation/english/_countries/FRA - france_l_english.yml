@@ -325,7 +325,14 @@
 
 
 
-
+                                              
+ #####   ####  #      # ##### #  ####   ####  
+ #    # #    # #      #   #   # #    # #      
+ #    # #    # #      #   #   # #       ####  
+ #####  #    # #      #   #   # #           # 
+ #      #    # #      #   #   # #    # #    # 
+ #       ####  ###### #   #   #  ####   ####  
+                                              
 
  FRA_moderates_coalition_tt:0 "The §RModerates§! Will Join Our Coalition"
  FRA_radicalists_coalition_tt:0 "The §0Radicalists§! Will Join Our Coalition"
@@ -440,10 +447,19 @@
  
  
  
+ ######## ##          ###    ##     ##  #######  ########     ######## ##     ## ######## ##    ## ########  ######  
+ ##       ##         ## ##   ##     ## ##     ## ##     ##    ##       ##     ## ##       ###   ##    ##    ##    ## 
+ ##       ##        ##   ##  ##     ## ##     ## ##     ##    ##       ##     ## ##       ####  ##    ##    ##       
+ ######   ##       ##     ## ##     ## ##     ## ########     ######   ##     ## ######   ## ## ##    ##     ######  
+ ##       ##       #########  ##   ##  ##     ## ##   ##      ##        ##   ##  ##       ##  ####    ##          ## 
+ ##       ##       ##     ##   ## ##   ##     ## ##    ##     ##         ## ##   ##       ##   ###    ##    ##    ## 
+ ##       ######## ##     ##    ###     #######  ##     ##    ########    ###    ######## ##    ##    ##     ######  
  
  
- 
- 
+ FRA_Valois_surname:0 "Valois"
+ FRA_Arthuys_surname:0 "Arthuys"
+ FRA_Berth_surname:0 "Berth"
+ FRA_Maritain_surname:0 "Maritain"
  
  
  FP_france_flavour.1.t:0 "That Night"
@@ -463,10 +479,19 @@
  FP_france_flavour.4.a:0 "“Long live!”"
  
  FP_france_flavour.5.t:0 "The Algerian Waters"
- FP_france_flavour.5.d:0 "The water is cold, too cold for a swim this early in the borning, but Gabriel wouldn’t leave me be. The boy is too active for his age, most would assume I am the older one since I’m the smarter of the two of us. Nonetheless, he demanded that we go swimming, so I had to give in. After dipping in the water, he too came to the realisation that it was not the right decision.\n\nNow, the two of us just sit on the sandy beach. We purchased a fresh loaf of bread from mom’s favourite baker. I heard that he is a Moroccan from Spanish Morocco, that would explain why struggles to pronounce some words. He makes heavenly soft bread, great with some jam or honey. After a few hours, we got up to head home.\n\nThe sun has finally risen, burning our skin as we make our way home, but at least at home there is some cold water to save us from the passionate sun’s engravings. As we turn the corner to our house, I hold a hand out. Gabriel stops and so do I. Our home is surrounded by police officers and members of the GAR, with firm batons in hands. One of them looks up at us and with his baton, points at us then at the ground.\n\n“Your names are..?”\n\n“Gabriel.”\n\n“Leon.”\n\nHe slowly nods to himself, turning away from us to face a handful of other policemen. Among the police crowd is one of our neighbours who immediately points at us and whispers at a police officer near him. They rush us, grabbing us and pinning us to the ground, the soft bread being consumed by the dirt of the street as they drag us away...\n\n“For treachery against the state and nation, the importing of German papers, books and ideas the high court declares the two of you guilty and sentences you two to death. But by the grace of  Valois and his ideas of eternal mercy and forgiveness, the sentence is commuted to..."
+ FP_france_flavour.5.d:0 "The water is cold, too cold for a swim this early in the borning, but Gabriel wouldn’t leave me be. The boy is too active for his age, most would assume I am the older one since I’m the smarter of the two of us. Nonetheless, he demanded that we go swimming, so I had to give in. After dipping in the water, he too came to the realisation that it was not the right decision.\n\nNow, the two of us just sit on the sandy beach. We purchased a fresh loaf of bread from mom’s favourite baker. I heard that he is a Moroccan from Spanish Morocco, that would explain why struggles to pronounce some words. He makes heavenly soft bread, great with some jam or honey. After a few hours, we got up to head home.\n\nThe sun has finally risen, burning our skin as we make our way home, but at least at home there is some cold water to save us from the passionate sun’s engravings. As we turn the corner to our house, I hold a hand out. Gabriel stops and so do I. Our home is surrounded by police officers and members of the GAR, with firm batons in hands. One of them looks up at us and with his baton, points at us then at the ground.\n\n“Your names are..?”\n\n“Gabriel.”\n\n“Leon.”\n\nHe slowly nods to himself, turning away from us to face a handful of other policemen. Among the police crowd is one of our neighbours who immediately points at us and whispers at a police officer near him. They rush us, grabbing us and pinning us to the ground, the soft bread being consumed by the dirt of the street as they drag us away...\n\n“For treachery against the state and nation, the importing of German papers, books and ideas the high court declares the two of you guilty and sentences you two to death. But by the grace of [?FRA_leader_surname.GetTokenLocalizedKey] and his ideas of eternal mercy and forgiveness, the sentence is commuted to..."
  FP_france_flavour.5.a:0 "40 Years of Hard Labour"
  
  FP_france_flavour.6.t:0 "Flavour Events"
  FP_france_flavour.6.d:0 "As you, the player, know, the mod uses a lot of flavor events; this is to describe the situation of the nation you are playing. But as a player myself, this might not be your first time playing the country you are currently playing. Turn them on if it is your first time playing the mod, to understand the lore not just of the mod, but of the country you are playing, and to immerse yourself in it. But if you don’t care about the lore of your nation or country, feel free to just turn them off."
  FP_france_flavour.6.a:0 "Let flavor events appear."
  FP_france_flavour.6.b:0 "I don't care, don't show them to me."
+
+ FP_france_flavour.7.t:0 "Flowers of Mersaille"
+ FP_france_flavour.8.t:0 "Flowers of Mersaille"
+
+ FP_france_flavour.7.d:0 "Steps, steps of a giant echo through the street, no, the city… No. Through the entirety of France, his steps echo. [?FRA_leader_surname.GetTokenLocalizedKey], with his armed guards, has decided to give Marseille its due visit. A magnificent city, with drunkening views that, should any foreigner lay eyes upon its glories, they will never be able to view their own cities again, as the shame it puts them in would be poisoning.\n\nBut as he walks, he sees it. A little girl picking flowers in one of the fields. Poppies, wild roses and some tulips, they all lay in her hands. Even from far, one can see that the roses did not go down without a fight, giving a final, stabbing dance as she picked them. [?FRA_leader_surname.GetTokenLocalizedKey] looks around the road, beginning to walk towards the girl, catching his front guard by surprise who have to relocate with swift moves to once again guard the Father of France with their lives.\n\nThe girl slowly looks up to [?FRA_leader_surname.GetTokenLocalizedKey] as his shadow towers over the little child. He kneels down, almost falling. The guards quickly look around for anyone who could have seen or worse, photo this blunder. They exhale, as nobody seems to have seen it. As he kneels, he reaches into his chest pocket, taking out a pair of his deer-skin gloves and a small knife. He puts them on and grabs a handful of pink roses, gently cutting them. With his gloves, the thorns of the roses shatter, being crushed by the gloves, the same way France will one day crush Germany; Without a second thought and without Germany ever standing a chance."
+ FP_france_flavour.8.d:0 "He extends his hand which he holds the flowers in, smiling at the girl. The girl smiles back, taking the flowers. [?FRA_leader_surname.GetTokenLocalizedKey] straightens himself, putting the knife away but keeping the gloves on. He reaches into his pocket, taking out a silver coin. He gently grabs the girl’s hand, putting the coin into his palm and closing it. The girl once again smiles and lets out a gentle chuckle.\n\n[?FRA_leader_surname.GetTokenLocalizedKey], with a smile on his lips, waves goodbye to the girl, as Marseille needs him more. The guards continue to follow him as he enters the heart of the city. Such a city, with such people. No wonder this city remained the pride of France."
+
+ FP_france_flavour.7.a:0 "..."
+ FP_france_flavour.8.a:0 "No wonder this city remained the pride of France."

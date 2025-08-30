@@ -34,10 +34,7 @@ set_technology = {
 
 add_ideas = {
 	german_customs_union_member
-	UKR_country_lore
-	UKR_german_breadbasket
-	UKR_sugar_businesses
-	UKR_land_problem
+	UKR_BLR_brest_litovsk_treaty
 }
 
 if = {

@@ -600,6 +600,10 @@ FRA_balanceofpower = {
 						days = 1
 						random_hours = 48
 					}
+					set_variable = {
+						var = FRA_leader_surname
+						value = token:FRA_Berth_surname
+					}
 					complete_national_focus = FRA_royaliste_victory
 					set_politics = {
 						ruling_party = despotism
@@ -617,6 +621,10 @@ FRA_balanceofpower = {
 						days = 1
 						random_hours = 48
 					}
+					set_variable = {
+						var = FRA_leader_surname
+						value = token:FRA_Maritain_surname
+					}
 					complete_national_focus = FRA_radicalist_victory
 					set_politics = {
 						ruling_party = national_socialism
@@ -633,6 +641,10 @@ FRA_balanceofpower = {
 						id = FP_france_foreign_policy.7
 						days = 1
 						random_hours = 48
+					}
+					set_variable = {
+						var = FRA_leader_surname
+						value = token:FRA_Arthuys_surname
 					}
 					complete_national_focus = FRA_moderate_victory
 					set_politics = {
@@ -658,6 +670,10 @@ FRA_balanceofpower = {
 							last_election = "1931.1.1"
 							election_frequency = 48
 						}
+						set_variable = {
+							var = FRA_leader_surname
+							value = token:FRA_Berth_surname
+						}
 					}
 					10 = {
 						news_event = {
@@ -672,6 +688,10 @@ FRA_balanceofpower = {
 							last_election = "1931.1.1"
 							election_frequency = 48
 						}
+						set_variable = {
+							var = FRA_leader_surname
+							value = token:FRA_Maritain_surname
+						}
 					}
 					10 = {
 						complete_national_focus = FRA_moderate_victory
@@ -685,6 +705,10 @@ FRA_balanceofpower = {
 							elections_allowed = no
 							last_election = "1931.1.1"
 							election_frequency = 48
+						}
+						set_variable = {
+							var = FRA_leader_surname
+							value = token:FRA_Arthuys_surname
 						}
 					}
 				}

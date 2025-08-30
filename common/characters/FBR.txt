@@ -1,0 +1,15 @@
+characters={
+	FBR_Gustavo_Barroso={
+		name=FBR_Gustavo_Barroso
+		portraits={
+			civilian={
+				large="gfx/leaders/FBR/FBR_Gustavo_Barroso.png"
+			}
+		}
+		country_leader={
+			ideology=national_socialism_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

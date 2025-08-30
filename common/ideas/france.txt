@@ -2,6 +2,17 @@ ideas = {
 	
 	country = {
 		
+		FRA_Valois_surname = {
+		}
+		FRA_Arthuys_surname = {
+		}
+		FRA_Berth_surname = {
+		}
+		FRA_Maritain_surname = {
+		}
+
+
+
 		FRA_waking_economy_mockup_idea = {
 
 			picture = FRA_carefully_manage_production

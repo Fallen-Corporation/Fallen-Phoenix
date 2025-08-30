@@ -119,7 +119,7 @@ FRA_Managing_communists = {
 			}
 		}
 		ai_will_do = {
-			factor = 35
+			factor = 3500
 		}
 	}
 }

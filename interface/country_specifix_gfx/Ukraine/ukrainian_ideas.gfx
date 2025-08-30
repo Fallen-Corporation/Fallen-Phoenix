@@ -1,23 +1,7 @@
 spriteTypes = {
 	spriteType = {
-		name = "GFX_idea_UKR_sugar_businesses"
-		texturefile = "gfx/interface/ideas/UKR/idea_UKR_sugar_businesses.dds"
+		name = "GFX_idea_UKR_BLR_brest_litovsk_treaty"
+		texturefile = "gfx/interface/ideas/UKR/UKR_BLR_brest_litovsk_treaty.png"
 	}
-	
-		spriteType = {
-		name = "GFX_idea_UKR_german_breadbasket"
-		texturefile = "gfx/interface/ideas/UKR/idea_UKR_german_breadbasket.dds"
-	}
-
-		spriteType = {
-		name = "GFX_idea_UKR_land_problem"
-		texturefile = "gfx/interface/ideas/UKR/idea_UKR_land_problem.dds"
-	}
-		spriteType = {
-		name = "GFX_idea_UKR_uss_legacy"
-		texturefile = "gfx/interface/ideas/UKR/idea_UKR_uss_legacy.png"
-	}
-
-
 }
 

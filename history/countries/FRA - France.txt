@@ -1,7 +1,10 @@
 ﻿capital = 16
 
 set_oob = "FRA_1930"
-
+set_variable = {
+    var = FRA_leader_surname
+    value = token:FRA_Valois_surname
+}
 set_party_name = {
 	ideology = conservative_democracy
 	long_name = outlawed_party

@@ -762,7 +762,7 @@
 	}
 	focus = {
 		id = FRA_integrate_the_legion
-		icon = GFX_
+		icon = GFX_goal_FRA_integrate_the_legion
 		x = -3
 		y = 1
 		

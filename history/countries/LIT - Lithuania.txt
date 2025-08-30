@@ -1,6 +1,20 @@
-﻿capital = 11
-
-188 = {
+﻿capital = 784
+every_state = {
+	
+	limit = {
+		OR = {
+			state = 97
+			state = 784
+			state = 1063
+			state = 242
+			state = 207
+			state = 1021
+			state = 241
+			state = 243
+			state = 1015
+			state = 188
+			}
+	}
 	possible_core = yes
 }
 set_cosmetic_tag = GER_LIT
@@ -21,6 +35,7 @@ set_research_slots = 3
 
 add_ideas = {
 	german_customs_union_member
+	UKR_BLR_brest_litovsk_treaty
 }
 
 set_technology = {
@@ -32,23 +47,24 @@ set_technology = {
 }
 
 set_convoys = 10
+recruit_character = LIT_Berthold_Prinz
 set_politics = {
-	ruling_party = despotism
+	ruling_party = authoritarian_democracy
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	national_socialism = 0
-	extreme_nationalism = 11
-	despotism = 31
-	authoritarian_democracy = 9
-	conservative_democracy = 15
-	liberal_democracy = 11 
-	socialism = 13
+	national_socialism = 3
+	extreme_nationalism = 4
+	despotism = 15
+	authoritarian_democracy = 31
+	conservative_democracy = 9
+	liberal_democracy = 10
+	socialism = 8
 	radical_socialist = 7
-	communism = 2
-	national_communism = 1
+	communism = 5
+	national_communism = 8
 }
-recruit_character = LIT_antanas_smetona
+

@@ -4,7 +4,7 @@ capital = 502
 oob = "BRA_1936"
 
 set_research_slots = 3
-
+recruit_character = FBR_Gustavo_Barroso
 add_ideas = {
     french_phoenix_membership
 }
@@ -94,15 +94,15 @@ if = {
 }
 
 set_politics = {
-	ruling_party = extreme_nationalism
+	ruling_party = national_socialism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	national_socialism = 11
-	extreme_nationalism = 87
+	national_socialism = 87
+	extreme_nationalism = 11
 	despotism = 2
 	authoritarian_democracy = 0
 	conservative_democracy = 0

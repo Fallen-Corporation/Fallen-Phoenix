@@ -1,13 +1,13 @@
 characters={
-	LIT_antanas_smetona={ #Starting leader
-		name=LIT_antanas_smetona
+	LIT_Berthold_Prinz={ #Starting leader
+		name=LIT_Berthold_Prinz
 		portraits={
 			civilian={
-				large=gfx/leaders/LIT/portrait_lit_antanas_smetona.dds
+				large=gfx/leaders/LIT/LIT_Berthold_Prinz.png
 			}
 		}
 		country_leader={
-			ideology=despotism_subtype
+			ideology=authoritarian_democracy_subtype
 			traits={ }
 			expire="1965.1.1.1"
 			id=-1
