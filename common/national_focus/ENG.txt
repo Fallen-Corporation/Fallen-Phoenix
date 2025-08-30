@@ -16,14 +16,354 @@ focus_tree = {
 	
 	default = no
 
-	initial_show_position = { focus = ENG_1930_international_summit }
+	initial_show_position = { focus = ENG_break_the_chains }
 	continuous_focus_position = { x = 5000 y = 2000 }
+	
+	focus = {
+		id = ENG_break_the_chains
+		icon = GFX_goal_GEN_education
+		#relative_position_id = 
+		x = 5
+		y = 0
+		#prerequisite = { focus =  }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_a_man_for_the_people
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = -1
+		y = 1
+		prerequisite = { focus = ENG_break_the_chains }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_merge_rpg_and_nao
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = 1
+		y = 1
+		prerequisite = { focus = ENG_break_the_chains }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_consolidate_homefront
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = -2
+		y = 2
+		prerequisite = { focus = ENG_a_man_for_the_people }
+		prerequisite = { focus = ENG_merge_rpg_and_nao }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_workers_nation
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = 0
+		y = 2
+		prerequisite = { focus = ENG_a_man_for_the_people }
+		prerequisite = { focus = ENG_merge_rpg_and_nao }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_form_the_red_guards
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = 2
+		y = 2
+		prerequisite = { focus = ENG_a_man_for_the_people }
+		prerequisite = { focus = ENG_merge_rpg_and_nao }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_state_security
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = -1
+		y = 3
+		prerequisite = { focus = ENG_consolidate_homefront }
+		prerequisite = { focus = ENG_workers_nation }
+		prerequisite = { focus = ENG_form_the_red_guards }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_inner_circle
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = 1
+		y = 3
+		prerequisite = { focus = ENG_consolidate_homefront }
+		prerequisite = { focus = ENG_workers_nation }
+		prerequisite = { focus = ENG_form_the_red_guards }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_revive_mi5
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = -1
+		y = 4
+		prerequisite = { focus = ENG_state_security }
+		
+		cost = 5
+		
+		mutually_exclusive = { focus = ENG_heed_becketts_concerns }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_heed_becketts_concerns
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = -3
+		y = 4
+		prerequisite = { focus = ENG_state_security }
+		
+		cost = 5
+		
+		mutually_exclusive = { focus = ENG_revive_mi5 }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_will_of_the_gs
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = 1
+		y = 4
+		prerequisite = { focus = ENG_inner_circle }
+		
+		cost = 5
+		
+		mutually_exclusive = { focus = ENG_to_each_their_own }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_to_each_their_own
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = 3
+		y = 4
+		prerequisite = { focus = ENG_inner_circle }
+		
+		cost = 5
+		
+		mutually_exclusive = { focus = ENG_will_of_the_gs }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_reopen_new_parliament
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = 2
+		y = 5
+		prerequisite = { focus = ENG_to_each_their_own focus = ENG_will_of_the_gs }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = ENG_the_ia_office
+		icon = GFX_goal_GEN_education
+		relative_position_id = ENG_break_the_chains
+		x = -2
+		y = 5
+		prerequisite = { focus = ENG_heed_becketts_concerns focus = ENG_revive_mi5 }
+		
+		cost = 5
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		completion_reward = {
+			
+		}
+	}
+	
+	# ARMY
 	
 	focus = {
 		id = ENG_the_ground_union_army
 		icon = GFX_goal_GEN_education
 		#relative_position_id = 
-		x = 7
+		x = 20
 		y = 0
 		#prerequisite = { focus =  }
 		
@@ -1015,11 +1355,13 @@ focus_tree = {
 		}
 	}
 	
+	# FOREIGN POLICY
+	
 	focus = {
 		id = ENG_1930_international_summit
 		icon = GFX_goal_GEN_education
 		#relative_position_id = 
-		x = 23
+		x = 36
 		y = 0
 		#prerequisite = { focus = }
 		
