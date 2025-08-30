@@ -154,6 +154,45 @@ defined_text = {
 		localization_key = french_phoenix_modifiers
 	}
 	text = {
+		trigger = {
+			OR = {
+				has_idea = communist_international_council_leader
+				has_idea = communist_international_council
+			}
+		}
+		localization_key = communist_international_council_modifiers
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = east_asia_trade_leader
+				has_idea = east_asia_trade_membership
+			}
+		}
+		localization_key = east_asia_trade_modifiers
+	}
+	text = {
+		trigger = {
+			has_idea = EEC_leader
+		}
+		localization_key = EEC_leader_modifiers
+	}
+	text = {
+		trigger = {
+			has_idea = EEC_member
+		}
+		localization_key = EEC_modifiers
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_idea = new_york_agreement_leader
+				has_idea = new_york_agreement_member
+			}
+		}
+		localization_key = new_york_agreement_modifiers
+	}
+	text = {
 		localization_key = FallbackEconomicBlocModifiers
 	}
 }

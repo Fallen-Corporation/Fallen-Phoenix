@@ -195,8 +195,8 @@ ideas = {
 			cancel_if_invalid = no
 			
 			modifier = {
-				production_speed_buildings_factor = 0.0
-				industrial_capacity_factory = 0.1 
+				#production_speed_buildings_factor = 0.0 # ?
+				industrial_capacity_factory = 0.1
 				local_resources = 0.1
 			}
 		}
@@ -225,8 +225,8 @@ ideas = {
 			cancel_if_invalid = no
 			
 			modifier = {
-				production_speed_buildings_factor = 0.0
-				industrial_capacity_factory = 0.1 
+				#production_speed_buildings_factor = 0.0 # ?
+				industrial_capacity_factory = 0.1
 				local_resources = 0.1
 			}
 		}

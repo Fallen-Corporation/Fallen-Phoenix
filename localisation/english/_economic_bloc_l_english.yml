@@ -38,7 +38,7 @@
  french_phoenix_plane_count: "[?global.french_phoenix_plane_count] - £GFX_manpower_texticon [?global.french_phoenix_airforce_manpower_count|Y]§HK§!"
 
  communist_international_council_name: "Grand Assembly of All Equals"
- communist_international_council_modifiers: "testtesttest"
+ communist_international_council_modifiers: "$MODIFIER_RESEARCH_SPEED_FACTOR$: §G+15%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$: §G+5%§!"
  communist_international_council_civ_count: "[?global.communist_international_council_civ_count]"
  communist_international_council_mil_count: "[?global.communist_international_council_mil_count]"
  communist_international_council_dock_count: "[?global.communist_international_council_dock_count]"
@@ -47,7 +47,7 @@
  communist_international_council_plane_count: "[?global.communist_international_council_plane_count] - £GFX_manpower_texticon [?global.communist_international_council_airforce_manpower_count|Y]§HK§!"
 
  east_asia_trade_name: "Dai Toa Kyoeiken"
- east_asia_trade_modifiers: "testtesttest"
+ east_asia_trade_modifiers: "$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+10%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$§: §G+10%§!"
  east_asia_trade_civ_count: "[?global.east_asia_trade_civ_count]"
  east_asia_trade_mil_count: "[?global.east_asia_trade_mil_count]"
  east_asia_trade_dock_count: "[?global.east_asia_trade_dock_count]"
@@ -56,7 +56,8 @@
  east_asia_trade_plane_count: "[?global.east_asia_trade_plane_count] - £GFX_manpower_texticon [?global.east_asia_trade_airforce_manpower_count|Y]§HK§!"
 
  EEC_name: "Eurasian Economic Concord"
- EEC_modifiers: "testtesttest"
+ EEC_leader_modifiers: "$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+10%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$§: §G+10%§!\n$MODIFIER_INDUSTRY_REPAIR_FACTOR$§: §G+10%§!\n$MODIFIER_BASE_FUEL_GAIN_FACTOR$: §G+10%§!"
+ EEC_modifiers: "$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+5%§!\n$MODIFIER_INDUSTRIAL_CAPACITY_FACTOR$§: §G+10%§!\n$MODIFIER_INDUSTRY_REPAIR_FACTOR$§: §G+10%§!\n$MODIFIER_BASE_FUEL_GAIN_FACTOR$: §G+10%§!"
  eurasian_economic_concord_civ_count: "[?global.eurasian_economic_concord_civ_count]"
  eurasian_economic_concord_mil_count: "[?global.eurasian_economic_concord_mil_count]"
  eurasian_economic_concord_dock_count: "[?global.eurasian_economic_concord_dock_count]"
@@ -65,7 +66,7 @@
  eurasian_economic_concord_plane_count: "[?global.eurasian_economic_concord_plane_count] - £GFX_manpower_texticon [?global.eurasian_economic_concord_airforce_manpower_count|Y]§HK§!"
 
  new_york_agreement_name: "[GetUSACANFactionName]"
- new_york_agreement_modifiers: "testtesttest"
+ new_york_agreement_modifiers: "$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+10%§!\n$MODIFIER_PRODUCTION_FACTORY_EFFICIENCY_GAIN_FACTOR$: §G+5%§!"
  new_york_agreement_civ_count: "[?global.new_york_agreement_civ_count]"
  new_york_agreement_mil_count: "[?global.new_york_agreement_mil_count]"
  new_york_agreement_dock_count: "[?global.new_york_agreement_dock_count]"
