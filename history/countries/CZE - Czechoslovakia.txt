@@ -1,6 +1,6 @@
 ﻿capital = 9
 
-
+recruit_character = CZE_Antonín_Hampl
 oob = "CZE"
 if = {
 	limit = { has_dlc = "By Blood Alone" }
@@ -38,7 +38,7 @@ set_technology = {
 	basic_train = 1
 }
 
-recruit_character = CZE_Tomas_Masaryk
+
 
 
 if = {
@@ -65,21 +65,21 @@ if = {
 set_research_slots = 3
 
 set_politics = {
-	ruling_party = despotism
+	ruling_party = socialism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	national_socialism = 10
-	extreme_nationalism = 10
-	despotism = 10
-	authoritarian_democracy = 10
-	conservative_democracy = 10
-	liberal_democracy = 10
-	socialism = 10
-	radical_socialist = 10
-	communism = 10
-	national_communism = 10
+	national_socialism = 0
+	extreme_nationalism = 0
+	despotism = 0
+	authoritarian_democracy = 0
+	conservative_democracy = 20
+	liberal_democracy = 25
+	socialism = 55
+	radical_socialist = 0
+	communism = 0
+	national_communism = 0
 }

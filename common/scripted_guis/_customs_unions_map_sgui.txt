@@ -27,7 +27,7 @@ scripted_gui = {
 		
 		properties = {
 			customs_unions_mapicon_button = {
-				image = "[THIS.GetCustomsUnionIcon]"
+				image = "[THIS.GetEconomicBlocIcon]"
 			}
 		}
 

@@ -1,13 +1,13 @@
 characters={
-	CZE_Tomas_Masaryk={
-		name=CZE_Tomas_Masaryk
+	CZE_Antonín_Hampl={
+		name=CZE_Antonín_Hampl
 		portraits={
 			civilian={
-				large=GFX_CZE_Tomas_Masaryk
+				large= "gfx/leaders/CZE/CZE_Antonín_Hampl.png"
 			}
 		}
 		country_leader={
-			ideology=social_conservative_subtype
+			ideology=social_democrat_subtype
 			traits={  }
 			expire="1965.1.1.1"
 			id=-1

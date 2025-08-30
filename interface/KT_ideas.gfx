@@ -9,6 +9,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/EEC.png"
 	}
 	spriteType = {
+		name = "GFX_idea_new_york_agreement"
+		texturefile = "gfx/interface/ideas/new_york_agreement.png"
+	}
+	spriteType = {
 		name = "GFX_idea_communist_international_council"
 		texturefile = "gfx/interface/ideas/communist_international_council.png"
 	}

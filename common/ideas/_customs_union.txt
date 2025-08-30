@@ -292,7 +292,7 @@ ideas = {
 		}
 
 		new_york_agreement_leader = {
-			#picture = german_customs_union_member
+			picture = new_york_agreement
 
 			available = {
 				hidden_trigger = {
@@ -319,7 +319,7 @@ ideas = {
 			
 		}
 		new_york_agreement_member = {
-			#picture = tradeuniongermany
+			picture = new_york_agreement
 			
 			available = {
 				hidden_trigger = {

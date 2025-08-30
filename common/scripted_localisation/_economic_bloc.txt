@@ -105,15 +105,15 @@ defined_text = {
 		}
 		localization_key = GFX_idea_eurasian_concord
 	}
-	# text = { # No icon yes :p
-	# 	trigger = {
-	# 		OR = {
-	# 			has_idea = new_york_agreement_leader
-	# 			has_idea = new_york_agreement_member
-	# 		}
-	# 	}
-	# 	localization_key = 
-	# }
+	text = {
+	 	trigger = {
+	 		OR = {
+	 			has_idea = new_york_agreement_leader
+	 			has_idea = new_york_agreement_member
+	 		}
+	 	}
+	 	localization_key = GFX_idea_new_york_agreement
+	}
 	text = {
 		localization_key = GFX_idea_unknown
 	}

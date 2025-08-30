@@ -26,9 +26,6 @@ country_event = { #Norwegian Revolution
 				id = Scandinavia.2 
 				days = 31
 			}
-			add_ideas = {
-				SWE_monarchist_influence
-			}
 		}
 	}
 }
@@ -53,15 +50,7 @@ country_event = { #Swedish Monarchist Coup
 	option = {
 		name = Scandinavia.2.e
 		set_war_support = 0.7
-		remove_ideas = {
-			SWE_monarchist_influence
-		}
-		set_politics = {
-			ruling_party = despotism
-			elections_allowed = no
-		}
 		add_ideas = {
-			french_phoenix_membership
 			Preparing_The_Northern_War
 		}
 		NOR = {

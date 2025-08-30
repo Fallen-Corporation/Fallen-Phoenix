@@ -115,26 +115,27 @@ if = {
 	}
 }
 set_politics = {
-	ruling_party = conservative_democracy
+	ruling_party = despotism
 	last_election = "1928.1.1"
 	election_frequency = 48
-	elections_allowed = yes
+	elections_allowed = no
 }
 
-recruit_character = SWE_Arvid_Lindman
-recruit_character = SWE_Gustaf_V
+recruit_character = SWE_Alf_Meyerhöffer
 recruit_character = SWE_Nils_Flyg
-
+add_ideas = {
+	french_phoenix_membership
+}
 set_popularities = {
-	national_socialism = 0
-	extreme_nationalism = 6
-	despotism = 10
-	authoritarian_democracy = 16 
-	conservative_democracy = 18
-	liberal_democracy = 18
-	socialism = 16
-	radical_socialist = 10
-	communism = 6
+	national_socialism = 10
+	extreme_nationalism = 15
+	despotism = 75
+	authoritarian_democracy = 0
+	conservative_democracy = 0
+	liberal_democracy = 0
+	socialism = 0
+	radical_socialist = 0
+	communism = 0
 	national_communism = 0
 }
 
