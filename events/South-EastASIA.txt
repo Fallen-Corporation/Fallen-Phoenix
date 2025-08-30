@@ -82,6 +82,35 @@ country_event = { #war-starts
 			}
 			news_event = South_East_Asia_News.1
 			set_global_flag = Indochina_war
+			CAN = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "SIA"
+					value = 20000
+				}
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "VIN"
+					value = 20000
+				}
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "CAM"
+					value = 20000
+				}
+			}
+			JAP = {
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "GXC"
+					value = 20000
+				}
+				add_ai_strategy= {
+					type = send_volunteers_desire
+					id = "PRV"
+					value = 20000
+				}
+			}
 			SIA = {
 				add_ideas = indochinesewar
 			}
@@ -174,6 +203,7 @@ country_event = { #Commies PEACEDEAL
 		white_peace = SIA
 		SIA = {
 			dismantle_faction = yes
+			CAN = { add_to_faction = SIA }
 		}
 		GXC = {
 			dismantle_faction = yes
@@ -240,6 +270,7 @@ country_event = { #SIAM PEACEDEAL
 		white_peace = GXC
 		SIA = {
 			dismantle_faction = yes
+			CAN = { add_to_faction = SIA }
 		}
 		INR = {
 			dismantle_faction = yes
