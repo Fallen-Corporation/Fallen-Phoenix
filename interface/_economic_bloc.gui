@@ -40,21 +40,21 @@ guiTypes = {
 		instantTextBoxType = {
 			name = "economic_bloc_view_div_count"
 			text = "economic_bloc_view_div_count_loc"
-			position = { x = 150 y = 30 }
+			position = { x = 180 y = 30 }
 			orientation = left
 			font = "hoi_16mbs"
 		}
 		instantTextBoxType = {
 			name = "economic_bloc_view_ship_count"
 			text = "economic_bloc_view_ship_count_loc"
-			position = { x = 150 y = 50 }
+			position = { x = 180 y = 50 }
 			orientation = left
 			font = "hoi_16mbs"
 		}
 		instantTextBoxType = {
 			name = "economic_bloc_view_plane_count"
 			text = "economic_bloc_view_plane_count_loc"
-			position = { x = 150 y = 70 }
+			position = { x = 180 y = 70 }
 			orientation = left
 			font = "hoi_16mbs"
 		}
