@@ -84,6 +84,14 @@ spriteTypes = {
 		name = GFX_idea_GER_walther_von_brauchitsch
 		textureFile = "gfx/characters/GER/idea_GER_walther_von_brauchitsch.png"
 	}
+	spriteType = {
+		name = GFX_idea_GER_crown_prince_rupprecht
+		textureFile = "gfx/characters/GER/idea_GER_crown_prince_rupprecht.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_kurt_von_hammerstein_equord
+		textureFile = "gfx/characters/GER/idea_GER_kurt_von_hammerstein_equord.png"
+	}
 
 	# Old shit or whatevs
 	SpriteType = {

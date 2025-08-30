@@ -71,12 +71,29 @@ characters = {
 			}
 		}
 		field_marshal = {
-			skill = 3
-			attack_skill = 3
+			skill = 2
+			attack_skill = 2
 			defense_skill = 1
 			planning_skill = 1
 			logistics_skill = 2
 			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_crown_prince_rupprecht = {
+		name = GER_crown_prince_rupprecht
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_crown_prince_rupprecht
+				small = GFX_idea_GER_crown_prince_rupprecht
+			}
+		}
+		field_marshal = {
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 2
+			traits = { GER_royal_bavarian_army_trait }
 		}
 	}
 
@@ -330,7 +347,7 @@ characters = {
 			defense_skill = 1
 			planning_skill = 3
 			logistics_skill = 1
-			traits = { GER_royal_prussian_army_trait }
+			traits = { GER_royal_bavarian_army_trait }
 		}
 	}
 	GER_walter_von_reichenau = {
@@ -413,6 +430,23 @@ characters = {
 			skill = 2
 			attack_skill = 2
 			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_kurt_von_hammerstein_equord = {
+		name = GER_kurt_von_hammerstein_equord
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_kurt_von_hammerstein_equord
+				small = GFX_idea_GER_kurt_von_hammerstein_equord
+			}
+		}
+		corps_commander = {
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
 			planning_skill = 2
 			logistics_skill = 2
 			traits = { GER_royal_prussian_army_trait }

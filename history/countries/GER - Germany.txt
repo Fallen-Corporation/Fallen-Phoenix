@@ -243,15 +243,11 @@ add_to_faction = HOL
 add_to_faction = CZE
 
 add_ideas = {
-	# GER_wilhelm_ii
-	# GER_victory_tgw
-	# GER_powerful_unions
-	# GER_german_breadbasket_to_ukr
-	# GER_too_big_to_fail
-	# GER_switching_to_oil
-	# GER_colonial_exploitation
 	german_customs_union_leader
 	GER_the_dormant_eagle_fake
+	GER_the_young_empire
+	GER_building_the_east
+	GER_army_of_elites
 	
 	# Eco, mob, trade
 	low_economic_mobilisation
@@ -264,6 +260,7 @@ recruit_character = GER_Erich_Ludendorff
 recruit_character = GER_gunther_von_kluge
 recruit_character = GER_werner_von_blomberg
 recruit_character = GER_crown_prince_wilhelm
+recruit_character = GER_crown_prince_rupprecht
 recruit_character = GER_erwin_rommel
 recruit_character = GER_gerd_von_rundstedt
 recruit_character = GER_erich_von_manstein
@@ -282,6 +279,7 @@ recruit_character = GER_lothar_rendulic
 recruit_character = GER_heinz_guderian
 recruit_character = GER_walter_heitz
 recruit_character = GER_walther_von_brauchitsch
+recruit_character = GER_kurt_von_hammerstein_equord
 
 if = {
 	limit = {

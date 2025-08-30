@@ -27,6 +27,7 @@
  GER_gunther_von_kluge: "Günther von Kluge"
  GER_werner_von_blomberg: "Werner von Blomberg"
  GER_crown_prince_wilhelm: "Wilhelm, German Crown Prince"
+ GER_crown_prince_rupprecht: "Rupprecht, King of Bavaria"
  GER_erwin_rommel: "Erwin Rommel"
  GER_gerd_von_rundstedt: "Gerd von Rundstedt"
  GER_erich_von_manstein: "Erich von Manstein"
@@ -45,14 +46,22 @@
  GER_heinz_guderian: "Heinz Guderian"
  GER_walter_heitz: "Walter Heitz"
  GER_walther_von_brauchitsch: "Walther von Brauchitsch"
+ GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
     
  ## IDEAS ##
  german_customs_union_leader: "German Customs Union Leader"
  german_customs_union_member: "German Customs Union Member"
- GER_cheaper_stuff: "§GTrade with members of our trade union is cheaper.§!"
+ GER_cheaper_stuff: "§GTrade with members of our customs union is cheaper.§!"
  german_workers_economy: "Worker's Economy"
-
  GER_the_dormant_eagle: "The Dormant Eagle"
+ GER_the_dormant_eagle_desc: ""
+ GER_the_young_empire: "The Young Empire"
+ GER_the_young_empire_desc: ""
+ GER_building_the_east: "Building the East"
+ GER_building_the_east_tt: "§GGrants options to invest in the Oststaats.§!"
+ GER_building_the_east_desc: ""
+ GER_army_of_elites: "Army of Elites"
+ GER_army_of_elites_desc: ""
 
  ## LEADER TRAITS ##
 
