@@ -6,12 +6,12 @@
  
  FRA_authoritarian_democracy_party:0 "AdTE"
  FRA_authoritarian_democracy_party_long:0 "Armée du Troisième Empire" #  - Radical
- FRA_national_socialism_party:0 "Cercle Proudhon" #  - Ra
- FRA_national_socialism_party_long:0 "Cercle Proudhon" #  - Radical
- FRA_extreme_nationalism_party:0 "Cercle Proudhon" # - Mo
- FRA_extreme_nationalism_party_long:0 "Cercle Proudhon" # - Modéré
- FRA_despotism_party:0 "Cercle Proudhon" #  - Ro
- FRA_despotism_party_long:0 "Cercle Proudhon" # - Royaliste
+ FRA_national_socialism_party:0 "CRS" #  - Ra
+ FRA_national_socialism_party_long:0 "Comité Révolutionnaire Suprême" #  - Radical
+ FRA_extreme_nationalism_party:0 "CRS" # - Mo
+ FRA_extreme_nationalism_party_long:0 "Comité Révolutionnaire Suprême" # - Modéré
+ FRA_despotism_party:0 "CRS" #  - Ro
+ FRA_despotism_party_long:0 "Comité Révolutionnaire Suprême" # - Royaliste
  FRA_extremely_disorganized:0 "Extreme Disorganization"
  
  FRA_Grand_Council_Of_Fascism:0 "Confédération Générale du Travail"
@@ -501,3 +501,28 @@
 
  FP_france_flavour.7.a:0 "..."
  FP_france_flavour.8.a:0 "No wonder this city remained the pride of France."
+
+
+ ######     ###    ########  #### ######## ##     ## ##          ###    ######## ####  #######  ##    ##          ########  ##     ## ########  ########  ######## ########  ######  
+##    ##   ## ##   ##     ##  ##     ##    ##     ## ##         ## ##      ##     ##  ##     ## ###   ##          ##     ## ##     ## ##     ## ##     ## ##          ##    ##    ## 
+##        ##   ##  ##     ##  ##     ##    ##     ## ##        ##   ##     ##     ##  ##     ## ####  ##          ##     ## ##     ## ##     ## ##     ## ##          ##    ##       
+##       ##     ## ########   ##     ##    ##     ## ##       ##     ##    ##     ##  ##     ## ## ## ##          ########  ##     ## ########  ########  ######      ##     ######  
+##       ######### ##         ##     ##    ##     ## ##       #########    ##     ##  ##     ## ##  ####          ##        ##     ## ##        ##        ##          ##          ## 
+##    ## ##     ## ##         ##     ##    ##     ## ##       ##     ##    ##     ##  ##     ## ##   ###          ##        ##     ## ##        ##        ##          ##    ##    ## 
+ ######  ##     ## ##        ####    ##     #######  ######## ##     ##    ##    ####  #######  ##    ##          ##         #######  ##        ##        ########    ##     ######  
+
+ FRA_padania:0 "Padanian Occupation Zone"
+ FRA_padania_DEF:0 "Padanian Occupation Zone"
+ FRA_padania_ADJ:0 "Padanian Occupation Zone"
+ FRA_military_occupation_ita:0 "Armée du Troisième Empire"
+
+
+ FRA_spain:0 "Iberian Occupation Zone"
+ FRA_spain_DEF:0 "Iberian Occupation Zone"
+ FRA_spain_ADJ:0 "Iberian Occupation Zone"
+ FRA_military_occupation_ksp:0 "Armée du Troisième Empire"
+
+ FRA_portugal:0 "Portuguese Occupation Zone"
+ FRA_portugal_DEF:0 "Portuguese Occupation Zone"
+ FRA_portugal_ADJ:0 "Portuguese Occupation Zone"
+ FRA_military_occupation_por:0 "Armée du Troisième Empire"

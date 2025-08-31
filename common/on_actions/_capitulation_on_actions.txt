@@ -1,0 +1,305 @@
+on_actions = {
+	on_capitulation = {
+		effect = { 
+			if = {
+				limit = {
+					ROOT = { TAG = ITA }
+					FROM = { TAG = FRA }
+				}
+				every_country = {
+					limit = {
+						has_war_with = ITA
+					}
+					white_peace = ITA
+				}
+				FRA = {
+					transfer_state = 972
+					transfer_state = 735
+					transfer_state = 1
+					transfer_state = 116
+					transfer_state = 114
+					transfer_state = 458
+				}
+				
+				661 = {
+					controller = { 
+						transfer_state = 450
+						transfer_state = 448
+					}
+				}
+				271 = {
+					controller = { 
+						transfer_state = 883
+						transfer_state = 550
+						transfer_state = 268
+						transfer_state = 269
+						transfer_state = 559
+						transfer_state = 844
+					}
+				}
+				create_dynamic_country = {
+					original_tag = ITA
+					copy_tag = ITA
+					transfer_state = 158
+					transfer_state = 159
+					transfer_state = 161
+					transfer_state = 162
+					transfer_state = 1034
+					transfer_state = 160
+					set_cosmetic_tag = FRA_padania
+					every_state = {
+						limit = {
+							NOT = { 
+								state = 158
+								state = 159
+								state = 161
+								state = 162
+								state = 1034
+								state = 160
+							}	
+						}
+						remove_core_of = PREV
+					}
+					FRA = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = FRA_military_occupation_ita
+						picture = gfx/leaders/FRA/FRA_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				ITA = {
+					set_cosmetic_tag = ITA_anarchy
+					leave_faction = yes
+					every_state = {
+						limit = {
+							is_owned_by = ITA
+						}
+						set_state_controller_to = ITA		
+						set_demilitarized_zone = yes					
+					}
+					remove_ideas = {
+						ITA_life_of_misery
+						ITA_socialist_power_grab
+						ITA_extremism
+						vittorio_emanuele
+					}
+					remove_dynamic_modifier = { modifier = ITA_undeveloped }
+					remove_dynamic_modifier = { modifier = ITA_backwards_army }
+					create_country_leader = {
+						name = ITA_anarchy
+						picture = gfx/leaders/_anarchies/Italian_Anarchy.png
+						expire = "1999.1.1"
+						ideology = anarchist
+						traits = {
+						}
+					}
+					set_popularities = {
+						radical_socialist = 100
+					}
+					set_politics = {
+						ruling_party = radical_socialist
+						elections_allowed = no
+					}
+				}
+			}
+			if = {
+				limit = {
+					or = {
+						ROOT = { TAG = KSP }
+						ROOT = { TAG = CSP }
+						ROOT = { TAG = RSP }
+						ROOT = { TAG = FSP }
+					}
+					FROM = { TAG = FRA }
+				}
+				every_country = {
+					limit = {
+						or = {
+							has_war_with = RSP
+							has_war_with = KSP
+							has_war_with = FSP
+							has_war_with = CSP
+						}
+					}
+					white_peace = RSP
+					white_peace = KSP
+					white_peace = FSP
+					white_peace = CSP
+				}
+				FRA = {
+					transfer_state = 165
+					transfer_state = 177
+				}
+				
+				1080 = {
+					controller = { 
+						transfer_state = 699
+						transfer_state = 448
+					}
+				}
+				461 = {
+					controller = { 
+						transfer_state = 290
+						transfer_state = 783
+					}
+				}
+				1192 = {
+					controller = { 
+						transfer_state = 297
+					}
+				}
+				create_dynamic_country = {
+					original_tag = KSP
+					copy_tag = KSP
+					every_state = {
+						limit = {
+							or = {
+								is_owned_by = KSP
+								is_owned_by = FSP
+								is_owned_by = CSP
+								is_owned_by = RSP
+							}
+						}
+						transfer_state_to = PREV
+					}
+					set_cosmetic_tag = FRA_spain
+					FRA = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = FRA_military_occupation_ksp
+						picture = gfx/leaders/FRA/FRA_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { TAG = POR }
+					FROM = { TAG = FRA }
+				}
+				every_country = {
+					limit = {
+						has_war_with = POR
+					}
+					white_peace = POR
+				}
+				780 = {
+					controller = { 
+						transfer_state = 296
+					}
+				}
+				772 = {
+					controller = { 
+						transfer_state = 796
+					}
+				}
+				894 = {
+					controller = { 
+						transfer_state = 1159
+						transfer_state = 451
+						transfer_state = 891
+						transfer_state = 297
+						transfer_state = 1160
+						transfer_state = 892
+						transfer_state = 540
+					}
+				}
+				1175 = {
+					controller = { 
+						transfer_state = 897
+						transfer_state = 1157
+						transfer_state = 896
+						transfer_state = 544
+					}
+				}
+				if = {
+					limit = {
+						41 = {
+							controller = { 
+								is_in_faction_with = FRA
+							}
+						}
+					}
+					41 = {
+						controller = { 
+							annex_country = {
+								target = POR
+								transfer_troops = no
+							}
+						}
+					}
+					
+				}
+				else = {
+					create_dynamic_country = {
+						original_tag = POR
+						copy_tag = POR
+						every_state = {
+							limit = {
+								is_owned_by = POR
+							}
+							transfer_state_to = PREV
+						}
+						set_cosmetic_tag = FRA_portugal
+						FRA = {
+							puppet = PREV
+						}
+						set_popularities = {
+							authoritarian_democracy = 100
+						}
+						create_country_leader = {
+							name = FRA_military_occupation_por
+							picture = gfx/leaders/FRA/FRA_militar_council.png
+							expire = "1999.1.1"
+							ideology = authoritarian_democracy_subtype
+							traits = {
+							}
+						}
+						set_politics = {
+							ruling_party = authoritarian_democracy
+							elections_allowed = no
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { TAG = BEL }
+					FROM = { TAG = FRA }
+				}
+				FRA = {
+					annex_country = {
+						target = BEL
+						transfer_troops = no
+					}
+				}
+			}
+			else = {
+			
+			}
+		}
+	}
+}

@@ -96,14 +96,6 @@
  INR_BEN:0 "Bengal Authority Zone"
  INR_BEN_DEF:0 "The Bengal Authority Zone"
  INR_BEN_ADJ: "Indian"
-
- PER_IRK: "Iraqi Republic"
- PER_IRK_DEF: "the Iraqi Republic"
- PER_IRK_ADJ: "Iraqi"
-
- PER_KRD: "Kurdish State"
- PER_KRD_DEF: "the Kurdish State"
- PER_KRD_ADJ: "Kurd"
  
  PER_OMN:0 "Imamate of Oman"
  PER_OMN_DEF:0 "The Imamate of Oman"
@@ -115,7 +107,11 @@
 
  SOV_OKR:0 "Russian State"
  SOV_OKR_DEF:0 "The Russian State"
- YUG_COM:0 "Communist Balkan Federation"
+ 
+ ITA_anarchy:0 "Italian Anarchy"
+ ITA_anarchy_DEF:0 "Italian Anarchy"
+ ITA_anarchy_ADJ:0 "Italian Anarchy"
+
  
  # Autonomy
  COUNTRY_GER_autonomy_reichskolonie: "$autonomy_reichskolonie$ von $NONIDEOLOGY$"

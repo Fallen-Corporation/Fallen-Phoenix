@@ -6,13 +6,13 @@ state = {
 	history = {
 		owner = ITA
 		victory_points = {
-			10074 20 
+			10074 5
 		}
 		victory_points = {
-			4159 5 
+			4159 1
 		}
 		victory_points = {
-			4014 5 
+			4014 1 
 		}
 		victory_points = {
 			13256 1 

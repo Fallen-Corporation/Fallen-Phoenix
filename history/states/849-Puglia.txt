@@ -13,7 +13,7 @@ state = {
 			11998 3
 		}
 		victory_points = { #Taranto
-			11837 15 
+			11837 5 
 		}
 		victory_points = { #Foggia
 			883 3

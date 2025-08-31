@@ -8,10 +8,10 @@ state = {
 	history = {
 		owner = ITA
 		victory_points = { #Milano
-			3780 15 
+			3780 25 
 		}
 		victory_points = { #Brescia
-			773 3
+			773 10
 		}
 		buildings = {
 			infrastructure = 4 #was: 8
