@@ -12,6 +12,17 @@ bookmarks = {
 		}
 		"FRA"={
 			history = "OTHER_NEW_DECADE_DESC"
+			ideas={
+				FRA_republican_collapse
+				FRA_FRA_RUS_collaboration
+				FRA_failure_of_marseille
+				FRA_new_regime_MOCKUP
+			}
+			focuses = {
+				FRA_final_battle
+				FRA_final_battle
+				FRA_final_battle
+			}
 		}
 		"---"={
 			history = "OTHER_NEW_DECADE_DESC"
