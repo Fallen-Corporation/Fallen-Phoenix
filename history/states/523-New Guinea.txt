@@ -6,10 +6,9 @@ state = {
 	state_category = "rural"
 
 	history = {
-
-		add_core_of = ins
 		owner = GPI
 		add_core_of = GPI
+		add_core_of = PNG
 
 		buildings = {
 			infrastructure = 1

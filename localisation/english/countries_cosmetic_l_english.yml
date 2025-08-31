@@ -112,6 +112,14 @@
  ITA_anarchy_DEF:0 "Italian Anarchy"
  ITA_anarchy_ADJ:0 "Italian Anarchy"
 
+
+ INS_HOL: "Dutch East Indies"
+ INS_HOL_DEF: "the Dutch East Indies"
+ INS_HOL_ADJ: "Indisch"
+
+ INS_HOL: "Dutch East Indies"
+ INS_HOL_DEF: "the Dutch East Indies"
+ INS_HOL_ADJ: "Indisch"
  
  # Autonomy
  COUNTRY_GER_autonomy_reichskolonie: "$autonomy_reichskolonie$ von $NONIDEOLOGY$"

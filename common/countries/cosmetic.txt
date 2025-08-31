@@ -200,3 +200,8 @@ LBA_PUPPET = {
 	color = rgb { 134 145 125 }
 	color_ui = rgb { 164 175 155 }
 }
+
+INS_HOL = {
+	color = rgb { 226 154 118 }
+	color_ui = rgb { 255 184 148 }
+}

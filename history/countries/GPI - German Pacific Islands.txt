@@ -1,4 +1,4 @@
-﻿capital = 335
+﻿capital = 1118
 
 add_ideas = {
 	limited_conscription

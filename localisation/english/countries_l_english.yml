@@ -1211,10 +1211,25 @@
  PHI_DEF:0 "the Philippines"
  PHI_ADJ: "Philippine"
 
-OFR: "French Republic"
-OFR_DEF: "the French Republic"
-OFR_ADJ: "French"
+ INS: "Indonesia"
+ INS_DEF: "Indonesia"
+ INS_ADJ: "Indonesian"
 
-OBR: "British Republic"
-OBR_DEF: "the British Republic"
-OBR_ADJ: "British"
+ PNG: "Papua New Guinea"
+ PNG_DEF: "Papua New Guinea"
+ PNG_ADJ: "Papuan"
+
+ WNG: "West New Guinea"
+ WNG_DEF: "West New Guinea"
+ WNG_ADJ: "West Papuan"
+ WNG_despotism: "State of West New Guinea"
+ WNG_despotism_DEF: "the State of West New Guinea"
+ WNG_despotism_ADJ: "West Papuan"
+
+ OFR: "French Republic"
+ OFR_DEF: "the French Republic"
+ OFR_ADJ: "French"
+
+ OBR: "British Republic"
+ OBR_DEF: "the British Republic"
+ OBR_ADJ: "British"

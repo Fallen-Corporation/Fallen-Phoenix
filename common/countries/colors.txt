@@ -511,8 +511,16 @@ CHA = {
 	color_ui = rgb { 153  145  68 }	
 }
 INS = {
-	color = rgb { 40  50  120 }
-	color_ui = rgb { 40  50  120 }
+	color = rgb { 50 112 73 }
+	color_ui = rgb { 80 142 103 }
+}
+PNG = {
+	color = rgb { 140 62 70 }
+	color_ui = rgb { 170 92 100 }
+}
+WNG = {
+	color = rgb { 72 142 71 }
+	color_ui = rgb { 102 172 101 }
 }
 
 VIN = {
