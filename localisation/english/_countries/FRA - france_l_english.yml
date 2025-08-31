@@ -382,8 +382,8 @@
  FRA_countinue_valois_work_tt:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+3§!\n - Construction Speed: §G+2.50%§!\n - Factory Output: §G+7.50%§!"
  FRA_improve_dockyard_production_tt:0 "Modify §YThe Syndicate§! by \n - Dockyard Output: §G+5.00%§!"
  FRA_focus_on_mainland_production_tt:0 "Modify §YThe Syndicate§! by \n - Factory Output: §G+5.00%§!"
-
-
+ FRA_ally_syndicalist_economists_tt:0 "Modify §YThe Syndicate§! by \n - Construction Speed: §G+3.00%§!\n - Consumer Goods Factories factor: §Y-3.0%§!"
+ FRA_ally_syndicalist_politicians_tt:0 "Modify §YThe Syndicate§! by \n - Stability: §R-7.50%§!\n - War Support: §R-7.50%§!\n - Weekly Stability: §G+1.00%§!\n - Weekly War Support: §G+1.00%§!"
  FRA_political_power_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
  FRA_adding_comunist_points_10:0 "£anticommies §G+10§! Communist Points"
  

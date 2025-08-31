@@ -1854,16 +1854,16 @@
 				value = 0.01
 			}
 			add_to_variable = {
+				var = FRA_new_regime_wsw
+				value = 0.01
+			}
+			add_to_variable = {
 				var = FRA_new_regime_psbf
 				value = 0.05
 			}
 			add_to_variable = {
 				var = FRA_new_regime_icf
 				value = 0.05
-			}
-			add_to_variable = {
-				var = FRA_new_regime_wsw
-				value = 0.01
 			}
 		}
 	}
@@ -2120,7 +2120,15 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_ally_syndicalist_economists_tt
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.03
+			}
+			add_to_variable = {
+				var = FRA_new_regime_cgf
+				value = -0.03
+			}
 		}
 	}
 	focus = {
@@ -2146,7 +2154,23 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_ally_syndicalist_politicians_tt
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = -0.075
+			}
+			add_to_variable = {
+				var = FRA_new_regime_wsf
+				value = -0.075
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sw
+				value = 0.01
+			}
+			add_to_variable = {
+				var = FRA_new_regime_wsw
+				value = 0.01
+			}
 		}
 	}
 	focus = {
