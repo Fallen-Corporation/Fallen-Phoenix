@@ -83,7 +83,15 @@ FRA_new_regime = {
 	weekly_casualties_war_support = FRA_new_regime_wcws
 	industry_free_repair_factor = FRA_new_regime_idrf
 	research_speed_factor = FRA_new_regime_rsf
-	
+	army_attack_factor = FRA_new_regime_aaf
+	required_garrison_factor = FRA_new_regime_rgf
+	resistance_target = FRA_new_regime_rt
+	army_core_defence_factor = 	FRA_new_regime_acdf 
+	army_core_attack_factor = FRA_new_regime_acaf
+	industrial_capacity_factory = FRA_new_regime_icf
+	industrial_capacity_dockyard = FRA_new_regime_icd
+
+
 	extreme_nationalism_drift = FRA_ex_drift
 	national_socialism_drift = FRA_ns_drift
 	despotism_drift = FRA_rs_drift

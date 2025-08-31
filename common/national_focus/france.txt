@@ -117,6 +117,7 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_concentrate_berth_domination_tt
+			add_political_power = 80
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 4
@@ -576,6 +577,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			add_political_power = 80
 			custom_effect_tooltip = FRA_arrest_the_opposition_tt
 			add_to_variable = {
 				var = FRA_new_regime_ppf
@@ -583,11 +585,11 @@
 			}
 			add_to_variable = {
 				var = FRA_new_regime_sw
-				value = 0.005
+				value = 0.015
 			}
 			add_to_variable = {
 				var = FRA_new_regime_wsw
-				value = 0.005
+				value = 0.015
 			}
 			hidden_effect = {
 				remove_ideas = FRA_republican_collapse
@@ -618,6 +620,28 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_strike_a_deal_with_moderate_syndicalists_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
@@ -672,10 +696,10 @@
 				limit = {
 					is_core_of = FRA
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
-					level = 1
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -729,7 +753,7 @@
 		}
 	}
 	focus = {
-		id = FRA_kings_reseatch
+		id = FRA_kings_research
 		icon = GFX_
 		x = -1
 		y = 1
@@ -821,7 +845,10 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			add_ideas = FRA_Charles_Maurras_idea
+			custom_effect_tooltip = FRA_legionary_units_tt
 			custom_effect_tooltip = FRA_legionary_command_tt
+			add_political_power = 145
 		}
 	}
 	focus = {
@@ -955,7 +982,10 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			add_ideas = FRA_Maxime_Real_del_Sarte_idea
 			custom_effect_tooltip = FRA_legionary_units_tt
+			custom_effect_tooltip = FRA_legionary_command_tt
+			add_political_power = 145
 		}
 	}
 	focus = {
@@ -983,7 +1013,7 @@
 		completion_reward = {
 			custom_effect_tooltip = FRA_royal_equipment_tt
 			add_to_variable = {
-				var = FRA_new_regime_psbf
+				var = FRA_new_regime_icf
 				value = 0.05
 			}
 			add_equipment_to_stockpile = {
@@ -1138,6 +1168,7 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_gather_labor_union_support_tt
+			add_political_power = 80
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 3
@@ -1277,7 +1308,15 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_political_power_tt
+			custom_effect_tooltip = FRA_calm_christian_radicals_tt
+			add_to_variable = {
+				var = FRA_new_regime_rsf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.075
+			}
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
@@ -1360,6 +1399,9 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_political_power_tt
+			custom_effect_tooltip = FRA_legionary_units_tt
+			custom_effect_tooltip = FRA_legionary_command_tt
+			add_political_power = 65
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
@@ -1388,13 +1430,32 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 
-		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_1
+		completion_reward = { 
+			custom_effect_tooltip = FRA_strengthen_the_blue_guard_tt
+			add_to_variable = {
+				var = FRA_new_regime_rsf
+				value = 0.05
+			}
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 1
 			}
-			
+			add_to_variable = {
+				var = FRA_new_regime_rgf
+				value = -0.35
+			}
+			add_to_variable = {
+				var =  FRA_new_regime_rt
+				value = -0.15
+			}
+			add_to_variable = {
+				var =  FRA_new_regime_acdf
+				value = 0.05
+			}
+			add_to_variable = {
+				var =  FRA_new_regime_acaf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -1615,6 +1676,7 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_political_power_tt
+			add_political_power = 80
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
@@ -1650,7 +1712,33 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_political_power_tt
+			custom_effect_tooltip = FRA_the_son_of_france_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_to_variable = {
+				var = FRA_new_regime_aaf
+				value = 0.05
+			}
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
@@ -1682,6 +1770,28 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_political_power_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
@@ -1738,7 +1848,23 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			
+			custom_effect_tooltip = FRA_enstablish_worker_dominance_tt
+			add_to_variable = {
+				var = FRA_new_regime_sw
+				value = 0.01
+			}
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_icf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_wsw
+				value = 0.01
+			}
 		}
 	}
 	focus = {
@@ -1764,10 +1890,18 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_3
+			custom_effect_tooltip = FRA_countinue_valois_work_tt
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 3
+			}
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.025
+			}
+			add_to_variable = {
+				var = FRA_new_regime_icf
+				value = 0.075
 			}
 		}
 	}
@@ -1795,7 +1929,26 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			add_political_power = 25
+			add_ideas = FRA_Oswald_Mosley_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					is_coastal = yes
+					NOT = {	
+						or = {
+							state = 1113
+							state = 806
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -1822,7 +1975,30 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			add_political_power = 25
+			add_ideas = FRA_Adolf_Hitler_idea
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -1848,7 +2024,11 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_improve_dockyard_production_tt 
+			add_to_variable = {
+				var = FRA_new_regime_icd
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -1874,7 +2054,11 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_focus_on_mainland_production_tt
+			add_to_variable = {
+				var = FRA_new_regime_icf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -2013,6 +2197,7 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			add_political_power = 80
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 2
@@ -2241,7 +2426,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			add_political_power = 80
 		}
 	}
 	focus = {

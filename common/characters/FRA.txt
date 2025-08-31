@@ -109,7 +109,11 @@ characters={
 			idea_token = FRA_Charles_Maurras_idea
 			traits = { FRA_legionary_high_command }
 			available  = {
-                has_completed_focus = FRA_legionary_command
+				or = {
+              		has_completed_focus = FRA_legionary_command
+					has_completed_focus = FRA_legionary_units
+					has_completed_focus = FRA_strike_a_deal_with_the_legions
+				}
             }
 		}
 	}
@@ -125,7 +129,11 @@ characters={
 			idea_token = FRA_Maxime_Real_del_Sarte_idea
 			traits = { FRA_legionary_units }
 			available  = {
-                has_completed_focus = FRA_legionary_units
+                or = {
+              		has_completed_focus = FRA_legionary_command
+					has_completed_focus = FRA_legionary_units
+					has_completed_focus = FRA_strike_a_deal_with_the_legions
+				}
             }
 		}
 	}
