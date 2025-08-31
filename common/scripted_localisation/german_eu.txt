@@ -159,9 +159,9 @@ defined_text = {
 		localization_key = "GFX_idea_french_poenix"
 	}
 	text = {
-		trigger = { 
+		trigger = {  
 			has_idea = new_york_agreement_leader
 		} 
-		localization_key = "GFX_idea_unknown" # TODO: IEX, do ts
+		localization_key = "GFX_idea_new_york_agreement" # TODO: IEX, do ts
 	}
 }

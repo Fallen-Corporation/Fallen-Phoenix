@@ -56,7 +56,7 @@ units = {
 		location = 6115
 		division_template = "Infanteridivisjon"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 	division = {
@@ -64,7 +64,7 @@ units = {
 		location = 6115
 		division_template = "Dragonregiment"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 
@@ -76,7 +76,7 @@ units = {
 		location = 9157
 		division_template = "Binærdivisjon"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 	division = {
@@ -84,7 +84,7 @@ units = {
 		location = 9157
 		division_template = "Dragonregiment"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 
@@ -96,7 +96,7 @@ units = {
 		location = 9296
 		division_template = "Binærdivisjon"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 
@@ -108,7 +108,7 @@ units = {
 		location = 122
 		division_template = "Binærdivisjon"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 
@@ -120,7 +120,7 @@ units = {
 		location = 3022
 		division_template = "Binærdivisjon"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 	division = {
@@ -128,7 +128,7 @@ units = {
 		location = 3022
 		division_template = "Dragonregiment"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 
@@ -140,7 +140,7 @@ units = {
 		location = 6115
 		division_template = "Binærdivisjon"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 	division = {
@@ -148,7 +148,7 @@ units = {
 		location = 6115
 		division_template = "Binærdivisjon"
 		start_experience_factor = 0.2
-		start_equipment_factor = 0.3
+		start_equipment_factor = 1
 
 	}
 }
