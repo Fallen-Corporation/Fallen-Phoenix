@@ -2933,7 +2933,16 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			add_political_power = 45
+			VEN = {
+				add_political_power = 35
+			}
+			ARG = {
+				add_political_power = 35
+			}
+			FBR = {
+				add_political_power = 35
+			}
 		}
 	}
 	focus = {
@@ -2943,7 +2952,12 @@
 		y = 1
 		
 		available = {
-			
+			VEN = {
+				or = {
+					has_civil_war = yes
+					is_in_faction_with = FRA
+				}
+			}
 		}
 		prerequisite = { focus = FRA_the_far_west}
 		relative_position_id = FRA_the_far_west
@@ -2958,7 +2972,17 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2500
+				target = VEN
+			}
+			VEN = {
+				add_timed_idea = {
+					idea = FRA_french_advisors
+					days = 365
+				}
+			}
 		}
 	}
 	focus = {
@@ -3128,7 +3152,7 @@
 		y = 1
 		
 		available = {
-			
+			country_exists = FSP
 		}
 		prerequisite = { focus = FRA_foreign_divisions}
 		relative_position_id = FRA_foreign_divisions
@@ -3143,7 +3167,17 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2500
+				target = FSP
+			}
+			FSP = {
+				add_timed_idea = {
+					idea = FRA_french_advisors
+					days = 365
+				}
+			}
 		}
 	}
 	focus = {
