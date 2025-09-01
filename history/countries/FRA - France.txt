@@ -55,11 +55,11 @@ add_to_array = { CurrentCoalitionMembers = 1 } ## IDEOLOGY N.10  - 1 MEANS IN CO
 
 set_autonomy = {
 	target = BRT
-	autonomous_state = autonomy_puppet
+	autonomous_state = autonomy_french_military_occupation
 }
 set_autonomy = {
 	target = FWA
-	autonomous_state = autonomy_integrated_puppet
+	autonomous_state = autonomy_french_colony
 }
 
 19 =  {

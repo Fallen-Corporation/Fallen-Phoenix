@@ -2925,7 +2925,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -2950,7 +2950,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -2975,7 +2975,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3000,7 +3000,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3025,7 +3025,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3050,7 +3050,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3075,7 +3075,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3106,7 +3106,7 @@
 			
 		}
 
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3135,7 +3135,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3167,7 +3167,7 @@
 			
 		}
 
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3196,7 +3196,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3214,6 +3214,53 @@
 		y = 1
 		
 		available = {
+			or = {
+				country_exists = OKR 
+				SOV = {
+					or = {
+						has_government = national_socialism
+						has_government = extreme_nationalism
+						has_government = despotism
+					}
+				}
+			}
+		}
+		prerequisite = { focus = FRA_foreign_divisions}
+		relative_position_id = FRA_foreign_divisions
+		allow_branch = { 
+			
+		}
+		cost = 1
+			ai_will_do = {
+			factor = 1
+		}
+		cancel_if_invalid = no
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2500
+				target = OKR
+			}
+			219 = {
+				owner = {
+					add_timed_idea = {
+						idea = FRA_french_advisors
+						days = 365
+					}
+				}
+			}
+			
+		}
+	}
+	focus = {
+		id = FRA_push_for_switzerlands_death
+		icon = GFX_
+		x = 2
+		y = 1
+		
+		available = {
 			
 		}
 		prerequisite = { focus = FRA_foreign_divisions}
@@ -3221,7 +3268,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3246,7 +3293,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3254,7 +3301,10 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			swap_ideas = {
+				remove_idea = FRA_FRA_RUS_collaboration
+				add_idea = FRA_FRA_RUS_collaboration_better
+			}
 		}
 	}
 	focus = {
@@ -3271,7 +3321,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3279,7 +3329,7 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			remove_ideas = FRA_FRA_RUS_collaboration
 		}
 	}
 	focus = {
@@ -3343,7 +3393,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3368,7 +3418,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3393,7 +3443,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -3418,7 +3468,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 1
 			ai_will_do = {
 			factor = 1
 		}
@@ -3443,7 +3493,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 5
+		cost = 2
 			ai_will_do = {
 			factor = 1
 		}
@@ -4188,38 +4238,6 @@
 		}
 	}
 	
-	focus = {
-		id = FRA_better_trade_agreement_with_russia
-		icon = GFX_
-		x = 0
-		y = 2
-		
-		available = {
-		}
-
-		prerequisite = { focus = FRA_state_industries }
-		relative_position_id = FRA_state_industries
-
-		allow_branch = { 
-			
-		}
-
-		cost = 5
-			ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			swap_ideas = {
-				remove_idea = FRA_FRA_RUS_collaboration
-				add_idea = FRA_FRA_RUS_collaboration_better
-			}
-		}
-	}
 	
 	focus = {
 		id = FRA_better_industrial_concerns

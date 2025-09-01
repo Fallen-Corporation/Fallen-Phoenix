@@ -92,6 +92,9 @@
  FRA_the_navy_of_the_Third_Empire:0 "Marine Du Troisième Empire"
  FRA_new_regime:0 "The Empire"
 
+ autonomy_french_colony:0 "Colony"
+ autonomy_french_military_occupation:0 "Military Occupation"
+
  FRA_the_army_of_the_Third_Empire_desc:0 "The French army has gone trough noticable changes from the days of the Great War. For better or for worse, the army of the Empire still needs more funding for the changes we want to make, as withouth a proper army, our nation has no hope in beating the wretched Germans or the cowardly Brits."
  FRA_the_air_of_the_Third_Empire_desc:0 "The Frech Airforce was born during the Great War, just like every other Airforce. Our soldiers performed as well as they could, but they couldn't stop the Germans. While we lost, our airforce was also weakened, but that doesn't mean that it will forever stay weak."
  FRA_the_navy_of_the_Third_Empire_desc:0 "The French navy suffered many defeats during the Great War. Both the Germans and even their puppet, the Austro-Hungarians defeated us at many naval battles. Now, faith in the navy has collapsed and naval funding has never been lower, as both the government and civilians view the navy with distain and as a faste of much needed money."

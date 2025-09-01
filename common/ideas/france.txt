@@ -131,6 +131,27 @@ ideas = {
 			}
 		}
 		
+		FRA_french_advisors = {
+
+			picture = FRA_the_army_of_the_Third_Empire
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				breakthrough_factor = 0.05
+				experience_gain_army_unit_factor = 0.05
+			}
+		}
 		
 		
 		FRA_republican_collapse = {

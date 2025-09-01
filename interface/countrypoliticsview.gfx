@@ -193,6 +193,14 @@ spriteTypes = {
 		name = GFX_autonomy_emirate_icon
 		textureFile = "gfx/interface/autonomy/autonomy_emirate_icon.png"
 	}
+	spriteType = {
+		name = GFX_autonomy_french_colony_icon
+		textureFile = "gfx/interface/autonomy/autonomy_french_colony.png"
+	}
+	spriteType = {
+		name = GFX_autonomy_french_military_occupation_icon
+		textureFile = "gfx/interface/autonomy/autonomy_french_military_occupation.png"
+	}
 	
 	#-------------
 

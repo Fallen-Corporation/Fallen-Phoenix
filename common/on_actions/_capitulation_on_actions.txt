@@ -61,7 +61,10 @@ on_actions = {
 						remove_core_of = PREV
 					}
 					FRA = {
-						puppet = PREV
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_french_military_occupation
+						}
 					}
 					set_popularities = {
 						authoritarian_democracy = 100
@@ -176,7 +179,10 @@ on_actions = {
 					}
 					set_cosmetic_tag = FRA_spain
 					FRA = {
-						puppet = PREV
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_french_military_occupation
+						}
 					}
 					set_popularities = {
 						authoritarian_democracy = 100
@@ -265,7 +271,10 @@ on_actions = {
 						}
 						set_cosmetic_tag = FRA_portugal
 						FRA = {
-							puppet = PREV
+							set_autonomy = {
+								target = PREV
+								autonomous_state = autonomy_french_military_occupation
+							}
 						}
 						set_popularities = {
 							authoritarian_democracy = 100
