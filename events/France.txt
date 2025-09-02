@@ -587,7 +587,7 @@ news_event = {
 			factor = 10
 		}
 		
-		name = FP_france_foreign_policy.14.a 
+		name = FP_france_foreign_policy.15.a 
 	}
 }
 ########   #######  ##       #### ######## ####  ######   ######  

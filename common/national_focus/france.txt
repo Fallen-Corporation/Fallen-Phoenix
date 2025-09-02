@@ -3046,6 +3046,7 @@
 		available_if_capitulated = no
 		completion_reward = {
 			transfer_state = 310
+			FRA = { add_to_faction = FBR }
 			FBR = {
 				give_resource_rights = {
 					receiver = FRA
@@ -3205,7 +3206,13 @@
 		y = 1
 		
 		available = {
-			
+			country_exists = FSP
+			FSP = {
+				is_in_faction_with = FRA
+			}
+			not = {
+				country_exists = MOR
+			}
 		}
 		
 		select_effect = { 
@@ -3229,8 +3236,14 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			MOR = {
-				country_event = FP_france_foreign_policy.1
+			FSP = {
+				transfer_state = 1080
+				transfer_state = 462
+				transfer_state = 461
+			}
+			add_timed_idea = { 
+				idea = FRA_sold_morocco
+				days = 365
 			}
 		}
 	}
@@ -3241,7 +3254,13 @@
 		y = 1
 		
 		available = {
-			
+			country_exists = FSP
+			FSP = {
+				is_in_faction_with = FRA
+			}
+			POR = {
+				is_in_faction = no
+			}
 		}
 		prerequisite = { focus = FRA_support_the_spanish_empire}
 		relative_position_id = FRA_support_the_spanish_empire
@@ -3256,7 +3275,10 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			declare_war_on = {
+                target = POR
+                type = annex_everything
+            }
 		}
 	}
 	focus = {
@@ -3313,7 +3335,10 @@
 		y = 1
 		
 		available = {
-			
+			country_exists = SWI
+			17 = {
+				is_demilitarized_zone = no
+			}
 		}
 		prerequisite = { focus = FRA_foreign_divisions}
 		relative_position_id = FRA_foreign_divisions
@@ -3433,14 +3458,19 @@
 			}
 		}
 	}
+	
 	focus = {
-		id = FRA_the_far_east
+		id = FRA_the_arabian_countries
 		icon = GFX_
 		x = 4
 		y = 1
 		
 		available = {
-			
+			OR = {
+				country_exists = SAU
+				country_exists = YEM
+				country_exists = OMN
+			}
 		}
 		prerequisite = { focus = FRA_foreign_divisions}
 		relative_position_id = FRA_foreign_divisions
@@ -3455,38 +3485,15 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = FRA_the_arabian_countries
-		icon = GFX_
-		x = 2
-		y = 1
-		
-		available = {
-			
-		}
-		prerequisite = { focus = FRA_the_far_east}
-		relative_position_id = FRA_the_far_east
-		allow_branch = { 
-			
-		}
-		cost = 1
-			ai_will_do = {
-			factor = 1
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			
+			FRA = { add_to_faction = SAU }
+			FRA = { add_to_faction = YEM }
+			FRA = { add_to_faction = OMN }
 		}
 	}
 	focus = {
 		id = FRA_arabian_oil
 		icon = GFX_
-		x = -1
+		x = 0
 		y = 1
 		
 		available = {
@@ -3505,57 +3512,42 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = FRA_indian_allies
-		icon = GFX_
-		x = -1
-		y = 1
-		
-		available = {
-			
-		}
-		prerequisite = { focus = FRA_the_far_east}
-		relative_position_id = FRA_the_far_east
-		allow_branch = { 
-			
-		}
-		cost = 1
-			ai_will_do = {
-			factor = 1
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = FRA_indo_french_deal
-		icon = GFX_
-		x = 0
-		y = 1
-		
-		available = {
-			
-		}
-		prerequisite = { focus = FRA_indian_allies}
-		relative_position_id = FRA_indian_allies
-		allow_branch = { 
-			
-		}
-		cost = 2
-			ai_will_do = {
-			factor = 1
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			
+			SAU = {
+				give_resource_rights = {
+					receiver = FRA
+					state = 859
+					resources = { oil }
+				}
+				give_resource_rights = {
+					receiver = FRA
+					state = 658
+					resources = { oil }
+				}
+			}
+			OMN = {
+				give_resource_rights = {
+					receiver = FRA
+					state = 1086
+					resources = { oil }
+				}
+				give_resource_rights = {
+					receiver = FRA
+					state = 1093
+					resources = { oil }
+				}
+				give_resource_rights = {
+					receiver = FRA
+					state = 294
+					resources = { oil }
+				}
+			}
+			YEM = {
+				give_resource_rights = {
+					receiver = FRA
+					state = 293
+					resources = { oil }
+				}
+			}
 		}
 	}
 	focus = {

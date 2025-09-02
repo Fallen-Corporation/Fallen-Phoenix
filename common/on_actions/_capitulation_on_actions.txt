@@ -249,11 +249,14 @@ on_actions = {
 							}
 						}
 					}
-					41 = {
-						controller = { 
-							annex_country = {
-								target = POR
-								transfer_troops = no
+					41 = { 
+						controller = {
+							every_state = {
+								limit = {
+									is_owned_by = POR
+								}
+								possible_core = yes
+								transfer_state_to = PREV
 							}
 						}
 					}
