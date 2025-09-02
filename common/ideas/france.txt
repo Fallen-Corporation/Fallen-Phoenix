@@ -347,7 +347,7 @@ ideas = {
 		}
 		FRA_sold_morocco = {
 
-			picture = FRA_french_investement_idea
+			picture = FRA_sold_morocco
 			
 			allowed = {
 				always = no
