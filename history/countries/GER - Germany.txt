@@ -257,6 +257,10 @@ add_ideas = {
 
 recruit_character = GER_otto_wels
 recruit_character = GER_Erich_Ludendorff
+
+recruit_character = GER_wilhelm_ii
+recruit_character = GER_walther_rathenau
+
 recruit_character = GER_gunther_von_kluge
 recruit_character = GER_werner_von_blomberg
 recruit_character = GER_crown_prince_wilhelm
@@ -280,6 +284,9 @@ recruit_character = GER_heinz_guderian
 recruit_character = GER_walter_heitz
 recruit_character = GER_walther_von_brauchitsch
 recruit_character = GER_kurt_von_hammerstein_equord
+
+activate_advisor = GER_wilhelm_ii
+activate_advisor = GER_walther_rathenau
 
 if = {
 	limit = {

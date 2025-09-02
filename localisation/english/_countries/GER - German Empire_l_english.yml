@@ -1,4 +1,6 @@
 ﻿l_english:
+ generic_empty_line: " " # This is to make effects in state scope (i.e. capital_scope) format better.
+
  ## PARTIES ##
  GER_national_socialism_party: "CSP"
  GER_national_socialism_party_long: "Christlich-soziale Partei"
@@ -22,32 +24,47 @@
  # GER_national_communism_party_long: "National Communism"
 
  ## CHARACTERS ##
- GER_Erich_Ludendorff: "Erich Ludendorff"
- GER_otto_wels: "Otto Wels"
- GER_gunther_von_kluge: "Günther von Kluge"
- GER_werner_von_blomberg: "Werner von Blomberg"
- GER_crown_prince_wilhelm: "Wilhelm, German Crown Prince"
- GER_crown_prince_rupprecht: "Rupprecht, King of Bavaria"
- GER_erwin_rommel: "Erwin Rommel"
- GER_gerd_von_rundstedt: "Gerd von Rundstedt"
- GER_erich_von_manstein: "Erich von Manstein"
- GER_wilhelm_keitel: "Wilhelm Keitel"
- GER_wilhelm_adam: "Wilhelm Adam"
- GER_wilhelm_list: "Wilhelm List"
- GER_alexander_von_falkenhausen: "Alexander von Falkenhausen"
- GER_ludwig_beck: "Ludwig Beck"
- GER_fedor_von_bock: "Fedor von Bock"
- GER_werner_von_fritsch: "Werner von Fritsch"
- GER_oswald_lutz: "Oswald Lutz"
- GER_erwin_von_witzleben: "Erwin von Witzleben"
- GER_franz_halder: "Franz Halder"
- GER_walter_von_reichenau: "Walter von Reichenau"
- GER_lothar_rendulic: "Lothar Rendulic"
- GER_heinz_guderian: "Heinz Guderian"
- GER_walter_heitz: "Walter Heitz"
- GER_walther_von_brauchitsch: "Walther von Brauchitsch"
- GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
-    
+    # Leaders
+    GER_Erich_Ludendorff: "Erich Ludendorff"
+    GER_otto_wels: "Otto Wels"
+ 
+    # Advisors
+    GER_wilhelm_ii: "Wilhelm II"
+    GER_walther_rathenau: "Walther Rathenau"
+
+    # Field Marshalls
+    GER_gunther_von_kluge: "Günther von Kluge"
+    GER_werner_von_blomberg: "Werner von Blomberg"
+    GER_crown_prince_wilhelm: "Wilhelm, German Crown Prince"
+    GER_crown_prince_rupprecht: "Rupprecht, King of Bavaria"
+
+    # Generals
+    GER_erwin_rommel: "Erwin Rommel"
+    GER_gerd_von_rundstedt: "Gerd von Rundstedt"
+    GER_erich_von_manstein: "Erich von Manstein"
+    GER_wilhelm_keitel: "Wilhelm Keitel"
+    GER_wilhelm_adam: "Wilhelm Adam"
+    GER_wilhelm_list: "Wilhelm List"
+    GER_alexander_von_falkenhausen: "Alexander von Falkenhausen"
+    GER_ludwig_beck: "Ludwig Beck"
+    GER_fedor_von_bock: "Fedor von Bock"
+    GER_werner_von_fritsch: "Werner von Fritsch"
+    GER_oswald_lutz: "Oswald Lutz"
+    GER_erwin_von_witzleben: "Erwin von Witzleben"
+    GER_franz_halder: "Franz Halder"
+    GER_walter_von_reichenau: "Walter von Reichenau"
+    GER_lothar_rendulic: "Lothar Rendulic"
+    GER_heinz_guderian: "Heinz Guderian"
+    GER_walter_heitz: "Walter Heitz"
+    GER_walther_von_brauchitsch: "Walther von Brauchitsch"
+    GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
+
+ ## DECISIONS & CATEGORIES ##
+ GER_invest_in_the_east: "Invest in the East"
+ GER_invest_in_the_east_tt: "The Oststaats"
+ GER_administrative_investments: "Invest in [FROM.capital.GetName]"
+ GER_port_developments: "Develop Port Facilities in [FROM.GetName]"
+
  ## IDEAS ##
  german_customs_union_leader: "German Customs Union Leader"
  german_customs_union_member: "German Customs Union Member"
@@ -57,8 +74,8 @@
  GER_the_dormant_eagle_desc: ""
  GER_the_young_empire: "The Young Empire"
  GER_the_young_empire_desc: ""
- GER_building_the_east: "Building the East"
- GER_building_the_east_tt: "§GGrants options to invest in the Oststaats.§!"
+ GER_building_the_east: "Ostaufbauplan"
+ GER_building_the_east_tt: "§GGrants options to invest in the Oststaats.§!\n\n§R$GER_walther_rathenau$ cannot be fired while this plan is active.§!"
  GER_building_the_east_desc: ""
  GER_army_of_elites: "Army of Elites"
  GER_army_of_elites_desc: ""
@@ -66,6 +83,8 @@
  ## LEADER TRAITS ##
 
  ## ADVISOR TRAITS ## Technically leader smh
+ GER_ceremonial_monarch: "Deutscher Kaiser"
+ GER_industrial_statesman: "Industrial Statesman"
  GER_asian_strategist: "Asian Strategist"
 
  ## UNIT TRAITS ##

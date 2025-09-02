@@ -1,4 +1,256 @@
+GER_invest_in_the_east = { # Something something, appease UKR and LIT button
+	GER_administrative_investments = {
+		icon = GFX_decision_generic_political_address
+		
+		on_map_mode = decision_view_only
 
+		cost = 10
+
+		priority = 20
+
+		available = {
+			num_of_civilian_factories_available_for_projects > 3
+		}
+
+		target_root_trigger = {
+			has_idea = GER_building_the_east
+		}
+		target_trigger = {
+			FROM = {
+				OR = {
+					original_tag = UKR
+					original_tag = POL
+					original_tag = FIN
+					original_tag = BLR
+					original_tag = LIT
+					original_tag = LAT
+					original_tag = EST
+				}
+				capital_scope = {
+					OR = {
+						infrastructure < 5
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+							include_locked = yes
+						}
+					}
+					NOT = {
+						check_variable = {
+							capital_scope_upgrade_level = 3
+						}
+					}
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				is_capital = yes
+				is_owned_by = FROM
+			}
+		}
+
+		days_re_enable = 90
+		days_remove = 30
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		remove_effect = {
+			FROM = {
+				capital_scope = {
+					custom_effect_tooltip = generic_empty_line
+					if = {
+						limit = {
+							infrastructure < 5
+						}
+						add_building_construction = {
+							type = infrastructure
+							level = 1
+							instant_build = yes
+						}
+					}
+					if = {
+						limit = {
+							free_building_slots = {
+								building = industrial_complex
+								size > 0
+								include_locked = yes
+							}
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+					hidden_effect = {
+						add_to_variable = {
+							capital_scope_upgrade_level = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	GER_port_developments = {
+		icon = GFX_decision_generic_merge_plant_ship
+
+		cost = 10
+
+		priority = 5
+
+		available = {
+			num_of_civilian_factories_available_for_projects > 1
+		}
+
+		on_map_mode = map_only
+
+		state_target = yes
+		target_root_trigger = {
+			has_idea = GER_building_the_east
+		}
+		target_trigger = {
+			FROM = {
+				is_coastal = yes
+				OR = {
+					has_state_category = town
+					has_state_category = large_town
+					has_state_category = city
+					has_state_category = large_city
+					has_state_category = metropolis
+					has_state_category = megalopolis
+				}
+				owner = {
+					OR = {
+						original_tag = UKR
+						original_tag = POL
+						original_tag = FIN
+						original_tag = BLR
+						original_tag = LIT
+						original_tag = LAT
+						original_tag = EST
+					}
+				}
+				NOT = {
+					check_variable = {
+						state_port_upgrade_level = 2
+					}
+				}
+			}
+		}
+
+		days_re_enable = 30
+		days_remove = 10
+
+		modifier = {
+			civilian_factory_use = 1
+		}
+
+		remove_effect = {
+			FROM = {
+				custom_effect_tooltip = generic_empty_line
+				if = {
+					limit = {
+						state = 192
+					}
+					add_building_construction = {
+						type = naval_base
+						level = 1
+						province = 11670
+					}
+				}
+				else_if = {
+					limit = {
+						state = 766
+					}
+					add_building_construction = {
+						type = naval_base
+						level = 1
+						province = 6727
+					}
+				}
+				else_if = {
+					limit = {
+						state = 111
+					}
+					add_building_construction = {
+						type = naval_base
+						level = 1
+						province = 11105
+					}
+				}
+				else_if = {
+					limit = {
+						state = 926
+					}
+					add_building_construction = {
+						type = naval_base
+						level = 1
+						province = 3083
+					}
+				}
+				else_if = {
+					limit = {
+						state = 149
+					}
+					add_building_construction = {
+						type = naval_base
+						level = 1
+						province = 3122
+					}
+				}
+				else = {
+					add_building_construction = {
+						type = naval_base
+						level = 1
+						province = {
+							all_provinces = yes
+							limit_to_coastal = yes
+							limit_to_victory_point = yes
+						}
+					}
+				}
+
+				if = {
+					limit = {
+						infrastructure < 5
+					}
+					add_building_construction = {
+						type = infrastructure
+						level = 1
+						instant_build = yes
+					}
+				}
+				if = {
+					limit = {
+						free_building_slots = {
+							building = dockyard
+							size > 0
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = dockyard
+						level = 1
+						instant_build = yes
+					}
+				}
+				hidden_effect = {
+					add_to_variable = {
+						state_port_upgrade_level = 1
+					}
+				}
+			}
+		}
+	}
+}
+
+# Fuck this shit for now, idc about it
 GER_military_buildup = {
 
 	GER_plan_z = {

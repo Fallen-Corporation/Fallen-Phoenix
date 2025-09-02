@@ -27,6 +27,36 @@ characters = {
 		}
 	}
 
+	# Advisors
+	GER_wilhelm_ii = {
+		name = GER_wilhelm_ii
+		portraits = {
+			civilian = {
+				small = GFX_idea_GER_wilhelm_ii
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_ceremonial_monarch }
+			idea_token = GER_wilhelm_ii
+			can_be_fired = no
+		}
+	}
+	GER_walther_rathenau = {
+		name = GER_walther_rathenau
+		portraits = {
+			civilian = {
+				small = GFX_idea_GER_walther_rathenau
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_industrial_statesman }
+			idea_token = GER_walther_rathenau
+			can_be_fired = no
+		}
+	}
+
 	# Field Marshals
 	GER_gunther_von_kluge = {
 		name = GER_gunther_von_kluge

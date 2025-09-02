@@ -26,6 +26,36 @@ ideas = {
 				industrial_capacity_factory = -0.2
 				custom_modifier_tooltip = GER_building_the_east_tt
 			}
+
+			cancel = {
+				NOT = {
+					has_subject = UKR
+					has_subject = POL
+					has_subject = FIN
+					has_subject = BLR
+					has_subject = LIT
+					has_subject = LAT
+					has_subject = EST
+				}
+			}
+
+			on_add = { # Should this ever happen? No, but who knows what future STupidLord will do.
+				hidden_effect = {
+					set_can_be_fired_in_advisor_role = {
+						character = GER_walther_rathenau
+						value = yes
+					}
+				}
+			}
+
+			on_remove = {
+				hidden_effect = {	
+					set_can_be_fired_in_advisor_role = {
+						character = GER_walther_rathenau
+						value = yes
+					}
+				}
+			}
 		}
 		GER_army_of_elites = {
 			picture = generic_reserve_divisions
@@ -603,37 +633,6 @@ ideas = {
 				naval_invasion_capacity = 15
 				naval_speed_factor = 0.1
 			}
-		}	
-		GER_wilhelm_ii = {
-			allowed = {
-				always = no
-			}
-            name = GER_wilhelm_ii
-			allowed_civil_war = {
-				is_democratic = yes
-			}
-
-			removal_cost = -1
-
-			traits = { kaiser_of_germans }
-		}
-		GER_wilhelm_ii_2 = {
-
-			name = GER_wilhelm_ii
-
-			picture = GER_wilhelm_ii
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				is_democratic = yes
-			}
-
-			removal_cost = -1
-
-			traits = { kaiser_of_germans2 }
 		}
 	}
 }

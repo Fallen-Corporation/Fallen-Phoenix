@@ -1,6 +1,16 @@
 spriteTypes = {
 	# Advisors
 	spriteType = {
+		name = GFX_idea_GER_wilhelm_ii
+		textureFile = "gfx/characters/GER/idea_GER_wilhelm_ii.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_walther_rathenau
+		textureFile = "gfx/characters/GER/idea_GER_walther_rathenau.png"
+	}
+
+	# Army Advisors
+	spriteType = {
 		name = GFX_idea_GER_gunther_von_kluge
 		textureFile = "gfx/characters/GER/idea_GER_gunther_von_kluge.png"
 	}
@@ -91,19 +101,5 @@ spriteTypes = {
 	spriteType = {
 		name = GFX_idea_GER_kurt_von_hammerstein_equord
 		textureFile = "gfx/characters/GER/idea_GER_kurt_von_hammerstein_equord.png"
-	}
-
-	# Old shit or whatevs
-	SpriteType = {
-		name = "GFX_idea_changing_to_oil"
-		texturefile = "gfx/interface/ideas/GER/changing_to_oil.png"
-	}
-	SpriteType = {
-		name = "GFX_idea_too_big_to_fail"
-		texturefile = "gfx/interface/ideas/GER/too_big_to_fail.png"
-	}
-	SpriteType = {
-		name = "GFX_idea_GER_exploit_our_colonies"
-		texturefile = "gfx/interface/ideas/GER/GER_colonial_exploitation.png"
 	}
 }
