@@ -27,7 +27,15 @@ FRA_balanceofpower  = {
 		}
 	}
 }
+FRA_military_decisions  = {
+	priority = 151
+	icon = GFX_decision_category_generic_economy
+	visible_when_empty = yes
 
+	allowed = {
+		original_tag = FRA
+	}
+}
 FRA_national_propaganda  = {
 	priority = 149
 	icon = GFX_decision_category_SOV_permanent_revolution
@@ -44,6 +52,7 @@ FRA_French_Eagle_decisions  = {
 	priority = 148
 	icon = GFX_decision_category_generic_economy
 	scripted_gui = FrenchPhoenixFactionpic
+	
 	allowed = {
 		original_tag = FRA
 	}

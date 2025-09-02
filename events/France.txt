@@ -371,6 +371,225 @@ country_event = {
 		name = FP_france_foreign_policy.5.b
 	}
 }
+country_event = {
+	id = FP_france_foreign_policy.9 #French ask for the west 
+	title = FP_france_foreign_policy.9.t
+	desc = FP_france_foreign_policy.9.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {   #Give it up
+		ai_chance = {
+			factor = 10
+		}
+		845 = {
+			transfer_state_to = FRA
+		}
+		
+		FRA = {
+			country_event = {
+				id = FP_france_foreign_policy.10
+				random_days = 3
+			}
+		}
+		name = FP_france_foreign_policy.9.a 
+	}
+	option = {  # Refuse to give up
+		ai_chance = {
+			factor = 5
+		}
+		FRA = {
+			country_event = {
+				id = FP_france_foreign_policy.11
+				random_days = 3
+			}
+		}
+		name = FP_france_foreign_policy.9.b 
+	}
+}
+country_event = {
+	id = FP_france_foreign_policy.10 #The swiss gave the west up
+	title = FP_france_foreign_policy.10.t
+	desc = FP_france_foreign_policy.10.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {   #Good Let It Be
+		ai_chance = {
+			factor = 10
+		}
+		add_stability = 0.1
+		name = FP_france_foreign_policy.10.a 
+	}
+	option = {  # Push For More
+		ai_chance = {
+			factor = 10
+		}
+		activate_mission = FRA_end_switzerland
+		add_war_support = 0.1
+		declare_war_on = {
+             target = SWI
+            type = annex_everything
+        }
+		news_event = {
+			id = FP_france_foreign_policy.14
+			random_hours = 16
+		}
+		name = FP_france_foreign_policy.10.b 
+	}
+}
+country_event = {
+	id = FP_france_foreign_policy.11 #The swiss refused
+	title = FP_france_foreign_policy.11.t
+	desc = FP_france_foreign_policy.11.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {   #Lets not try our chances
+		ai_chance = {
+			factor = 0
+		}
+		add_stability = -0.1
+		add_war_support = -0.1
+		name = FP_france_foreign_policy.11.a 
+	}
+	option = {  # FULL SWISS DEATH
+		ai_chance = {
+			factor = 10
+		}
+		activate_mission = FRA_end_switzerland
+		add_days_mission_timeout = {
+			mission = FRA_end_switzerland
+			days = 35
+		}
+		add_stability = 0.1
+		add_war_support = 0.2
+		declare_war_on = {
+            target = SWI
+            type = annex_everything
+        }
+		news_event = {
+			id = FP_france_foreign_policy.14
+			random_hours = 16
+		}
+		name = FP_france_foreign_policy.11.b 
+	}
+}
+country_event = {
+	id = FP_france_foreign_policy.12 #Germany Defend Switzerland
+	title = FP_france_foreign_policy.12.t
+	desc = FP_france_foreign_policy.12.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {   #Lets do nothing about the matter
+		ai_chance = {
+			factor = 0
+		}
+		add_stability = 0.05
+		add_war_support = 0.05
+		name = FP_france_foreign_policy.12.a 
+	}
+	option = {  # FULL SWISS DEATH
+		ai_chance = {
+			factor = 10
+		}
+		FRA = {
+			country_event = {
+				id = FP_france_foreign_policy.13
+				random_days = 3
+			}
+		}
+		name = FP_france_foreign_policy.12.b 
+	}
+}
+country_event = {
+	id = FP_france_foreign_policy.13 #Germany has decided to defend switzerland
+	title = FP_france_foreign_policy.13.t
+	desc = FP_france_foreign_policy.13.d
+	
+	fire_only_once = no
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {   #Back Down
+		ai_chance = {
+			factor = 10
+		}
+		white_peace = SWI
+		GER = {
+			give_guarantee = SWI
+		}
+		news_event = {
+			id = FP_france_foreign_policy.15
+			random_hours = 16
+		}
+		name = FP_france_foreign_policy.13.a 
+	}
+	option = {  # Not Give Up
+		ai_chance = {
+			factor = 0
+		}
+		GER = { add_to_faction = SWI }
+		name = FP_france_foreign_policy.13.b 
+	}
+}
+news_event = {
+	id = FP_france_foreign_policy.14 #France Invades Switzerland NEWS
+	title = FP_france_foreign_policy.14.t
+	desc = FP_france_foreign_policy.14.d
+	picture = GFX_news_event_064
+	major = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		
+		name = FP_france_foreign_policy.14.a 
+	}
+}
+news_event = {
+	id = FP_france_foreign_policy.15 #Germany defends switzerland NEWS
+	title = FP_france_foreign_policy.15.t
+	desc = FP_france_foreign_policy.15.d
+	picture = GFX_news_event_generic_handshake
+	major = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+	
+	option = {
+		ai_chance = {
+			factor = 10
+		}
+		
+		name = FP_france_foreign_policy.14.a 
+	}
+}
 ########   #######  ##       #### ######## ####  ######   ######  
 ##     ## ##     ## ##        ##     ##     ##  ##    ## ##    ## 
 ##     ## ##     ## ##        ##     ##     ##  ##       ##       

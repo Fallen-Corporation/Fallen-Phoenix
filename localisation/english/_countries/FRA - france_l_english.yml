@@ -193,6 +193,11 @@
  FRA_French_Phoenix_Current_Status_Very_Globally_Acclaimed:3 "L'Union du Phénix Français §5Perfectly Organized§!"
  FRA_French_Phoenix_Current_Status_Unknown:0 "L'Union du Phénix Français §gI have no fucking clue how you are readin this, cheater§!"
 
+ decision_cost_CP_15: "£command_power  §Y15§!"
+ decision_cost_CP_15_blocked: "£command_power  §R15§!"
+ decision_cost_CP_15_tooltip: "It costs £command_power  §Y15§! to take the decision"
+
+
    ##     ## ####  #######   ######  
    ###   ###  ##  ##     ## ##    ## 
    #### ####  ##  ##     ## ##       

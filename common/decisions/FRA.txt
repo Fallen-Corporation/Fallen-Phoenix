@@ -1798,3 +1798,122 @@ FRA_French_Eagle_decisions = {
 		}
 	}
 }
+
+FRA_military_decisions  = {
+	FRA_military_training = {
+		icon = GFX_decision_help_allies_enomies
+		custom_cost_trigger = {
+			command_power > 14
+		}
+		priority = 1
+		custom_cost_text = decision_cost_CP_15
+		allowed = {
+		
+		}
+		visible = { 
+			
+		}
+		days_remove = 5
+		available = {
+			
+		} 
+		complete_effect = {
+			add_command_power = -15
+		}
+		remove_effect = {
+			army_experience = 15
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_air_training = {
+		icon = GFX_decision_help_allies_enomies
+		custom_cost_trigger = {
+			command_power > 14
+		}
+		priority = 2
+		custom_cost_text = decision_cost_CP_15
+		allowed = {
+		
+		}
+		visible = { 
+			
+		}
+		days_remove = 5
+		available = {
+			
+		} 
+		complete_effect = {
+			add_command_power = -15
+		}
+		remove_effect = {
+			air_experience = 15
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_navy_training = {
+		icon = GFX_decision_help_allies_enomies
+		custom_cost_trigger = {
+			command_power > 14
+		}
+		priority = 3
+		custom_cost_text = decision_cost_CP_15
+		allowed = {
+		
+		}
+		visible = { 
+			
+		}
+		days_remove = 5
+		available = {
+			
+		} 
+		complete_effect = {
+			add_command_power = -15
+		}
+		remove_effect = {
+			navy_experience = 15
+			add_political_power = 20
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_end_switzerland = {
+		activation = {
+			always = no
+		}
+		priority = 0
+		available = {
+			or = {
+				NOT = {
+					country_exists = SWI
+				}
+				SWI = {
+					is_puppet_of = FRA
+				}
+			}
+		}
+		cancel_trigger = {
+			
+		}
+		icon = mission_icon     # For GFX_decision_mission_icon
+		is_good = no
+		war_with_on_timeout = GER
+		days_mission_timeout = 165
+		
+		timeout_effect = {
+			GER = {
+				country_event = {
+					id = FP_france_foreign_policy.12
+					random_days = 3
+				}
+			}
+		}
+	}
+}

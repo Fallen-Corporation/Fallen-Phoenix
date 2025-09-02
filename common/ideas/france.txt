@@ -325,6 +325,26 @@ ideas = {
 				consumer_goods_factor = -0.05
 			}
 		}
+		FRA_north_america_partnership = {
+
+			picture = FRA_french_investement_idea
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.05
+				consumer_goods_factor = -0.05
+			}
+		}
 		FRA_FRA_RUS_collaboration = {
 			picture = FRA_RUS_collaboration
 			
@@ -356,9 +376,9 @@ ideas = {
 			}
 			removal_cost = -1
 			modifier = {
-				country_resource_aluminium = 20
-				country_resource_steel = 45
-				country_resource_oil = 35
+				country_resource_aluminium = 35
+				country_resource_steel = 70
+				country_resource_oil = 50
 			}
 			targeted_modifier = {
 				tag = SOV    # this can also take a variable that stores a scope

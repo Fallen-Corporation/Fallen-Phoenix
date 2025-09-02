@@ -2948,7 +2948,7 @@
 	focus = {
 		id = FRA_help_venezuela
 		icon = GFX_
-		x = -3
+		x = -1
 		y = 1
 		
 		available = {
@@ -2988,10 +2988,11 @@
 	focus = {
 		id = FRA_support_brazil
 		icon = GFX_
-		x = -5
+		x = -3
 		y = 1
 		
 		available = {
+			country_exists = FBR
 			
 		}
 		prerequisite = { focus = FRA_the_far_west}
@@ -3007,7 +3008,17 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2500
+				target = FBR
+			}
+			FBR = {
+				add_timed_idea = {
+					idea = FRA_french_advisors
+					days = 365
+				}
+			}
 		}
 	}
 	focus = {
@@ -3017,7 +3028,9 @@
 		y = 1
 		
 		available = {
-			
+			FBR = {
+				is_in_faction_with = FRA
+			}
 		}
 		prerequisite = { focus = FRA_support_brazil}
 		relative_position_id = FRA_support_brazil
@@ -3032,17 +3045,29 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			transfer_state = 310
+			FBR = {
+				give_resource_rights = {
+					receiver = FRA
+					state = 497
+					resources = { rubber }
+				}
+				give_resource_rights = {
+					receiver = FRA
+					state = 938
+					resources = { rubber }
+				}
+			}
 		}
 	}
 	focus = {
 		id = FRA_support_the_american_legion
 		icon = GFX_
-		x = -1
+		x = 1
 		y = 1
 		
 		available = {
-			
+			country_exists = usf
 		}
 		prerequisite = { focus = FRA_the_far_west}
 		relative_position_id = FRA_the_far_west
@@ -3057,7 +3082,17 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2500
+				target = USF
+			}
+			USF = {
+				add_timed_idea = {
+					idea = FRA_french_advisors
+					days = 365
+				}
+			}
 		}
 	}
 	focus = {
@@ -3065,9 +3100,14 @@
 		icon = GFX_
 		x = 0
 		y = 1
-		
 		available = {
-			
+			country_exists = usf
+			NOT = {
+				country_exists = AMR
+				country_exists = USA
+				country_exists = AWG
+				country_exists = NUS
+			}
 		}
 		prerequisite = { focus = FRA_support_the_american_legion}
 		relative_position_id = FRA_support_the_american_legion
@@ -3082,32 +3122,10 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
-		}
-	}
-	focus = {
-		id = FRA_canadian_french_assistance
-		icon = GFX_
-		x = 1
-		y = 1
-		
-		available = {
-			
-		}
-		prerequisite = { focus = FRA_the_far_west}
-		relative_position_id = FRA_the_far_west
-		allow_branch = { 
-			
-		}
-		cost = 2
-			ai_will_do = {
-			factor = 1
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			
+			add_ideas = FRA_north_america_partnership
+			USF = {
+				add_ideas = FRA_north_america_partnership
+			}
 		}
 	}
 	focus = {
@@ -3310,7 +3328,9 @@
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			
+			SWI = {
+				country_event = FP_france_foreign_policy.9
+			}
 		}
 	}
 	focus = {
