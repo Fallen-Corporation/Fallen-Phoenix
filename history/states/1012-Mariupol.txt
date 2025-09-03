@@ -15,6 +15,7 @@ state={
 			13391 7 
 		}
 		add_core_of = SOV
+		add_core_of = UKR
 
 	}
 

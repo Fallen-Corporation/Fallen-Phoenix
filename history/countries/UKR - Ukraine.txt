@@ -4,6 +4,19 @@ oob = "UKR_1930"
 
 set_research_slots = 3
 
+1015 = { possible_core = yes }
+1010 = { possible_core = yes }
+240 = { possible_core = yes }
+1018 = { possible_core = yes }
+1019 = { possible_core = yes }
+245 = { possible_core = yes }
+218 = { possible_core = yes }
+228 = { possible_core = yes }
+227 = { possible_core = yes }
+234 = { possible_core = yes }
+137 = { possible_core = yes }
+1022 = { possible_core = yes }
+
 # Starting tech
 set_technology = {
 	# Infantry
@@ -99,85 +112,6 @@ if = {
 		basic_battery = 1
 		basic_torpedo = 1
 	}
-}
-
-1010 = {
-	possible_core = yes
-}
-240 = {
-	possible_core = yes
-}
-1018 = {
-	possible_core = yes
-}
-1019 = {
-	possible_core = yes
-}
-245 = {
-	possible_core = yes
-}
-218 = {
-	possible_core = yes
-}
-234 = {
-	possible_core = yes
-}
-1062 = {
-	possible_core = yes
-}
-1061 = {
-	possible_core = yes
-}
-990 = {
-	possible_core = yes
-}
-80 = {
-	possible_core = yes
-}
-89 = {
-	possible_core = yes
-}
-91 = {
-	possible_core = yes
-}
-991 = {
-	possible_core = yes
-}
-992 = {
-	possible_core = yes
-}
-993 = {
-	possible_core = yes
-}
-1043 = {
-	possible_core = yes
-}
-73 = {
-	possible_core = yes
-}
-996 = {
-	possible_core = yes
-}
-78 = {
-	possible_core = yes
-}
-766 = {
-	possible_core = yes
-}
-92 = {
-	possible_core = yes
-}
-1016 = {
-	possible_core = yes
-}
-94 = {
-	possible_core = yes
-}
-1020 = {
-	possible_core = yes
-}
-241 = {
-	possible_core = yes
 }
 
 set_politics = {
