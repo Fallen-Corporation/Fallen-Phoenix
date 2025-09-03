@@ -170,6 +170,14 @@ news_event = { #SPANISH CW
 					country_event = FP_france_foreign_policy.5
 				}
 			}
+			180 = {
+				owner = { 
+					transfer_state = 171
+				}
+				owner = { 
+					transfer_state = 1068
+				}
+			}
 			KSP = {
 				delete_unit = {}
 				set_popularities = {
@@ -236,7 +244,6 @@ news_event = { #SPANISH CW
 					}
 					add_core_of = PREV
 				}
-				transfer_state = 171
 				transfer_state = 790
 				transfer_state = 174
 				transfer_state = 791

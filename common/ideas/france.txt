@@ -327,7 +327,7 @@ ideas = {
 		}
 		FRA_north_america_partnership = {
 
-			picture = FRA_french_investement_idea
+			picture = FRA_usa_deal
 			
 			allowed = {
 				always = no

@@ -2,8 +2,6 @@
 
 oob = "POR_1936"
 
-set_cosmetic_tag = KOP_kingdom_portugal
-
 add_ideas = {
 
 }
@@ -69,71 +67,36 @@ if = {
 	}
 }
 
-if = {
-	limit = { has_dlc = "La Resistance" }	
-	add_ideas = POR_unreliable_army
-	add_ideas = POR_unstable_republic
-	#add_ideas = POR_country_lore
-	set_stability = 0.60
-	set_war_support = 0.15	
-	set_research_slots = 2
+set_stability = 0.60
+set_war_support = 0.15	
+set_research_slots = 2
 
-	ENG = {
-		add_opinion_modifier = {
-			target = POR 
-			modifier  = POR_anglo_portuguese_alliance
-		}
-	}
-
-	POR = {
-		add_opinion_modifier = {
-			target = ENG 
-			modifier  = POR_anglo_portuguese_alliance
-		}
-	}
-
-	GER = {
-		add_opinion_modifier = {
-			target = POR
-			modifier = extreme_nationalism_leanings_good
-		}
-	}
-
-	ITA = {
-		add_opinion_modifier = {
-			target = POR
-			modifier = extreme_nationalism_leanings_good
-		}
-	}
-	
-}
-
+recruit_character = POR_Antonio_Ginestal_Machado
 set_convoys = 50
 
 set_politics = {
-	ruling_party = authoritarian_democracy
-	last_election = "1930.1.1"
+	ruling_party = conservative_democracy
+	last_election = "1927.1.1"
 	election_frequency = 48
-	elections_allowed = no
+	elections_allowed = yes
 }
 
 set_popularities = {
-	national_socialism = 4
-	extreme_nationalism = 19
-	despotism = 14
-	authoritarian_democracy = 39
-	conservative_democracy = 12
-	liberal_democracy = 6
-	socialism = 4
-	radical_socialist = 1
-	communism = 1
+	national_socialism = 0
+	extreme_nationalism = 0
+	despotism = 0
+	authoritarian_democracy = 0
+	conservative_democracy = 65
+	liberal_democracy = 35
+	socialism = 0
+	radical_socialist = 0
+	communism = 0
 	national_communism = 0
 }
 
 set_convoys = 100
-set_stability = 0.75
 
-recruit_character = POR_oscar_carmona
+
 
 ### VARIANTS ###
 # 1936 Start #

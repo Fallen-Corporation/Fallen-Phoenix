@@ -1,16 +1,16 @@
 characters = {
-	POR_oscar_carmona = {
-		name = POR_oscar_carmona
+	POR_Antonio_Ginestal_Machado = {
+		name = POR_Antonio_Ginestal_Machado
 		portraits = {
 			civilian = {
-				large = GFX_portrait_POR_oscar_carmona
+				large = gfx/leaders/POR/POR_Antonio_Ginestal_Machado.png
 			}
 		}
 		country_leader = {
-			ideology = authoritarian_democracy_subtype
+			ideology = social_conservative_subtype
 			expire = 1951.4.18.1
 			traits = {
-				autocratic_ruler
+				
 			}
 		}
 	}

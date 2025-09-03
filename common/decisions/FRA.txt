@@ -1806,7 +1806,7 @@ FRA_military_decisions  = {
 			command_power > 14
 		}
 		priority = 1
-		custom_cost_text = decision_cost_CP_15
+		custom_cost_text = GFX_decision_SWE_set_army_budget
 		allowed = {
 		
 		}
@@ -1829,7 +1829,7 @@ FRA_military_decisions  = {
 		}
 	}
 	FRA_air_training = {
-		icon = GFX_decision_help_allies_enomies
+		icon = GFX_decision_SWE_set_air_budget
 		custom_cost_trigger = {
 			command_power > 14
 		}
@@ -1857,7 +1857,7 @@ FRA_military_decisions  = {
 		}
 	}
 	FRA_navy_training = {
-		icon = GFX_decision_help_allies_enomies
+		icon = GFX_decision_SWE_set_navy_budget
 		custom_cost_trigger = {
 			command_power > 14
 		}
@@ -1902,7 +1902,7 @@ FRA_military_decisions  = {
 		cancel_trigger = {
 			
 		}
-		icon = mission_icon     # For GFX_decision_mission_icon
+		icon = GFX_decision_SWI_focus_on_swiss_unity     # For GFX_decision_mission_icon
 		is_good = no
 		war_with_on_timeout = GER
 		days_mission_timeout = 165

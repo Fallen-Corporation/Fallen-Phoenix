@@ -3236,6 +3236,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			FRA = { add_to_faction = FSP }
 			FSP = {
 				transfer_state = 1080
 				transfer_state = 462

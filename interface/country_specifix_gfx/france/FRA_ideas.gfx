@@ -51,6 +51,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/FRA/FRA_collapse_of_the_republic.png"
 	} 
 	spriteType = {
+		name = "GFX_idea_FRA_usa_deal"
+		texturefile = "gfx/interface/ideas/FRA/FRA_usa_deal.png"
+	} 
+	spriteType = {
 		name = "GFX_idea_FRA_sold_morocco"
 		texturefile = "gfx/interface/ideas/FRA/FRA_sold_morocco.png"
 	} 
