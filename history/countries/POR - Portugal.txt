@@ -3,7 +3,9 @@
 oob = "POR_1936"
 
 add_ideas = {
-
+	POR_Burdening_Spending
+	POR_Isolation
+	POR_Expert_Colonial_Officers
 }
 
 if = {

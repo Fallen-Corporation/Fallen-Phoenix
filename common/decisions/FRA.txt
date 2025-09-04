@@ -1801,12 +1801,12 @@ FRA_French_Eagle_decisions = {
 
 FRA_military_decisions  = {
 	FRA_military_training = {
-		icon = GFX_decision_help_allies_enomies
+		icon = GFX_decision_SWE_set_army_budget
 		custom_cost_trigger = {
 			command_power > 14
 		}
 		priority = 1
-		custom_cost_text = GFX_decision_SWE_set_army_budget
+		custom_cost_text = decision_cost_CP_15
 		allowed = {
 		
 		}

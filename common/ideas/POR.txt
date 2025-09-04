@@ -1,0 +1,50 @@
+ideas = {
+
+	country = {
+
+		POR_Burdening_Spending = {
+
+			picture = generic_disjointed_gov
+
+			allowed = {
+			
+			}
+
+
+			modifier = {
+				production_speed_industrial_complex_factor = -0.2
+				production_speed_infrastructure_factor = -0.2
+				production_speed_dockyard_factor = 0.15
+				production_speed_arms_factory_factor = 0.15
+				stability_factor = -0.1
+			}
+		}
+		POR_Isolation = {
+
+			picture = generic_disjointed_gov
+
+			allowed = {
+			}
+
+			modifier = {
+				send_volunteer_size = -99
+				consumer_goods_factor = 0.1
+				trade_laws_cost_factor = 0.5
+				mobilization_laws_cost_factor = 0.5
+			}
+		}
+		POR_Expert_Colonial_Officers = {
+
+			picture = generic_disjointed_gov
+
+			allowed = {
+			}
+
+
+			modifier = {
+				resistance_target = -0.15
+				non_core_manpower = 0.20
+			}
+		}
+	}
+}
