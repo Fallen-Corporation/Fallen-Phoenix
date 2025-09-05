@@ -13,11 +13,11 @@ characters={
 			id=-1
 		}
 	}
-	NOR_Alf_Mjoen={
-		name=NOR_Alf_Mjoen
+	NOR_Peder_Furubotn={
+		name=NOR_Peder_Furubotn
 		portraits={
 			civilian={
-				large=gfx/leaders/NOR/NOR_Alf_Mjoen.png
+				large=gfx/leaders/NOR/NOR_Peder_Furubotn.png
 			}
 		}
 		country_leader={

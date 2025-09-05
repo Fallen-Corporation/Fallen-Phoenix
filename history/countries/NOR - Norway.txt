@@ -107,7 +107,7 @@ set_popularities = {
 }
 
 recruit_character = NOR_Haakon_VII
-recruit_character = NOR_Alf_Mjoen
+recruit_character = NOR_Peder_Furubotn
 
 ### VARIANTS ###
 # 1936 Start #
