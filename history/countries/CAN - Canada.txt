@@ -50,6 +50,12 @@ if = {
 	}
 }
 
+# set_autonomy = {
+	# target = DPC
+	# autonomous_state = autonomy_dominion
+	# freedom_level = 0.4
+# }
+
 set_research_slots = 3
 set_stability = 0.8
 set_war_support = 0.1

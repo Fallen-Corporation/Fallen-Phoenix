@@ -1,0 +1,15 @@
+characters={
+	DPC_prince_higashikuni_naruhiko = { 
+		name = DPC_prince_higashikuni_naruhiko
+		portraits = {
+			civilian = {
+				large = "gfx/characters/DPC/prince_higashikuni_naruhiko.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1960.1.1.1"
+			id = -1
+		}
+	}
+}

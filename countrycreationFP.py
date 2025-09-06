@@ -78,7 +78,7 @@ oob_file.close()
 
 #creates a localisation file and adds country name, DEF and AJG
 loc_file = open(path_array[5]+'/'+tag_input+'_l_english.yml', "w", encoding='utf-8-sig')
-loc_file.write('l_english:\n '+tag_input+': "'+name_input+'"\n '+tag_input+'_DEF: "'+name_input+'"\n '+tag_input+'_AJG: "'+name_input+'"')
+loc_file.write('l_english:\n '+tag_input+': "'+name_input+'"\n '+tag_input+'_DEF: "'+name_input+'"\n '+tag_input+'_ADJ: "'+name_input+'"')
 loc_file.close()
 
 #choose a character name, keeps going until you enter one
