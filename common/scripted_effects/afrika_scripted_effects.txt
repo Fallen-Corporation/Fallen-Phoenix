@@ -729,9 +729,9 @@ reload_faction_overlord_autonomy = { # Re-add THIS to any left factions and repu
 			else = { # If yes, puppet them to their old autonomy state
 				puppet = PREV # If not, puppet them normally
 			}	
-			restore_ideology_popularities = yes
-			restore_THIS_ruling_party = yes
 		}
+		restore_ideology_popularities = yes
+		restore_THIS_ruling_party = yes
 		set_variable = { # Set to zero to clear old memory
 			saved_overlord = 0
 		}
