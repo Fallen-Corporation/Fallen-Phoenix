@@ -380,9 +380,9 @@
  FRA_cooperate_with_the_ra_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Theocratic Syndicalist Support: §G+0.01§!\n - Stability: §G+5.00%§!\n - Ideology drift defense: §G+5.0%§!"
  FRA_strike_a_deal_with_the_ro_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Right Syndicalism Support: §G+0.01§!\n - Stability: §G+5.00%§!\n - Ideology drift defense: §G+5.0%§!"
  FRA_allow_radical_publishing_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Theocratic Syndicalist Support: §G+0.01§!\n - Stability: §R-5.00%§!"
- FRA_strike_the_marxists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Marxism Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!\n\nRemoves "§RCommunist Unrest§!" from 3 random states\n\n"
+ FRA_strike_the_marxists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Marxism Support: §R-0.02§!\n - Daily Vanguardism Support: §R-0.02§!\n - Daily National Communist Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!\n\nRemoves "§RCommunist Unrest§!" from 3 random states\n\n"
  FRA_gather_labor_union_support_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!\n - Daily National Syndicalism Support: §G+0.03§!"
- FRA_destroy_capitalist_parties_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Daily Progressivism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Conservatism Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!"
+ FRA_destroy_capitalist_parties_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Daily Progressivism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Conservatism Support: §R-0.02§!\n - Ideology drift defense: §G+10.0%§!\n\nRemove §YCollapse of the Republican Front§!, which grants:\n - Stability: §R-10.00%§!\n - Daily Progressivism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Conservatism Support: §R-0.02§!"
  FRA_the_son_of_france_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Division Attack: §G+5.0%§!"
  FRA_calm_christian_radicals_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Research Speed: §G+5.00%§!\n - Construction Speed: §G+7.50%§!"
  FRA_strengthen_the_blue_guard_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+1§!\n - Required Garrisons: §G-35%§!\n - Resistance Target: §G-15%§!\n - Division Attack on core territory: §G+5.0%§!\n - Division Defense on core territory: §G+5.0%§!"
@@ -392,6 +392,21 @@
  FRA_focus_on_mainland_production_tt:0 "Modify §YThe Syndicate§! by \n - Factory Output: §G+5.00%§!"
  FRA_ally_syndicalist_economists_tt:0 "Modify §YThe Syndicate§! by \n - Construction Speed: §G+3.00%§!\n - Consumer Goods Factories factor: §Y-3.0%§!"
  FRA_ally_syndicalist_politicians_tt:0 "Modify §YThe Syndicate§! by \n - Stability: §R-7.50%§!\n - War Support: §R-7.50%§!\n - Weekly Stability: §G+1.00%§!\n - Weekly War Support: §G+1.00%§!"
+ FRA_get_christian_support_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Theocratic Syndicalist Support: §G+0.02§!"
+ FRA_deal_with_the_RO_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Right Syndicalism Support: §G+0.01§!\n - Stability: §G+7.50%§!\n - Ideology drift defense: §G+5.0%§!"
+ FRA_crush_the_moderates_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily National Syndicalism Support: §R-0.01§!\n - Stability: §G+7.50%§!\n - Ideology drift defense: §G+5.0%§!"
+ FRA_god_and_king_militias_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+ FRA_crush_the_liberals_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Ideology drift defense: §G+7.5%§!\n - Daily Progressivism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Conservatism Support: §R-0.02§!\n\nRemove §YCollapse of the Republican Front§!, which grants:\n - Stability: §R-10.00%§!\n - Daily Progressivism Support: §R-0.02§!\n - Daily Liberalism Support: §R-0.02§!\n - Daily Conservatism Support: §R-0.02§!"
+ FRA_crush_the_blue_guard_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+ FRA_crush_vanguardists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!\n - Daily Marxism Support: §R-0.02§!\n - Daily Vanguardism Support: §R-0.02§!\n - Daily National Communist Support: §R-0.02§!"
+ FRA_Maritain_supremacy_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!"
+ FRA_crush_atheist_syndicalism_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+ FRA_christian_worker_democracy_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+ FRA_church_authoritarianism_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+
+
+
+
  FRA_political_power_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
  FRA_adding_comunist_points_10:0 "£anticommies §G+10§! Communist Points"
  

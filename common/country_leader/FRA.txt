@@ -35,6 +35,16 @@ leader_traits = {
 		
 		extreme_nationalism_drift = 0.02
 	}
+
+	FRA_complete_party_control_radicals = {
+		random = no
+		political_advisor_cost_factor = -0.05
+		trade_laws_cost_factor = -0.05
+		mobilization_laws_cost_factor = -0.05
+		economy_cost_factor = -0.05
+		
+		national_socialism_drift = 0.02
+	}
 	
 	FRA_death_of_the_father = {
 		random = no

@@ -740,11 +740,6 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_political_power_tt
-			add_to_variable = {
-				var = FRA_new_regime_ppf
-				value = 0.05
-			}
 			add_trait = {
 				character = FRA_Edouard_Berth
 				ideology = despotism_subtype
@@ -776,12 +771,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_political_power_tt
 			add_research_slot = 1
-			add_to_variable = {
-				var = FRA_new_regime_ppf
-				value = 0.05
-			}
 		}
 	}
 	focus = {
@@ -1482,6 +1472,18 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			add_popularity = {
+				ideology = liberal_democracy
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = conservative_democracy
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = socialism
+				popularity = -0.05
+			}
 			custom_effect_tooltip = FRA_destroy_capitalist_parties_tt
 			add_to_variable = {
 				var = FRA_new_regime_ppf
@@ -1503,19 +1505,10 @@
 				var = FRA_new_regime_ddf
 				value = 0.1
 			}
-
-			add_popularity = {
-				ideology = liberal_democracy
-				popularity = -0.05
+			hidden_effect = {
+				remove_ideas = FRA_republican_collapse
 			}
-			add_popularity = {
-				ideology = conservative_democracy
-				popularity = -0.05
-			}
-			add_popularity = {
-				ideology = socialism
-				popularity = -0.05
-			}
+			
 		}
 	}
 	focus = {
@@ -1553,6 +1546,14 @@
 			}
 			add_to_variable = {
 				var = FRA_radical_socialist_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_communism_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_national_communism_drift
 				value = -0.02
 			}
 			add_to_variable = {
@@ -2176,7 +2177,7 @@
 	focus = {
 		id = FRA_radicalist_victory
 		icon = GFX_goal_FRA_radicalist_victory
-		x = 29
+		x = 27
 		y = 0
 		
 		allow_branch = {
@@ -2230,12 +2231,25 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
-			add_political_power = 80
+			custom_effect_tooltip = FRA_get_christian_support_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
 				value = 2
 			}
+			add_to_variable = {
+				var = FRA_ns_drift
+				value = 0.02
+			}
+			add_popularity = {
+				ideology = national_socialism
+				popularity = 0.075
+			}
+			add_political_power = 80
+			add_research_slot = 1
 		}
 	}
 	focus = {
@@ -2261,10 +2275,37 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_1
+			custom_effect_tooltip = FRA_deal_with_the_RO_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
+				value = 2
+			}
+			add_to_variable = {
+				var = FRA_rs_drift
+				value = 0.01
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = 0.075
+			}
+			
+			custom_effect_tooltip = FRA_royalist_coalition_tt
+			add_to_array = {
+				array = CurrentCoalitionMembers
 				value = 1
+				index = 7
+			}
+			add_popularity = {
+				ideology = despotism
+				popularity = 0.050
 			}
 		}
 	}
@@ -2291,10 +2332,30 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_1
+			custom_effect_tooltip = FRA_crush_the_moderates_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
-				value = 1
+				value = 2
+			}
+			add_to_variable = {
+				var = FRA_ex_drift
+				value = -0.01
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_sf
+				value = 0.075
+			}
+			add_popularity = {
+				ideology = extreme_nationalism
+				popularity = -0.050
 			}
 		}
 	}
@@ -2321,11 +2382,15 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_god_and_king_militias_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
-		id = FRA_lookout_for_marxists
+		id = FRA_crush_the_liberals
 		icon = GFX_
 		x = -1
 		y = 1
@@ -2347,10 +2412,29 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			custom_effect_tooltip = FRA_crush_the_liberals_tt
 			add_to_variable = {
-				var = FRA_AntiCommunistPointGain
-				value = 2
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_socialism_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_liberal_democracy_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_conservative_democracy_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.075
+			}
+			hidden_effect = {
+				remove_ideas = FRA_republican_collapse
 			}
 		}
 	}
@@ -2377,7 +2461,11 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_crush_the_blue_guard_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -2404,15 +2492,36 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
+			custom_effect_tooltip = FRA_crush_vanguardists_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 			add_to_variable = {
 				var = FRA_AntiCommunistPointGain
-				value = 2
+				value = 3
+			}
+			add_to_variable = {
+				var = FRA_radical_socialist_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_communism_drift
+				value = -0.02
+			}
+			add_to_variable = {
+				var = FRA_national_communism_drift
+				value = -0.02
+			}
+			custom_effect_tooltip = FRA_adding_comunist_points_10
+			add_to_variable = {
+				var = AntiCommunistPoint
+				value = 10
 			}
 		}
 	}
 	focus = {
-		id = FRA_allow_moderate_conservatives
+		id = FRA_Maritain_supremacy
 		icon = GFX_
 		x = -1
 		y = 1
@@ -2434,7 +2543,20 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_Maritain_supremacy_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_AntiCommunistPointGain
+				value = 3
+			}
+			add_trait = {
+				character = FRA_Jacques_Maritain
+				ideology = national_socialism_subtype
+				trait = FRA_complete_party_control_radicals8
+			}
 		}
 	}
 	focus = {
@@ -2461,6 +2583,11 @@
 
 		completion_reward = {
 			add_political_power = 80
+			custom_effect_tooltip = FRA_crush_atheist_syndicalism_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -2469,8 +2596,8 @@
 		x = -1
 		y = 1
 		prerequisite = { focus = FRA_crush_atheist_syndicalism }
-		prerequisite = { focus = FRA_allow_moderate_conservatives }
-		relative_position_id = FRA_allow_moderate_conservatives
+		prerequisite = { focus = FRA_Maritain_supremacy }
+		relative_position_id = FRA_Maritain_supremacy
 		mutually_exclusive = { focus = FRA_church_authoritarianism}
 		allow_branch = {
 
@@ -2487,7 +2614,11 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_christian_worker_democracy_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -2496,7 +2627,7 @@
 		x = 1
 		y = 1
 		prerequisite = { focus = FRA_crush_atheist_syndicalism }
-		prerequisite = { focus = FRA_allow_moderate_conservatives }
+		prerequisite = { focus = FRA_Maritain_supremacy }
 		relative_position_id = FRA_crush_atheist_syndicalism
 		mutually_exclusive = { focus = FRA_christian_worker_democracy}
 		allow_branch = {
@@ -2514,7 +2645,11 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_church_authoritarianism_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -2728,11 +2863,6 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
-			add_to_variable = {
-				var = FRA_AntiCommunistPointGain
-				value = 2
-			}
 		}
 	}
 	focus = {
@@ -2758,11 +2888,6 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			custom_effect_tooltip = FRA_AntiCommunistPointGain_tt_2
-			add_to_variable = {
-				var = FRA_AntiCommunistPointGain
-				value = 2
-			}
 		}
 	}
 	focus = {
@@ -6692,6 +6817,36 @@
 				var = FRA_the_army_of_the_Third_Empire_industrial_capacity_dockyard
 				value = 0.10
 			}
+		}
+	}
+	focus = {
+		id = FRA_europe_destroyed
+		icon = GFX_goal_FRA_Europe_On_Fire
+		x = 50
+		y = 7
+
+		
+		allow_branch = {
+
+		}
+		available = {
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
+		}
+		cost = 5
+		
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
 		}
 	}
 }
