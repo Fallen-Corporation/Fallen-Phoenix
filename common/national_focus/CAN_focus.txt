@@ -393,13 +393,11 @@ focus_tree = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
-		#cancelable = no
 		ai_will_do = {
 			factor = 10
 		}
-		available = { 
-			
-		}
+		available = {}
+		#cancelable = no
 		
 		completion_reward = {
 			add_timed_idea = {
@@ -409,29 +407,99 @@ focus_tree = {
 			custom_effect_tooltip = CAN_on_idea_end_tooltip
 			effect_tooltip = {
 				random_owned_controlled_state = {
+					limit = { check_variable = { CAN_public_works = 1 } }
 					add_extra_state_shared_building_slots = 1
 				}
 				random_owned_controlled_state = {
+					limit = { check_variable = { CAN_public_works = 2 } }
 					add_extra_state_shared_building_slots = 1
 				}
 				random_owned_controlled_state = {
+					limit = { check_variable = { CAN_public_works = 3 } }
 					add_extra_state_shared_building_slots = 1
 				}
 			}
-			hidden_effect = { #to be used by public works focus later for tooltip purposes
-				random_owned_controlled_state = {
-					limit = { check_variable = { CAN_public_works = 0 } }
-					set_variable = { CAN_public_works = 1 }
+		}
+	}
+	focus = {
+		id = CAN_aid_to_brazil
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_reconfirm_BIN_commitments
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_reconfirm_BIN_commitments }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			BRA = {
+				had_civil_war = yes
+			}
+		}
+		
+		bypass = {
+			BRA = {
+				exists = no
+			}
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				add_ideas = CAN_our_backyard
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2000
+					producer = CAN
 				}
-				random_owned_controlled_state = {
-					limit = { check_variable = { CAN_public_works = 0 } }
-					set_variable = { CAN_public_works = 2 }
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 250
+					producer = CAN
 				}
-				random_owned_controlled_state = {
-					limit = { check_variable = { CAN_public_works = 0 } }
-					set_variable = { CAN_public_works = 3 }
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 200
+					producer = CAN
 				}
 			}
+			
+			add_political_power = 50
+			add_war_support = 0.05
+			custom_effect_tooltip = CAN_add_CAN_our_backyard
+			custom_effect_tooltip = CAN_newline_tt
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2000
+				target = BRA
+			}
+			send_equipment = {
+				equipment = artillery_equipment
+				amount = 250
+				target = BRA
+			}
+			send_equipment = {
+				equipment = support_equipment
+				amount = 200
+				target = BRA
+			}
+			reverse_add_opinion_modifier = {
+				target = BRA
+				modifier = CAN_recognise_brazil
+			}
+			custom_effect_tooltip = CAN_newline_tt
+			CBR = {
+				country_event = canada_event.9
+			}
+			custom_effect_tooltip = CAN_newline_tt
+			set_global_flag = CAN_BRA_generals
+			custom_effect_tooltip = CAN_BRA_generals
 		}
 	}
 }

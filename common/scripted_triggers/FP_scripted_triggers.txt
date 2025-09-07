@@ -126,3 +126,10 @@ has_high_state_category = {
 		has_state_category = megalopolis
 	}
 }
+
+had_civil_war = {
+	OR = {
+		has_civil_war = yes
+		has_country_flag = had_civil_war
+	}
+}

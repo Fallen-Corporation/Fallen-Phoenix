@@ -56,6 +56,21 @@ if = {
 	# freedom_level = 0.4
 # }
 
+hidden_effect = { #to be used by public works focus later for tooltip purposes
+	random_owned_controlled_state = {
+		limit = { check_variable = { CAN_public_works = 0 } }
+		set_variable = { CAN_public_works = 1 }
+	}
+	random_owned_controlled_state = {
+		limit = { check_variable = { CAN_public_works = 0 } }
+		set_variable = { CAN_public_works = 2 }
+	}
+	random_owned_controlled_state = {
+		limit = { check_variable = { CAN_public_works = 0 } }
+		set_variable = { CAN_public_works = 3 }
+	}
+}
+
 set_research_slots = 3
 set_stability = 0.8
 set_war_support = 0.1

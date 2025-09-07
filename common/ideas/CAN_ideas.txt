@@ -1,6 +1,34 @@
 ideas = {
 
 	country = {
+		CAN_our_backyard = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			cancel = {
+				CBR = { exists = no }
+				FBR = { exists = no }
+				DBR = { exists = no }
+			}
+			
+			targeted_modifier = {
+				tag = CBR
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = FBR
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = DBR
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
 		CAN_poppies_of_france = {			
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }

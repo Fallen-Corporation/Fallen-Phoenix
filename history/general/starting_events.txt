@@ -1,0 +1,45 @@
+FRA = {
+	country_event = { 
+		id = FP_france_foreign_policy.4 
+		days = 270
+	}
+}
+AST = {
+	country_event = { 
+		id = Australia.1
+		days = 578
+	}
+}
+NOR = {
+	country_event = { 
+		id = Scandinavia.1
+		days = 180
+	}
+}
+SGA = {
+	country_event = {
+		id = sudafrika.1
+		days = 32
+		hours = 6
+	}
+}
+SAU = {
+	country_event = {
+		id = Saudi.1
+		days = 10
+		hours = 6
+	}
+}
+BRA = {
+	country_event = {
+		id = Brazil.1
+		days = 288
+	}
+}
+ARG = {
+	country_event = {
+		id = SA.1
+		days = 5
+		hours = 6
+	}
+}

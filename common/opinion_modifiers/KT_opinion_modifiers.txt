@@ -22,6 +22,10 @@ opinion_modifiers = {
 	CAN_canada_stands_with_the_central_government = {
 		value = -200
 	}
+	
+	CAN_recognise_brazil = {
+		value = 30
+	}
 
 	SGA_GER_confidence_modifier = {
 		trade = yes

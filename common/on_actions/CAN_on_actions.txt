@@ -38,4 +38,30 @@ on_actions = {
 			}
 		}
 	}
+	on_civil_war_end = {
+		effect = {
+			set_country_flag = had_civil_war
+		}
+	}
+	on_civil_war_end_before_annexation = {
+		effect = {
+			if = {
+				limit = {
+					FROM = { tag = BRA }
+					has_global_flag = CAN_BRA_generals
+				}
+				BRA = {
+					every_unit_leader = {
+						every_possible_country = {
+							limit = { has_character = PREV }
+							random_character = {
+								limit = { is_character = PREV }
+								set_nationality = CAN
+							}
+						}
+					}
+				}
+			}
+		}
+	}
 }

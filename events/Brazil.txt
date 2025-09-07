@@ -254,6 +254,18 @@ country_event = {  # Brazil Civil War Explodes
 			target = BRA
 			type = annex_everything
 		}
+		BRA = {
+			add_civil_war_target = CBR
+			add_civil_war_target = DBR
+			add_civil_war_target = FBR
+		}
+		CBR = {
+			add_civil_war_target = DBR
+			add_civil_war_target = FBR
+		}
+		DBR = {
+			add_civil_war_target = FBR
+		}
 	}
 	
 	option = {

@@ -14,19 +14,6 @@ on_actions = {
 					FRA_the_navy_of_the_Third_Empire_MOCKUP
 					FRA_new_regime_MOCKUP
 				}
-				country_event = { 
-					id = FP_france_foreign_policy.4 
-					days = 270
-				}
-			}
-			AST = {
-				country_event = { 
-					id = Australia.1
-					days = 578
-				}
-			}	
-			NOR = {
-				country_event = { id = Scandinavia.1 days = 180 }
 			}
 			every_country = {
 				limit = {
@@ -58,38 +45,6 @@ on_actions = {
 				remove_ideas = {
 					ITA_undeveloped_fake
 					ITA_backwards_army_fake
-				}
-			}
-
-			SGA = {
-				country_event = {
-					id = sudafrika.1
-					days = 32
-					hours = 6
-				}
-			}
-			
-			SAU = {
-				country_event = {
-					id = Saudi.1
-					days = 10
-					hours = 6
-				}
-			}
-			
-			BRA = {
-				country_event = {
-					id = Brazil.1
-					days = 5
-					hours = 6
-				}
-			}
-			
-			ARG = {
-				country_event = {
-					id = SA.1
-					days = 5
-					hours = 6
 				}
 			}
 
@@ -135,9 +90,9 @@ on_actions = {
 		effect = { 
 			if = {
 				limit = {
-					or = {
-						from = { tag = CHA }
-						from = { tag = TIB }
+					OR = {
+						FROM = { tag = CHA }
+						FROM = { tag = TIB }
 					}
 				}
 				TIB = { remove_ideas = Mountain_Civil_War }
@@ -145,17 +100,14 @@ on_actions = {
 			}
 			if = {
 				limit = {
-					root = { tag = CHA }
-					from = { tag = TIB }
+					ROOT = { tag = CHA }
+					FROM = { tag = TIB }
 				}
 				CHA = {
 					set_cosmetic_tag = TIB
 				}
 			}
-		}
-	}
-	on_peaceconference_ended = { 
-		effect = { 
+			
 			if = {
 				limit = {
 					ROOT = { tag = EGY }
