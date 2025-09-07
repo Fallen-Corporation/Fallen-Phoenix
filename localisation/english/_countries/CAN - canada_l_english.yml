@@ -24,11 +24,21 @@
  CAN_great_welfare_state: "Great Welfare State"
  CAN_great_welfare_state_desc: "After years of improving, the Canadian welfare is finally on levels never seen before. The retirement age is the lowest in the entirety of the American continent, mothers give birth to their children in clean, fully equipped hospitals and higher education is almost free. Canada has become a beacon of welfare, an example to the world."
  CAN_our_backyard: "Our Backyard"
+ CAN_BIN_advisors: "BIN Advisors"
+ CAN_rationing: "Rationing"
+ CAN_rationing_desc: "Rationing has been implemented as a form of measure against hoarding and heavy inflation caused by the war. This will allow workers to easily afford the exact amount of nutrients and calories they need to fulfil their work."
  
  ##DECISIONS##
  CAN_politics_of_canada_cat: "The Politics of Canada"
  CAN_liberal_rally: "Liberal Rally"
  CAN_conservative_rally: "Conservative Rally"
+ CAN_territories_of_KSP: "The Territories of [KSP.GetNameDef]"
+ CAN_seize_the_canary_islands: "Seize the Canary Islands"
+ CAN_seize_the_canary_islands_desc: "The Spanish government now finds itself in a civil war and the strategic islands of the Canary have mostly been left untouched by the war. We could exploit this situation to seize these islands, should the tide of the war turn against our supported ally. We cannot allow such strategic islands to fall into enemy hands. Not to the British, not to the French, not to the Germans."
+ CAN_seize_gibraltar: "Seize Gibraltar"
+ CAN_seize_gibraltar_desc: "The Gibraltar straight is one of the key entries into the Mediterranean. Allowing it to be lost would severely damage our reclamation attempts and possible wars against France and Germany. We must move in and  take Gibraltar, so that it cannot fall to enemy hands."
+ CAN_war_measures: "Canadian War Measures"
+ CAN_abandon_rationing: "Abandon Rationing"
  
  ##GENERAL##
  CAN_separate_welfare: "Separate Welfare"
@@ -64,6 +74,26 @@
  CAN_public_works_desc: "The Canadian public is still facing the echoes of the Great Depression, as many people still struggle with finding work or putting food on the table. It is up to the government to fill the role that has been created the Depression. Through public works, Canada and its people will slowly crawl out of the shadows of the crisis."
  CAN_aid_to_brazil: "Aid to Brazil"
  CAN_aid_to_brazil_desc: "Brazil has collapsed and the central government has been left to fight several radicals from all sides. As they are the legitimate government and align with our views, it will be wise to send them aid and try to reunite the nation under a preferable flag…"
+ CAN_the_exiles_scheme: "The Exiles Scheme"
+ CAN_the_exiles_scheme_desc: "The recent increased welfare and public spending has left the government’s income dangerously low. Parliament members have come up with a proposal that could aid us in this situation, the so called “Exiles Scheme”, a proposal suggesting establishment of donation facilities across Canada, specifically aimed towards foreigners who have fled from terror. Through such a scheme, we should gain at least some of the revenue we lost."
+ CAN_fan_nationalist_sentiments: "Fan Nationalist Sentiments"
+ CAN_fan_nationalist_sentiments_desc: "Our troops are now once again fighting an ocean away, in foreign lands. Though Australia is our brother, many still question the necessity of Canadian boots there and many outright demand the return of our soldiers. We must remind the Canadians what it means to be Canadian and what it means to fight for a better tomorrow. That dying, so people might be free, is a cause worth dying for."
+ CAN_spain_is_in_need: "Spain is in Need!"
+ CAN_spain_is_in_need_desc: "A terrible day arose, as today Spain finds itself in a terrible civil war. Manuel Azaña has made a plea to the international community for aid against the nationalists and militarists aided by France and Germany and against a possible, later war against his so-called communist “ally”."
+ CAN_eye_for_an_eye: "Eye for an Eye"
+ CAN_eye_for_an_eye_desc: "The balance in Indochina has always been delicate. Siam owned most of it while a small communist buffer state in the form of Vietnam separated them from China. The balance has now been tipped, as Vietnam launched an offensive against Siam, aided by communist soldiers from China and Japan. We must  intervene to protect Siam, as if Siam falls, India will be next."
+ CAN_prepare_rationing: "Prepare Rationing"
+ CAN_prepare_rationing_desc: "One of the key problems most nations faced during the Great War was the supply of basic goods and food. People quickly purchased as many as they could, leaving poorer people to compete with higher prices, more demand and less availability. We must establish a rationing scheme for the duration of the upcoming wars, so that our citizens remain well fed and our home situation safe."
+ CAN_seek_reason_with_moderates: "Seek Reason With Moderates"
+ CAN_seek_reason_with_moderates_desc: "Both on the left and right lay many radicals, but for  every radical, there are nine moderates. By appealing to logic and offering compromises we can ensure that the radicals who seek to destroy everything that Canada stands for never reach a majority."
+ CAN_ties_with_the_middle_eastern_kingdoms: "Ties with the Middle Eastern Kingdoms"
+ CAN_ties_with_the_middle_eastern_kingdoms_desc: "The small kingdoms of Arabia have undoubtedly benefited the most from the collapse of the British Empire. From overnight, they became the de-facto head of the middle east. Nonetheless, they still are but a small fish in the game of giants. They could never hope to stand against either a British or French invasion or even an expedition from Germany. By putting differences and small ideological differences aside, we could hope to ally with them."
+ CAN_visit_rome: "Visit Rome"
+ CAN_visit_rome_desc: "The brave Italians have successfully remained one of the only democracies in Europe. They ideologically align with us and have parted on good terms. It isn’t unreasonable from us to offer them to join our alliance, especially with both the Germans and French beating on their borders."
+ CAN_the_final_crusade: "The Final Crusade"
+ CAN_the_final_crusade_desc: "America has been revived under the spirit of Democracy and the BIM is as strong as it could be. In Britain, millions hold out hope for liberation and the return of old. It is time the Canadian torch is lit to burn the red velvet off the British Isles once and for all."
+ CAN_return_of_the_mother: "Return of the Mother"
+ CAN_return_of_the_mother_desc: "It is over… Across all of England, millions of silk lips scream as one. The communists have been defeated, Britain is free from the tyranny of the reds and their allies. But soon, celebrations will end. Mothers, wives, daughters will mourn as their sons, husbands and fathers never return. Let us not tear ourselves apart further and let us bury our dead side by side."
  
  ##EVENTS##
  canada_event.1.t: "Debate Over America"
@@ -101,9 +131,13 @@
  canada_event.9.t: "Canada Blockades Our Northern Ports"
  canada_event.9.d: "Reports from our outposts in the besieged outposts in Belèm and Macapà tell that the Canadian naval assets have started a full blown blockade of the cities and whatever supplies we have managed to smuggle into them are no more."
  canada_event.9.a: "Outrageous!"
+ canada_event.10.t: "Canada invites us to the BIN"
+ canada_event.10.d: "Canada has decided to invite us to their military alliance in the name of peace!"
+ canada_event.10.a: "How could we say no!"
  
  ##TOOLTIPS##
  CAN_newline_tt: " \n"
+ CAN_on_war: "\nOn §YWar§!:"
  CAN_on_civil_war: "\nOn §YCivil War§!:"
  CAN_on_AST_civil_war: "\nIf another [AST.GetFlag]§YAustralian§! civil war breaks out, §Y[ROOT.GetNameWithFlag]§! will intervene!"
  CAN_event_4a: "\nUpon liberating §Y[ENG.GetNonIdeologyName]§!, they will become a §Csubject§! of §Y[ROOT.GetNameWithFlag]§! and will §Rnot§! recieve §CEconomic Assistance§!."
@@ -115,8 +149,11 @@
  CAN_liberal_democracy_victory: "§YLiberal§! Victory"
  CAN_conservative_democracy_victory: "§BConservative§! Victory"
  had_civil_war: "Had a civil war"
- CAN_BRA_generals: "On a [BRA.GetFlag]§Y[BRA.GetAdjective]§! defeat:\n [BRA.GetFlag]§Y[BRA.GetAdjective]§! generals will join §Y[ROOT.GetNameWithFlag]§!"
+ CAN_BRA_generals: "On a §Y[BRA.GetAdjective]§! defeat:\n §Y[BRA.GetAdjective]§! generals will join §Y[ROOT.GetNameDef]§!"
+ CAN_KSP_generals: "On a §Y[KSP.GetAdjective]§! defeat:\n §Y[KSP.GetAdjective]§! generals will join §Y[ROOT.GetNameDef]§!"
  CAN_add_CAN_our_backyard: "Add §Y$CAN_our_backyard$§!, which grants \n Attack bonus against enemy §YBrazilian§! factions: §G+10.0%§! \n Defense bonus against enemy §YBrazilian§! factions: §G+10.0%§!"
+ CAN_helped_SIA: "On a §Y[SIA.GetAdjective]§! victory:\n §Y[SIA.GetNameDef]§! joins §Y[CAN.GetFactionName]§!"
+ CAN_remove_CAN_tensions_with_quebec: "Remove §Y$CAN_tensions_with_quebec$§!"
  
  ##TRAITS##
  CAN_liberal_giant: "Liberal Giant"
@@ -132,6 +169,7 @@
  CAN_man_of_the_soldiers: "Man of the Soldiers"
  CAN_old_style_conservative: "Old-Style Conservative"
  CAN_recognise_brazil: "Recognised our Legitimacy"
+ CAN_recognise_spain: "Recognised our Legitimacy"
  
  ##CHARACTERS##
  CAN_Ernest_Lapointe: "Ernest Lapointe"

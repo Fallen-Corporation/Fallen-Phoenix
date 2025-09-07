@@ -1,34 +1,6 @@
 ideas = {
 
 	country = {
-		CAN_our_backyard = {			
-			allowed = { always = no }
-			allowed_civil_war = { always = yes }
-			
-			removal_cost = -1
-			
-			cancel = {
-				CBR = { exists = no }
-				FBR = { exists = no }
-				DBR = { exists = no }
-			}
-			
-			targeted_modifier = {
-				tag = CBR
-				attack_bonus_against = 0.1
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = FBR
-				attack_bonus_against = 0.1
-				defense_bonus_against = 0.1
-			}
-			targeted_modifier = {
-				tag = DBR
-				attack_bonus_against = 0.1
-				defense_bonus_against = 0.1
-			}
-		}
 		CAN_poppies_of_france = {			
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
@@ -349,6 +321,107 @@ ideas = {
 			modifier = {
 				consumer_goods_factor = 0.1
 				stability_weekly = 0.001
+			}
+		}
+		CAN_our_backyard = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			cancel = {
+				CBR = { exists = no }
+				FBR = { exists = no }
+				DBR = { exists = no }
+			}
+			
+			targeted_modifier = {
+				tag = CBR
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = FBR
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+			targeted_modifier = {
+				tag = DBR
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
+		CAN_the_exiles_scheme1 = {
+			name = CAN_the_exiles_scheme
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+		CAN_the_exiles_scheme2 = {
+			name = CAN_the_exiles_scheme
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+			}
+		}
+		CAN_the_exiles_scheme3 = {
+			name = CAN_the_exiles_scheme
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.15
+			}
+		}
+		CAN_BIN_advisors = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_factor = 0.06
+				dig_in_speed_factor = 0.15
+			}
+		}
+		CAN_rationing = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.25
+				stability_factor = 0.1
+				war_support_weekly = -0.001
+			}
+		}
+		CAN_the_final_crusade = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				breakthrough_factor = 0.1
+				supply_consumption_factor = -0.15
+				army_morale_factor = 0.1
+				naval_speed_factor = 0.15
+				navy_screen_attack_factor = 0.15
+				naval_invasion_penalty = -0.15
 			}
 		}
 		CAN_great_depression_1 = {

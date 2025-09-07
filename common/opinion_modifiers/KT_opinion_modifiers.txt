@@ -26,6 +26,11 @@ opinion_modifiers = {
 	CAN_recognise_brazil = {
 		value = 30
 	}
+	
+	CAN_recognise_spain = {
+		value = 30
+		decay = 0.2
+	}
 
 	SGA_GER_confidence_modifier = {
 		trade = yes

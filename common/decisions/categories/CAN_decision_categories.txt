@@ -6,3 +6,19 @@ CAN_politics_of_canada_cat = {
 		tag = CAN
 	}
 }
+CAN_territories_of_KSP = {
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		tag = CAN
+	}
+}
+CAN_war_measures = {
+	priority = 9
+	icon = GFX_category_icon
+	
+	allowed = {
+		tag = CAN
+	}
+}

@@ -59,3 +59,68 @@ CAN_politics_of_canada_cat = {
 		}
 	}
 }
+CAN_territories_of_KSP = {
+	CAN_seize_the_canary_islands = {
+		icon = GFX_decision_generic_civil_support
+		
+		days_remove = 60
+		cost = 30
+		
+		allowed = {
+			always = no
+		}
+		
+		modifier = {
+			command_power_gain = -1
+		}
+		
+		remove_effect = {
+			178 = { transfer_state_to = CAN }
+		}
+		
+		ai_will_do = {
+			base = 5
+		}
+	}
+	CAN_seize_gibraltar = {
+		icon = GFX_decision_generic_civil_support
+		
+		days_remove = 90
+		cost = 40
+		
+		allowed = {
+			always = no
+		}
+		
+		modifier = {
+			command_power_gain = -1
+		}
+		
+		remove_effect = {
+			118 = { transfer_state_to = CAN }
+		}
+		
+		ai_will_do = {
+			base = 10
+		}
+	}
+}
+CAN_war_measures = {
+	CAN_abandon_rationing = {
+		icon = GFX_decision_generic_civil_suppqort
+		
+		cost = 50
+		
+		allowed = {
+			always = no
+		}
+		
+		complete_effect = {
+			remove_ideas = CAN_rationing
+		}
+		
+		ai_will_do = {
+			base = 5
+		}
+	}
+}

@@ -412,3 +412,30 @@ country_event = {
 		}
 	}
 }
+# Canada invites us to the BIN
+country_event = {
+	id = canada_event.10
+	title = canada_event.10.t
+	desc = canada_event.10.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# How could we say no!... no seriously how do I reject this offer?!
+	option = {
+		name = canada_event.10.a
+		set_country_flag = CAN_event_10a
+		
+		FROM = {
+			faction_leader = {
+				add_to_faction = ROOT
+			}
+		}
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}

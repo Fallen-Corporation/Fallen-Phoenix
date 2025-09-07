@@ -36,6 +36,29 @@ on_actions = {
 					disband = no
 				}
 			}
+			else_if = {
+				limit = {
+					tag = SIA
+					has_global_flag = CAN_helped_SIA
+				}
+				CAN = { add_to_faction = SIA }
+			}
+		}
+	}
+	on_war = {
+		effect = {
+			if = {
+				limit = {
+					tag = CAN
+					has_country_flag = CAN_prepare_rationing
+				}
+				activate_targeted_decision = {
+					target = CAN
+					decision = CAN_abandon_rationing
+				}
+				add_ideas = CAN_rationing
+				clr_country_flag = CAN_prepare_rationing
+			}
 		}
 	}
 	on_civil_war_end = {
@@ -59,6 +82,49 @@ on_actions = {
 								set_nationality = CAN
 							}
 						}
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					FROM = { tag = KSP }
+					has_global_flag = CAN_KSP_generals
+				}
+				CAN = {
+					remove_targeted_decision = {
+						target = KSP
+						decision = CAN_seize_the_canary_islands
+					}
+					remove_targeted_decision = {
+						target = KSP
+						decision = CAN_seize_gibraltar
+					}
+				}
+				KSP = {
+					every_unit_leader = {
+						every_possible_country = {
+							limit = { has_character = PREV }
+							random_character = {
+								limit = { is_character = PREV }
+								set_nationality = CAN
+							}
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					tag = KSP
+					has_global_flag = CAN_KSP_generals
+				}
+				CAN = {
+					remove_targeted_decision = {
+						target = KSP
+						decision = CAN_seize_the_canary_islands
+					}
+					remove_targeted_decision = {
+						target = KSP
+						decision = CAN_seize_gibraltar
 					}
 				}
 			}

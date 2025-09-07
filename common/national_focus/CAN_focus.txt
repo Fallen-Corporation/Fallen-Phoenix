@@ -172,7 +172,7 @@ focus_tree = {
 		id = CAN_four_more_years_of_mackenzie
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_the_1930_election
-		x = -2
+		x = -3
 		y = 1
 		prerequisite = { focus = CAN_the_1930_election }
 		
@@ -500,6 +500,461 @@ focus_tree = {
 			custom_effect_tooltip = CAN_newline_tt
 			set_global_flag = CAN_BRA_generals
 			custom_effect_tooltip = CAN_BRA_generals
+		}
+	}
+	focus = {
+		id = CAN_the_exiles_scheme
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_aid_to_brazil
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_aid_to_brazil }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			if = {
+				limit = { has_idea = CAN_refugees_of_terror_5b }
+				add_ideas = CAN_the_exiles_scheme2
+			}
+			else_if = {
+				limit = { has_idea = CAN_refugees_of_terror_5c }
+				add_ideas = CAN_the_exiles_scheme3
+			}
+			else = {
+				limit = { has_idea = CAN_locked_nation }
+				add_ideas = CAN_the_exiles_scheme1
+			}
+		}
+	}
+	focus = {
+		id = CAN_fan_nationalist_sentiments
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_aid_to_brazil
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_aid_to_brazil }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			add_war_support = 0.1
+			remove_ideas = CAN_poppies_of_france
+		}
+	}
+	focus = {
+		id = CAN_spain_is_in_need
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_the_exiles_scheme
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_the_exiles_scheme }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			KSP = { had_civil_war = yes }
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			hidden_effect = {
+				add_ideas = CAN_our_backyard
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2000
+					producer = CAN
+				}
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 250
+					producer = CAN
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 200
+					producer = CAN
+				}
+				activate_targeted_decision = {
+					target = KSP
+					decision = CAN_seize_the_canary_islands
+				}
+				activate_targeted_decision = {
+					target = KSP
+					decision = CAN_seize_gibraltar
+				}
+			}
+			
+			unlock_decision_tooltip = CAN_seize_the_canary_islands
+			unlock_decision_tooltip = CAN_seize_gibraltar
+			custom_effect_tooltip = CAN_newline_tt
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2000
+				target = KSP
+			}
+			send_equipment = {
+				equipment = artillery_equipment
+				amount = 250
+				target = KSP
+			}
+			send_equipment = {
+				equipment = support_equipment
+				amount = 200
+				target = KSP
+			}
+			reverse_add_opinion_modifier = {
+				target = KSP
+				modifier = CAN_recognise_spain
+			}
+			custom_effect_tooltip = CAN_newline_tt
+			set_global_flag = CAN_KSP_generals
+			custom_effect_tooltip = CAN_KSP_generals
+		}
+	}
+	focus = {
+		id = CAN_eye_for_an_eye
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_the_exiles_scheme
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_the_exiles_scheme }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			SIA = { has_war = yes }
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			add_ai_strategy = {
+				type = send_volunteers
+				id = GER
+				value = 1000
+			}
+			set_rule = {
+				can_send_volunteers = yes
+			}
+			custom_effect_tooltip = CAN_newline_tt
+			SIA = { 
+				add_timed_idea = {
+					idea = CAN_BIN_advisors
+					days = 365
+				}
+			}
+			custom_effect_tooltip = CAN_newline_tt
+			set_global_flag = CAN_helped_SIA
+			custom_effect_tooltip = CAN_helped_SIA
+		}
+	}
+	focus = {
+		id = CAN_prepare_rationing
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_public_works
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_public_works }
+		prerequisite = { focus = CAN_fan_nationalist_sentiments }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			threat > 0.1
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 100
+				producer = ROOT
+			}
+			add_equipment_to_stockpile = {
+				type = train_equipment
+				amount = 15
+				producer = ROOT
+			}
+			if = {
+				limit = { has_war = yes }
+				hidden_effect = {
+					activate_targeted_decision = {
+						target = CAN
+						decision = CAN_abandon_rationing
+					}
+				}
+				custom_effect_tooltip = CAN_newline_tt
+				add_ideas = CAN_rationing
+				unlock_decision_tooltip = CAN_abandon_rationing
+			}
+			else = {
+				set_country_flag = CAN_prepare_rationing
+				custom_effect_tooltip = CAN_on_war
+				effect_tooltip = {
+					add_ideas = CAN_rationing
+					unlock_decision_tooltip = CAN_abandon_rationing
+				}
+			}
+		}
+	}
+	focus = {
+		id = CAN_seek_reason_with_moderates
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_question_of_american_welfare
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = CAN_question_of_american_welfare
+			focus = CAN_public_works
+		}
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			add_stability = 0.15
+			add_popularity = {
+				popularity = 0.1
+				ideology = liberal_democracy
+			}
+		}
+	}
+	focus = {
+		id = CAN_ties_with_the_middle_eastern_kingdoms
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_spain_is_in_need
+		x = 1
+		y = 1
+		prerequisite = { 
+			focus = CAN_spain_is_in_need
+			focus = CAN_eye_for_an_eye
+		}
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			is_in_faction = yes
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			every_country = {
+				limit = {
+					OR = {
+						capital_scope = {
+							is_on_continent = middle_east
+						}
+						tag = EGY
+						tag = LBA
+					}
+					NOT = { tag = TUR }
+					is_in_faction = no
+				}
+				country_event = canada_event.10
+			}
+		}
+	}
+	focus = {
+		id = CAN_visit_rome
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_ties_with_the_middle_eastern_kingdoms
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_ties_with_the_middle_eastern_kingdoms }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			is_in_faction = yes
+			ITA = { is_democratic = yes }
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			ITA = {
+				country_event = canada_event.10
+			}
+		}
+	}
+	focus = {
+		id = CAN_the_final_crusade
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_seek_reason_with_moderates
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_seek_reason_with_moderates }
+		prerequisite = { focus = CAN_prepare_rationing }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			USA = {
+				has_country_flag = had_civil_war
+				OR = {
+					has_civil_war = no
+					is_in_faction_with = ROOT
+				}
+			}
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			declare_war_on = {
+				target = ENG
+				type = annex_everything
+			}
+			custom_effect_tooltip = CAN_newline_tt
+			custom_effect_tooltip = CAN_remove_CAN_tensions_with_quebec
+			add_ideas = CAN_the_final_crusade
+			hidden_effect = {
+				remove_ideas = CAN_tensions_with_quebec
+				remove_ideas = CAN_tensions_with_quebec_2a
+				remove_ideas = CAN_tensions_with_quebec_2b
+				remove_ideas = CAN_tensions_with_quebec_2a_3b
+				remove_ideas = CAN_tensions_with_quebec_2b_3b
+			}
+		}
+	}
+	focus = {
+		id = CAN_return_of_the_mother
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_the_final_crusade
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_the_final_crusade }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {
+			owns_state = 126
+			has_war = no
+		}
+		
+		bypass = {
+		}
+		
+		completion_reward = {
+			add_stability = 0.1
+			ENG = {
+				every_core_state = {
+					transfer_state_to = ENG
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = CAN_event_4a
+				}
+				hidden_effect = {
+					puppet = ENG
+					diplomatic_relation = {
+						country = ENG
+						relation = puppet
+						active = no
+					}
+				}
+				ENG = { change_tag_from = CAN }
+			}
+			else = {
+				puppet = ENG
+			}
 		}
 	}
 }
