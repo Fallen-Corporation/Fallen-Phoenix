@@ -8,6 +8,10 @@ spriteTypes = {
 		name = GFX_portrait_GER_erich_ludendorff
 		textureFile = "gfx/leaders/GER/GER_Erich_Ludendorff.png"
 	}
+	spriteType = {
+		name = GFX_portrait_GER_hans_luther
+		textureFile = "gfx/leaders/GER/portrait_GER_hans_luther.png"
+	}
 
 	# Field Marshals
 	spriteType = {
@@ -103,6 +107,10 @@ spriteTypes = {
 	spriteType = {
 		name = GFX_portrait_GER_kurt_von_hammerstein_equord
 		textureFile = "gfx/characters/GER/portrait_GER_kurt_von_hammerstein_equord.png"
+	}
+	spriteType = {
+		name = GFX_portrait_GER_johannes_blaskowitz
+		textureFile = "gfx/characters/GER/portrait_GER_johannes_blaskowitz.png"
 	}
 
 	# Unit Traits

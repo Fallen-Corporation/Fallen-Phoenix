@@ -318,7 +318,7 @@ GER_GAR_01 = {
 
 	fallback_name = "%d. Sicherungs-Division"
 
-	link_numbering_with = { GER_INF_01 }
+	# link_numbering_with = { GER_INF_01 }
 
 	# Names with numbers (only one number per entry)
 	ordered = {

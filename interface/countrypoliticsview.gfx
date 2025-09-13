@@ -151,7 +151,7 @@ spriteTypes = {
 	
 	spriteType = {
 		name = "GFX_oststaat_icon"
-		textureFile = "gfx/interface/autonomy/oststaat.png"
+		textureFile = "gfx/interface/autonomy/autonomy_oststaat_icon.png"
 	}
 	
 	spriteType = {

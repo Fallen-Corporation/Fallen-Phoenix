@@ -2,7 +2,7 @@ ideas = {
 	customs_union_laws = {
 		german_customs_union_leader = {
 
-			picture = german_customs_union_member
+			picture = german_customs_union
 
 			available = {
 				hidden_trigger = {
@@ -30,7 +30,7 @@ ideas = {
 		}
 		german_customs_union_member = {
 
-			picture = tradeuniongermany
+			picture = german_customs_union
 			
 			available = {
 				hidden_trigger = {

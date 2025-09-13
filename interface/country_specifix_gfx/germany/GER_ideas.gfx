@@ -1,4 +1,30 @@
 spriteTypes = {
+	# Spirit Ideas
+	spriteType = {
+		name = GFX_idea_GER_the_dormant_eagle
+		textureFile = "gfx/interface/ideas/GER/GER_the_dormant_eagle.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_the_young_empire
+		textureFile = "gfx/interface/ideas/GER/GER_the_young_empire.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_building_the_east
+		textureFile = "gfx/interface/ideas/GER/GER_building_the_east.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_army_of_elites
+		textureFile = "gfx/interface/ideas/GER/GER_army_of_elites.png"
+	}
+	spriteType = { # Yes, this is technically a law, but it's still an idea internally
+		name = GFX_idea_german_workers_economy
+		textureFile = "gfx/interface/ideas/GER/german_workers_economy.png"
+	}
+	spriteType = {
+		name = "GFX_idea_german_customs_union"
+		texturefile = "gfx/interface/ideas/german_customs_union.png"
+	}
+
 	# Advisors
 	spriteType = {
 		name = GFX_idea_GER_wilhelm_ii
@@ -101,5 +127,9 @@ spriteTypes = {
 	spriteType = {
 		name = GFX_idea_GER_kurt_von_hammerstein_equord
 		textureFile = "gfx/characters/GER/idea_GER_kurt_von_hammerstein_equord.png"
+	}
+	spriteType = {
+		name = GFX_idea_GER_johannes_blaskowitz
+		textureFile = "gfx/characters/GER/idea_GER_johannes_blaskowitz.png"
 	}
 }

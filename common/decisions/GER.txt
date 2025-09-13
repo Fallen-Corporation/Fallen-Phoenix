@@ -1,3 +1,23 @@
+GER_build_the_east_gui_cat = {
+	GER_cancel_build_the_east = {
+		#icon = 
+
+		priority = 1
+
+		cost = 100
+
+		allowed = { original_tag = GER }
+		available = { # TODO: Maybe make this more of a mechanic later G
+			hidden_trigger = {
+				always = no
+			}
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = GER_cancel_build_the_east_tt
+		}
+	}
+}
 GER_invest_in_the_east = { # Something something, appease UKR and LIT button
 	GER_administrative_investments = {
 		icon = GFX_decision_generic_political_address
@@ -9,7 +29,7 @@ GER_invest_in_the_east = { # Something something, appease UKR and LIT button
 		priority = 20
 
 		available = {
-			num_of_civilian_factories_available_for_projects > 3
+			num_of_civilian_factories_available_for_projects > 4
 		}
 
 		target_root_trigger = {
@@ -55,7 +75,7 @@ GER_invest_in_the_east = { # Something something, appease UKR and LIT button
 		days_remove = 30
 
 		modifier = {
-			civilian_factory_use = 3
+			civilian_factory_use = 5
 		}
 
 		remove_effect = {
@@ -94,17 +114,96 @@ GER_invest_in_the_east = { # Something something, appease UKR and LIT button
 					}
 				}
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_to_variable = {
+				var = InvestmentPointsGain
+				value = 5
+				tooltip = modifier_investment_points_gain_tt
+			}
+			hidden_effect = {
+				add_to_variable = { FactoriesBuiltInTheEast = 1 }
+			}
+		}
+	}
+	GER_industrial_developments = {
+		icon = GFX_decision_generic_construction
+		
+		on_map_mode = map_only
+
+		priority = 19
+
+		available = {
+			num_of_civilian_factories_available_for_projects > 2
+		}
+
+		target_root_trigger = {
+			has_idea = GER_building_the_east
+		}
+		state_target = yes
+		target_trigger = {
+			FROM = {
+				is_capital = no # Capital investments already exist, no need to double that
+				free_building_slots = {
+					building = industrial_complex
+					size > 0
+					include_locked = yes
+				}
+				OR = {
+					has_state_category = large_town
+					has_state_category = city
+					has_state_category = large_city
+					has_state_category = metropolis
+					has_state_category = megalopolis
+				}
+				OWNER = {
+					OR = {
+						original_tag = UKR
+						original_tag = POL
+						original_tag = FIN
+						original_tag = BLR
+						original_tag = LIT
+						original_tag = LAT
+						original_tag = EST
+					}
+				}
+			}
+		}
+
+		days_re_enable = 30
+		days_remove = 30
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+		remove_effect = {
+			FROM = {
+				custom_effect_tooltip = generic_empty_line
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_to_variable = {
+				var = InvestmentPointsGain
+				value = 2
+				tooltip = modifier_investment_points_gain_tt
+			}
+			hidden_effect = {
+				add_to_variable = { FactoriesBuiltInTheEast = 1 }
+			}
 		}
 	}
 	GER_port_developments = {
 		icon = GFX_decision_generic_merge_plant_ship
 
-		cost = 10
-
 		priority = 5
 
 		available = {
-			num_of_civilian_factories_available_for_projects > 1
+			num_of_civilian_factories_available_for_projects > 0
 		}
 
 		on_map_mode = map_only
@@ -245,6 +344,645 @@ GER_invest_in_the_east = { # Something something, appease UKR and LIT button
 						state_port_upgrade_level = 1
 					}
 				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_to_variable = {
+				var = InvestmentPointsGain
+				value = 1
+				tooltip = modifier_investment_points_gain_tt
+			}
+			hidden_effect = {
+				add_to_variable = { NavFactoriesBuiltInTheEast = 1 }
+				add_to_variable = { OtherBuiltInTheEast = 1 }
+			}
+		}
+	}
+}
+GER_return_investments = {
+	GER_infrastructure_programs = {
+		icon = GFX_decision_generic_construction
+
+		on_map_mode = map_only
+
+		priority = 98
+
+		allowed = { original_tag = GER }
+		visible = { check_variable = { GER_infrastructure_programs_showhide > 0 } }
+		available = {
+			NOT = {
+				custom_override_tooltip = {
+					tooltip = GER_program_activated_in_state_tt
+					FROM = {
+						check_variable = {
+							GER_program_activated_in_state < 1
+						}
+					}	
+				}
+			}
+		}
+
+		state_target = yes
+		target_root_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 0 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+		target_array = core_states
+		target_trigger = {
+			FROM = {
+				is_owned_and_controlled_by = ROOT
+				can_construct_building = infrastructure
+				check_variable = { advanced_infrastructure_programs_time < 1 }
+			}
+		}
+
+		custom_cost_text = decision_cost_IP_100
+		custom_cost_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 99 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+
+		days_re_enable = 15
+
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = { InvestmentPoints = 100 }
+				HandleInvestmentPoints = yes
+				FROM = {
+					set_variable = { GER_program_activated_in_state = 1 }
+				}
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				hidden_effect = {
+					set_variable = { GER_program_activated_in_state = 0 }
+				}
+				custom_effect_tooltip = generic_empty_line
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				if = {
+					limit = {
+						infrastructure > 3
+					}
+					hidden_effect = {
+						set_variable = {
+							advanced_infrastructure_programs_time = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	GER_advanced_infrastructure_programs = {
+		icon = GFX_decision_generic_construction
+
+		on_map_mode = map_only
+		
+		priority = 99
+
+		allowed = { original_tag = GER }
+		visible = { check_variable = { GER_infrastructure_programs_showhide > 0 } }
+		available = {
+			NOT = {
+				custom_override_tooltip = {
+					tooltip = GER_program_activated_in_state_tt
+					FROM = {
+						check_variable = {
+							GER_program_activated_in_state < 1
+						}
+					}	
+				}
+			}
+		}
+
+		state_target = yes
+		target_root_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 0 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+		target_array = core_states
+		target_trigger = {
+			FROM = {
+				is_owned_and_controlled_by = ROOT
+				check_variable = { advanced_infrastructure_programs_time > 0 }
+			}
+		}
+
+		custom_cost_text = decision_cost_IP_250
+		custom_cost_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 249 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+
+		fire_only_once = yes
+
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = { InvestmentPoints = 250 }
+				HandleInvestmentPoints = yes
+				FROM = {
+					set_variable = { GER_program_activated_in_state = 1 }
+				}
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				hidden_effect = {
+					set_variable = { GER_program_activated_in_state = 0 }
+				}
+				custom_effect_tooltip = generic_empty_line
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes	
+				}
+				increase_state_category = yes
+			}
+			# custom_effect_tooltip = CHL_skip_one_line_tt
+			# TODO: Perhaps some special event here for some states or something, idk
+		}
+	}
+	GER_showhide_infrastructure_programs = {
+		icon = GFX_decision_generic_magnifying_glass
+
+		priority = 100
+
+		available = {
+			NOT = {
+				has_decision = GER_infrastructure_programs
+				has_decision = GER_advanced_infrastructure_programs
+			}
+		}
+
+		days_re_enable = 1
+
+		complete_effect = {
+			# Effects...
+			custom_override_tooltip = {
+				tooltip = showhide_infra
+				if = {
+					limit = { check_variable = { GER_infrastructure_programs_showhide < 1 } }
+					set_variable = { GER_infrastructure_programs_showhide = 1 }
+				}
+				else = {
+					set_variable = { GER_infrastructure_programs_showhide = 0 }
+				}
+			}
+		}
+
+		ai_will_do = { # Make sure the ai can actually see this shit.
+			base = 1000
+			modifier = {
+				factor = 0
+				check_variable = { GER_infrastructure_programs_showhide > 0 }
+			}
+		}
+	}
+	GER_industrial_programs = {
+		icon = GFX_decision_generic_construction
+
+		on_map_mode = map_only
+
+		priority = 96
+
+		allowed = { original_tag = GER }
+		visible = { check_variable = { GER_industrial_programs_showhide > 0 } }
+		available = {
+			NOT = {
+				custom_override_tooltip = {
+					tooltip = GER_program_activated_in_state_tt
+					FROM = {
+						check_variable = {
+							GER_program_activated_in_state < 1
+						}
+					}	
+				}
+			}
+		}
+
+		state_target = yes
+		target_root_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 0 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+		target_array = core_states
+		target_trigger = {
+			FROM = {
+				is_owned_and_controlled_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+
+		custom_cost_text = decision_cost_IP_400
+		custom_cost_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 399 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+
+		days_re_enable = 30
+
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = { InvestmentPoints = 400 }
+				HandleInvestmentPoints = yes
+				FROM = {
+					set_variable = { GER_program_activated_in_state = 1 }
+				}
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				hidden_effect = {
+					set_variable = { GER_program_activated_in_state = 0 }
+				}
+				custom_effect_tooltip = generic_empty_line
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	GER_showhide_industrial_programs = {
+		icon = GFX_decision_generic_magnifying_glass
+
+		priority = 97
+
+		available = {
+			NOT = {
+				has_decision = GER_industrial_programs
+			}
+		}
+
+		days_re_enable = 1
+
+		complete_effect = {
+			# Effects...
+			custom_override_tooltip = {
+				tooltip = showhide_industrial
+				if = {
+					limit = { check_variable = { GER_industrial_programs_showhide < 1 } }
+					set_variable = { GER_industrial_programs_showhide = 1 }
+				}
+				else = {
+					set_variable = { GER_industrial_programs_showhide = 0 }
+				}
+			}
+		}
+
+		ai_will_do = { # Make sure the ai can actually see this shit.
+			base = 1000
+			modifier = {
+				factor = 0
+				check_variable = { GER_industrial_programs_showhide > 0 }
+			}
+		}
+	}
+	GER_munitions_factory_programs = {
+		icon = GFX_decision_generic_construction
+
+		on_map_mode = map_only
+
+		priority = 94
+
+		allowed = { original_tag = GER }
+		visible = { check_variable = { GER_munitions_factory_programs_showhide > 0 } }
+		available = {
+			NOT = {
+				custom_override_tooltip = {
+					tooltip = GER_program_activated_in_state_tt
+					FROM = {
+						check_variable = {
+							GER_program_activated_in_state < 1
+						}
+					}	
+				}
+			}
+		}
+
+		state_target = yes
+		target_root_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 0 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+		target_array = core_states
+		target_trigger = {
+			FROM = {
+				is_owned_and_controlled_by = ROOT
+				free_building_slots = {
+					building = arms_factory
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+
+		custom_cost_text = decision_cost_IP_1000
+		custom_cost_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 999 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+
+		days_re_enable = 60
+
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = { InvestmentPoints = 1000 }
+				HandleInvestmentPoints = yes
+				FROM = {
+					set_variable = { GER_program_activated_in_state = 1 }
+				}
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				hidden_effect = {
+					set_variable = { GER_program_activated_in_state = 0 }
+				}
+				custom_effect_tooltip = generic_empty_line
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	GER_showhide_munitions_factory_programs = {
+		icon = GFX_decision_generic_magnifying_glass
+
+		priority = 95
+
+		available = {
+			NOT = {
+				has_decision = GER_training_camp_programs
+			}
+		}
+
+		days_re_enable = 1
+
+		complete_effect = {
+			# Effects...
+			custom_override_tooltip = {
+				tooltip = showhide_military
+				if = {
+					limit = { check_variable = { GER_munitions_factory_programs_showhide < 1 } }
+					set_variable = { GER_munitions_factory_programs_showhide = 1 }
+				}
+				else = {
+					set_variable = { GER_munitions_factory_programs_showhide = 0 }
+				}
+			}
+		}
+
+		ai_will_do = { # Make sure the ai can actually see this shit.
+			base = 1000
+			modifier = {
+				factor = 0
+				check_variable = { GER_munitions_factory_programs_showhide > 0 }
+			}
+		}
+	}
+	GER_shipyard_programs = {
+		icon = GFX_decision_generic_construction
+
+		on_map_mode = map_only
+
+		priority = 92
+
+		allowed = { original_tag = GER }
+		visible = { check_variable = { GER_shipyard_programs_showhide > 0 } }
+		available = {
+			NOT = {
+				custom_override_tooltip = {
+					tooltip = GER_program_activated_in_state_tt
+					FROM = {
+						check_variable = {
+							GER_program_activated_in_state < 1
+						}
+					}	
+				}
+			}
+		}
+
+		state_target = yes
+		target_root_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 0 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+		target_array = core_states
+		target_trigger = {
+			FROM = {
+				is_owned_and_controlled_by = ROOT
+				is_coastal = yes
+				free_building_slots = {
+					building = dockyard
+					size > 0
+					include_locked = yes
+				}
+			}
+		}
+
+		custom_cost_text = decision_cost_IP_750
+		custom_cost_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 749 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+
+		days_re_enable = 45
+
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = { InvestmentPoints = 750 }
+				HandleInvestmentPoints = yes
+				FROM = {
+					set_variable = { GER_program_activated_in_state = 1 }
+				}
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				hidden_effect = {
+					set_variable = { GER_program_activated_in_state = 0 }
+				}
+				custom_effect_tooltip = generic_empty_line
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	GER_showhide_shipyard_programs = {
+		icon = GFX_decision_generic_magnifying_glass
+
+		priority = 93
+
+		available = {
+			NOT = {
+				has_decision = GER_shipyard_programs
+			}
+		}
+
+		days_re_enable = 1
+
+		complete_effect = {
+			# Effects...
+			custom_override_tooltip = {
+				tooltip = showhide_dockyard
+				if = {
+					limit = { check_variable = { GER_shipyard_programs_showhide < 1 } }
+					set_variable = { GER_shipyard_programs_showhide = 1 }
+				}
+				else = {
+					set_variable = { GER_shipyard_programs_showhide = 0 }
+				}
+			}
+		}
+
+		ai_will_do = { # Make sure the ai can actually see this shit.
+			base = 1000
+			modifier = {
+				factor = 0
+				check_variable = { GER_shipyard_programs_showhide > 0 }
+			}
+		}
+	}
+	GER_training_camp_programs = {
+		icon = GFX_decision_generic_army_support
+
+		on_map_mode = map_only
+
+		priority = 90
+
+		allowed = { original_tag = GER }
+		visible = { check_variable = { GER_training_camp_programs_showhide > 0 } }
+		available = {
+			NOT = {
+				custom_override_tooltip = {
+					tooltip = GER_program_activated_in_state_tt
+					FROM = {
+						check_variable = {
+							GER_program_activated_in_state < 1
+						}
+					}	
+				}
+			}
+		}
+
+		state_target = yes
+		target_root_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 0 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+		target_array = core_states
+		target_trigger = {
+			FROM = {
+				is_owned_and_controlled_by = ROOT
+			}
+		}
+
+		custom_cost_text = decision_cost_IP_200
+		custom_cost_trigger = {
+			OR = {
+				check_variable = { InvestmentPoints > 199 }
+				check_variable = { InvestmentPointsMillions > 0 }
+			}
+		}
+
+		days_re_enable = 45
+
+		complete_effect = {
+			hidden_effect = {
+				subtract_from_variable = { InvestmentPoints = 200 }
+				HandleInvestmentPoints = yes
+				FROM = {
+					set_variable = { GER_program_activated_in_state = 1 }
+				}
+			}
+		}
+
+		remove_effect = {
+			FROM = {
+				hidden_effect = {
+					set_variable = { GER_program_activated_in_state = 0 }
+				}
+				custom_effect_tooltip = generic_empty_line
+				state_event = {
+					trigger_for = ROOT
+					id = germany_state.0
+				}
+			}
+		}
+	}
+	GER_showhide_training_camp_programs = {
+		icon = GFX_decision_generic_magnifying_glass
+
+		priority = 91
+
+		available = {
+			NOT = {
+				has_decision = GER_training_camp_programs
+			}
+		}
+
+		days_re_enable = 1
+
+		complete_effect = {
+			# Effects...
+			custom_override_tooltip = {
+				tooltip = showhide_training
+				if = {
+					limit = { check_variable = { GER_training_camp_programs_showhide < 1 } }
+					set_variable = { GER_training_camp_programs_showhide = 1 }
+				}
+				else = {
+					set_variable = { GER_training_camp_programs_showhide = 0 }
+				}
+			}
+		}
+
+		ai_will_do = { # Make sure the ai can actually see this shit.
+			base = 1000
+			modifier = {
+				factor = 0
+				check_variable = { GER_training_camp_programs_showhide > 0 }
 			}
 		}
 	}

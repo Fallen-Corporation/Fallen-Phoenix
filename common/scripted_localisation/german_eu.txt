@@ -132,7 +132,7 @@ defined_text = {
 		trigger = { 
 			has_idea = german_customs_union_leader
 		} 
-		localization_key = "GFX_idea_german_customs_union_member"
+		localization_key = "GFX_idea_german_customs_union"
 	}
 	text = {
 		trigger = { 

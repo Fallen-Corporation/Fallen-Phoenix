@@ -2,6 +2,15 @@
 
 set_variable = { tde_conscription_factor = -0.33 }
 
+set_variable = { InvestmentPointsGain = 0 }
+set_variable = { InvestmentPointsMillionsGain = 0 }
+set_variable = { InvestmentPoints = 0 }
+set_variable = { InvestmentPointsMillions = 0 }
+set_variable = { FactoriesBuiltInTheEast = 0 }
+set_variable = { MilFactoriesBuiltInTheEast = 0 }
+set_variable = { NavFactoriesBuiltInTheEast = 0 }
+set_variable = { OtherBuiltInTheEast = 0 }
+
 add_dynamic_modifier = {
 	modifier = GER_the_dormant_eagle
 }
@@ -250,13 +259,14 @@ add_ideas = {
 	GER_army_of_elites
 	
 	# Eco, mob, trade
-	low_economic_mobilisation
+	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord
 	volunteer_only
 	export_focus
 }
 
 recruit_character = GER_otto_wels
 recruit_character = GER_Erich_Ludendorff
+recruit_character = GER_hans_luther
 
 recruit_character = GER_wilhelm_ii
 recruit_character = GER_walther_rathenau
@@ -284,6 +294,7 @@ recruit_character = GER_heinz_guderian
 recruit_character = GER_walter_heitz
 recruit_character = GER_walther_von_brauchitsch
 recruit_character = GER_kurt_von_hammerstein_equord
+recruit_character = GER_johannes_blaskowitz
 
 activate_advisor = GER_wilhelm_ii
 activate_advisor = GER_walther_rathenau

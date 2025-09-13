@@ -1,5 +1,27 @@
+GER_build_the_east_gui_cat = {
+	icon = GFX_decision_category_GER_ostaufbauplan
+
+	priority = 51
+	
+	allowed = {
+		original_tag = GER
+	}
+
+	visible = {
+		OR = {
+			has_idea = GER_building_the_east
+			check_variable = {
+				InvestmentPoints > 0
+			}
+		}
+	}
+
+	visible_when_empty = yes
+
+	scripted_gui = GER_build_the_east_gui
+}
 GER_invest_in_the_east = {
-	icon = GFX_decision_category_generic_industry
+	icon = GFX_decision_category_GER_ostaufbauplan
 
 	priority = 50
 
@@ -14,23 +36,38 @@ GER_invest_in_the_east = {
 	visible_when_empty = yes
 	visibility_type = map_and_decisions_view
 
-	on_map_area = {
-		name = GER_invest_in_the_east_tt
-		zoom = 1500
-		target_trigger = {
-			FROM = {
-				OR = {
-					is_owned_by = UKR
-					is_owned_by = POL
-					is_owned_by = FIN
-					is_owned_by = BLR
-					is_owned_by = LIT
-					is_owned_by = LAT
-					is_owned_by = EST
-				}
+	highlight_states = {
+		highlight_states_trigger = {
+			OR = {
+				is_owned_by = UKR
+				is_owned_by = POL
+				is_owned_by = FIN
+				is_owned_by = BLR
+				is_owned_by = LIT
+				is_owned_by = LAT
+				is_owned_by = EST
 			}
 		}
 	}
+}
+GER_return_investments = {
+	icon = GFX_decision_category_GER_ostaufbauplan
+
+	priority = 49
+
+	allowed = {
+		original_tag = GER
+	}
+
+	visible = {
+		OR = {
+			check_variable = { InvestmentPoints > 0 }
+			check_variable = { InvestmentPointsMillions > 0 }
+		}
+	}
+
+	visible_when_empty = yes
+	visibility_type = map_and_decisions_view
 }
 
 # Fuck this shit for now, idc about it

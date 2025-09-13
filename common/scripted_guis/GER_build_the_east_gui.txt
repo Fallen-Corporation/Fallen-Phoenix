@@ -1,0 +1,8 @@
+scripted_gui = {
+	GER_build_the_east_gui = {
+		context_type = player_context
+		window_name = "GER_build_the_east_gui_container"
+		parent_window_token = decision_tab
+		#dirty = InvestmentPoints # TODO: Figure out if this needs to update all the time or not.
+	}
+}

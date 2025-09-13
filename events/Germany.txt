@@ -1,199 +1,185 @@
-﻿###########################
-# German Events
-###########################
-add_namespace = FP_germany
+﻿##############################################################################################
+#                                                                                            #
+# ########################################################################################## #
+# ###################//?###################################################|#|############## #
+# #################?####/#################################################\\_#-/?########### #
+# ################/\###-||############################################/\-!\/######\?######## #
+# #################?|###-!####?#########//?############?/\-!###!?###??\!##########_?######## #
+# ##############/?##|!#####!|\_/###?\\||-|/########?//!#########!\|_-_############|######### #
+# ##############//###-#######_|//!#######!!||/\|_#################################_######### #
+# ###########\||-//-#_//!##################_|\-#################################!\?######### #
+# ##########/_###_!###########################################################/############# #
+# ###########|############################################################\#?/############## #
+# #########?\######################################################!!####################### #
+# #########?\####################################################_?###\\\?################## #
+# ######?//-################################################################################ #
+# ######-########################################################?########################## #
+# ######?################################################################################### #
+# ######_#######################################!################-?######################### #
+# #####?##################################_/#/\####-_-#############?######################## #
+# ###?/_###############################_||##########?#?-#####!#####-######################## #
+# ##/###################################?##############/_?!__\?!####/####################### #
+# #\##################################-/########################\_##/####################### #
+# ##\####################################_-\####\|?#?####################################### #
+# ###/######################################_-|-########!################################### #
+# ######\_##############################################-################################### #
+# ########_#############################################_################################### #
+# #########/!#########!###############################-/#################################### #
+# ##########?!-||\\/?/??##############################/##################################### #
+# #####################\!############################/###################################### #
+# #######################?//#########!!##############?###################################### #
+# ##########################-#####\/####?-##########!-###################################### #
+# ##########################!###-|?######!#########-######################################## #
+# ##########################//\?#########\########\?######################################## #
+# #######################################?###-_##\########################################## #
+# ########################################?_?-/??########################################### #
+# ###########################################/############################################## #
+# ########################################################################################## #
+#                                                                                            #
+##############################################################################################
+
+add_namespace = germany_news
+
+### ### # # #  # ### ##  # #
+#   # # # # ## #  #  # # # #
+#   # # # # ## #  #  ##  # #
+#   # # # # # ##  #  # #  # 
+#   # # # # # ##  #  # #  # 
+### ### ### #  #  #  # #  # 
+
 add_namespace = germany
 
-country_event = {
-	id = germany.1
-	title = germany.1.t
-	desc = germany.1.d
-	picture = GFX_report_event_german_speech
+# country_event = {
+	
+# }
 
+add_namespace = germany_death
+
+country_event = { # Death of Otto Wels - Hidden
+	id = germany_death.0
 	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		remove_country_leader_role = {
+			character = GER_otto_wels
+			ideology = social_democrat_subtype
+		}
+		if = {
+			limit = {
+				has_country_leader = GER_otto_wels
+			}
+			kill_ideology_leader = socialism
+		}
+		if = {
+			limit = {
+				NOT = {
+					is_puppet_of = FRA
+					is_puppet_of = SOV
+				}
+			}
+			country_event = germany_death.1
+		}
+	}
+}
+country_event = { # Death of Otto Wels
+	id = germany_death.1
+	title = germany_death.1.title
+	desc = germany_death.1.desc
+	is_triggered_only = yes
+	fire_only_once = yes
 
 	option = {
-		name = germany.1.a
-		add_war_support = 0.1
-		declare_war_on = {
-			target = AUS
-			type = annex_everything
+		trigger = {
+			is_democratic = yes
 		}
-		set_global_flag = ger_intervention_side_hun
-		ai_chance = {
-			factor = 50
-		}
+		name = germany_death.1.a
 	}
 
 	option = {
-		name = germany.1.b
-		add_stability = 0.1
-		add_war_support = 0.05
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = HUN
-				}
-			}
-			add_to_war = {
-				targeted_alliance = AUS
-				enemy = HUN
-			}
+		trigger = {
+			is_democratic = no
 		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = ITA
-				}
-			}
-			add_to_war = {
-				targeted_alliance = AUS
-				enemy = ITA
-			}
-		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = POL
-				}
-			}
-			POL = {
-				white_peace = AUS
-			}
-		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = UKR
-				}
-				UKR = {
-					is_in_faction_with = GER
-				}
-			}
-			UKR = {
-				leave_faction = yes
-			}
-			declare_war_on = {
-				target = UKR
-				type = puppet_wargoal_focus
-			}
-		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = YUG
-				}
-			}
-			add_to_war = {
-				targeted_alliance = AUS
-				enemy = YUG
-			}
-		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = SER
-				}
-			}
-			add_to_war = {
-				targeted_alliance = AUS
-				enemy = SER
-			}
-		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = ROM
-				}
-			}
-			add_to_war = {
-				targeted_alliance = BUL
-				enemy = ROM
-			}
-		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = GRE
-				}
-			}
-			add_to_war = {
-				targeted_alliance = AUS
-				enemy = GRE
-			}
-		}
-		if = {
-			limit = {
-				AUS = {
-					has_war_with = ALB
-				}
-			}
-			add_to_war = {
-				targeted_alliance = AUS
-				enemy = ALB
-			}
-		}
-		set_global_flag = ger_intervention_side_aus
+		name = germany_death.1.b
 	}
 }
 
-country_event = {
-	id = germany.4
-	title = germany.4.t
-	desc = germany.4.d
-	picture = GFX_report_event_german_speech
+### ### ### ### ###
+#    #  # #  #  #
+ #   #  ###  #  ###
+  #  #  # #  #  #
+  #  #  # #  #  #
+###  #  # #  #  ###
 
-	is_triggered_only = yes
-	
-	option = {
-		name = germany.4.a
-	}
-}
+add_namespace = germany_state
 
-country_event = {
-	id = FP_germany.1
-	title = FP_germany.1.t
-	desc = FP_germany.1.d
-	picture = GFX_report_event_german_speech
-
+state_event = { # War Games
+	id = germany_state.0
+	title = germany_state.0.title
+	desc = germany_state.0.desc
 	is_triggered_only = yes
 
-	option = {
-		name = FP_germany.1.a
-		ai_chance = {
-			factor = 100
+	option = { # Land War Games
+		name = germany_state.0.a
+		trigger = {
+			is_coastal = no
 		}
-		ROOT = { add_ideas = german_customs_union_member }
-		hidden_effect = { remove_ideas = french_phoenix_membership }
-		GER = { add_offsite_building = { type = industrial_complex level = 1 } }
-	}
-	option = {
-		name = FP_germany.1.b
-		
-	}
-	
-}
-
-country_event = {
-	id = FP_germany.2
-	title = FP_germany.2.t
-	desc = FP_germany.2.d
-	picture = GFX_report_event_german_speech
-
-	is_triggered_only = yes
-
-	option = {
-		name = FP_germany.2.a
-		ai_chance = {
-			factor = 100
+		ROOT = {
+			army_experience = 20
 		}
-		ROOT = { add_ideas = german_customs_union_member }
-		hidden_effect = { remove_ideas = french_phoenix_membership }
-		set_global_flag = SWE_accepted_ger_trade
 	}
-	option = {
-		name = FP_germany.2.b
-		
+
+	option = { # Dogfight Training
+		name = germany_state.0.b
+		trigger = {
+			is_coastal = no
+		}
+		ROOT = {
+			air_experience = 20
+		}
 	}
-	
+
+	option = { # Land-Air Cooperative Training
+		name = germany_state.0.c
+		trigger = {
+			is_coastal = no
+		}
+		ROOT = {
+			army_experience = 10
+			air_experience = 10
+		}
+	}
+
+	option = { # Naval Exercise
+		name = germany_state.0.d
+		trigger = {
+			is_coastal = yes
+		}
+		ROOT = {
+			navy_experience = 20
+		}
+	}
+
+	option = { # Flight Deck Training
+		name = germany_state.0.e
+		trigger = {
+			is_coastal = yes
+		}
+		ROOT = {
+			air_experience = 15
+			navy_experience = 5
+		}
+	}
+
+	option = { # Marine Exercise
+		name = germany_state.0.f
+		trigger = {
+			is_coastal = yes
+		}
+		ROOT = {
+			navy_experience = 10
+			army_experience = 10
+		}
+	}
 }

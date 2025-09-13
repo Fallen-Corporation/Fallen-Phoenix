@@ -1,5 +1,5 @@
 GER_the_dormant_eagle = {
-	icon = GFX_idea_generic_reserve_divisions # TODO: This maybe should not be a generic gfx zro
+	icon = GFX_idea_GER_the_dormant_eagle
 
 	enable = {
 		original_tag = GER

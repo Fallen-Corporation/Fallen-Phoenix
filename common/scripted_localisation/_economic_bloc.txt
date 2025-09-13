@@ -67,7 +67,7 @@ defined_text = {
 				has_idea = german_customs_union_member
 			}
 		}
-		localization_key = GFX_idea_german_customs_union_member
+		localization_key = GFX_idea_german_customs_union
 	}
 	text = {
 		trigger = {

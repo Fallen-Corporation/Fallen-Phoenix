@@ -1,9 +1,4 @@
 spriteTypes = {	
-
-	spriteType = {
-		name = "GFX_idea_german_customs_union_member"
-		texturefile = "gfx/interface/ideas/idea_german_customs_union_member.png"
-	}
 	spriteType = {
 		name = "GFX_idea_eurasian_concord"
 		texturefile = "gfx/interface/ideas/EEC.png"

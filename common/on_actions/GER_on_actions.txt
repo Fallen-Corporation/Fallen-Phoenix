@@ -1,0 +1,51 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			GER = {
+				remove_ideas = {
+					GER_the_dormant_eagle_fake
+				}
+
+				# Death stuff, coolio
+				country_event = {
+					id = germany_death.0
+					days = 3543 # Should land on 16 Sep 1939
+				}
+			}
+		}
+	}
+
+	on_daily_GER = {
+		effect = {
+			clamp_variable = { var = InvestmentPointsGain max = 1000000 } # How the fuck would you get to this? I don't know, but I might as well clamp it
+			add_to_variable = { InvestmentPoints = InvestmentPointsGain }
+			HandleInvestmentPoints = yes
+		}
+	}
+
+	on_unit_leader_created = {
+		effect = {
+			if = {
+				limit = {
+					FROM = {
+						original_tag = GER
+					}
+				}
+				random_list = { # Is this a goofy ass way to do this? Yes. Will it stay like this? No, actually. This will be changed when Germany gets a tree. It will be part of reforming the army.
+					50 = {
+						add_unit_leader_trait = GER_national_german_army_trait
+					}
+					50 = {
+						random_list = {
+							65 = { add_unit_leader_trait = GER_royal_prussian_army_trait }
+							15 = { add_unit_leader_trait = GER_royal_austrian_army_trait }
+							10 = { add_unit_leader_trait = GER_royal_bavarian_army_trait }
+							5 = { add_unit_leader_trait = GER_royal_saxon_army_trait }
+							5 = { add_unit_leader_trait = GER_royal_wurttemberg_army_trait }
+						}
+					}
+				}
+			}
+		}
+	}
+}

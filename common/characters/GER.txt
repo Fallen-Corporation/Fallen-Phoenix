@@ -9,7 +9,7 @@ characters = {
 		}
 		country_leader = {
 			ideology = social_democrat_subtype
-			expire = "1965.1.1.1"
+			expire = "1939.9.16.1"
 			traits = { resolute_social_democrat }
 		}
 	}
@@ -23,6 +23,19 @@ characters = {
 		country_leader = {
 			ideology = authoritarian_democracy_subtype
 			expire = "1965.1.1.1"
+			traits = { }
+		}
+	}
+	GER_hans_luther = {
+		name = GER_hans_luther
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_hans_luther
+			}
+		}
+		country_leader = {
+			ideology = liberal_subtype
+			expire = "1962.5.11.1"
 			traits = { }
 		}
 	}
@@ -479,6 +492,23 @@ characters = {
 			defense_skill = 2
 			planning_skill = 2
 			logistics_skill = 2
+			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_johannes_blaskowitz = {
+		name = GER_johannes_blaskowitz
+		portraits = {
+			army = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
 			traits = { GER_royal_prussian_army_trait }
 		}
 	}
