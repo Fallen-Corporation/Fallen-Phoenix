@@ -2,6 +2,14 @@ on_actions = {
 	on_capitulation = {
 		effect = { 
 			if = {
+				######## ########     ###    ##    ##  ######  ######## 
+				##       ##     ##   ## ##   ###   ## ##    ## ##       
+				##       ##     ##  ##   ##  ####  ## ##       ##       
+				######   ########  ##     ## ## ## ## ##       ######   
+				##       ##   ##   ######### ##  #### ##       ##       
+				##       ##    ##  ##     ## ##   ### ##    ## ##       
+				##       ##     ## ##     ## ##    ##  ######  ######## 
+
 				limit = {
 					ROOT = { TAG = ITA }
 					FROM = { TAG = FRA }
@@ -309,6 +317,282 @@ on_actions = {
 					}
 				}
 			}
+			
+			
+			
+			########  ##     ##  ######   ######  ####    ###    
+			##     ## ##     ## ##    ## ##    ##  ##    ## ##   
+			##     ## ##     ## ##       ##        ##   ##   ##  
+			########  ##     ##  ######   ######   ##  ##     ## 
+			##   ##   ##     ##       ##       ##  ##  ######### 
+			##    ##  ##     ## ##    ## ##    ##  ##  ##     ## 
+			##     ##  #######   ######   ######  #### ##     ## 
+			
+			if = {
+				limit = {
+					ROOT = { TAG = UKR }
+					FROM = { TAG = SOV }
+				}
+				every_state = {
+					limit = {
+						region = 290
+						is_owned_by = UKR
+					}
+					transfer_state_to = SOV
+				}
+				UKR = {
+					set_cosmetic_tag = SOV_ukraine
+					SOV = {
+						puppet = PREV
+					}
+					every_state = {
+						limit = {
+							is_owned_by = UKR
+						}
+						set_state_controller_to = UKR
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_ukranian_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				79 = {
+					controller = { 
+						transfer_state = 78
+						transfer_state = 766
+						transfer_state = 834
+					}
+				}
+				1066 = {
+					controller = { 
+						transfer_state = 94
+						transfer_state = 1016
+					}
+				}
+			}
+			
+			
+			
+			
+			
+			if = {
+				limit = {
+					ROOT = { TAG = LIT }
+					FROM = { TAG = SOV }
+				}
+				if = {
+					limit = {
+						809 = {
+							owner = { 
+								is_in_faction_with = SOV
+							}
+						}
+					}
+					809 = { 
+						owner = {
+							every_state = {
+								limit = {
+									is_owned_by = LIT
+									not = {	
+										region = 131
+										state = 97
+										state = 784
+										state = 95
+									}
+								}
+								transfer_state_to = PREV
+								add_core_of = PREV
+							}
+						}
+					}
+					
+				}
+				else = {
+					809 = { 
+						owner = {
+							every_state = {
+								limit = {
+									is_owned_by = LIT
+									not = {
+										region = 131
+										state = 97
+										state = 784
+										state = 95
+									}
+								}
+								set_state_owner_to = PREV
+							}
+						}
+					}
+				}
+				SOV = {
+					every_state = {
+						limit = {
+							is_owned_by = LIT
+							OR = {
+								region = 131
+								state = 97
+								state = 784
+								state = 95
+							}
+						}
+						transfer_state_to = PREV
+					}
+				}
+			}
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			if = {
+				limit = {
+					ROOT = { TAG = LAT }
+					FROM = { TAG = SOV }
+				}
+				
+				if = {
+					limit = {
+						13 = {
+							owner = { 
+								is_in_faction_with = SOV
+							}
+						}
+					}
+					13 = { 
+						owner = {
+							every_state = {
+								limit = {
+									is_owned_by = LAT
+								}
+								set_state_controller_to = PREV
+								add_core_of = PREV
+							}
+						}
+					}
+					
+				}
+				else = {
+					13 = { 
+						owner = {
+							every_state = {
+								limit = {
+									is_owned_by = LAT
+								}
+								set_state_owner_to = PREV
+							}
+						}
+					}
+				}
+				SOV = {
+					transfer_state = 810
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { TAG = FIN }
+					FROM = { TAG = SOV }
+				}
+				
+				create_dynamic_country = {
+					original_tag = EST
+					copy_tag = EST
+					every_state = {
+						limit = {
+							or = {
+								region = 37
+								state = 1063
+							}
+							is_owned_by = FIN
+							NOT = {
+								state = 813
+								state = 810
+								state = 784
+								state = 95
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_cosmetic_tag = SOV_baltic
+					SOV = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_baltic_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				FIN = {
+					set_cosmetic_tag = SOV_finland
+					transfer_state = 148
+					SOV = {
+						transfer_state = 146
+						transfer_state = 1006
+						transfer_state = 147
+						transfer_state = 928
+						transfer_state = 813
+						puppet = PREV
+					}
+					every_state = {
+						limit = {
+							is_owned_by = FIN
+						}
+						set_state_controller_to = FIN
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_finnish_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+			}
+			
+			
+			
+			
 			else = {
 			
 			}

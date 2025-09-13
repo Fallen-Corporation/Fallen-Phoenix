@@ -192,8 +192,8 @@ ENG = {
 	color_ui = rgb { 148 29 18 }
 }
 SOV = {
-	color = rgb { 88 147 105 }
-	color_ui = rgb { 88 147 105 }
+	color = rgb { 39 102 57 }
+	color_ui = rgb { 39 102 57 }
 }
 SWE = {
 	color = rgb { 36 132 247 }

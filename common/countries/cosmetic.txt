@@ -14,6 +14,18 @@ FRA_padania = {
 	color = rgb { 11 11 102 }
 	color_ui = rgb { 11 11 102 }
 }
+SOV_baltic = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
+SOV_ukraine = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
+SOV_finland = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
 Communist_Philippines = {
 	color = rgb { 166 65 98 }
 	color_ui = rgb { 166 65 98 }
@@ -185,8 +197,8 @@ PER_OMN = {
 	color_ui = rgb { 0 84 18 }
 }
 SOV_OKR = {
-	color = rgb { 0 60 22 }
-	color_ui = rgb { 0 60 22 }
+	color = rgb { 0 99 36 }
+	color_ui = rgb { 0 99 36 }
 }
 YUG_COM = {
 	color = rgb { 150 35 0 }
