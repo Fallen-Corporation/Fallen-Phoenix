@@ -12,7 +12,7 @@ on_actions = {
 
 				limit = {
 					ROOT = { TAG = ITA }
-					FROM = { TAG = FRA }
+					FROM = { is_in_faction_with = FRA }
 				}
 				every_country = {
 					limit = {
@@ -155,7 +155,7 @@ on_actions = {
 						ROOT = { TAG = RSP }
 						ROOT = { TAG = FSP }
 					}
-					FROM = { TAG = FRA }
+					FROM = { is_in_faction_with = FRA }
 				}
 				every_country = {
 					limit = {
@@ -235,7 +235,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = POR }
-					FROM = { TAG = FRA }
+					FROM = { is_in_faction_with = FRA }
 				}
 				every_country = {
 					limit = {
@@ -344,7 +344,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = HOL }
-					FROM = { TAG = FRA }
+					FROM = { is_in_faction_with = FRA }
 				}
 				HOL = {
 					set_cosmetic_tag = FRA_holland
@@ -420,7 +420,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = SWI }
-					FROM = { TAG = FRA }
+					FROM = { is_in_faction_with = FRA }
 				}
 				SWI = {
 					set_cosmetic_tag = FRA_switzerland
@@ -486,7 +486,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = POL }
-					FROM = { TAG = SOV }
+					FROM = { is_in_faction_with = SOV }
 				}
 				POL = {
 					set_cosmetic_tag = SOV_poland
@@ -582,7 +582,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = UKR }
-					FROM = { TAG = SOV }
+					FROM = { is_in_faction_with = SOV }
 				}
 				every_state = {
 					limit = {
@@ -640,7 +640,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = LIT }
-					FROM = { TAG = SOV }
+					FROM = { is_in_faction_with = SOV }
 				}
 				if = {
 					limit = {
@@ -707,7 +707,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = LAT }
-					FROM = { TAG = SOV }
+					FROM = { is_in_faction_with = SOV }
 				}
 				
 				if = {
@@ -751,7 +751,7 @@ on_actions = {
 			if = {
 				limit = {
 					ROOT = { TAG = FIN }
-					FROM = { TAG = SOV }
+					FROM = { is_in_faction_with = SOV }
 				}
 				
 				create_dynamic_country = {
@@ -920,8 +920,8 @@ on_actions = {
 					
 					FROM = {
 						or = {
-							TAG = FRA
-							TAG = SOV
+							is_in_faction_with = FRA
+							is_in_faction_with = SOV
 						}						
 					}
 				}
