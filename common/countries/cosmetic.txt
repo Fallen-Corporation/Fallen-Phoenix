@@ -10,6 +10,42 @@ FRA_portugal = {
 	color = rgb { 11 11 102 }
 	color_ui = rgb { 11 11 102 }
 }
+FRA_switzerland = {
+	color = rgb { 11 11 102 }
+	color_ui = rgb { 11 11 102 }
+}
+FRA_holland = {
+	color = rgb { 11 11 102 }
+	color_ui = rgb { 11 11 102 }
+}
+FRA_essen_garrsion = {
+	color = rgb { 11 11 102 }
+	color_ui = rgb { 11 11 102 }
+}
+FRA_stuttgart_garrsion = {
+	color = rgb { 11 11 102 }
+	color_ui = rgb { 11 11 102 }
+}
+FRA_frankfurt_garrsion = {
+	color = rgb { 11 11 102 }
+	color_ui = rgb { 11 11 102 }
+}
+SOV_east_germany = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
+SOV_austria = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
+SOV_czechia = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
+SOV_denmark = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
 FRA_padania = {
 	color = rgb { 11 11 102 }
 	color_ui = rgb { 11 11 102 }
@@ -19,6 +55,14 @@ SOV_baltic = {
 	color_ui = rgb { 20 100 45 }
 }
 SOV_ukraine = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
+SOV_galicia = {
+	color = rgb { 20 100 45 }
+	color_ui = rgb { 20 100 45 }
+}
+SOV_poland = {
 	color = rgb { 20 100 45 }
 	color_ui = rgb { 20 100 45 }
 }

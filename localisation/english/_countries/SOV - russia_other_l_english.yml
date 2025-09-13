@@ -9,12 +9,44 @@
  SOV_finland_ADJ:0 "Finnish Occupation Zone"
  SOV_finnish_military_occupation:0 "Finnish Occupation Zone"
  
- SOV_ukraine:0 "Provisional Integrational Government of Lower Ukraine"
- SOV_ukraine_DEF:0 "Provisional Integrational Government of Lower Ukraine"
- SOV_ukraine_ADJ:0 "Provisional Integrational Government of Lower Ukraine"
- SOV_ukranian_military_occupation:0 "Provisional Integrational Government of Lower Ukraine"
+ SOV_ukraine:0 "Little Russian Pacification Authority"
+ SOV_ukraine_DEF:0 "Little Russian Pacification Authority"
+ SOV_ukraine_ADJ:0 "Little Russian Pacification Authority"
+ SOV_ukranian_military_occupation:0 "Little Russian Pacification Authority"
  
- SOV_baltic:0 "Baltic Integration Autority"
- SOV_baltic_DEF:0 "Baltic Integration Autority"
- SOV_baltic_ADJ:0 "Baltic Integration Autority"
- SOV_baltic_military_occupation:0 "Baltic Integration Autority"
+ SOV_baltic:0 "Provisional Military Government of the Baltics"
+ SOV_baltic_DEF:0 "Provisional Military Government of the Baltics"
+ SOV_baltic_ADJ:0 "Provisional Military Government of the Baltics"
+ SOV_baltic_military_occupation:0 "Provisional Military Government of the Baltics"
+ 
+ SOV_galicia:0 "Provisional Military-Civilian Government of Galicia"
+ SOV_galicia_DEF:0 "Provisional Military-Civilian Government of Galicia"
+ SOV_galicia_ADJ:0 "Provisional Military-Civilian Government of Galicia"
+ SOV_galicia_military_occupation:0 "Provisional Military-Civilian Government of Galicia"
+ 
+ SOV_poland:0 "Reborn State of Greater Poland"
+ SOV_poland_DEF:0 "Reborn State of Greater Poland"
+ SOV_poland_ADJ:0 "Reborn State of Greater Poland"
+ SOV_poland_military_occupation:0 "Reborn State of Greater Poland"
+ 
+ SOV_denmark:0 "Liberated Government of Denmark"
+ SOV_denmark_DEF:0 "Liberated Government of Denmark"
+ SOV_denmark_ADJ:0 "Liberated Government of Denmark"
+ SOV_danish_military_occupation:0 "Liberated Government of Denmark"
+ 
+ SOV_czechia:0 "Supreme Authority of Brno"
+ SOV_czechia_DEF:0 "Supreme Authority of Brno"
+ SOV_czechia_ADJ:0 "Supreme Authority of Brno"
+ SOV_czech_military_occupation:0 "Supreme Authority of Brno"
+ 
+ SOV_austria:0 "Austrian-Bavarian Military District"
+ SOV_austria_DEF:0 "Austrian-Bavarian Military District"
+ SOV_austria_ADJ:0 "Austrian-Bavarian Military District"
+ SOV_austrian_military_occupation:0 "Austrian-Bavarian Military District"
+ 
+ SOV_east_germany:0 "Garrison of Berlin-Hamburg"
+ SOV_east_germany_DEF:0 "Garrison of Berlin-Hamburg"
+ SOV_east_germany_ADJ:0 "Garrison of Berlin-Hamburg"
+ SOV_east_german_military_occupation:0 "Garrison of Berlin-Hamburg"
+ 
+ 

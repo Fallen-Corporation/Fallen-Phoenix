@@ -293,69 +293,6 @@ on_actions = {
 					}
 				}
 			}
-
-			if = {
-				limit = {
-					FROM = {
-						original_tag = GER
-						OR = {
-							MIT = { is_puppet_of = PREV }
-							OST = { is_puppet_of = PREV }
-							WGA = { is_puppet_of = PREV }
-							SGA = { is_puppet_of = PREV }
-						}
-					}
-					NOT = { has_global_flag = GERMAN_AFRIKA_LEFT_FUNNY_MOMENTS }
-				}
-				MIT = {
-					if = {
-						limit = { is_puppet_of = GER }
-						every_owned_state = {
-							limit = {
-								is_controlled_by_ROOT_or_ally = yes
-							}
-							transfer_state_to = controller
-						}
-					}
-				}
-				OST = {
-					if = {
-						limit = { is_puppet_of = GER }
-						every_owned_state = {
-							limit = {
-								is_controlled_by_ROOT_or_ally = yes
-							}
-							transfer_state_to = controller
-						}
-					}
-				}
-				WGA = {
-					if = {
-						limit = { is_puppet_of = GER }
-						every_owned_state = {
-							limit = {
-								is_controlled_by_ROOT_or_ally = yes
-							}
-							transfer_state_to = controller
-						}
-					}
-				}
-				SGA = {
-					if = {
-						limit = { is_puppet_of = GER }
-						every_owned_state = {
-							limit = {
-								is_controlled_by_ROOT_or_ally = yes
-							}
-							transfer_state_to = controller
-						}
-					}
-				}
-				set_global_flag = GERMAN_AFRIKA_LEFT_FUNNY_MOMENTS
-				ROOT = {
-					country_event = afrika_events.1
-				}
-			}
 		}
 	}
 

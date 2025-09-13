@@ -48,12 +48,22 @@ on_actions = {
 				create_dynamic_country = {
 					original_tag = ITA
 					copy_tag = ITA
-					transfer_state = 158
-					transfer_state = 159
-					transfer_state = 161
-					transfer_state = 162
-					transfer_state = 1034
-					transfer_state = 160
+					every_state = {
+						limit = {
+							or = { 
+								state = 158
+								state = 159
+								state = 161
+								state = 162
+								state = 1034
+								state = 160
+								region = 21
+							}
+							is_owned_by = ITA
+						}
+						transfer_state_to = PREV
+					}
+					set_capital = {state = 159 }
 					set_cosmetic_tag = FRA_padania
 					every_state = {
 						limit = {
@@ -64,9 +74,21 @@ on_actions = {
 								state = 162
 								state = 1034
 								state = 160
+								region = 21
 							}	
 						}
 						remove_core_of = PREV
+					}
+					105 = {
+						owner = { 
+							every_state = {
+								limit = {
+									region = 292
+									is_owned_by = ITA
+								}
+								transfer_state_to = PREV
+							}
+						}
 					}
 					FRA = {
 						set_autonomy = {
@@ -185,6 +207,7 @@ on_actions = {
 						}
 						transfer_state_to = PREV
 					}
+					set_capital = {state = 41 }
 					set_cosmetic_tag = FRA_spain
 					FRA = {
 						set_autonomy = {
@@ -318,6 +341,138 @@ on_actions = {
 				}
 			}
 			
+			if = {
+				limit = {
+					ROOT = { TAG = HOL }
+					FROM = { TAG = FRA }
+				}
+				HOL = {
+					set_cosmetic_tag = FRA_holland
+					FRA = {
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_french_military_occupation
+						}
+						transfer_state = 6
+						transfer_state = 35
+						transfer_state = 970
+					}
+					if = {
+						limit = {
+							968 = {
+								owner = { 
+									is_in_faction_with = FRA
+								}
+							}
+						}
+						968 = { 
+							owner = {
+								309 = {
+									set_state_controller_to = PREV
+									transfer_state_to = PREV
+									add_core_of = PREV
+								}
+								687 = {
+									set_state_controller_to = PREV
+									transfer_state_to = PREV
+									add_core_of = PREV
+								}
+							}
+						}
+						
+					}
+					else = {
+						FRA = {
+							309 = {
+								set_state_controller_to = PREV
+								transfer_state_to = PREV
+							}
+							687 = {
+								set_state_controller_to = PREV
+								transfer_state_to = PREV
+							}
+						}
+					}
+					every_state = {
+						limit = {
+							is_owned_by = HOL
+						}
+						set_state_controller_to = HOL
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = FRA_military_occupation_hol
+						picture = gfx/leaders/FRA/FRA_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+			}
+			
+			if = {
+				limit = {
+					ROOT = { TAG = SWI }
+					FROM = { TAG = FRA }
+				}
+				SWI = {
+					set_cosmetic_tag = FRA_switzerland
+					FRA = {
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_french_military_occupation
+						}
+						transfer_state = 845
+					}
+					if = {
+						limit = {
+							159 = {
+								owner = { 
+									is_in_faction_with = FRA
+								}
+							}
+						}
+						159 = { 
+							owner = {
+								846 = {
+									set_state_controller_to = PREV
+									transfer_state_to = PREV
+									add_core_of = PREV
+								}
+							}
+						}
+						
+					}
+					every_state = {
+						limit = {
+							is_owned_by = SWI
+						}
+						set_state_controller_to = SWI
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = FRA_military_occupation_swi
+						picture = gfx/leaders/FRA/FRA_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+			}
 			
 			
 			########  ##     ##  ######   ######  ####    ###    
@@ -327,6 +482,102 @@ on_actions = {
 			##   ##   ##     ##       ##       ##  ##  ######### 
 			##    ##  ##     ## ##    ## ##    ##  ##  ##     ## 
 			##     ##  #######   ######   ######  #### ##     ## 
+			
+			if = {
+				limit = {
+					ROOT = { TAG = POL }
+					FROM = { TAG = SOV }
+				}
+				POL = {
+					set_cosmetic_tag = SOV_poland
+					SOV = {
+						puppet = PREV
+					}
+					every_state = {
+						limit = {
+							is_owned_by = POL
+						}
+						set_state_controller_to = POL
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_poland_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				create_dynamic_country = {
+					original_tag = POL
+					copy_tag = POL
+					every_state = {
+						limit = {
+							or = {
+								state = 89
+								state = 990
+								state = 91
+								state = 991
+								state = 992
+								state = 993
+								state = 994
+								state = 88
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					every_state = {
+						limit = {
+							not = {
+								state = 89
+								state = 990
+								state = 91
+								state = 991
+								state = 992
+								state = 993
+								state = 994
+								state = 88
+							}
+						}
+						remove_core_of = PREV
+					}
+					set_cosmetic_tag = SOV_galicia
+					SOV = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_galicia_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				79 = {
+					controller = { 
+						transfer_state = 80
+						transfer_state = 995
+					}
+				}
+			}
+			
+			
 			
 			if = {
 				limit = {
@@ -411,6 +662,7 @@ on_actions = {
 										state = 95
 									}
 								}
+								set_state_controller_to = PREV
 								transfer_state_to = PREV
 								add_core_of = PREV
 							}
@@ -452,20 +704,6 @@ on_actions = {
 				}
 			}
 			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
 			if = {
 				limit = {
 					ROOT = { TAG = LAT }
@@ -487,6 +725,7 @@ on_actions = {
 									is_owned_by = LAT
 								}
 								set_state_controller_to = PREV
+								transfer_state_to = PREV
 								add_core_of = PREV
 							}
 						}
@@ -591,6 +830,524 @@ on_actions = {
 			}
 			
 			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			if = {
+				limit = {
+					ROOT = {
+						TAG = GER 
+						has_war_with = FRA
+						has_war_with = SOV
+						
+						OR = {
+							MIT = { is_puppet_of = PREV }
+							OST = { is_puppet_of = PREV }
+							WGA = { is_puppet_of = PREV }
+							SGA = { is_puppet_of = PREV }
+						}
+					}
+					FROM = {
+						or = {
+							TAG = FRA
+							TAG = SOV
+						}						
+					}
+					NOT = { has_global_flag = GERMAN_AFRIKA_LEFT_FUNNY_MOMENTS }
+				}
+				MIT = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				OST = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				WGA = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				SGA = {
+					if = {
+						limit = { is_puppet_of = GER }
+						every_owned_state = {
+							limit = {
+								is_controlled_by_ROOT_or_ally = yes
+							}
+							transfer_state_to = controller
+						}
+					}
+				}
+				set_global_flag = GERMAN_AFRIKA_LEFT_FUNNY_MOMENTS
+				ROOT = {
+					country_event = afrika_events.1
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { 
+						TAG = GER 
+						has_war_with = FRA
+						has_war_with = SOV
+					}
+					
+					FROM = {
+						or = {
+							TAG = FRA
+							TAG = SOV
+						}						
+					}
+				}
+				FRA = { 
+					transfer_state = 1052
+					transfer_state = 1049
+					transfer_state = 1053
+					transfer_state = 543
+					transfer_state = 1051
+					transfer_state = 1050
+					transfer_state = 1048
+					transfer_state = 708
+					transfer_state = 1077
+					transfer_state = 1076
+					transfer_state = 1206
+					transfer_state = 8
+					transfer_state = 28
+					transfer_state = 42
+					transfer_state = 51
+					transfer_state = 971
+				}
+				778 = {
+					owner = { 
+						transfer_state = 777
+						transfer_state = 776
+					}
+				}
+				160 = {
+					owner = { 
+						transfer_state = 850
+						transfer_state = 39
+						add_state_core = 850
+						add_state_core = 39
+					}
+				}
+				1056 = {
+					owner = { 
+						transfer_state = 852
+						transfer_state = 853
+						transfer_state = 736
+						transfer_state = 102
+					}
+				}
+				create_dynamic_country = {
+					original_tag = GER
+					copy_tag = GER
+					every_state = {
+						limit = {
+							or = {
+								state = 65
+								state = 64
+								state = 62
+								state = 61
+								state = 58
+								state = 909
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_capital = {state = 64 }
+					every_state = {
+						limit = {
+							not = {
+								state = 65
+								state = 64
+								state = 62
+								state = 61
+								state = 58
+								state = 909
+							}
+						}
+						remove_core_of = PREV
+						remove_claim_by = PREV
+					}
+					set_cosmetic_tag = SOV_east_germany
+					SOV = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_east_german_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				create_dynamic_country = {
+					original_tag = AUS
+					copy_tag = AUS
+					every_state = {
+						limit = {
+							or = {
+								state = 1035
+								state = 152
+								state = 4
+								state = 1106
+								state = 53
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_capital = {state = 4 }
+					every_state = {
+						limit = {
+							not = {
+								state = 1035
+								state = 152
+								state = 4
+								state = 1106
+								state = 53
+							}
+						}
+						remove_core_of = PREV
+						remove_claim_by = PREV
+					}
+					set_cosmetic_tag = SOV_austria
+					SOV = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_austrian_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				create_dynamic_country = {
+					original_tag = CZE
+					copy_tag = CZE
+					every_state = {
+						limit = {
+							or = {
+								state = 9
+								state = 75
+								state = 74
+								state = 69
+								state = 72
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_capital = {state = 75 }
+					every_state = {
+						limit = {
+							not = {
+								state = 9
+								state = 75
+								state = 74
+								state = 69
+								state = 72
+							}
+						}
+						remove_core_of = PREV
+						remove_claim_by = PREV
+					}
+					set_cosmetic_tag = SOV_czechia
+					SOV = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_czech_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				DEN = {
+					set_cosmetic_tag = SOV_denmark
+					transfer_state = 912
+					add_state_core = 912
+					SOV = {
+						puppet = PREV
+					}
+					every_state = {
+						limit = {
+							is_owned_by = DEN
+						}
+						set_state_controller_to = DEN
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_danish_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				create_dynamic_country = {
+					original_tag = GER
+					copy_tag = GER
+					every_state = {
+						limit = {
+							or = {
+								state = 1031
+								state = 57
+								state = 56
+								state = 59
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_capital = {state = 1031 }
+					every_state = {
+						limit = {
+							not = {
+								state = 1031
+								state = 57
+								state = 56
+								state = 59
+							}
+						}
+						remove_core_of = PREV
+						remove_claim_by = PREV
+					}
+					set_cosmetic_tag = FRA_essen_garrsion
+					FRA = {
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_french_military_occupation
+						}
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = FRA_military_occupation_essen
+						picture = gfx/leaders/FRA/FRA_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				create_dynamic_country = {
+					original_tag = AUS
+					copy_tag = AUS
+					every_state = {
+						limit = {
+							or = {
+								state = 1033
+								state = 50
+								state = 52
+								state = 153
+								state = 848
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_capital = {state = 50 }
+					every_state = {
+						limit = {
+							not = {
+								state = 1033
+								state = 50
+								state = 52
+								state = 153
+								state = 848
+							}
+						}
+						remove_core_of = PREV
+						remove_claim_by = PREV
+					}
+					set_cosmetic_tag = FRA_stuttgart_garrsion
+					FRA = {
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_french_military_occupation
+						}
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = FRA_military_occupation_stuttgart
+						picture = gfx/leaders/FRA/FRA_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				create_dynamic_country = {
+					original_tag = CZE
+					copy_tag = CZE
+					every_state = {
+						limit = {
+							or = {
+								state = 1036
+								state = 54
+								state = 55
+								state = 60
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_capital = {state = 1036 }
+					every_state = {
+						limit = {
+							not = {
+								state = 1036
+								state = 54
+								state = 55
+								state = 60
+							}
+						}
+						remove_core_of = PREV
+						remove_claim_by = PREV
+					}
+					set_cosmetic_tag = FRA_frankfurt_garrsion
+					FRA = {
+						set_autonomy = {
+							target = PREV
+							autonomous_state = autonomy_french_military_occupation
+						}
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = FRA_military_occupation_frankfurt
+						picture = gfx/leaders/FRA/FRA_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				every_state = {
+					limit = {
+						or = {
+							region = 38
+							region = 39
+						}
+						is_owned_by = GER
+					}
+					transfer_state_to = POL
+				}
+				994 = {
+					owner = { 
+						transfer_state = 1059
+					}
+				}
+				FRA = {
+					annex_country = {
+						target = GER
+						transfer_troops = no
+					}
+				}	
+				GER = {
+					dismantle_faction = yes
+				}
+				GPI = {
+					create_faction = GPI_asia_faction
+					add_to_faction = INS 
+				}
+				every_country = {
+					limit = {
+						has_war_with = GPI
+					}
+					white_peace = GPI
+				}
+				every_country = {
+					limit = {
+						has_war_with = INS
+					}
+					white_peace = INS
+				}
+				FRA = {
+					white_peace = GER
+				}
+				SOV = {
+					white_peace = GER
+				}
+			}
 			
 			
 			else = {

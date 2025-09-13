@@ -3556,10 +3556,22 @@
 				id = GER
 				value = 1000
 			}
+			SOV = {
+				add_ai_strategy = {
+					type = prepare_for_war
+					id = GER
+					value = 1000
+				}
+			}
 			GER = {
 				add_ai_strategy = {
 					type = prepare_for_war
 					id = FRA
+					value = 1000
+				}
+				add_ai_strategy = {
+					type = prepare_for_war
+					id = SOV
 					value = 1000
 				}
 			}
@@ -3584,6 +3596,42 @@
 			declare_war_on = {
 				target = GER
 				type = annex_everything
+			}
+			declare_war_on = {
+				target = HOL
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = BEL
+				type = annex_everything
+			}
+			SOV = {
+				declare_war_on = {
+					target = FIN
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = LAT
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = LIT
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = UKR
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = POL
+					type = annex_everything
+				}
+			}
+			ENG = {
+				declare_war_on = {
+					target = FRA
+					type = annex_everything
+				}
 			}
 		}
 	}

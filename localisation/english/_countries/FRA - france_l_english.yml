@@ -534,18 +534,42 @@
 ##    ## ##     ## ##         ##     ##    ##     ## ##       ##     ##    ##     ##  ##     ## ##   ###          ##        ##     ## ##        ##        ##          ##    ##    ## 
  ######  ##     ## ##        ####    ##     #######  ######## ##     ##    ##    ####  #######  ##    ##          ##         #######  ##        ##        ########    ##     ######  
 
- FRA_padania:0 "Padanian Occupation Zone"
- FRA_padania_DEF:0 "Padanian Occupation Zone"
- FRA_padania_ADJ:0 "Padanian Occupation Zone"
+ FRA_padania:0 "Padanian Pacification Zone"
+ FRA_padania_DEF:0 "Padanian Pacification Zone"
+ FRA_padania_ADJ:0 "Padanian Pacification Zone"
  FRA_military_occupation_ita:0 "Armée du Troisième Empire"
 
-
- FRA_spain:0 "Iberian Occupation Zone"
- FRA_spain_DEF:0 "Iberian Occupation Zone"
- FRA_spain_ADJ:0 "Iberian Occupation Zone"
+ FRA_spain:0 "Iberian Military Authority"
+ FRA_spain_DEF:0 "Iberian Military Authority"
+ FRA_spain_ADJ:0 "Iberian Military Authority"
  FRA_military_occupation_ksp:0 "Armée du Troisième Empire"
 
  FRA_portugal:0 "Portuguese Occupation Zone"
  FRA_portugal_DEF:0 "Portuguese Occupation Zone"
  FRA_portugal_ADJ:0 "Portuguese Occupation Zone"
  FRA_military_occupation_por:0 "Armée du Troisième Empire"
+ 
+ FRA_holland:0 "Provisional Batavian Military Governament"
+ FRA_holland_DEF:0 "Provisional Batavian Military Governament"
+ FRA_holland_ADJ:0 "Provisional Batavian Military Governament"
+ FRA_military_occupation_hol:0 "Armée du Troisième Empire"
+ 
+ FRA_switzerland:0 "Helvetian Provisional Military Authority"
+ FRA_switzerland_DEF:0 "Helvetian Provisional Military Authority"
+ FRA_switzerland_ADJ:0 "Helvetian Provisional Military Authority"
+ FRA_military_occupation_swi:0 "Armée du Troisième Empire"
+ 
+ FRA_essen_garrsion:0 "Military Government of Essen-Cologne"
+ FRA_essen_garrsion_DEF:0 "Military Government of Essen-Cologne"
+ FRA_essen_garrsion_ADJ:0 "Military Government of Essen-Cologne"
+ FRA_military_occupation_essen:0 "Armée du Troisième Empire"
+ 
+ FRA_stuttgart_garrsion:0 "Stuttgart National Bulwark"
+ FRA_stuttgart_garrsion_DEF:0 "Stuttgart National Bulwark"
+ FRA_stuttgart_garrsion_ADJ:0 "Stuttgart National Bulwark"
+ FRA_military_occupation_stuttgart:0 "Armée du Troisième Empire"
+ 
+ FRA_frankfurt_garrsion:0 "Frankfurt Commite for Rebuilding"
+ FRA_frankfurt_garrsion_DEF:0 "Frankfurt Commite for Rebuilding"
+ FRA_frankfurt_garrsion_ADJ:0 "Frankfurt Commite for Rebuilding"
+ FRA_military_occupation_frankfurt:0 "Armée du Troisième Empire"
