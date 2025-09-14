@@ -516,7 +516,7 @@ technologies = {
 	}
 	
 	arms_factory_improvements = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 
 		allow_branch = {
 			NOT = { has_dlc = "Death or Dishonor" }
@@ -531,7 +531,7 @@ technologies = {
 		}
 	}
 	dod_arms_factory_improvements = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 		equipment_conversion_speed = 0.4
 
 		allow_branch = {
@@ -662,7 +662,7 @@ technologies = {
 	}
 
 	arms_factory_improvements2 = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 
 		allow_branch = {
 			not = { has_dlc = "Death or Dishonor" }
@@ -677,7 +677,7 @@ technologies = {
 		}
 	}
 	dod_arms_factory_improvements2 = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 		equipment_conversion_speed = 0.4
 
 		allow_branch = {
@@ -818,7 +818,7 @@ technologies = {
 	}
 
 	arms_factory_improvements3 = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 
 		research_cost = 0.3
 		start_year = 1939
@@ -833,7 +833,7 @@ technologies = {
 		}
 	}
 	dod_arms_factory_improvements3 = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 		equipment_conversion_speed = 0.4
 
 		allow_branch = {
@@ -969,7 +969,7 @@ technologies = {
 	}
 
 	arms_factory_improvements4 = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 
 		research_cost = 0.3
 		start_year = 1943
@@ -984,7 +984,7 @@ technologies = {
 		}
 	}
 	dod_arms_factory_improvements4 = {
-		industrial_capacity_factory = 0,05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
+		industrial_capacity_factory = 0.05 # Todo: make this do something with a hidden idea with equipment_bonus after the other techs are done
 		equipment_conversion_speed = 0.4
 
 		allow_branch = {
@@ -2427,6 +2427,18 @@ technologies = {
 			leads_to_tech = construction3 
 			research_cost_coeff = 1
 		}
+		path = {
+			leads_to_tech = excavation2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil2
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber2
+			research_cost_coeff = 1
+		}
 		
 		research_cost = 2
 		start_year = 1931
@@ -2448,6 +2460,31 @@ technologies = {
 				factor = 10
 				date > "1931.1.1"
 			}			
+		}
+	}
+
+	excavation2 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 3 }
+		}
+	}
+	synthetic_oil2 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 3 }
+		}
+	}
+	synthetic_rubber2 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 3 }
 		}
 	}
 
@@ -2506,8 +2543,21 @@ technologies = {
 	construction3 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+
 		path = {
 			leads_to_tech = construction4 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil3
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber3
 			research_cost_coeff = 1
 		}
 		
@@ -2541,6 +2591,31 @@ technologies = {
 				factor = 3
 				date > "1934.1.1"
 			}
+		}
+	}
+
+	excavation3 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 5 }
+		}
+	}
+	synthetic_oil3 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 5 }
+		}
+	}
+	synthetic_rubber3 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 5 }
 		}
 	}
 
@@ -2599,16 +2674,21 @@ technologies = {
 	construction4 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
-
-		on_research_complete = {
-			custom_effect_tooltip = {
-				localization_key = SP_UNLOCK_PROJECT
-				PROJECT = sp_commercial_nuclear_reactor	
-			}
-		}
 		
 		path = {
 			leads_to_tech = construction5 
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation4
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil4
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber4
 			research_cost_coeff = 1
 		}
 		
@@ -2632,6 +2712,31 @@ technologies = {
 				factor = 10
 				date > "1935.1.1"
 			}
+		}
+	}
+
+	excavation4 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 7 }
+		}
+	}
+	synthetic_oil4 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 7 }
+		}
+	}
+	synthetic_rubber4 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 7 }
 		}
 	}
 
@@ -2694,6 +2799,18 @@ technologies = {
 			leads_to_tech = construction6
 			research_cost_coeff = 1
 		}
+		path = {
+			leads_to_tech = excavation5
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil5
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber5
+			research_cost_coeff = 1
+		}
 
 		
 		research_cost = 2
@@ -2716,6 +2833,31 @@ technologies = {
 				factor = 10
 				date > "1937.1.1"
 			}
+		}
+	}
+
+	excavation5 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 9 }
+		}
+	}
+	synthetic_oil5 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 9 }
+		}
+	}
+	synthetic_rubber5 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 9 }
 		}
 	}
 
@@ -2779,6 +2921,18 @@ technologies = {
 			leads_to_tech = construction7
 			research_cost_coeff = 1
 		}
+		path = {
+			leads_to_tech = excavation6
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil6
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber6
+			research_cost_coeff = 1
+		}
 		
 		research_cost = 2
 		start_year = 1939
@@ -2803,12 +2957,49 @@ technologies = {
 		}
 	}
 
+	excavation6 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 11 }
+		}
+	}
+	synthetic_oil6 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 11 }
+		}
+	}
+	synthetic_rubber6 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 11 }
+		}
+	}
+
 	construction7 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 		
 		path = {
 			leads_to_tech = construction8
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation7
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil7
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber7
 			research_cost_coeff = 1
 		}
 		
@@ -2835,12 +3026,49 @@ technologies = {
 		}
 	}
 
+	excavation7 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 13 }
+		}
+	}
+	synthetic_oil7 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 13 }
+		}
+	}
+	synthetic_rubber7 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 13 }
+		}
+	}
+
 	construction8 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 		
 		path = {
 			leads_to_tech = construction9
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = excavation8
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil8
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber8
 			research_cost_coeff = 1
 		}
 		
@@ -2867,9 +3095,47 @@ technologies = {
 		}
 	}
 
+	excavation8 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 15 }
+		}
+	}
+	synthetic_oil8 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 15 }
+		}
+	}
+	synthetic_rubber8 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 15 }
+		}
+	}
+
 	construction9 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+
+		path = {
+			leads_to_tech = excavation9
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_oil9
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = synthetic_rubber9
+			research_cost_coeff = 1
+		}
 		
 		research_cost = 2
 		start_year = 1945
@@ -2891,6 +3157,31 @@ technologies = {
 				factor = 10
 				date > "1945.1.1"
 			}
+		}
+	}
+
+	excavation9 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 1 y = 17 }
+		}
+	}
+	synthetic_oil9 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 2 y = 17 }
+		}
+	}
+	synthetic_rubber9 = {
+		research_cost = 0.4
+
+		folder = {
+			name = industry_folder
+			position = { x = 3 y = 17 }
 		}
 	}
 }

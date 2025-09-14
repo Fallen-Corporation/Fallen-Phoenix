@@ -3263,10 +3263,16 @@ guiTypes = {
 					}
 				}
 			}
+			
+			iconType = {
+				name = "cd_industry_xor_line"
+				position = { x = 883 y = 206 }
+				spriteType = "GFX_mutually_exclusive_dashed_line"
+			}
 
 			instantTextBoxType = {
 				name = "industry_subtitle"
-				position = { x = 752 y = 115 }
+				position = { x = 892 y = 115 }
 				textureFile = ""
 				font = "hoi_22tech"
 				borderSize = {x = 0 y = 4}
@@ -3279,7 +3285,7 @@ guiTypes = {
 
 			instantTextBoxType = {
 				name = "industry_subtitle_production"
-				position = { x = 260 y = 115  }
+				position = { x = 192 y = 115  }
 				textureFile = ""
 				font = "hoi_22tech"
 				borderSize = {x = 0 y = 4}
@@ -3292,7 +3298,7 @@ guiTypes = {
 
 			instantTextBoxType = {
 				name = "industry_subtitle_construction"
-				position = { x = 471 y = 115  }
+				position = { x = 478 y = 115  }
 				textureFile = ""
 				font = "hoi_22tech"
 				borderSize = {x = 0 y = 4}
@@ -3347,7 +3353,7 @@ guiTypes = {
 				name = "cd_industry_xor"
 				position = { x = 962 y = 182 } # x = x of centralized_industry_tree + 148
 				size = { width = 60 height = 60 }
-				
+
 				iconType = {
 					name = "cd_industry_xor_left"
 					position = { x = 0 y = 0 }

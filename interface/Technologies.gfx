@@ -1999,12 +1999,12 @@ spriteTypes = {
 	}
 	
 	SpriteType = {
-		name = "GFX_basic_machine_tools_medium"
+		name = "GFX_gw_machine_tooling_medium"
 		texturefile = "gfx/interface/technologies/basic_machine_tools.dds"
 	}	
 	
 	SpriteType = {
-		name = "GFX_improved_machine_tools_medium"
+		name = "GFX_basic_machine_tooling_medium"
 		texturefile = "gfx/interface/technologies/improved_machine_tools.dds"
 	}
 
@@ -2014,17 +2014,17 @@ spriteTypes = {
 	}
 
 	SpriteType = {
-		name = "GFX_assembly_line_production_medium"
+		name = "GFX_innovative_factories_medium"
 		texturefile = "gfx/interface/technologies/assembly_line_production.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_flexible_line_medium"
+		name = "GFX_universal_floor_plan_medium"
 		texturefile = "gfx/interface/technologies/flexible_line.dds"
 	}
 
 	SpriteType = {
-		name = "GFX_streamlined_line_medium"
+		name = "GFX_dedicated_factories_medium"
 		texturefile = "gfx/interface/technologies/streamlined_line.dds"
 	}	
 	
