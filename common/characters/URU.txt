@@ -1,0 +1,17 @@
+characters = {
+
+	URU_Luis_Alberto_de_Herrera = {
+		name = URU_Luis_Alberto_de_Herrera
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/URU/URU_Luis_Alberto_de_Herrera.png"
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype 
+			expire = "1955.1.1.1"
+			id = -1
+			traits = { }
+		}
+	}
+}

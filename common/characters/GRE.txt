@@ -12,4 +12,17 @@ characters={
 			id=-1
 		}
 	}
+	GRE_Dimitrios_Gounaris={
+		name=GRE_Dimitrios_Gounaris
+		portraits={
+			civilian={
+				large="gfx/leaders/GRE/GRE_Dimitrios_Gounaris.png"
+			}
+		}
+		country_leader={
+			ideology=social_conservative_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
 }

@@ -4,6 +4,10 @@ set_research_slots = 2
 
 oob = "BOL_1936"
 
+add_ideas = {
+    BOL_poor_man_of_sa
+}
+
 set_technology = {
 	tech_support = 1		
 	tech_engineers = 1

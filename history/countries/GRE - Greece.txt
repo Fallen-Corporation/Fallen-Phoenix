@@ -16,9 +16,7 @@
 805 = {
 	possible_core = yes
 }
-add_ideas = {
-	EEC_member
-}
+
 capital = 47
 oob = "GRE_1936"
 if = {
@@ -150,7 +148,7 @@ if = {
 set_convoys = 10
 
 set_politics = {
-	ruling_party = liberal_democracy
+	ruling_party = conservative_democracy
 	last_election = "1928.1.1"
 	election_frequency = 48
 	elections_allowed = yes
@@ -173,6 +171,7 @@ set_war_support = 0.23
 set_convoys = 80
 
 recruit_character = GRE_Eleftherios_Venizelos
+recruit_character = GRE_Dimitrios_Gounaris
 
 
 ### VARIANTS ###

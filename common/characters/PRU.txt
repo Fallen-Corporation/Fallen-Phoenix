@@ -1,0 +1,15 @@
+characters={
+	PRU_José_Luis_Tejada_Sorzano={
+		name=PRU_José_Luis_Tejada_Sorzano
+		portraits={
+			civilian={
+				large="gfx/leaders/PRU/PRU_José_Luis_Tejada_Sorzano.png"
+			}
+		}
+		country_leader={
+			ideology=authorian_democracy_subtype
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+}

@@ -9,9 +9,11 @@ characters = {
 			army={
 				large="gfx/leaders/UKR/Portrait_UKR_Skoropadskyi_Hetman.png"
 			}
-	
+			civilian = {
+				large = "gfx/leaders/UKR/Portrait_UKR_Skoropadskyi_Hetman_collapse.png"
+			}
 		}
-		field_marshal={
+		corps_commander={
 			traits={ defensive_doctrine old_guard }
 			skill = 4
 			attack_skill = 3
@@ -32,6 +34,31 @@ characters = {
 		country_leader={
 			expire = "1965.1.1.1"
 			ideology = authoritarian_democracy_subtype
+		}
+		field_marshal = {
+			skill = 5
+			attack_skill = 4
+			defense_skill = 5
+			planning_skill = 4
+			logistics_skill = 2
+			traits = { }
+		}
+	}
+	UKR_Yevhen_Konovalets ={
+		name=UKR_Yevhen_Konovalets 
+		portraits={
+			army={
+				large="gfx/leaders/UKR/UKR_Yevhen_Konovalets.png"
+			}
+	
+		}
+		corps_commander = {
+			skill = 5
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+			traits = { }
 		}
 	}
 }

@@ -3,6 +3,8 @@
 set_research_slots = 2
 add_ideas = {
 	communist_international_council
+	ECU_thanatophobia
+	ECU_red_spot_of_sa
 }
 oob = "ECU_1936"
 
@@ -47,21 +49,21 @@ if = {
 
 set_convoys = 10
 set_politics = {
-	ruling_party = despotism
+	ruling_party = radical_socialist
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	national_socialism = 10
-	extreme_nationalism = 10
-	despotism = 10
-	authoritarian_democracy = 10
-	conservative_democracy = 10
-	liberal_democracy = 10
-	socialism = 10
-	radical_socialist = 10
-	communism = 10
-	national_communism = 10
+	national_socialism = 0
+	extreme_nationalism = 0
+	despotism = 0
+	authoritarian_democracy = 0
+	conservative_democracy = 0
+	liberal_democracy = 6
+	socialism = 11
+	radical_socialist = 34
+	communism = 28
+	national_communism = 21
 }

@@ -8,6 +8,8 @@ recruit_character = ARG_Leopoldo_Lugones
 oob = "ARG_1936"
 add_ideas = {
 	french_phoenix_membership
+	ARG_unpopular_government
+	ARG_economic_recession
 }
 set_technology = {
 	tech_support = 1		

@@ -1,0 +1,125 @@
+ideas = {
+	country = {  #ARGENTINA
+		ARG_unpopular_government = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = ARG
+			}
+
+			modifier = {
+				political_power_gain = -0.2
+				stability_factor = -0.15
+				extreme_nationalism_drift = 0.01
+			}
+		}
+		ARG_economic_recession = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = ARG
+			}
+
+			modifier = {
+				political_power_gain = -0.05
+				extreme_nationalism_drift = 0.01
+				industrial_capacity_factory = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.2
+				consumer_goods_factor = 0.1
+			}
+		}
+	}
+	country = {  #PERU
+		PRU_dreams_of_an_empire = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = PRU
+			}
+
+			modifier = {
+				war_support_factor = 0.1
+				mobilization_speed = 0.2
+				recruitable_population = 0.05
+			}
+		}
+	}
+	country = {  #CHILE
+		CHL_legacy_of_the_naval_arms_race = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = CHL
+			}
+
+			modifier = {
+				war_support_factor = 0.05
+				stability_factor = -0.05
+				industrial_capacity_dockyard = -0.1
+			}
+		}
+		CHL_economic_downturn = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = CHL
+			}
+
+			modifier = {
+				political_power_gain = -0.15
+				stability_factor = -0.1
+				production_factory_max_efficiency_factor = -0.15
+				production_factory_efficiency_gain_factor = -0.25
+				industrial_capacity_factory = -0.15
+				consumer_goods_factor = 0.25
+			}
+		}
+	}
+	country = {  #ECUADOR
+		ECU_red_spot_of_sa = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = CHL
+			}
+
+			modifier = {
+				war_support_factor = 0.05
+				radical_socialism_drift = 0.02
+			}
+		}
+		ECU_thanatophobia = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = ECU
+			}
+
+			modifier = {
+				political_power_gain = 0.05
+				army_attack_factor = 0.08
+				army_defence_factor = 0.06
+				army_morale_factor = 0.1
+				breakthrough_factor = 0.1
+				stability_factor = -0.05
+			}
+		}
+	}
+	country = {  #BOLIVIA
+		BOL_poor_man_of_sa = {
+			picture = HUN_switzerland_of_the_east
+
+			allowed = {
+				original_tag = BOL
+			}
+
+			modifier = {
+			    stability_factor = -0.1
+				production_factory_max_efficiency_factor = -0.1
+				production_factory_efficiency_gain_factor = -0.1
+				industrial_capacity_factory = -0.05
+			}
+		}
+	}
+}

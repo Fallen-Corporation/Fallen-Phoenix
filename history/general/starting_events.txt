@@ -39,7 +39,6 @@ BRA = {
 ARG = {
 	country_event = {
 		id = SA.1
-		days = 5
-		hours = 6
+		days = 253
 	}
 }
