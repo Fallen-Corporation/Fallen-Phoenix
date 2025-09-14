@@ -35,3 +35,15 @@ music = {
 		factor = 0
 	}
 }
+music = {
+	song = "World_War_2_start"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "World_War_2_end_fr_sov"
+	chance = {
+		factor = 0
+	}
+}

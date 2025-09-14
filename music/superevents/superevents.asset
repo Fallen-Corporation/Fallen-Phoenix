@@ -28,3 +28,13 @@ music = {
 	file = "Longist_Unification.ogg"
 	volume = 1
 }
+music = {
+	name = "World_War_2_start"
+	file = "World_War_2_start.ogg"
+	volume = 1
+}
+music = { 
+	name = "World_War_2_end_fr_sov"
+	file = "World_War_2_end_fr_sov.ogg"
+	volume = 1
+}

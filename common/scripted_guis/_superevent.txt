@@ -16,11 +16,19 @@ scripted_gui = {
 				has_global_flag = SE_USA_Army_Unification
 				has_global_flag = SE_USA_Longists_Unification
 				has_global_flag = se_arab_federation
+				has_global_flag = SE_ww2_start
+				has_global_flag = SE_german_death
 			}
 		}
 		triggers = {
 			SE_test_visible = {
 				has_country_flag = se_test
+			}
+			SE_ww2_germany_dies = {
+				has_global_flag = SE_german_death
+			}
+			SE_WW2_Start_visible = {
+				has_global_flag = SE_ww2_start
 			}
 			SE_arab_federation_visible = {
 				has_global_flag = se_arab_federation
@@ -65,6 +73,8 @@ scripted_gui = {
 				clr_global_flag = SE_USA_Unification
 				clr_global_flag = SE_USA_Longists_Unification
 				clr_global_flag = se_arab_federation
+				clr_global_flag = SE_ww2_start
+				clr_global_flag = SE_german_death
 			}
 		}		
 	}		

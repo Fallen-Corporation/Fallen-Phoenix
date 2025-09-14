@@ -8,6 +8,14 @@ spriteTypes = {
 		texturefile = "gfx/interface/SE_test.png"
 	}
 	spriteType = {
+		name = "GFX_SE_ww2_germany_dies"
+		texturefile = "gfx/interface/SE_ww2_germany_dies.png"
+	}
+	spriteType = {
+		name = "GFX_SE_ww2"
+		texturefile = "gfx/interface/SE_ww2.png"
+	}
+	spriteType = {
 		name = "GFX_SE_arab_federation"
 		texturefile = "gfx/interface/SE_arab_federation.png"
 	}
