@@ -2383,9 +2383,19 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_god_and_king_militias_tt
+			custom_effect_tooltip = FRA_king_tt
+			add_political_power = 65
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
+			}
+			add_to_variable = {
+				var =  FRA_new_regime_acdf
+				value = 0.075
+			}
+			add_to_variable = {
+				var =  FRA_new_regime_acaf
+				value = 0.075
 			}
 		}
 	}
@@ -2466,6 +2476,18 @@
 				var = FRA_new_regime_ppf
 				value = 0.05
 			}
+			add_to_variable = {
+				var = consumer_goods_factor
+				value = -0.10
+			}
+			add_to_variable = {
+				var = research_speed_factor
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_wsf
+				value = -0.05
+			}
 		}
 	}
 	focus = {
@@ -2513,6 +2535,10 @@
 				var = FRA_national_communism_drift
 				value = -0.02
 			}
+			add_to_variable = {
+				var = FRA_new_regime_ddf
+				value = 0.05
+			}
 			custom_effect_tooltip = FRA_adding_comunist_points_10
 			add_to_variable = {
 				var = AntiCommunistPoint
@@ -2555,7 +2581,7 @@
 			add_trait = {
 				character = FRA_Jacques_Maritain
 				ideology = national_socialism_subtype
-				trait = FRA_complete_party_control_radicals8
+				trait = FRA_complete_party_control_radicals
 			}
 		}
 	}
@@ -2583,7 +2609,15 @@
 
 		completion_reward = {
 			add_political_power = 80
-			custom_effect_tooltip = FRA_crush_atheist_syndicalism_tt
+			custom_effect_tooltip = FRA_calm_christian_radicals_tt
+			add_to_variable = {
+				var = FRA_new_regime_rsf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.075
+			}
 			add_to_variable = {
 				var = FRA_new_regime_ppf
 				value = 0.05
@@ -3555,6 +3589,10 @@
 				type = prepare_for_war
 				id = GER
 				value = 1000
+			}
+			ai_strategy = {
+				type = garrison
+				value = 75
 			}
 			SOV = {
 				add_ai_strategy = {
