@@ -1759,6 +1759,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1931
@@ -1786,6 +1787,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1931
@@ -1889,6 +1891,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1933
@@ -1916,6 +1919,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1933
@@ -2009,6 +2013,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1935
@@ -2036,6 +2041,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1935
@@ -2130,6 +2136,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1937
@@ -2157,6 +2164,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1937
@@ -2250,6 +2258,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1939
@@ -2277,6 +2286,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1939
@@ -2370,6 +2380,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1941
@@ -2397,6 +2408,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1941
@@ -2490,6 +2502,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1943
@@ -2517,6 +2530,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1943
@@ -2606,6 +2620,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1945
@@ -2633,6 +2648,7 @@ technologies = {
 				amount = 1
 			}
 		}
+		show_effect_as_desc = yes
 
 		research_cost = 0.4
 		start_year = 1945
