@@ -96,6 +96,10 @@ set_fuel_ratio = 0.8
 
 # Starting tech
 set_technology = {
+	# Basic major tech
+	gw_machine_tooling = 1
+	construction = 1
+
 	# Infantry
 	infantry_weapons = 1
 	infantry_weapons1 = 1
@@ -113,11 +117,6 @@ set_technology = {
 	tech_engineers = 1
 	tech_mountaineers = 1
 	basic_train = 1
-
-	# Industry
-	synth_oil_experiments = 1
-	fuel_silos = 1
-	fuel_refining = 1
 	
 	# Doctrine
 	mobile_warfare = 1

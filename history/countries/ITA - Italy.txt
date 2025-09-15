@@ -106,6 +106,10 @@ every_owned_state = { #LIBYAN STATES
 
 # Starting tech
 set_technology = {
+	# Basic major tech
+	gw_machine_tooling = 1
+	construction = 1
+
 	infantry_weapons = 1
 	infantry_weapons1 = 1
 	tech_support = 1		
@@ -117,8 +121,6 @@ set_technology = {
 	interwar_antiair = 1
 	trench_warfare = 1
 	fleet_in_being = 1
-	fuel_silos = 1
-	fuel_refining = 1
 	basic_train = 1
 }
 if = {

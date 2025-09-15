@@ -1,9 +1,7 @@
 technologies = {
-
+	# Factory Production
 	gw_machine_tooling = {
-	
 		production_factory_max_efficiency_factor = 0.1
-
 		
 		path = {
 			leads_to_tech = basic_machine_tooling 
@@ -28,9 +26,7 @@ technologies = {
 	}
 
 	basic_machine_tooling = {
-	
 		production_factory_max_efficiency_factor = 0.1
-
 		
 		path = {
 			leads_to_tech = innovative_factories 
@@ -55,7 +51,9 @@ technologies = {
 	}
 
 	innovative_factories = {
-		production_factory_max_efficiency_factor = 0.1
+		production_speed_arms_factory_factor = 0.05
+		production_speed_industrial_complex_factor = 0.05
+		line_change_production_efficiency_factor = 0.1
 
 		path = {
 			leads_to_tech = dedicated_factories
@@ -90,6 +88,10 @@ technologies = {
 	}
 
 	dedicated_factories = {
+		production_speed_arms_factory_factor = -0.05
+		production_factory_max_efficiency_factor = 0.15
+		production_factory_start_efficiency_factor = 0.1
+		
 
 		path = {
 			leads_to_tech = improved_machine_tooling
@@ -124,6 +126,9 @@ technologies = {
 	}
 
 	universal_floor_plan = {
+		production_speed_arms_factory_factor = 0.1
+		production_factory_efficiency_gain_factor = 0.05
+		line_change_production_efficiency_factor = 0.15
 
 		path = {
 			leads_to_tech = improved_machine_tooling
@@ -158,6 +163,7 @@ technologies = {
 	}
 
 	improved_machine_tooling = {
+		production_factory_max_efficiency_factor = 0.1
 
 		path = {
 			leads_to_tech = advanced_machine_tooling
@@ -188,6 +194,7 @@ technologies = {
 	}
 
 	advanced_machine_tooling = {
+		production_factory_max_efficiency_factor = 0.1
 
 		path = {
 			leads_to_tech = modernized_assembly_line
@@ -388,7 +395,7 @@ technologies = {
 		}
 	}
 
-	###############
+	# Left Industry
 	centralized_industry = {
 
 		industrial_capacity_factory = 0.15
@@ -524,6 +531,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1931
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -540,6 +551,10 @@ technologies = {
 
 		research_cost = 0.4
 		start_year = 1931
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -551,6 +566,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1931
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -562,6 +581,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1931
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -670,6 +693,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1935
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -686,6 +713,10 @@ technologies = {
 
 		research_cost = 0.4
 		start_year = 1935
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -697,6 +728,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1935
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -708,6 +743,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1935
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -822,6 +861,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1939
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		allow_branch = {
 			NOT = { has_dlc = "Death or Dishonor" }
@@ -842,6 +885,10 @@ technologies = {
 
 		research_cost = 0.4
 		start_year = 1939
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -853,6 +900,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1939
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -864,6 +915,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1939
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -973,6 +1028,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1943
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		allow_branch = {
 			NOT = { has_dlc = "Death or Dishonor" }
@@ -993,6 +1052,10 @@ technologies = {
 
 		research_cost = 0.4
 		start_year = 1943
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -1004,6 +1067,10 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1943
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
@@ -1015,13 +1082,18 @@ technologies = {
 
 		research_cost = 0.3
 		start_year = 1943
+		categories = {
+			industry
+			industry_improvements
+		}
 
 		folder = {
 			name = industry_folder
 			position = { x = 3 y = 15 }
 		}
 	}
-	
+
+	#Right Industry
 	decentralized_industry = {
 
 		industrial_capacity_factory = 0.1
@@ -2305,6 +2377,11 @@ technologies = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
 
+		enable_building = {
+			building = fuel_silo
+			level = 3
+		}
+
 		path = {
 			leads_to_tech = construction2
 			research_cost_coeff = 1
@@ -2345,7 +2422,15 @@ technologies = {
 	}
 
 	excavation = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1920
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2353,7 +2438,19 @@ technologies = {
 		}
 	}
 	synthetic_oil = {
+		enable_building = {
+			building = synthetic_refinery
+			level = 2
+		}
+
 		research_cost = 0.4
+		start_year = 1920
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2361,7 +2458,19 @@ technologies = {
 		}
 	}
 	synthetic_rubber = {
+		enable_building = {
+			building = synthetic_rubber_plant
+			level = 2
+		}
+
 		research_cost = 0.4
+		start_year = 1920
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2422,6 +2531,7 @@ technologies = {
 	construction2 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 		
 		path = {
 			leads_to_tech = construction3 
@@ -2464,7 +2574,15 @@ technologies = {
 	}
 
 	excavation2 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1931
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2472,7 +2590,22 @@ technologies = {
 		}
 	}
 	synthetic_oil2 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1931
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2480,7 +2613,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber2 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1931
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2543,6 +2691,7 @@ technologies = {
 	construction3 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 
 		path = {
 			leads_to_tech = construction4 
@@ -2595,7 +2744,15 @@ technologies = {
 	}
 
 	excavation3 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1933
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2603,7 +2760,22 @@ technologies = {
 		}
 	}
 	synthetic_oil3 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1933
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2611,7 +2783,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber3 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1933
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2674,6 +2861,7 @@ technologies = {
 	construction4 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 		
 		path = {
 			leads_to_tech = construction5 
@@ -2716,7 +2904,15 @@ technologies = {
 	}
 
 	excavation4 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1935
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2724,7 +2920,22 @@ technologies = {
 		}
 	}
 	synthetic_oil4 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1935
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2732,7 +2943,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber4 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1935
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2794,6 +3020,7 @@ technologies = {
 	construction5 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 		
 		path = {
 			leads_to_tech = construction6
@@ -2837,7 +3064,15 @@ technologies = {
 	}
 
 	excavation5 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1937
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2845,7 +3080,22 @@ technologies = {
 		}
 	}
 	synthetic_oil5 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1937
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2853,7 +3103,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber5 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1937
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2916,6 +3181,7 @@ technologies = {
 	construction6 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 		
 		path = {
 			leads_to_tech = construction7
@@ -2958,7 +3224,15 @@ technologies = {
 	}
 
 	excavation6 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1939
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2966,7 +3240,22 @@ technologies = {
 		}
 	}
 	synthetic_oil6 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1939
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2974,7 +3263,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber6 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1939
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -2985,6 +3289,7 @@ technologies = {
 	construction7 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 		
 		path = {
 			leads_to_tech = construction8
@@ -3027,7 +3332,15 @@ technologies = {
 	}
 
 	excavation7 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1941
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3035,7 +3348,22 @@ technologies = {
 		}
 	}
 	synthetic_oil7 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1941
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3043,7 +3371,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber7 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1941
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3054,6 +3397,7 @@ technologies = {
 	construction8 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 		
 		path = {
 			leads_to_tech = construction9
@@ -3096,7 +3440,15 @@ technologies = {
 	}
 
 	excavation8 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1943
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3104,7 +3456,22 @@ technologies = {
 		}
 	}
 	synthetic_oil8 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1943
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3112,7 +3479,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber8 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1943
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3123,6 +3505,7 @@ technologies = {
 	construction9 = {
 		production_speed_buildings_factor = 0.10
 		industry_repair_factor = 0.10
+		fuel_gain_factor = 0.1
 
 		path = {
 			leads_to_tech = excavation9
@@ -3161,7 +3544,15 @@ technologies = {
 	}
 
 	excavation9 = {
+		local_resources_factor = 0.08
+
 		research_cost = 0.4
+		start_year = 1945
+		categories = {
+			industry
+			excavation_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3169,7 +3560,22 @@ technologies = {
 		}
 	}
 	synthetic_oil9 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1945
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_oil_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
@@ -3177,7 +3583,22 @@ technologies = {
 		}
 	}
 	synthetic_rubber9 = {
+		on_research_complete = {
+			modify_building_resources = {
+				building = synthetic_rubber_plant
+				resource = rubber
+				amount = 1
+			}
+		}
+
 		research_cost = 0.4
+		start_year = 1945
+		categories = {
+			industry
+			synthetic_tech
+			synthetic_rubber_tech
+			resource_tech
+		}
 
 		folder = {
 			name = industry_folder
