@@ -29,3 +29,6 @@ NDefines.NDiplomacy.BASE_TRUCE_PERIOD = 400									-- Vanilla is 180
 NDefines.NDiplomacy.VERY_GOOD_OPINION = 100									-- Vanilla is 50
 NDefines.NDiplomacy.VERY_BAD_OPINION = -100									-- Vanilla is -50
 NDefines.NDiplomacy.FRONT_IS_DANGEROUS = 0									-- Vanilla is -100
+
+-- Equipment
+NDefines.NMilitary.SLOWEST_SPEED = 1                                        -- Vanilla is 4

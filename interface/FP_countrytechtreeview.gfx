@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_vehicle_folder_tab"
+		textureFile = "gfx/interface/techtree/techtree_vehicle_tab.png"
+		noOfFrames = 2
+	}
+}

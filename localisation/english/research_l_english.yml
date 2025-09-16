@@ -48,14 +48,49 @@
  RESEARCH_MESSAGE_UNLOCKED_DESC:0 "Our country has completed research into $NAME|Y$.\n $DESC$"
  RESEARCH_INSTANT_DESC:0 "Research is instant when changing the tree with more than one technology researched in the current tree."
 
+ # Everything below should be organized by left-to-right order from the folder tab bar
+
+ # # ### # # ### ### #   ###
+ # # #   # #  #  #   #   #  
+ # # ### ###  #  #   #   ###
+ # # #   # #  #  #   #   #  
+ # # #   # #  #  #   #   #  
+  #  ### # # ### ### ### ###
+ vehicle_folder: "Vehicles"
+ vehicle_folder_desc: "Light vehicles and trains."
+ cat_armored_cars: "Armored Cars"
+
+ VEHICLE_TITLE_ARMORED_CARS: "§LARMORED CARS§!"
+ VEHICLE_TITLE_MECHANIZED: "§LMECHANIZED§!"
+ VEHICLE_TITLE_TRUCK: "§LTRUCK§!"
+
+ armored_car1: "$gw_armored_car_equipment$"
+ armored_car_upgrade1: "$armored_car_equipment$ Imrpovements"
+ armored_car2: "$improved_armored_car_equipment$"
+ armored_car3: "$proto_modern_armored_car_equipment$"
+ armored_car4: "$modern_armored_car_equipment$"
+ armored_car_upgrade2: "$modern_armored_car_equipment$ Improvements"
+
+ armored_car_recon1: "$armored_car_recon_equipment$"
+ armored_car_recon2: "$armored_car_recon_equipment$ Improvements"
+
  ### #  # ##  # # ### ### ##  # #
   #  ## # # # # # #    #  # # # #
   #  ## # # # # #  #   #  ##  # #
   #  # ## # # # #   #  #  # #  # 
   #  # ## # # # #   #  #  # #  # 
  ### #  # ##  ### ###  #  # #  #
+ industry_folder: "Industry"
+ industry_folder_desc: "Industry and production."
  industry: "Industry"
  industry_research: "Industrial Research Speed"
+
+ INDUSTRY_TITLE: "§LINDUSTRY§!"
+ INDUSTRY_TITLE_PRODUCTION: "§LPRODUCTION§!"
+ INDUSTRY_TITLE_CONSTRUCTION: "§LCONSTRUCTION§!"
+
+ cat_synth_rubber: "Synthetic Rubber"
+ cat_synth_oil: "Synthetic Oil"
 
  gw_machine_tooling: "Great War Machine Tooling"
  gw_machine_tooling_desc: ""
@@ -281,8 +316,6 @@
  air_doctrine_folder:0 "Air Doctrine"
  air_doctrine_folder_desc:0 "Air doctrine, how your Airforce fights."
  click_to_open_doctrine:0 "§GClick§! to open doctrines"
- industry_folder:0 "Industry"
- industry_folder_desc:0 "Industry and production."
  electronics_folder:0 "Engineering"
  electronics_folder_desc:0 "Engineering, radar, encryption and advanced tech research."
  secret_weapons_folder:0 "Secret Weapons"
@@ -1014,7 +1047,6 @@
  UNLOCK_DIVISION_TEMPLATE:0 "Unlocks a free §HDivision Template§!"
  INFANTRY_TITLE_WEAPONS:0 "WEAPONS & EQUIPMENT"
  INFANTRY_TITLE_SPECIAL:0 "SPECIAL FORCES"
- INFANTRY_TITLE_MOTORISED:1 "MOBILE INFANTRY"
  ARMOUR_TITLE:0 "ARMOR"
  ARMOUR_TITLE_HEAVY:0 "HEAVY"
  ARMOUR_TITLE_MEDIUM:0 "MEDIUM"
@@ -1032,9 +1064,6 @@
  NAVAL_TITLE_CARRIERS:0 "CARRIERS"
  NAVAL_TITLE_SUBMARINES:0 "SUBMARINES"
  NAVAL_TITLE_TRANSPORTS:0 "TRANSPORTS"
- INDUSTRY_TITLE:0 "§LINDUSTRY§!"
- INDUSTRY_TITLE_PRODUCTION:0 "§LPRODUCTION§!"
- INDUSTRY_TITLE_CONSTRUCTION:0 "§LCONSTRUCTION§!"
  JET_ENGINES_RESEARCHED:0 "Allows researching technologies that require Jet Engines, such as jet aircrafts"
  cat_fleet_in_being:0 "Fleet in Being Doctrine"
  air_equipment:0 "Aircraft"
@@ -1217,9 +1246,6 @@
  COLLABORATION_EFFECTS_OTHER_SIDE_TOOLTIP:0 "$OTHER_COUNTRY|H$ have $COLLABORATION|+%.0$ collaboration in $COUNTRY|H$. This will reduce $COUNTRY|H$'s surrender level by $SURRENDER|+%.0$ and will give $COMPLIANCE|+%.0$ compliance when the enemy capitulates which will be used for unlocking additional compliance modifiers."
  train_tech:0 "Trains and Railways"
  SUPPORT_TITLE_TRAINS:0 "Trains"
- cat_synth_rubber:0 "Synthetic Rubber"
- cat_synth_oil:0 "Synthetic Oil"
- cat_armored_cars:0 "Armored Cars"
  cat_special_forces_generic:0 "Special Forces"
  cat_torpedoes:0 "Torpedoes"
  cat_ship_light_battery:0 "Light Batteries"
@@ -1270,9 +1296,6 @@
  special_forces_recon_desc: "Our elite regiments benefit from counter-intelligence and battlefield awareness second to none. Additional training is sure to benefit us further."
  gwtank:0 "Great War Tank"
  basic_light_tank:0 "L. Tank I"
- armored_car1:0 "$gw_armored_car_equipment$"
- armored_car2:0 "$armored_car_equipment_1$"
- armored_car3:0 "$armored_car_equipment_2$"
  mountaineers_combat_1: "Holding the Line"
  mountaineers_combat_1_desc: "Our elite forces must focus their efforts on holding the areas in which they specialize. A combination of ambush tactics and improved regimental organization ensure that our special forces present a significant defense-in-depth against invading forces."
  mountaineers_combat_2: "Mountain Artillery"

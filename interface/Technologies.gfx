@@ -1,4 +1,46 @@
 spriteTypes = {
+	# FP Equipment
+
+	# Vehicles
+	spriteType = {
+		name = "GFX_archetype_armored_car_equipment_medium"
+		texturefile = "gfx/interface/archetypes/archetype_armored_car_equipment.png"
+	}
+	spriteType = {
+		name = "GFX_armored_car1_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/gw_armored_car_equipment.png"
+	}
+	spriteType = {
+		name = "GFX_armored_car2_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/improved_armored_car_equipment.png"
+	}
+	spriteType = {
+		name = "GFX_armored_car3_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/proto_modern_armored_car_equipment.png"
+	}
+	spriteType = {
+		name = "GFX_armored_car4_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/modern_armored_car_equipment.png"
+	}
+	spriteType = {
+		name = "GFX_armored_car_recon1_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/armored_car_recon_equipment.png"
+	}
+	spriteType = {
+		name = "GFX_armored_car_recon2_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/armored_car_recon2.png"
+	}
+	spriteType = {
+		name = "GFX_armored_cars_upgrade1_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/armored_cars_upgrade1.png"
+	}
+	spriteType = {
+		name = "GFX_armored_cars_upgrade2_medium"
+		textureFile = "gfx/interface/technologies/armored_cars/armored_cars_upgrade2.png"
+	}
+	# End of Vehicles
+
+	## OLD BELOW ##
 
 	### generic equipment archetypes ###
 
@@ -70,12 +112,7 @@ spriteTypes = {
 	SpriteType = {
 		name = "GFX_archetype_light_tank_equipment_medium"
 		texturefile = "gfx/interface/archetypes/archetype_light_tank_equipment.dds"
-	}		
-	
-	SpriteType = {
-		name = "GFX_archetype_armored_car_equipment_medium"
-		texturefile = "gfx/interface/archetypes/archetype_armored_car_equipment.dds"
-	}
+	}	
 	
 	SpriteType = {
 		name = "GFX_archetype_motorized_rocket_equipment_medium"
@@ -2581,20 +2618,20 @@ spriteTypes = {
 		texturefile = "gfx/interface/technologies/GER_infantry_equipment_1.dds"
 	}
 	
-	SpriteType = {
-		name = "GFX_armored_car1_medium"
-		texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
-	}
+	# SpriteType = {
+	# 	name = "GFX_armored_car1_medium"
+	# 	texturefile = "gfx/interface/technologies/ger_armored_car_equipment_1.dds"
+	# }
 	
-	SpriteType = {
-		name = "GFX_armored_car2_medium"
-		texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
-	}
+	# SpriteType = {
+	# 	name = "GFX_armored_car2_medium"
+	# 	texturefile = "gfx/interface/technologies/ger_armored_car_equipment_2.dds"
+	# }
 	
-	SpriteType = {
-		name = "GFX_armored_car3_medium"
-		texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
-	}
+	# SpriteType = {
+	# 	name = "GFX_armored_car3_medium"
+	# 	texturefile = "gfx/interface/technologies/ger_armored_car_equipment_3.dds"
+	# }
 	
 
 	spriteType = {
@@ -7485,18 +7522,18 @@ spriteTypes = {
 		name = "GFX_FIN_advanced_infantry_weapons_medium"
 		texturefile = "gfx/interface/technologies/FIN_infantry_equipment_3.dds"
 	}
-	SpriteType = {
-		name = "GFX_FIN_armored_car1_medium"
-		texturefile = "gfx/interface/technologies/FIN_armored_car_equipment_1.dds"
-	}
-	SpriteType = {
-		name = "GFX_FIN_armored_car2_medium"
-		texturefile = "gfx/interface/technologies/FIN_armored_car_equipment_2.dds"
-	}
-	SpriteType = {
-		name = "GFX_FIN_armored_car3_medium"
-		texturefile = "gfx/interface/technologies/FIN_armored_car_equipment_2.dds"
-	}
+	# SpriteType = {
+	# 	name = "GFX_FIN_armored_car1_medium"
+	# 	texturefile = "gfx/interface/technologies/FIN_armored_car_equipment_1.dds"
+	# }
+	# SpriteType = {
+	# 	name = "GFX_FIN_armored_car2_medium"
+	# 	texturefile = "gfx/interface/technologies/FIN_armored_car_equipment_2.dds"
+	# }
+	# SpriteType = {
+	# 	name = "GFX_FIN_armored_car3_medium"
+	# 	texturefile = "gfx/interface/technologies/FIN_armored_car_equipment_2.dds"
+	# }
 	SpriteType = {
 		name = "GFX_FIN_mechanised_infantry_medium"
 		texturefile = "gfx/interface/technologies/FIN_mechanised_infantry.dds"
