@@ -401,9 +401,8 @@
  FRA_crush_the_blue_guard_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Consumer Goods Factories factor: §Y-10.0%§!\n - Research Speed: §G+5.00%§!\n - War Support: §R-5.00%§!"
  FRA_crush_vanguardists_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!\n - Daily Marxism Support: §R-0.02§!\n - Daily Vanguardism Support: §R-0.02§!\n - Daily National Communist Support: §R-0.02§!\n - Ideology drift defense: §G+5.0%§!"
  FRA_Maritain_supremacy_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!"
- FRA_crush_atheist_syndicalism_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
- FRA_christian_worker_democracy_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
- FRA_church_authoritarianism_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+ FRA_christian_supremacy_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Division Attack: §G+5.0%§!\n - Weekly War Support: §G+1.00%§!"
+ FRA_church_authoritarianism_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Division Defence: §G+5.0%§!\n - Weekly Stability: §G+1.00%§!"
 
 
 
