@@ -166,6 +166,16 @@ leader_traits = {
 		research_speed_factor = -0.05
 		national_socialism_drift = 0.01
 	}
+
+	FRA_Leader_Of_New_Church = {
+		random = no
+		
+		industrial_capacity_factory  = 0.1
+		production_speed_buildings_factor = 0.1
+		consumer_goods_factor = -0.1
+		research_speed_factor = 0.05
+		national_socialism_drift = 0.02
+	}
 	
 	FRA_Monarchist_Journalist = {
 		random = no

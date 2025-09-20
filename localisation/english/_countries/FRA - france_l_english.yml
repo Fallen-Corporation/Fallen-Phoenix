@@ -391,7 +391,7 @@
  FRA_countinue_valois_work_tt:0 "Modify §YThe Syndicate§! by \n - Weekly Communist Point Gain: §G+3§!\n - Construction Speed: §G+2.50%§!\n - Factory Output: §G+7.50%§!"
  FRA_improve_dockyard_production_tt:0 "Modify §YThe Syndicate§! by \n - Dockyard Output: §G+5.00%§!"
  FRA_focus_on_mainland_production_tt:0 "Modify §YThe Syndicate§! by \n - Factory Output: §G+5.00%§!"
- FRA_ally_syndicalist_economists_tt:0 "Modify §YThe Syndicate§! by \n - Construction Speed: §G+3.00%§!\n - Consumer Goods Factories factor: §Y-3.0%§!"
+ FRA_ally_syndicalist_economists_tt:0 "Modify §YThe Syndicate§! by \n - Construction Speed: §G+5.00%§!\n - Consumer Goods Factories factor: §Y-5.0%§!"
  FRA_ally_syndicalist_politicians_tt:0 "Modify §YThe Syndicate§! by \n - Stability: §R-7.50%§!\n - War Support: §R-7.50%§!\n - Weekly Stability: §G+1.00%§!\n - Weekly War Support: §G+1.00%§!"
  FRA_get_christian_support_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Theocratic Syndicalist Support: §G+0.02§!"
  FRA_deal_with_the_RO_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+2§!\n - Daily Right Syndicalism Support: §G+0.01§!\n - Stability: §G+7.50%§!\n - Ideology drift defense: §G+5.0%§!"
@@ -403,9 +403,10 @@
  FRA_Maritain_supremacy_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Weekly Communist Point Gain: §G+3§!"
  FRA_christian_supremacy_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Division Attack: §G+5.0%§!\n - Weekly War Support: §G+1.00%§!"
  FRA_church_authoritarianism_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Division Defence: §G+5.0%§!\n - Weekly Stability: §G+1.00%§!"
-
-
-
+ FRA_rewrite_the_law_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
+ FRA_catholicize_the_atheist_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!\n - Research Speed: §G+10.00%§!"
+ FRA_christianize_the_colonies_tt:0 "Modify §YThe Syndicate§! by \n - Compliance Growth Speed: §G+10%§!\n - Required Garrisons: §G-10%§!\n - Resistance Target: §G-10%§!"
+ FRA_rebuild_church_authority_tt:0 "Modify §YThe Syndicate§! by \n - Command Power Gain: §G+10%§!\n - Political Power Gain: §G+5%§!"
 
  FRA_political_power_tt:0 "Modify §YThe Syndicate§! by \n - Political Power Gain: §G+5%§!"
  FRA_adding_comunist_points_10:0 "£anticommies §G+10§! Communist Points"

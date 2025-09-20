@@ -2124,11 +2124,11 @@
 			custom_effect_tooltip = FRA_ally_syndicalist_economists_tt
 			add_to_variable = {
 				var = FRA_new_regime_psbf
-				value = 0.03
+				value = 0.05
 			}
 			add_to_variable = {
 				var = FRA_new_regime_cgf
-				value = -0.03
+				value = -0.05
 			}
 		}
 	}
@@ -2752,6 +2752,7 @@
 				var = FRA_AntiCommunistPointGain
 				value = 3
 			}
+			add_ideas = FRA_Jean_Verdier_idea
 		}
 	}
 	focus = {
@@ -2777,7 +2778,15 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_ally_syndicalist_economists_tt
+			add_to_variable = {
+				var = FRA_new_regime_psbf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_cgf
+				value = -0.05
+			}
 		}
 	}
 	focus = {
@@ -2803,7 +2812,26 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_rebuild_church_authority_tt
+			add_to_variable = {
+				var = FRA_new_regime_cpg
+				value = 0.1
+			}
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -2829,7 +2857,19 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_christianize_the_colonies_tt
+			add_to_variable = {
+				var = FRA_new_regime_cg
+				value = 0.1
+			}
+			add_to_variable = {
+				var = FRA_new_regime_rgf
+				value = -0.10
+			}
+			add_to_variable = {
+				var =  FRA_new_regime_rt
+				value = -0.10
+			}
 		}
 	}
 	focus = {
@@ -2855,11 +2895,19 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			FWA ={
+				every_owned_state  = {
+					limir = {
+						is_controlled_by = FWA
+					}
+					add_compliance = 15
+					add_resistance = -15
+				}
+			}
 		}
 	}
 	focus = {
-		id = FRA_prioritize_muslim_conversion
+		id = FRA_prop_up_north_africa
 		icon = GFX_
 		x = -1
 		y = 1
@@ -2882,11 +2930,55 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						region = 182
+						region = 126
+						region = 225
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						region = 182
+						region = 126
+						region = 225
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						region = 182
+						region = 126
+						region = 225
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
-		id = FRA_integrate_christian_colonies
+		id = FRA_prop_up_east_african_christianity
 		icon = GFX_
 		x = -3
 		y = 1
@@ -2909,7 +3001,32 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			FWA = {
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+					}
+				}
+				random_owned_controlled_state = {
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
 		}
 	}
 	focus = {
@@ -2935,6 +3052,12 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			custom_effect_tooltip = FRA_rewrite_the_law_tt
+			add_political_power = 25
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
 		}
 	}
 	focus = {
@@ -2960,6 +3083,15 @@
 		available_if_capitulated = no
 
 		completion_reward = {
+			custom_effect_tooltip = FRA_catholicize_the_atheist_tt
+			add_to_variable = {
+				var = FRA_new_regime_ppf
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_new_regime_rsf
+				value = 0.1
+			}
 		}
 	}
 	focus = {
@@ -2985,7 +3117,16 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			remove_trait = {
+				character = FRA_Jean_Verdier
+				slot = political_advisor
+				trait = FRA_Archbishop_of_Paris
+			}
+			add_trait = {
+				character = FRA_Jean_Verdier
+				slot = political_advisor
+				trait = FRA_Leader_Of_New_Church
+			}
 		}
 	}
 	focus = {
