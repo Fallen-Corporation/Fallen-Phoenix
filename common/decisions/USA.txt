@@ -93,10 +93,11 @@ american_civil_war = {
 			has_global_flag = american_civil_war
 			OR = {
 				TAG = USA
-				TAG = AMR
 				TAG = AWG
 				TAG = NUS
 				TAG = USF
+				TAG = JEF
+				TAG = ALF
 			}
 		}
 		
@@ -110,10 +111,11 @@ american_civil_war = {
 			AND = {
 				has_global_flag = american_civil_war
 				TAG = USA
-				TAG = AMR
 				TAG = AWG
 				TAG = NUS
 				TAG = USF
+				TAG = JEF
+				TAG = ALF
 			}
 		}
 		timeout_effect = {
@@ -126,7 +128,7 @@ american_civil_war = {
 				type = annex_everything
 			}
 			declare_war_on = {
-				target = AMR
+				target = ALF
 				type = annex_everything
 			}
 			declare_war_on = {
@@ -137,26 +139,50 @@ american_civil_war = {
 				target = NUS
 				type = annex_everything
 			}
-			WNA = {
-				add_to_war = {
-					targeted_alliance = NUS
-					enemy = AWG
-					hostility_reason = asked_to_join
-				}
-				add_to_war = {
-					targeted_alliance = NUS
-					enemy = AMR
-					hostility_reason = asked_to_join
-				}
-				add_to_war = {
-					targeted_alliance = NUS
-					enemy = USF
-					hostility_reason = asked_to_join
-				}
-				add_to_war = {
-					targeted_alliance = NUS
-					enemy = USA
-					hostility_reason = asked_to_join
+			hidden_effect = {
+				WNA = {
+					add_to_war = {
+						targeted_alliance = NUS
+						enemy = AWG
+						hostility_reason = asked_to_join
+					}
+					add_to_war = {
+						targeted_alliance = NUS
+						enemy = ALF
+						hostility_reason = asked_to_join
+					}
+					add_to_war = {
+						targeted_alliance = NUS
+						enemy = USF
+						hostility_reason = asked_to_join
+					}
+					add_to_war = {
+						targeted_alliance = NUS
+						enemy = USA
+						hostility_reason = asked_to_join
+					}
+				}		
+				WFA = {
+					add_to_war = {
+						targeted_alliance = USA
+						enemy = AWG
+						hostility_reason = asked_to_join
+					}
+					add_to_war = {
+						targeted_alliance = USA
+						enemy = ALF
+						hostility_reason = asked_to_join
+					}
+					add_to_war = {
+						targeted_alliance = USA
+						enemy = USF
+						hostility_reason = asked_to_join
+					}
+					add_to_war = {
+						targeted_alliance = USA
+						enemy = NUS
+						hostility_reason = asked_to_join
+					}
 				}
 			}
 		}
@@ -165,6 +191,44 @@ american_civil_war = {
 
 american_unification = {
 	
+	ACW_Annex_Neutral_Countries = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			hidden_trigger = {
+				has_global_flag = american_civil_war
+				unified_america_without_Neutral = yes
+			}
+			is_subject = no
+			has_war = no
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			OR = {
+				TAG = USA
+				TAG = ALF
+				TAG = AWG
+				TAG = NUS
+				TAG = USF
+			}
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		
+		complete_effect = {
+			annex_country = {
+				target = SUX
+				transfer_troops = no
+			}
+			transfer_state = 1214
+		}
+	}
+
 	ACW_Annex_New_England = {
 
 		icon = GFX_decision_icon_default		
@@ -185,7 +249,7 @@ american_unification = {
 			has_global_flag = american_civil_war
 			OR = {
 				TAG = USA
-				TAG = AMR
+				TAG = ALF
 				TAG = AWG
 				TAG = NUS
 				TAG = USF

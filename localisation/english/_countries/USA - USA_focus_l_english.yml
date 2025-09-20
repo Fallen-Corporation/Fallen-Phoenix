@@ -1,5 +1,7 @@
 ﻿l_english:
  ### Ideas
+ USA_Battle_For_America: "Battle For America"
+
  USA_coporate_influence: "Coporate Influence"
  USA_coporate_influence_desc: "\n\n\n\n£GFX_USA_Coporate_Influence_Banner\n\n\n\n\n\nman idk what to put here"
  USA_coporate_influence1: "Coporate Influence"
@@ -120,13 +122,13 @@
  ACW.3.t: "Mexico Reclaimes It Territories"
  ACW.3.c: "That's Not Too Bad"
 
- ACW.4.t: "Southern States Succede"
- ACW.4.a: "An Homage To 1861?"
+ ACW.4.t: "Fall Of The West Coast"
+ ACW.4.a: "It Cant Get Worse"
 
  ACW.5.t: "Fall Of The Great Lakes"
  ACW.5.a: "Those Damn Commies."
 
- ACW.6.t: "Collapse Of The West"
+ ACW.6.t: "The End Of America"
  ACW.6.a: "As If It Couldn't Get Any Worse."
  ACW.6.b: "Fight For The Legion! (Play As The American Legion)"
  ACW.6.c: "We Shall Fight For The Workers! (Play As The American Workers Congress)"
@@ -167,6 +169,9 @@
  NUS_extreme_nationalism_party: "Ford Motors Company"
  NUS_extreme_nationalism_party_long: "Ford Motors Company"
 
+ WNA_liberal_democracy_party: "Walt Disney Productions"
+ WNA_liberal_democracy_party_long: "Walt Disney Productions"
+
  DES_communism_party: "ULF"
  DES_communism_party_long: "Utah Labour Front"
  DES_liberal_democracy_party: "Mormon Church (L)"
@@ -178,20 +183,28 @@
  DES_national_socialism_party: "Mormon Church (Lf)"
  DES_national_socialism_party_long: "The Church of Jesus Christ of Latter-day Saints (Leigonary Front)"
 
- AMR_communism_party: "LSfNR"
- AMR_communism_party_long: "League of Struggle for Negro Rights"
- AMR_radical_socialist_party: "SPA"
- AMR_radical_socialist_party_long: "Socialist Party of America"
- AMR_socialism_party: "Southern Longists"
- AMR_socialism_party_long: "Southern Longists"
- AMR_authoritarian_democracy_party: "Southern National Gaurd"
- AMR_authoritarian_democracy_party_long: "Southern National Gaurd"
- AMR_despotism_party: "SCV"
- AMR_despotism_party_long: "Sons of Confederate Veterans"
- AMR_extreme_nationalism_party: "KKK"
- AMR_extreme_nationalism_party_long: "Ku Klux Klan"
- AMR_national_socialism_party: "KKK(S)"
- AMR_national_socialism_party_long: "Ku Klux Klan (Simmons Clique)"
+ KKK_authoritarian_democracy_party: "SCV"
+ KKK_authoritarian_democracy_party_long: "Sons of Confederate Veterans"
+ KKK_despotism_party: "KKK"
+ KKK_despotism_party_long: "Ku Klux Klan (Simmons Clique)"
+ KKK_extreme_nationalism_party: "KKK"
+ KKK_extreme_nationalism_party_long: "Ku Klux Klan"
+
+ SUX_authoritarian_democracy_party: "Oceti Sakowin"
+ SUX_authoritarian_democracy_party_long: "Oceti Sakowin / Seven Council Fires"
+
+ JEF_communism_party: "SPO"
+ JEF_communism_party_long: "Socialist Party of Oregon"
+ JEF_radical_socialist_party: "Jefferson Freedom Party"
+ JEF_radical_socialist_party_long: "Jefferson Freedom Party (Radical Labour)"
+ JEF_socialism_party: "Jefferson Freedom Party"
+ JEF_socialism_party_long: "Jefferson Freedom Party (Labour)"
+ JEF_liberal_democracy_party: "Jefferson Freedom Party"
+ JEF_liberal_democracy_party_long: "Jefferson Freedom Party (Liberal)"
+ JEF_conservative_democracy_party: "Jefferson Freedom Party"
+ JEF_conservative_democracy_party_long: "Jefferson Freedom Party (Conservative)"
+ JEF_authoritarian_democracy_party: "Army Of Jefferson"
+ JEF_authoritarian_democracy_party_long: "Army Of The State Of Jefferson"
 
  ### Focus Tree
  USA_Hoover_Presidency: "The Huey Long Presidency"

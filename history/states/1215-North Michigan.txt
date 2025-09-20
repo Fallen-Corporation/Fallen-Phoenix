@@ -1,0 +1,24 @@
+state={
+	id=1215
+	name="STATE_1215"
+	provinces={
+		10233 7420 11731 10303
+	}
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 2
+
+		}
+		add_core_of = USA
+		victory_points = {
+			11731 1
+		}
+
+	}
+	manpower=1810
+	state_category = town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

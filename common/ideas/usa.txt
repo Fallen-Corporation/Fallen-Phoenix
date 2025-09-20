@@ -2,6 +2,23 @@ ideas = {
 
 	country = {
 
+
+		USA_Battle_For_America = {
+			picture = USA_battle_for_america
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+			modifier = {
+				surrender_limit = 0.5
+			}
+		}
+
 		USA_martial_law = {
 			picture = USA_martial_law
 			allowed = {

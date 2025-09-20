@@ -103,6 +103,38 @@
  DES_DEF: "the State of Deseret"
  DES_ADJ: "Deseret"
 
+ ALF: "National Labour Front"
+ ALF_DEF: "the American National Labour Front"
+ ALF_ADJ: "American"
+
+ JEF: "State of Jefferson"
+ JEF_DEF: "the State of Jefferson"
+ JEF_ADJ: "Jeffersonian"
+
+ GLF: "Great Lakes Federation"
+ GLF_DEF: "the Federation of The Great Lakes"
+ GLF_ADJ: "Great Laker"
+
+ WFA: "Western Federal Command"
+ WFA_DEF: "the Western Federal Command"
+ WFA_ADJ: "Washingtonian"
+
+ SUX: "Great Sioux Nation"
+ SUX_DEF: "the Great Sioux Nation"
+ SUX_ADJ: "Sioux"
+
+ CAL: "Californian Republic"
+ CAL_DEF: "the Californian Republic"
+ CAL_ADJ: "Californian"
+
+ TEX: "State Of Texas"
+ TEX_DEF: "the State Of Texas"
+ TEX_ADJ: "Texan"
+
+ KKK: "Empire Of The Ku Klux Klan"
+ KKK_DEF: "the Grand Empire Of The Ku Klux Klan"
+ KKK_ADJ: "Klan"
+
  JTS:0 "State of New Jerusalem"
  JTS_DEF:0 "New Jerusalem"
  JTS_ADJ:0 "Novajerusalemite"

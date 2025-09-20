@@ -66,10 +66,16 @@ country_event = { #corpos coup
 			}
 		}
 		USA = {
+			add_idea = {
+				USA_Battle_For_America
+			}
 			leave_faction = yes
 		}
 		NUS = {
 			transfer_state = 361
+			transfer_state = 369
+			transfer_state = 368
+			transfer_state = 363
 			transfer_state = 483
 			transfer_state = 816
 			transfer_state = 362
@@ -82,11 +88,13 @@ country_event = { #corpos coup
 			transfer_state = 484
 			transfer_state = 1137
 			transfer_state = 1138
-			transfer_state = 385
+			transfer_state = 1208
+			transfer_state = 1209
+			transfer_state = 1210
+			transfer_state = 1211
 			transfer_state = 1141
-			transfer_state = 369
-			transfer_state = 368
-			transfer_state = 363
+			transfer_state = 385
+			transfer_state = 1212
 		}
 		every_state = { 
 			limit = {
@@ -131,6 +139,10 @@ country_event = { #New England Leaves
     				character = US2_William_Pratt
     				ideology = authoritarian_democracy_subtype
 				}
+				set_capital = {
+					state = 686
+					remember_old_capital = no
+				}
 			}
 			NEG = {
 			transfer_state = 358
@@ -143,7 +155,6 @@ country_event = { #New England Leaves
 			}
 		}
 		CAN = {
-			transfer_state = 386
 			transfer_state = 463
 			transfer_state = 650
 		}
@@ -245,7 +256,7 @@ country_event = { #Mexico Takes Lands
 }
 
 
-country_event = { #American Republic Leaves
+country_event = { #West Coast Breaks Away
 	id = ACW.4
 	title = ACW.4.t
 	desc = ACW.4.d
@@ -255,24 +266,35 @@ country_event = { #American Republic Leaves
 	
 	immediate = {
 		hidden_effect = {
-		AMR = {
-			transfer_state = 375
-			transfer_state = 373
-			transfer_state = 372
-			transfer_state = 371
-			transfer_state = 370
-			transfer_state = 367
-			transfer_state = 365
-			transfer_state = 366
-			transfer_state = 1139
-			transfer_state = 1140
-			transfer_state = 364
+		ALF = {
+			transfer_state = 385
+			transfer_state = 379
+			transfer_state = 378
+			transfer_state = 1137
+			transfer_state = 387
+			transfer_state = 381
+			transfer_state = 388
+			transfer_state = 1208
+			transfer_state = 1209
+			transfer_state = 1138
+			transfer_state = 1212
+		}
+		WFA = {
+			transfer_state = 385
+			transfer_state = 386
+		}
+		USA = {
+			puppet = WFA
+		}
+		JEF = {
+			transfer_state = 1210
+			transfer_state = 1211
 		}
 		every_state = { 
 			limit = {
 				is_core_of = USA
 			}
-			add_core_of = AMR
+			add_core_of = JEF
 		}
 		USA = {
 			country_event = { days = 1 id = ACW.5 } 
@@ -300,18 +322,92 @@ country_event = { #Commies Revolt
 
 	immediate = {
 		hidden_effect = {
-			AWG = {
+		AWG = {
 			transfer_state = 261
 			transfer_state = 396
 			transfer_state = 393
 			transfer_state = 394
 			transfer_state = 395
+			transfer_state = 1142
+			transfer_state = 392
+			transfer_state = 391
+			transfer_state = 384
+			transfer_state = 390
+			transfer_state = 389
+		}
+		GLF = {
+			transfer_state = 1213
+			transfer_state = 1215
+			declare_war_on = {
+				target = AWG
+				type = annex_everything
+			}
+		}
+		GLF = {
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+				}
+			}
+			set_variable = {
+				var = owned_controlled_statesS
+				value = GLF.owned_controlled_states
+			}
+			multiply_variable = {
+				var = owned_controlled_statesS
+				value = 3
+			}
+			1213 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = GLF
+					count = 5
+				}
+			}
+			1215 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = GLF
+					count = 5
+				}
+			}
+			every_owned_state = {
+				set_variable = {
+					var = state_pop_divisions
+					value = THIS.state_population_k
+				}
+				multiply_variable = {
+					var = state_pop_divisions
+					value = 25
+				}
+				divide_variable = {
+					var = state_pop_divisions
+					value = GLF.max_manpower_k
+				}
+			}
+		}
+		SUX = {
+			transfer_state = 1214
 		}
 		every_state = { 
 			limit = {
 				is_core_of = USA
 			}
 			add_core_of = AWG
+		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = GLF
 		}
 		USA = {
 			country_event = { days = 1 id = ACW.6 } 
@@ -338,6 +434,12 @@ country_event = {
 	
 	immediate = {
 		hidden_effect = {
+			USA = {
+				set_capital = {
+					state = 371
+					remember_old_capital = no
+				}
+			}
 			load_focus_tree = american_collapse_tree
 			
 			set_global_flag = american_civil_war
@@ -349,11 +451,17 @@ country_event = {
 				play_song = "American_Civil_War"
 			}
 		USF = {
-			transfer_state = 385
-			transfer_state = 378
-			transfer_state = 379
-			transfer_state = 387
+			transfer_state = 375
+			transfer_state = 374
+			transfer_state = 383
+			transfer_state = 377
+			transfer_state = 376
+			transfer_state = 382
 			transfer_state = 380
+			transfer_state = 1139
+			transfer_state = 1140
+			transfer_state = 1141
+			transfer_state = 1216
 		}
 		every_state = { 
 			limit = {
@@ -362,11 +470,9 @@ country_event = {
 			add_core_of = USF
 		}
 		WNA = {
-			transfer_state = 1137
+			transfer_state = 1209
+			transfer_state = 1208
 			transfer_state = 1138
-			transfer_state = 1141
-			transfer_state = 377
-			transfer_state = 376
 			keep_current_politics = yes
 		}
 		NUS = {
@@ -427,12 +533,10 @@ country_event = {
 		
 		
 		
-		
-		
-		
-		
-		
 		USA = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
 			division_template = {
 				name = "Militias"
 				is_locked = yes
@@ -454,7 +558,7 @@ country_event = {
 				var = owned_controlled_statesS
 				value = 3
 			}
-			382 = {
+			365 = {
 				create_unit = {
 					division = "name = \"Militias\" division_template = \"Militias\" "
 					owner = usa
@@ -476,7 +580,10 @@ country_event = {
 				}
 			}
 		}
-		AMR = {
+		SUX = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
 			division_template = {
 				name = "Militias"
 				is_locked = yes
@@ -490,16 +597,16 @@ country_event = {
 					infantry = { x = 0 y = 3 }
 				}
 			}
-			371 = {
+			1214 = {
 				create_unit = {
-					division = "name = \"Militias\" division_template = \"Militias\" "
-					owner = AMR
-					count = 36
+					division = "name = \"Sioux Tribal Militias\" division_template = \"Militias\" "
+					owner = SUX
+					count = 7
 				}
 			}
 			set_variable = {
 				var = owned_controlled_statesS
-				value = AMR.owned_controlled_states
+				value = SUX.owned_controlled_states
 			}
 			multiply_variable = {
 				var = owned_controlled_statesS
@@ -516,11 +623,14 @@ country_event = {
 				}
 				divide_variable = {
 					var = state_pop_divisions
-					value = AMR.max_manpower_k
+					value = SUX.max_manpower_k
 				}
 			}
 		}
-		USF = {
+		ALF = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
 			division_template = {
 				name = "Militias"
 				is_locked = yes
@@ -534,11 +644,63 @@ country_event = {
 					infantry = { x = 0 y = 3 }
 				}
 			}
-			385 = {
+			378 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = ALF
+					count = 36
+				}
+			}
+			set_variable = {
+				var = owned_controlled_statesS
+				value = ALF.owned_controlled_states
+			}
+			multiply_variable = {
+				var = owned_controlled_statesS
+				value = 3
+			}
+			every_owned_state = {
+				set_variable = {
+					var = state_pop_divisions
+					value = THIS.state_population_k
+				}
+				multiply_variable = {
+					var = state_pop_divisions
+					value = 25
+				}
+				divide_variable = {
+					var = state_pop_divisions
+					value = ALF.max_manpower_k
+				}
+			}
+		}
+		GLF = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
+		}
+		USF = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+				}
+			}
+			375 = {
 				create_unit = {
 					division = "name = \"Militias\" division_template = \"Militias\" "
 					owner = USF
-					count = 36
+					count = 20
 				}
 			}
 			set_variable = {
@@ -565,6 +727,9 @@ country_event = {
 			}
 		}
 		AWG = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
 			division_template = {
 				name = "Militias"
 				is_locked = yes
@@ -582,7 +747,7 @@ country_event = {
 				create_unit = {
 					division = "name = \"Militias\" division_template = \"Militias\" "
 					owner = AWG
-					count = 36
+					count = 28
 				}
 			}
 			set_variable = {
@@ -609,6 +774,9 @@ country_event = {
 			}
 		}
 		NUS = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
 			division_template = {
 				name = "Corporation Mercenaries"
 				is_locked = yes
@@ -621,11 +789,25 @@ country_event = {
 						infantry = { x = 0 y = 3 }
 					}
 				}
-				1143 = {
+				1208 = {
 					create_unit = {
 						division = "name = \"Corporation Mercenaries\" division_template = \"Corporation Mercenaries\" "
 						owner = NUS
-						count = 36
+						count = 8
+					}
+				}
+				1209 = {
+					create_unit = {
+						division = "name = \"Corporation Mercenaries\" division_template = \"Corporation Mercenaries\" "
+						owner = NUS
+						count = 8
+					}
+				}
+				1138 = {
+					create_unit = {
+						division = "name = \"Corporation Mercenaries\" division_template = \"Corporation Mercenaries\" "
+						owner = NUS
+						count = 5
 					}
 				}
 				set_variable = {
@@ -652,6 +834,9 @@ country_event = {
 				}
 			}
 		WNA = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
 			division_template = {
 				name = "Militias"
 				is_locked = yes
@@ -695,6 +880,101 @@ country_event = {
 					}
 				}
 			}
+			WFA = {
+				add_ideas = {
+					USA_Battle_For_America
+				}
+				division_template = {
+					name = "Militias"
+					is_locked = yes
+					division_names_group = USA_INF_01
+					priority = 0
+					template_counter = 0
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 0 y = 3 }
+						}
+					}
+					386 = {
+						create_unit = {
+							division = "name = \"Militias\" division_template = \"Militias\" "
+							owner = WFA
+							count = 20
+						}
+					}
+					set_variable = {
+						var = owned_controlled_statesS
+						value = WNA.owned_controlled_states
+					}
+					multiply_variable = {
+						var = owned_controlled_statesS
+						value = 3
+					}
+					every_owned_state = {
+						set_variable = {
+							var = state_pop_divisions
+							value = THIS.state_population_k
+						}
+						multiply_variable = {
+							var = state_pop_divisions
+							value = 25
+						}
+						divide_variable = {
+							var = state_pop_divisions
+							value = WFA.max_manpower_k
+						}
+					}
+				}
+				JEF = {
+					add_ideas = {
+						USA_Battle_For_America
+					}
+					division_template = {
+						name = "Infantry Division"
+						is_locked = yes
+						division_names_group = USA_INF_01
+						priority = 0
+						template_counter = 0
+							regiments = {
+								infantry = { x = 0 y = 0 }
+								infantry = { x = 0 y = 1 }
+								infantry = { x = 0 y = 2 }
+								infantry = { x = 0 y = 3 }
+							}
+					}
+						1210 = {
+							create_unit = {
+								division = "name = \"Jefferson National Infantry\" division_template = \"Infantry Division\" "
+								owner = JEF
+								count = 15
+							}
+						}
+						set_variable = {
+							var = owned_controlled_statesS
+							value = JEF.owned_controlled_states
+						}
+						multiply_variable = {
+							var = owned_controlled_statesS
+							value = 3
+						}
+						every_owned_state = {
+							set_variable = {
+								var = state_pop_divisions
+								value = THIS.state_population_k
+							}
+							multiply_variable = {
+								var = state_pop_divisions
+								value = 25
+							}
+							divide_variable = {
+								var = state_pop_divisions
+								value = JEF.max_manpower_k
+							}
+						}
+				}
+				
 		}
 	}
 	option = {
@@ -710,6 +990,41 @@ country_event = {
 		AWG = { change_tag_from = USA }
 	}
 }
+
+## American Indies Collapse ##
+
+country_event = {
+	id = ACW.7
+	title = ACW.7.t
+	desc = ACW.7.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	is_triggered_only = yes
+
+
+	immediate = {
+		hidden_effect = {
+			HAI = {
+				transfer_state = 318
+			}
+			DOM = {
+				transfer_state = 319
+			}
+			CUB = {
+				transfer_state = 315
+			}
+		}
+	}
+	option = {
+		name = ACW.7.a
+		
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
 
 ###### American Unification Events ######
 

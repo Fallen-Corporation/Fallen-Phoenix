@@ -1,34 +1,19 @@
 state={
 	id=1137
 	name="STATE_1137"
-	
+	provinces={
+		823 941 986 1651 3784 4657 4727 6881 7986 9855 9911 10387 10483 11795 11859 11876 12303 12374 
+	}
 	history={
 		owner = USA
 		buildings = {
 			infrastructure = 3
 			arms_factory = 3
-			1562 = {
-				naval_base = 5
-			}
-			9814 = {
-				naval_base = 3
-			}
 
-		}
-		
-		victory_points = {
-			9814 20
-		}
-		victory_points = {
-			1562 15 
 		}
 		add_core_of = USA
 	}
-	
-	provinces={
-		7986 12374 1562 7517 823 4727 11757 11795 12303 4657 1651 10387 10483 941 9911 3784 986 9855 11876 6881 11859 9814
-	}
-	manpower=2838624
+	manpower=1452581
 	buildings_max_level_factor=1.000
 	state_category=metropolis
 	local_supplies=0.000

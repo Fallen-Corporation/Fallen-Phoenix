@@ -111,6 +111,38 @@ DES = {
 	color = rgb { 49 121 163 }
 	color_ui = rgb { 49 121 163 }
 }
+ALF = {
+	color = rgb { 191 50 50 }
+	color_ui = rgb { 191 50 50 }
+}
+JEF = {
+	color = rgb { 43 112 51 }
+	color_ui = rgb { 43 112 51 }
+}
+WFA = {
+	color = rgb { 71 119 168 }
+	color_ui = rgb { 71 119 168 }
+}
+GLF = {
+	color = rgb { 67 97 120 }
+	color_ui = rgb { 67 97 120 }
+}
+SUX = {
+	color = rgb { 153 113 113 }
+	color_ui = rgb { 153 113 113 }
+}
+CAL = {
+	color = rgb { 200 160 100 }
+	color_ui = rgb { 200 160 100 }
+}
+TEX = {
+	color = rgb { 89 88 163 }
+	color_ui = rgb { 89 88 163 }
+}
+KKK = {
+	color = rgb { 110 55 38 }
+	color_ui = rgb { 110 55 38 }
+}
 EUA = {
 	color = rgb { 36 113 163  }
 	color_ui = rgb { 36 113 163  }

@@ -1,0 +1,22 @@
+state={
+	id=1214
+	name="STATE_1214"
+	provinces={
+		1747 4839 7745 
+	}
+	history={
+		owner = USA
+		buildings = {
+			infrastructure = 1
+		}
+		add_core_of = USA
+		victory_points = {
+			1747 1 
+		}
+
+	}
+	manpower=23744
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}
