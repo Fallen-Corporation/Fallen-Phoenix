@@ -166,7 +166,7 @@
  AntiCommunistPoint_COST_CUSTOM:0 "£anticommies [?AntiCommunistPointCost]"
  AntiCommunistPoint_COST_CUSTOM_blocked:0 "£anticommies [?AntiCommunistPointCost|.0R]"
  AntiCommunistPoint_COST_CUSTOM_tooltip:0 "It costs £anticommies [?AntiCommunistPointCost|.0Y] to take the decision"
- Comunists_are_gone:0 "The Communist Coup Has Failed"
+ Comunists_are_gone:0 "The Communist Coup Has Failed" 
  AntiCommunistPoint_COST_10:0 "£anticommies 10"
  AntiCommunistPoint_COST_10_blocked:0 "£anticommies §R10§!"
  AntiCommunistPoint_COST_10_tooltip:0 "It costs £anticommies §Y10§! to take the decision"
@@ -176,6 +176,11 @@
  AntiCommunistPoint_COST_20:0 "£anticommies 20"
  AntiCommunistPoint_COST_20_blocked:0 "£anticommies §R20§!"
  AntiCommunistPoint_COST_20_tooltip:0 "It costs £anticommies §Y20§! to take the decision"
+ AntiCommunistPoint_COST_1000:0 "£anticommies 1000"
+ AntiCommunistPoint_COST_1000_blocked:0 "£anticommies §R1000§!"
+ AntiCommunistPoint_COST_1000_tooltip:0 "It costs £anticommies §Y1000§! to take the decision"
+
+ DestroyingCommiesFRV:0 "Will Disable the communist managing mecchanic"
    
    ######## ##     ## ########    ######## ########  ######## ##    ##  ######  ##     ##    ########  ##     ##  #######  ######## ##    ## #### ##     ## 
       ##    ##     ## ##          ##       ##     ## ##       ###   ## ##    ## ##     ##    ##     ## ##     ## ##     ## ##       ###   ##  ##   ##   ##  

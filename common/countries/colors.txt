@@ -921,6 +921,22 @@ JAK = {
 	color = rgb { 160 46 46 }
 	color_ui = rgb { 160 46 46 }
 }
+IB3 = {
+	color = rgb { 86 65 66 }
+	color_ui = rgb { 86 65 66 }
+}
+IB1 = {
+	color = rgb { 78 86 65 }
+	color_ui = rgb { 78 86 65 }
+}
+IB2 = {
+	color = rgb { 170 105 73 }
+	color_ui = rgb { 170 105 73 }
+}
+IB4 = {
+	color = rgb { 168 134 87 }
+	color_ui = rgb { 168 134 87 }
+}
 IES = {
 	color = rgb { 0 89 14 }
 	color_ui = rgb { 0 89 14 }
@@ -934,8 +950,8 @@ IEC = {
 	color_ui = rgb { 0 120 14 }
 }
 JTS = {
-	color = rgb { 0 8 161 }
-	color_ui = rgb { 0 8 161 }
+	color = rgb { 0 96 128 }
+	color_ui = rgb { 0 96 128 }
 }
 OKR = {
 	color = rgb { 0 60 22 }

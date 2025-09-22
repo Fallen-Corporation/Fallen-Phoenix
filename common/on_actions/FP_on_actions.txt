@@ -125,7 +125,6 @@ on_actions = {
 				}
 				EGY = {
 					set_cosmetic_tag = EGY_arab_federation
-					set_global_flag = se_arab_federation
 					swap_ideas = {
 						remove_idea = EGY_the_arab_republic_2
 						add_idea = EGY_the_arab_republic_3

@@ -10,6 +10,38 @@ FRA_Managing_communists  = {
 			original_tag = CFR
 		}
 	}
+	available = {
+		FRA = {
+			NOT = {
+				has_country_flag = CommunistsFullyCrushed		
+			}
+		}
+	}
+	visible = {
+		FRA = {
+			NOT = {
+				has_country_flag = CommunistsFullyCrushed		
+			}
+		}
+	}
+}
+FRA_crushing_resistence  = {
+	priority = 152
+	icon = GFX_decision_category_generic_economy
+	
+	allowed = {
+		original_tag = FRA
+	}
+	available = {
+		FRA = {
+			has_completed_focus = FRA_handling_the_empire
+		}
+	}
+	visible = {
+		FRA = {
+			has_completed_focus = FRA_handling_the_empire
+		}
+	}
 }
 FRA_balanceofpower  = {
 	priority = 10000
@@ -63,7 +95,7 @@ FRA_debug_decisions  = {
 	icon = GFX_decision_category_SOV_permanent_revolution
 	visible_when_empty = yes
 	
-	allowed = {
+	allowed = { 
 		original_tag = FRA
 		is_debug = yes
 	}

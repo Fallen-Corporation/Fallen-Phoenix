@@ -150,6 +150,12 @@ KHI = "countries/Khiva.txt"
 GRN = "countries/Greenland.txt"
 BLC = "countries/Balochistan.txt"
 WST = "countries/Westralia.txt"
-OFR = "countries/Occupied France.txt"
-OBR = "countries/Occupied Britain.txt"
-CWL = "countries/Cornwall.txt"
+
+
+
+# POST WW2 NATIONS
+
+IB3 = "countries/Leon.txt"
+IB1 = "countries/Lisbon.txt"
+IB2 = "countries/Castille.txt"
+IB4 = "countries/Aragon.txt"

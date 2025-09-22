@@ -324,6 +324,27 @@ ideas = {
 				stability_weekly = 0.002
 				consumer_goods_factor = -0.05
 			}
+		} 
+		
+		FRA_occupation_zone = {
+
+			picture = FRA_the_syndicate
+			
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				compliance_growth = -0.80
+				resistance_decay = -0.5
+				resistance_growth = 0.5
+			}
 		}
 		FRA_north_america_partnership = {
 

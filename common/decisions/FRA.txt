@@ -66,6 +66,7 @@ FRA_Managing_communists = {
 		available = {
 			tag = fra
 			has_country_flag = Comunists_are_gone
+			
 		}
 		on_map_mode = map_only  
 		complete_effect = {
@@ -114,10 +115,16 @@ FRA_Managing_communists = {
 		days_mission_timeout = 60
 		available = {
 			always = no
+			not = {
+				has_country_flag = CommunistsFullyCrushed
+			}
 		}
 		activation = {
 			tag = fra
 			has_country_flag = Comunists_are_gone
+			not = {
+				has_country_flag = CommunistsFullyCrushed
+			}
 		}
 		timeout_effect = {
 			add_to_variable = {
@@ -258,6 +265,39 @@ FRA_Managing_communists = {
 			factor = 35
 		}
 	}
+	FRA_destroy_the_marxist_threat = {
+
+		icon = GFX_decision_eng_blackshirt_march
+		days_remove = 10
+		allowed = {
+			 
+		}
+		
+		
+		custom_cost_trigger = {
+			check_variable = {
+				AntiCommunistPoint > 999
+			}
+		} 
+		custom_cost_text = AntiCommunistPoint_COST_1000
+		
+		
+		visible = { 
+			tag = fra
+		}
+
+		available = {
+			tag = fra
+			has_country_flag = Comunists_are_gone
+		}
+		remove_effect = {
+			set_country_flag = CommunistsFullyCrushed		
+			custom_effect_tooltip = DestroyingCommiesFRV
+		}
+		ai_will_do = {
+			factor = 35
+		}
+	}
 	FRA_recruit_loyals = {
 
 		icon = GFX_decision_generic_military
@@ -303,7 +343,7 @@ FRA_Managing_communists = {
 			}			
 		}
 		ai_will_do = {
-			factor = 35
+			factor = 3500
 		}
 	}
 	FRA_better_inspections = {
@@ -1894,6 +1934,9 @@ FRA_military_decisions  = {
 				NOT = {
 					country_exists = SWI
 				}
+				NOT = {
+					country_exists = GER
+				}
 				SWI = {
 					is_puppet_of = FRA
 				}
@@ -1914,6 +1957,823 @@ FRA_military_decisions  = {
 					random_days = 3
 				}
 			}
+		}
+	}
+}
+
+ ######  ########  ##     ##  ######  ##     ##    ########  ########  ######  ####  ######  ######## ######## ##    ##  ######  ######## 
+##    ## ##     ## ##     ## ##    ## ##     ##    ##     ## ##       ##    ##  ##  ##    ##    ##    ##       ###   ## ##    ## ##       
+##       ##     ## ##     ## ##       ##     ##    ##     ## ##       ##        ##  ##          ##    ##       ####  ## ##       ##       
+##       ########  ##     ##  ######  #########    ########  ######    ######   ##   ######     ##    ######   ## ## ## ##       ######   
+##       ##   ##   ##     ##       ## ##     ##    ##   ##   ##             ##  ##        ##    ##    ##       ##  #### ##       ##       
+##    ## ##    ##  ##     ## ##    ## ##     ##    ##    ##  ##       ##    ##  ##  ##    ##    ##    ##       ##   ### ##    ## ##       
+ ######  ##     ##  #######   ######  ##     ##    ##     ## ########  ######  ####  ######     ##    ######## ##    ##  ######  ######## 
+
+FRA_crushing_resistence  = {
+	FRA_observe_iberian_situation = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			not = { has_country_flag = Resistance_Observing_Iberia }
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+		}
+		cost = 15
+		available = {
+			not = { has_country_flag = Resistance_Observing_Iberia }
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+		} 
+		complete_effect = {
+			set_country_flag = Resistance_Observing_Iberia
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_stop_observe_iberian_situation = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+		} 
+		complete_effect = {
+			clr_country_flag = Resistance_Observing_Iberia
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_calm_northern_revolutions = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					region = 209
+					not = {
+						state = 112
+					}
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_resistance = -20
+			}
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_work_with_collaborators = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					region = 209
+					not = {
+						state = 112
+					}
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_compliance = 10
+			}
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_more_propaganda_efforts = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					region = 209
+					not = {
+						state = 112
+					}
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_compliance = 5
+				add_resistance = -10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_build_the_leon_republic = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			174 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			174 = {
+				compliance > 80
+				resistance < 20
+			}
+			not = {
+				country_exists = IB2
+			}
+			hidden_trigger = {
+				174 = { 
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					or = {
+						state = 171
+						state = 180
+						state = 174
+						state = 790
+						state = 791
+						state = 176
+						state = 792
+						state = 172
+					}
+					is_controlled_by = KSP
+				}
+				transfer_state_to = IB3
+				add_core_of = IB3
+			}
+			IB3 = {
+				division_template = {
+					name = "Militias" is_locked = yes division_names_group = USA_INF_01 	priority = 0 	template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" " 	owner = IB3 	count = 5
+					}
+				}
+			}
+			add_victory_points = {
+				province = 726
+				value = 19
+			}
+			FRA = {
+				puppet = IB3
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	FRA_help_lisbon_police = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					or = {
+						region = 210
+						state = 112
+					}
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_resistance = -20
+			}
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_work_with_portughese_locals = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					or = {
+						region = 210
+						state = 112
+					}
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_compliance = 10
+			}
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_spread_difamation_efforts = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					or = {
+						region = 210
+						state = 112
+					}
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_compliance = 5
+				add_resistance = -10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_build_the_lisbon_republic = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			112 = {
+				compliance > 80
+				resistance < 20
+			}
+			not = {
+				country_exists = IB2
+			}
+			hidden_trigger = {
+				112 = { 
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					or = {
+						state = 112
+						state = 181
+						state = 795
+						state = 179
+					}
+				}
+				transfer_state_to = IB1
+				add_core_of = IB1
+			}
+			IB1 = {
+				division_template = {
+					name = "Militias" is_locked = yes division_names_group = USA_INF_01 	priority = 0 	template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" " 	owner = IB1 	count = 5
+					}
+				}
+			}
+			FRA = {
+				puppet = IB1
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+
+
+	FRA_help_aragonian_police = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					region = 41
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_resistance = -20
+			}
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_help_spanish_workers = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					region = 41
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_compliance = 10
+			}
+			
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_propaganda_leaflets = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					region = 41
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+				add_compliance = 5
+				add_resistance = -10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_build_the_aragonian_state = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			112 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			166 = {
+				compliance > 80
+				resistance < 20
+			}
+			not = {
+				country_exists = IB2
+			}
+			hidden_trigger = {
+				112 = { 
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					or = {
+						state = 166
+						state = 1119
+						state = 794
+					}
+				}
+				transfer_state_to = IB4
+				add_core_of = IB4
+			}
+			add_victory_points = {
+				province = 3816
+				value = 7
+			}
+			IB4 = {
+				division_template = {
+					name = "Militias" is_locked = yes division_names_group = USA_INF_01 	priority = 0 	template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" " 	owner = IB4 	count = 5
+					}
+				}
+			}
+			FRA = {
+				puppet = IB4
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	FRA_create_the_castillean_state = {
+		icon = GFX_decision_SWE_set_navy_budget
+		priority = 3
+		allowed = {
+		
+		}
+		visible = { 
+			has_country_flag = Resistance_Observing_Iberia
+			41 = { 
+				owner = {
+					is_puppet_of = FRA
+				}
+			}
+			not = {
+				country_exists = IB2
+			}
+		}
+		cost = 15
+		available = {
+			has_country_flag = Resistance_Observing_Iberia
+			not = {
+				country_exists = IB2
+			}
+			41 = {
+				compliance > 80
+				resistance < 20
+			}
+			169 = {
+				compliance > 80
+				resistance < 20
+			}
+			167 = {
+				compliance > 80
+				resistance < 20
+			}
+			country_exists = IB1
+			country_exists = IB3
+			country_exists = IB4
+			hidden_trigger = {
+				41 = { 
+					owner = {
+						is_puppet_of = FRA
+					}
+				}
+			}
+		} 
+		complete_effect = {
+			every_state = {
+				limit = {
+					or = {
+						state = 788
+						state = 170
+						state = 169
+						state = 173
+						state = 789
+						state = 175
+						state = 41
+						state = 793
+						state = 168
+						state = 167
+						state = 1068
+					}
+				}
+				transfer_state_to = IB2
+				add_core_of = IB2
+			}
+			IB2 = {
+				division_template = {
+					name = "Militias" is_locked = yes division_names_group = USA_INF_01 	priority = 0 	template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				capital_scope = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" " 	owner = IB2 	count = 5
+					}
+				}
+			}
+			FRA = {
+				puppet = IB2
+				annex_country = { 
+					target = KSP
+					transfer_troops = yes
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
 		}
 	}
 }

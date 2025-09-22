@@ -10,8 +10,8 @@ add_ideas = {
 }
 set_convoys = 20
 every_owned_state  = {
-	add_compliance = -55
-	add_resistance = 45
+	set_compliance = 15
+	set_resistance = 45
 }
 set_technology = {
 	infantry_weapons = 1

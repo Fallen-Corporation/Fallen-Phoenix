@@ -536,7 +536,7 @@ country_event = {
 		}
 		white_peace = SWI
 		GER = {
-			give_guarantee = SWI
+			add_to_faction = SWI
 		}
 		news_event = {
 			id = FP_france_foreign_policy.15

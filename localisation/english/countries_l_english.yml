@@ -1270,3 +1270,17 @@
  OBR: "British Republic"
  OBR_DEF: "the British Republic"
  OBR_ADJ: "British"
+ 
+ 
+ IB3: "Leon Republic"
+ IB3_DEF: "Leon Republic"
+ IB3_ADJ: "Leon Republic"
+ IB1: "Lusitania"
+ IB1_DEF: "Lusitania"
+ IB1_ADJ: "Lusitania"
+ IB2: "Castillean State"
+ IB2_DEF: "Castillean State"
+ IB2_ADJ: "Castillean State"
+ IB4: "Aragonian Republic"
+ IB4_DEF: "Aragonian Republic"
+ IB4_ADJ: "Aragonian Republic"

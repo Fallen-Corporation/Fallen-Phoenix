@@ -136,17 +136,21 @@ country_event = { #bulgarian units puppet albania
 				possible_core = yes
 			}
 			set_politics = {
-				ruling_party = despotism
+				ruling_party = authoritarian_democracy
 				elections_allowed = no
 				last_election = "1930.12.17"
 				election_frequency = 48
+			}
+			add_popularity = {
+				ideology = authoritarian_democracy
+				popularity = 0.5
 			}
 			set_cosmetic_tag = BUL_Albania
 			add_country_leader_role = {
 				character = ALB_Boris_III
 				promote_leader = yes
 				country_leader = {
-					ideology = despotism_subtype
+					ideology = authoritarian_democracy_subtype
 					expire = "1965.1.1.1"
 					traits = { }
 				}
@@ -427,11 +431,30 @@ country_event = { #BULGARIAN VICTORY AGAINST GREECE AND YUGOSLAVIA
 			white_peace = GRE
 			white_peace = YUG
 		}
+		GER = {
+			add_to_faction = BUL
+		}
 		BUL = {
 			transfer_state = 731
 			white_peace = GRE
 			white_peace = YUG
 		}
+		JTS = {
+			transfer_state = 1146
+		}
+		BUL = {
+			puppet = jts
+		}
+		JTS = {
+			set_politics = {
+				ruling_party = liberal_democracy
+				elections_allowed = yes
+			}
+			add_popularity = {
+				ideology = liberal_democracy
+				popularity = 0.5
+			}
+		}	
 		983 = {
 			set_demilitarized_zone = yes
 		}
@@ -552,9 +575,6 @@ country_event = { #HUNGARIAN VICTORY AGAINST ROMANIA
 						has_war_with = ROM
 					}
 				}
-			}
-			GER = {
-				add_to_faction = BUL
 			}
 		}
 		
