@@ -97,6 +97,10 @@
  USF:0 "American Legion"
  USF_DEF:0 "American Legion"
  USF_ADJ:0 "American"
+ 
+ RHO:0 "Rhodesia"
+ RHO_DEF:0 "Rhodesia"
+ RHO_ADJ:0 "Rhodesian"
 
  DES: "State of Deseret"
  DES_DEF: "the State of Deseret"

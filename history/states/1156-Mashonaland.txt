@@ -11,7 +11,8 @@ state = {
 	}
 
 	history = {
-		owner = MIT
+		owner = RHO
+		add_core_of = RHO
 		add_core_of = MIT
 		add_core_of = EA2
 		set_variable = {
