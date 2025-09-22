@@ -2,6 +2,15 @@ ITA_anarchy = {
 	color = rgb { 23 38 21 }
 	color_ui = rgb { 23 38 21 }
 }
+FRA_latin_empire = {
+	color = rgb { 0 0 73 }
+	color_ui = rgb { 0 0 73 }
+}
+FRA_latin_empire_africa = {
+	color = rgb { 20 20 93 }
+	color_ui = rgb { 20 20 93 }
+}
+
 FRA_spain = {
 	color = rgb { 11 11 102 }
 	color_ui = rgb { 11 11 102 }

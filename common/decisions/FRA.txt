@@ -10,10 +10,13 @@ political_actions = {
 		
 		visible = { 
 			tag = fra
+			not = { has_cosmetic_tag  = FRA_latin_empire }
+			
 		}
 
 		available = {
 			tag = fra
+			not = { has_cosmetic_tag  = FRA_latin_empire }
 		}
 		complete_effect = {
 			country_event = FP_france_cosmetic.1
