@@ -18,9 +18,8 @@ state = {
 		buildings = {
 			infrastructure = 2 #was 3 before split
 		}
-		owner = GER
+		owner = AUS
 		add_claim_by = ITA
-		add_core_of = GER
 		add_core_of = AUS
 	}
 

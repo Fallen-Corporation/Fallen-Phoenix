@@ -410,23 +410,6 @@ characters = {
 			traits = { GER_royal_prussian_army_trait }
 		}
 	}
-	GER_lothar_rendulic = {
-		name = GER_lothar_rendulic
-		portraits = {
-			army = {
-				large = GFX_portrait_GER_lothar_rendulic
-				small = GFX_idea_GER_lothar_rendulic
-			}
-		}
-		corps_commander = {
-			skill = 2
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 1
-			logistics_skill = 1
-			traits = { GER_royal_austrian_army_trait }
-		}
-	}
 	GER_heinz_guderian = {
 		name = GER_heinz_guderian
 		portraits = {

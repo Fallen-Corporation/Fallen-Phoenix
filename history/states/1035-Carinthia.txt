@@ -3,12 +3,11 @@ state={
 	name="STATE_1035"
 
 	history={
-		owner = GER
+		owner = AUS
 		buildings = {
 			infrastructure = 3
 			industrial_complex = 1
 		}
-		add_core_of = GER
 		add_core_of = AUS
 		victory_points = {
 			3673 3

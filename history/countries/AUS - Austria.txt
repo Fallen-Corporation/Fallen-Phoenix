@@ -32,28 +32,31 @@ set_technology = {
 	basic_train = 1
 }
 add_ideas = {
-	
+	german_customs_union_member
 }
 recruit_character = AUS_karl
 
 set_politics = {
-	ruling_party = conservative_democracy
-	last_election = "1936.1.1"
+	ruling_party = socialism
+	last_election = "1927.1.1" # Assuming the first election would be held in 1923 after Yugo-Austrian peace agreement, and that the elections happen every 4 years, because I'm lazy. - STupidLord
 	election_frequency = 48
-	elections_allowed = no
+	elections_allowed = yes
 }
 
 set_popularities = {
 	national_socialism = 0
-	extreme_nationalism = 8
-	despotism = 15
-	authoritarian_democracy = 8
+	extreme_nationalism = 7
+	despotism = 5
+	authoritarian_democracy = 10
 	conservative_democracy = 19
-	liberal_democracy = 18
-	socialism = 18
-	radical_socialist = 8
-	communism = 6
+	liberal_democracy = 23
+	socialism = 24
+	radical_socialist = 7
+	communism = 5
 	national_communism = 0
 }
 
-set_stability = 0.50
+set_stability = 0.57
+set_war_support = 0.21
+
+recruit_character = AUS_lothar_rendulic

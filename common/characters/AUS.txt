@@ -1,16 +1,33 @@
-characters={
-	AUS_karl={
-		name=AUS_karl
-		portraits={
-			civilian={
-				large=GFX_AUS_karl
+characters = {
+	AUS_karl = {
+		name = AUS_karl
+		portraits = {
+			civilian = {
+				large = GFX_AUS_karl
 			}
 		}
-		country_leader={
-			ideology=social_conservative_subtype
-			traits={  }
-			expire="1965.1.1.1"
-			id=-1
+		country_leader = {
+			ideology = social_conservative_subtype
+			traits = {  }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+	AUS_lothar_rendulic = {
+		name = AUS_lothar_rendulic
+		portraits = {
+			army = {
+				large = GFX_portrait_AUS_lothar_rendulic
+				small = GFX_idea_AUS_lothar_rendulic
+			}
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			# traits = { GER_royal_austrian_army_trait }
 		}
 	}
 }

@@ -73,12 +73,12 @@ set_politics = {
 
 set_popularities = {
 	national_socialism = 0
-	extreme_nationalism = 0
+	extreme_nationalism = 24
 	despotism = 0
 	authoritarian_democracy = 0
-	conservative_democracy = 20
-	liberal_democracy = 25
-	socialism = 55
+	conservative_democracy = 25
+	liberal_democracy = 21
+	socialism = 30
 	radical_socialist = 0
 	communism = 0
 	national_communism = 0

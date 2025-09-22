@@ -11,12 +11,11 @@ state = {
 	}
 
 	history = {
-		owner = GER
+		owner = AUS
 		buildings = {
 			infrastructure = 2 # was 3 before split
 			industrial_complex = 1 #Bolzano's industrial zone started in 1934-35 (Steel meels, Lancia...)
 		}
-		add_core_of = GER
 		add_core_of = AUS
 	}
 

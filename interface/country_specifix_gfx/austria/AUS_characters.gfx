@@ -1,0 +1,7 @@
+spriteTypes = {
+	# Generals
+	spriteType = {
+		name = GFX_portrait_AUS_lothar_rendulic
+		textureFile = "gfx/characters/AUS/portrait_AUS_lothar_rendulic.png"
+	}
+}

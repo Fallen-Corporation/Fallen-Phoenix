@@ -80,10 +80,6 @@ set_autonomy = {
 	autonomous_state = autonomy_puppet
 }
 set_autonomy = {
-	target = CZE
-	autonomous_state = autonomy_puppet
-}
-set_autonomy = {
 	target = OST
 	autonomous_state = autonomy_reichskolonie
 }
@@ -250,6 +246,7 @@ add_to_faction = WGA
 add_to_faction = MIT
 add_to_faction = HOL
 add_to_faction = CZE
+add_to_faction = AUS
 
 add_ideas = {
 	german_customs_union_leader
@@ -289,7 +286,6 @@ recruit_character = GER_oswald_lutz
 recruit_character = GER_erwin_von_witzleben
 recruit_character = GER_franz_halder
 recruit_character = GER_walter_von_reichenau
-recruit_character = GER_lothar_rendulic
 recruit_character = GER_heinz_guderian
 recruit_character = GER_walter_heitz
 recruit_character = GER_walther_von_brauchitsch

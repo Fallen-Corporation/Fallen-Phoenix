@@ -1,4 +1,8 @@
 ﻿l_english:
+ ## CHARACTERS ##
+ AUS_lothar_rendulic: "Lothar Rendulic"
+
+ # OLD
  AUS_karl:0 "Karl I"
  HUN_Karoly_Wolff:0 "Károly Wolff"
  CZE_Tomas_Masaryk:0 "Tomáš Garrigue Masaryk"

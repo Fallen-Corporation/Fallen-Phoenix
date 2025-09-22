@@ -1,0 +1,7 @@
+spriteTypes = {
+	# Army Advisors
+	spriteType = {
+		name = GFX_idea_AUS_lothar_rendulic
+		textureFile = "gfx/characters/AUS/idea_AUS_lothar_rendulic.png"
+	}
+}

@@ -85,10 +85,6 @@ spriteTypes = {
 		textureFile = "gfx/characters/GER/portrait_GER_walter_von_reichenau.png"
 	}
 	spriteType = {
-		name = GFX_portrait_GER_lothar_rendulic
-		textureFile = "gfx/characters/GER/portrait_GER_lothar_rendulic.png"
-	}
-	spriteType = {
 		name = GFX_portrait_GER_heinz_guderian
 		textureFile = "gfx/characters/GER/portrait_GER_heinz_guderian.png"
 	}
