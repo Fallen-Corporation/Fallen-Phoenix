@@ -1,0 +1,24 @@
+state={
+	id=1218
+	name="STATE_1218"
+	provinces={
+		11846 11882 923
+	}
+	history={
+		owner = ITA
+		buildings = {
+			infrastructure = 2
+			11846 = {
+				naval_base = 2
+			}
+		}
+		
+		victory_points = { 11846 1 } #Anzio (was 5)
+		add_core_of = ITA
+
+	}
+	manpower=69365
+	state_category = rural
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}
