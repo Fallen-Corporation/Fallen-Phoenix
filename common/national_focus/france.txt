@@ -22,7 +22,7 @@
 		
 		allow_branch = {
 			NOT = {
-				or = {
+				or = { 
 					has_completed_focus = FRA_radicalist_victory
 					has_completed_focus = FRA_moderate_victory
 				}
@@ -46,6 +46,7 @@
 
 		completion_reward = {
 			custom_effect_tooltip = FRA_royalist_victory_tt
+			
 			hidden_effect = {
 				activate_advisor = FRA_Prince_Jean_idea
 				set_can_be_fired_in_advisor_role = {
@@ -1131,7 +1132,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_moderates_victory_tt
 		}
 	}
 	focus = {
@@ -2205,7 +2206,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-
+			custom_effect_tooltip = FRA_radicalists_victory_tt
 		}
 	}
 	focus = {
@@ -3129,96 +3130,7 @@
 			}
 		}
 	}
-	focus = {
-		id = FRA_the_economy_of_france
-		icon = {
-			trigger = { has_government = national_socialism }
-			value = GFX_goal_FRA_radicalist_economy_of_france
-		}
-		icon = {
-			trigger = { has_government = despotism }
-			value = GFX_goal_FRA_monarchist_economy_of_france
-		}
-		icon = {
-			value = GFX_goal_FRA_moderate_economy_of_france
-		}
-		dynamic = yes
-		x = 30
-		y = 11
-		
-		available = {
-		}
-
-		#prerequisite = { focus = FRA_darnaud}
-		#relative_position_id = FRA_darnaud
-
-		allow_branch = { 
-			
-		}
-
-		cost = 5
-			ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			country_event = FP_France_Industry.1
-			custom_effect_tooltip = FRA_the_economy_of_france_tt
-			add_to_variable = {
-				var = FRA_sleeping_economy_psaff
-				value = 0.05
-			}
-			add_to_variable = {
-				var = FRA_sleeping_economy_icf
-				value = 0.05
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FRA
-					OR = {
-						state = 24
-						state = 20
-					}
-				}
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FRA
-					OR = {
-						state = 24
-						state = 20
-					}
-				}
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			random_owned_controlled_state = {
-				limit = {
-					is_core_of = FRA
-				}
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
+	
 	focus = {
 		id = FRA_foreign_divisions
 		icon = GFX_goal_FRA_foreign_legions
@@ -3713,6 +3625,7 @@
 		}
 		prerequisite = { focus = FRA_equip_the_okhrana}
 		relative_position_id = FRA_equip_the_okhrana
+		mutually_exclusive = { focus = FRA_destroy_the_deal }
 		allow_branch = { 
 			
 		}
@@ -3741,6 +3654,7 @@
 		}
 		prerequisite = { focus = FRA_equip_the_okhrana}
 		relative_position_id = FRA_equip_the_okhrana
+		mutually_exclusive = { focus = FRA_improve_the_russofrench_deal }
 		allow_branch = { 
 			
 		}
@@ -3984,6 +3898,96 @@
 					receiver = FRA
 					state = 293
 					resources = { oil }
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_the_economy_of_france
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_economy_of_france
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_economy_of_france
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_economy_of_france
+		}
+		dynamic = yes
+		x = 30
+		y = 11
+		
+		available = {
+		}
+
+		#prerequisite = { focus = FRA_darnaud}
+		#relative_position_id = FRA_darnaud
+
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = FP_France_Industry.1
+			custom_effect_tooltip = FRA_the_economy_of_france_tt
+			add_to_variable = {
+				var = FRA_sleeping_economy_psaff
+				value = 0.05
+			}
+			add_to_variable = {
+				var = FRA_sleeping_economy_icf
+				value = 0.05
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					OR = {
+						state = 24
+						state = 20
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+					OR = {
+						state = 24
+						state = 20
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = FRA
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
 				}
 			}
 		}

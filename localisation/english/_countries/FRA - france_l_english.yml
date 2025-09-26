@@ -117,6 +117,127 @@
  FWA_Colonial_Economy:0 "Colonial Economy"
  FRA_Axis:0 "La Fraternité Internationale"
  
+########  #######   ######  ##     ##  ######  ########  ######  
+##       ##     ## ##    ## ##     ## ##    ## ##       ##    ## 
+##       ##     ## ##       ##     ## ##       ##       ##       
+######   ##     ## ##       ##     ##  ######  ######    ######  
+##       ##     ## ##       ##     ##       ## ##             ## 
+##       ##     ## ##    ## ##     ## ##    ## ##       ##    ## 
+##        #######   ######   #######   ######  ########  ######  
+ 
+
+ #######                                         ######                                                    
+ #        ####  #####  ###### #  ####  #    #    #     # ###### #        ##   ##### #  ####  #    #  ####  
+ #       #    # #    # #      # #    # ##   #    #     # #      #       #  #    #   # #    # ##   # #      
+ #####   #    # #    # #####  # #      # #  #    ######  #####  #      #    #   #   # #    # # #  #  ####  
+ #       #    # #####  #      # #  ### #  # #    #   #   #      #      ######   #   # #    # #  # #      # 
+ #       #    # #   #  #      # #    # #   ##    #    #  #      #      #    #   #   # #    # #   ## #    # 
+ #        ####  #    # ###### #  ####  #    #    #     # ###### ###### #    #   #   #  ####  #    #  ####  
+                                                                                                           
+
+ FRA_foreign_divisions:0 "Create The CVLSN"  # - Corps des volontaires pour la libération syndicaliste nationale
+ FRA_the_far_west:0 "Western Diplomacy"
+ FRA_help_venezuela:0 "Help Venezuela"
+ FRA_support_brazil:0 "Brazilian Corps"
+ FRA_request_concessions:0 "Our Piece"
+ FRA_support_the_american_legion:0 "Support The American Legion"
+ FRA_american_french_trade:0 "Franco-American Trade"
+ FRA_morocco_invitation:0 "Send A Letter To CasaBlanca"
+ FRA_support_the_spanish_empire:0 "Support The Spanish Struggle"
+ FRA_morocco_question:0 "Sell Morocco"
+ FRA_portughese_claim:0 "Unify Iberia"
+ FRA_equip_the_okhrana:0 "Support The Okhrana"
+ FRA_destroy_the_deal:0 "Destroy The Deal"
+ FRA_improve_the_russofrench_deal:0 "Improve The Deal"
+ FRA_final_battle:0 "One Last Struggle"
+ FRA_the_arabian_countries:0 "Invite The Arabian Nations"
+ FRA_arabian_oil:0 "Take The Arabian Oil"
+ FRA_push_for_switzerlands_death:0 "Push For Genève"
+
+
+ #######                                                    
+ #        ####   ####  #    #  ####  #    # #  ####   ####  
+ #       #    # #    # ##   # #    # ##  ## # #    # #      
+ #####   #      #    # # #  # #    # # ## # # #       ####  
+ #       #      #    # #  # # #    # #    # # #           # 
+ #       #    # #    # #   ## #    # #    # # #    # #    # 
+ #######  ####   ####  #    #  ####  #    # #  ####   ####  
+                                                            
+ FRA_the_economy_of_france:0 "Kickstart The French Economy"
+ FRA_develop_agricolture:0 "Develop Western Agricolture"
+ FRA_southern_military_factiories:0 "The Tools For War"
+ FRA_choose_economic_ministerss:0 "Choose An Economic Policy"
+ FRA_focus_on_developing_civilian_industries:0 "Civilian Policy"
+ FRA_develop_the_capital_industry:0 "Develop Parisian Industries"
+ FRA_impove_logistics:0 "Improve War Logistics"
+ FRA_corporatism:0 "National Syndicalism"
+ FRA_infrastructure:0 "Fund Under-Developed Regions"
+ FRA_man_on_the_work:0 "Allow Female Work"
+ FRA_develop_algeria:0 "Finalize Algerian Integration"
+ FRA_allied_investments: "Develop Our Allies"
+ FRA_military_industries_focus:0 "Military Policy"
+ FRA_state_industries:0 "Reuse Civilian Industries"
+ FRA_better_industrial_concerns:0 "Improve Organizations"
+ FRA_an_economy_to_destroy_the_reich:0 "Destroy The Reich"
+ FRA_autarky:0 "Expand The Mines"
+ FRA_military_allied_industry:0 "Work With Our Allies"
+ FRA_the_french_phoenix:0 "Forever Lasting Phoenix"
+ FRA_allied_advisors:0 "Allied Advisors"
+ FRA_unified_army_structure:0 "Unified Army Command"
+ FRA_common_reserve_currency:0 "Create The New Currency"
+ FRA_develop_the_capitals:0 "Improve The Flaming Cities"
+ FRA_a_european_struggle:0 "The European Struggle"
+
+ #     #                                      
+ ##   ## # #      # #####   ##   #####  #   # 
+ # # # # # #      #   #    #  #  #    #  # #  
+ #  #  # # #      #   #   #    # #    #   #   
+ #     # # #      #   #   ###### #####    #   
+ #     # # #      #   #   #    # #   #    #   
+ #     # # ###### #   #   #    # #    #   #   
+                                              
+ FRA_military:0 "French Imperial Army"
+
+ ######                                            
+ #     #  ####  #   #   ##   #      #  ####  ##### 
+ #     # #    #  # #   #  #  #      # #        #   
+ ######  #    #   #   #    # #      #  ####    #   
+ #   #   #    #   #   ###### #      #      #   #   
+ #    #  #    #   #   #    # #      # #    #   #   
+ #     #  ####    #   #    # ###### #  ####    #   
+                                                   
+                                                   
+ FRA_royaliste_victory:0 "Victoire Royaliste"
+ FRA_destroy_the_rivals:0 "Reunite The Party"
+ FRA_concentrate_berth_domination:0 "Royalist Takeover"
+ FRA_destroy_liberal_party:0 "Destroy The Capitalists"
+ FRA_strike_an_alliance_with_the_radicalists:0 "Ally The Radicalists"
+ FRA_destroy_the_other_factions:0 "Destroy The Other Factions"
+ FRA_spread_our_efforts:0 "Crush The AFDL" # - Armée française de libération
+ FRA_destroy_marxists:0 "The Underground Resistance"
+ FRA_arrest_the_opposition:0 "Gloire à Edouard Berth"
+ FRA_deploy_the_army:0 "Look Out In The Countryside"
+ FRA_crush_radical_syndicalists:0 "Crush Factory Syndicalism"
+ FRA_strike_a_deal_with_moderate_syndicalists:0 "Syndicalist Economic Plans"
+ FRA_take_over_the_party:0 "Complete Party Takeover"
+ FRA_kings_research:0 "Royal Research Budget"
+ FRA_integrate_the_legion:0 "Integrate The Flower Legion"
+ FRA_legionary_command:0 "Hire Charles Maurras"
+ FRA_legionary_economy:0 "Use The Legion"
+ FRA_learn_from_the_legionaries:0 "Study From The Legionaries"
+ FRA_disband_the_blue_guard:0 "Dispose Of The Blue Guard"
+ FRA_royal_equipment:0 "Use Legionary Equipment"
+ FRA_mainland_defence:0 "Boost Legionary Nationalism"
+ FRA_recruit_german_divisions:0 "Smuggle German Guns"
+
+
+
+ FRA_radicalist_victory:0 "Victoire Radicaliste"
+
+
+
+ FRA_moderate_victory:0 "Victoire Modérée"
+
 ########  ########  ######  ####  ######  ####  #######  ##    ##  ######  
 ##     ## ##       ##    ##  ##  ##    ##  ##  ##     ## ###   ## ##    ## 
 ##     ## ##       ##        ##  ##        ##  ##     ## ####  ## ##       
