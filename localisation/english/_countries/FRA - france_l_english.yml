@@ -209,15 +209,15 @@
                                                    
  FRA_royaliste_victory:0 "Victoire Royaliste"
  FRA_destroy_the_rivals:0 "Reunite The Party"
- FRA_concentrate_berth_domination:0 "Royalist Takeover"
+ FRA_concentrate_berth_domination:0 "Enstablish Royalist Institutions"
  FRA_destroy_liberal_party:0 "Destroy The Capitalists"
  FRA_strike_an_alliance_with_the_radicalists:0 "Ally The Radicalists"
  FRA_destroy_the_other_factions:0 "Destroy The Other Factions"
- FRA_spread_our_efforts:0 "Crush The AFDL" # - Armée française de libération
+ FRA_spread_our_efforts:0 "Crush The AFdL" # - Armée française de libération
  FRA_destroy_marxists:0 "The Underground Resistance"
  FRA_arrest_the_opposition:0 "Gloire à Edouard Berth"
  FRA_deploy_the_army:0 "Look Out In The Countryside"
- FRA_crush_radical_syndicalists:0 "Crush Factory Syndicalism"
+ FRA_crush_radical_syndicalists:0 "Crush Anarchism"
  FRA_strike_a_deal_with_moderate_syndicalists:0 "Syndicalist Economic Plans"
  FRA_take_over_the_party:0 "Complete Party Takeover"
  FRA_kings_research:0 "Royal Research Budget"
@@ -229,6 +229,29 @@
  FRA_royal_equipment:0 "Use Legionary Equipment"
  FRA_mainland_defence:0 "Boost Legionary Nationalism"
  FRA_recruit_german_divisions:0 "Smuggle German Guns"
+
+ FRA_royaliste_victory_desc:0 "With our great leader Valois’s death, the nation has been mourning, but a grave cannot lead a country, and neither can anarchy. Now that we’ve successfully convinced the population that we’re the legitimate governament, it is time for us to finally enact our policies."
+ FRA_destroy_the_rivals_desc:0 "The Comité Révolutionnaire Suprême has recently been in a state of anarchy; it was a common sight to see different members fight in it, but such anarchy cannot lead the nation.\nWe will recall everyone for the first meeting after Valois’s death, in which we will condemn the members who fought inside the CRS and try to get them to “go away”; this excludes other royalist members, whom we need to cement our support in the CRS."
+ FRA_concentrate_berth_domination_desc:0 "With a republic in France being the norm for the last 60+ years, we need to make sure the population understands the need for a king, especially during these times of hardship. The king knows our struggles as he is a worker himself; The work of ruling is just as much of an honourable work as all other."
+ FRA_destroy_liberal_party_desc:0 "There is still some resistance in our territory, mostly from those who benefited most by the disgusting capitalist regime that led France to its downfall. But it’s time for us to destroy these pockets of resistance once and for all."
+ FRA_strike_an_alliance_with_the_radicalists_desc:0 "While we and the radicals disagree on a lot of things, we also agree on a lot of things. With our king’s god given right, religion needs to be a must everywhere. We will try to ally with the radicalists by letting some of their more moderate policies go forward, as long as they stay in line"
+ FRA_destroy_the_other_factions_desc:0 "There is no other faction that wants the best for France more than us. The moderates are slow, while the radicalists want to forcefully transform the nation into something that barely resembles it; there is no other way for France to reach its peak without us leading it alone."
+ FRA_spread_our_efforts_desc:0 "The Armée Française de Libération (AFdL) is a terrorist organization that has been going around the major cities of France and its rural communities to spread the message of Marxism. They’re especially known to be involved in the murders of important political figures of the French Empire. Franc Laurent, the killer of Valois, was found to be an AFdL member. For our empire to be stable, we need to destroy such organization." # - Armée française de libération
+ FRA_destroy_marxists_desc:0 "We’ve heard of a very important radio station that was being used to propagandize marxist sentiment, especially in northern france, which is weird because almost all radio towers in the north are being monitored, our theory is that the Worker's Republic of England is trying to spread it’s red fangs over france, but we’ve already come up with a plan to mask the radio signal, so that it becomes impossible for it to be received by a civilian radio."
+ FRA_arrest_the_opposition_desc:0 "Gloire à Edouard Berth"
+ FRA_deploy_the_army_desc:0 "The AFdL is known for always hiding in the rural side of France whenever needed, but ts time, they won’t escape. We have them surrounded; they will all be destroyed, no one will suffer from their terror anymore, and we will make sure the men of the channel know what we do to backstabbers of the homeland."
+ FRA_crush_radical_syndicalists_desc:0 "Crush Anarchism"
+ FRA_strike_a_deal_with_moderate_syndicalists_desc:0 "Syndicalist Economic Plans"
+ FRA_take_over_the_party_desc:0 "Complete Party Takeover"
+ FRA_kings_research_desc:0 "Royal Research Budget"
+ FRA_integrate_the_legion_desc:0 "Integrate The Flower Legion"
+ FRA_legionary_command_desc:0 "Hire Charles Maurras"
+ FRA_legionary_economy_desc:0 "Use The Legion"
+ FRA_learn_from_the_legionaries_desc:0 "Study From The Legionaries"
+ FRA_disband_the_blue_guard_desc:0 "Dispose Of The Blue Guard"
+ FRA_royal_equipment_desc:0 "Use Legionary Equipment"
+ FRA_mainland_defence_desc:0 "Boost Legionary Nationalism"
+ FRA_recruit_german_divisions_desc:0 "Smuggle German Guns"
 
 
 

@@ -58,7 +58,7 @@
 	}
 	focus = {
 		id = FRA_destroy_the_rivals
-		icon = GFX_
+		icon = GFX_goal_FRA_ReuniteTheMonarchistParty
 		x = 5
 		y = 1
 		
@@ -96,7 +96,7 @@
 	}
 	focus = {
 		id = FRA_concentrate_berth_domination
-		icon = GFX_
+		icon = GFX_goal_FRA_AssumeRoyalistControl
 		x = 0
 		y = 1
 		
@@ -135,7 +135,7 @@
 	}
 	focus = {
 		id = FRA_destroy_liberal_party
-		icon = GFX_
+		icon = GFX_goal_FRA_MonarchistCrushCapitalists
 		x = -3
 		y = 1
 		
@@ -194,7 +194,7 @@
 	}
 	focus = {
 		id = FRA_strike_an_alliance_with_the_radicalists
-		icon = GFX_
+		icon = GFX_goal_FRA_MonarchistRadicalistAlliance
 		x = -1
 		y = 1
 		
@@ -252,7 +252,7 @@
 	}
 	focus = {
 		id = FRA_destroy_the_other_factions
-		icon = GFX_
+		icon = GFX_goal_FRA_DestroyOtherFactionsRoyalist
 		x = 1
 		y = 1
 		
@@ -295,7 +295,7 @@
 	}
 	focus = {
 		id = FRA_spread_our_efforts
-		icon = GFX_
+		icon = GFX_goal_FRA_MonarchistcrushtheAFDL
 		x = 3
 		y = 1
 		
@@ -358,7 +358,7 @@
 	}
 	focus = {
 		id = FRA_deploy_the_army
-		icon = GFX_
+		icon = GFX_goal_FRA_RoyalistLookInCountrySide
 		x = -1
 		y = 1
 		
@@ -509,7 +509,7 @@
 	}
 	focus = {
 		id = FRA_destroy_marxists
-		icon = GFX_
+		icon = GFX_goal_FRA_RoyalistUndergroundResistance
 		x = 1
 		y = 1
 		
@@ -557,7 +557,7 @@
 	}
 	focus = {
 		id = FRA_arrest_the_opposition
-		icon = GFX_
+		icon = GFX_goal_FRA_EdouartBerthPower
 		x = 3
 		y = 1
 		
@@ -595,11 +595,11 @@
 			hidden_effect = {
 				remove_ideas = FRA_republican_collapse
 			}
-		}
+		} 
 	}
 	focus = {
 		id = FRA_strike_a_deal_with_moderate_syndicalists
-		icon = GFX_
+		icon = GFX_goal_FRA_RoyalistApplySyndicalistEconomicPlans
 		x = -1
 		y = 1
 		
@@ -659,7 +659,7 @@
 	}
 	focus = {
 		id = FRA_crush_radical_syndicalists
-		icon = GFX_
+		icon = GFX_goal_FRA_RoyalistCrushIndustrialAnarchism
 		x = 1
 		y = 1
 		
@@ -719,7 +719,7 @@
 	}
 	focus = {
 		id = FRA_take_over_the_party
-		icon = GFX_
+		icon = GFX_goal_FRA_MonarchistCompletePartyTakeover
 		x = 1
 		y = 1
 		
@@ -745,12 +745,12 @@
 				character = FRA_Edouard_Berth
 				ideology = despotism_subtype
 				trait = FRA_complete_party_control_monarchists
-			}
+			} 
 		}
 	}
 	focus = {
 		id = FRA_kings_research
-		icon = GFX_
+		icon = GFX_goal_FRA_RoyalistResearch
 		x = -1
 		y = 1
 		
