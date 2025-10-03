@@ -1,7 +1,9 @@
 ﻿l_english:
 
  FWA_Jules_Brevie:0 "Jules Brévié"
- 
+ FRA_Raoul_Villain:0 "Raoul Villain" 
+ IB4_Raoul_Villain_desc:0 "Raoul Villain was born on the 19th of September 19 1885. In his youth, he joined the 'Ligue des jeunes amis de l'Alsace-Lorraine', a student nationalist group.\nAfter assassinating Jaurès, the socialist leader before the great catastrophe, he fled to Spain, where he hid. There, he built up a lot of popularity with the workers of the north, especially in places like Aragon and Leon. He would create a militia organization named ‘’Frente de Acción Nacional’’ in 1922; his first strikes were held in Zaragoza and Burgos.\nIn 1924 the national syndicalist tookover France, this led to him receiving large amounts of illegal funding to destabilize the Spanish kingdom.\nWhen the FdAN was forcefully repressed in 1927 due to it being called a foreign organization, Raoul Villain was left as only a French general, yet his popularity in Spain never fully went away.\nAfter that, he was welcomed back into France, where he began his service. When news of his involvement in Spain got to the French high command, it was decided that he would be promoted to general."
+
  FRA_complete_party_control_monarchists:0 "Complete Party Control"
  
  FRA_authoritarian_democracy_party:0 "AdTE"
@@ -208,24 +210,24 @@
                                                    
                                                    
  FRA_royaliste_victory:0 "Victoire Royaliste"
- FRA_destroy_the_rivals:0 "Reunite The Party"
+ FRA_destroy_the_rivals:0 "Reunite the Party"
  FRA_concentrate_berth_domination:0 "Enstablish Royalist Institutions"
- FRA_destroy_liberal_party:0 "Destroy The Capitalists"
- FRA_strike_an_alliance_with_the_radicalists:0 "Ally The Radicalists"
- FRA_destroy_the_other_factions:0 "Destroy The Other Factions"
- FRA_spread_our_efforts:0 "Crush The AFdL" # - Armée française de libération
- FRA_destroy_marxists:0 "The Underground Resistance"
+ FRA_destroy_liberal_party:0 "Destroy the Capitalists"
+ FRA_strike_an_alliance_with_the_radicalists:0 "Ally the Radicalists"
+ FRA_destroy_the_other_factions:0 "Destroy the Other Factions"
+ FRA_spread_our_efforts:0 "Crush the AFdL" # - Armée française de libération
+ FRA_destroy_marxists:0 "the Underground Resistance"
  FRA_arrest_the_opposition:0 "Gloire à Edouard Berth"
- FRA_deploy_the_army:0 "Look Out In The Countryside"
+ FRA_deploy_the_army:0 "Look Out In the Countryside"
  FRA_crush_radical_syndicalists:0 "Crush Anarchism"
  FRA_strike_a_deal_with_moderate_syndicalists:0 "Syndicalist Economic Plans"
  FRA_take_over_the_party:0 "Complete Party Takeover"
  FRA_kings_research:0 "Royal Research Budget"
- FRA_integrate_the_legion:0 "Integrate The Flower Legion"
+ FRA_integrate_the_legion:0 "Integrate the Flower Legion"
  FRA_legionary_command:0 "Hire Charles Maurras"
- FRA_legionary_economy:0 "Use The Legion"
- FRA_learn_from_the_legionaries:0 "Study From The Legionaries"
- FRA_disband_the_blue_guard:0 "Dispose Of The Blue Guard"
+ FRA_legionary_economy:0 "Use the Legion"
+ FRA_learn_from_the_legionaries:0 "Study From the Legionaries"
+ FRA_disband_the_blue_guard:0 "Dispose Of the Blue Guard"
  FRA_royal_equipment:0 "Use Legionary Equipment"
  FRA_mainland_defence:0 "Boost Legionary Nationalism"
  FRA_recruit_german_divisions:0 "Smuggle German Guns"
@@ -238,12 +240,12 @@
  FRA_destroy_the_other_factions_desc:0 "There is no other faction that wants the best for France more than us. The moderates are slow, while the radicalists want to forcefully transform the nation into something that barely resembles it; there is no other way for France to reach its peak without us leading it alone."
  FRA_spread_our_efforts_desc:0 "The Armée Française de Libération (AFdL) is a terrorist organization that has been going around the major cities of France and its rural communities to spread the message of Marxism. They’re especially known to be involved in the murders of important political figures of the French Empire. Franc Laurent, the killer of Valois, was found to be an AFdL member. For our empire to be stable, we need to destroy such organization." # - Armée française de libération
  FRA_destroy_marxists_desc:0 "We’ve heard of a very important radio station that was being used to propagandize marxist sentiment, especially in northern france, which is weird because almost all radio towers in the north are being monitored, our theory is that the Worker's Republic of England is trying to spread it’s red fangs over france, but we’ve already come up with a plan to mask the radio signal, so that it becomes impossible for it to be received by a civilian radio."
- FRA_arrest_the_opposition_desc:0 "Gloire à Edouard Berth"
+ FRA_arrest_the_opposition_desc:0 "Edouard Berth has overcome it all; The traitors of France flee in horror as the second father is finally awake, ready to expose and crush those who would betray France for 10 silvers. It is time that our nation fully unites behind the vision of the leader, and we will never again allow treachery to find home in our eternal republic.\n\n§2Nous nous battons pour la France, nous nous battons pour Berth ; les traîtres de la France ne connaîtront jamais le repos.§!"
  FRA_deploy_the_army_desc:0 "The AFdL is known for always hiding in the rural side of France whenever needed, but ts time, they won’t escape. We have them surrounded; they will all be destroyed, no one will suffer from their terror anymore, and we will make sure the men of the channel know what we do to backstabbers of the homeland."
- FRA_crush_radical_syndicalists_desc:0 "Crush Anarchism"
- FRA_strike_a_deal_with_moderate_syndicalists_desc:0 "Syndicalist Economic Plans"
- FRA_take_over_the_party_desc:0 "Complete Party Takeover"
- FRA_kings_research_desc:0 "Royal Research Budget"
+ FRA_crush_radical_syndicalists_desc:0 "Anarchism has been in rapid growth amongst our workers. They claim that they know better what factories and their workers need, arguing that the state should allow them to run these factories. This is a dangerous form of thinking, one that can be easily seen across the English Channel… We cannot tolerate this. Any possible hindrance in times of peace can be catastrophic during times of crisis. This is how the last republic died, and we will not allow our new republic to meet the same fate."
+ FRA_strike_a_deal_with_moderate_syndicalists_desc:0 "Many within our nation have forgotten that national-syndicalism is what saved France in its time of need, allowing the capitalist and rich to once again form a grip around our people. We have fought them before and defeated these parasites of so-called “Capitalism”, and it is time we put them into the history books. We will finalise our plans for a truly syndicalist economy that is for the people, by the state."
+ FRA_take_over_the_party_desc:0 "Division amongst the party factions has been present ever since our unification under Valois. Back then, it was a necessity, as otherwise, our new eternal Republic would have collapsed. As time passed, it became clearer that while we would love to fully collaborate as equals, it is necessary for there to be a faction and a man more equal than the others. We will finish taking over the party and guide it under Berth’s vision, the first amongst equals to lead France into glory."
+ FRA_kings_research_desc:0 "Education is important if we seek to dominate, not just today, but ten years from now. We can have the strongest will on Earth, but that is nothing if our enemies have better guns, planes and ships. By directing some funds towards a special research program aimed at finding the créme of the créme and giving them ample budget and resources, we can hope to advance faster than our enemies, turning their advantage into ours."
  FRA_integrate_the_legion_desc:0 "Integrate The Flower Legion"
  FRA_legionary_command_desc:0 "Hire Charles Maurras"
  FRA_legionary_economy_desc:0 "Use The Legion"

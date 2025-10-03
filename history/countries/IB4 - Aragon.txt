@@ -1,7 +1,7 @@
 ﻿capital = 166
 
 OOB = "ALB_1936"
-
+recruit_character = IB4_Raoul_Villain
 add_ideas = {
 
 }

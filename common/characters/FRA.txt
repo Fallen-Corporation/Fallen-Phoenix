@@ -1,3 +1,5 @@
+@FRA_cheap_advisor = 50
+@FRA_normal_advisor = 75
 characters={
 	FRA_Georges_Valois={ #Fascist Leader
 		name=FRA_Georges_Valois
@@ -28,6 +30,12 @@ characters={
 			id=-1
 		}
 	}
+
+
+	
+
+
+
 	FRA_chaos={ #Chaos in france
 		name=FRA_chaos
 		portraits={
@@ -108,6 +116,7 @@ characters={
 			slot = political_advisor
 			idea_token = FRA_Charles_Maurras_idea
 			traits = { FRA_legionary_high_command }
+			cost = @FRA_cheap_advisor
 			available  = {
 				or = {
               		has_completed_focus = FRA_legionary_command
@@ -128,6 +137,7 @@ characters={
 			slot = political_advisor
 			idea_token = FRA_Maxime_Real_del_Sarte_idea
 			traits = { FRA_legionary_units }
+			cost = @FRA_cheap_advisor
 			available  = {
                 or = {
               		has_completed_focus = FRA_legionary_command
@@ -145,6 +155,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Francois_de_La_Rocque_idea
 			traits = { FRA_staunch_anti_communist }
@@ -158,6 +169,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Prince_Jean_idea
 			traits = { FRA_king_of_france }
@@ -176,7 +188,7 @@ characters={
 		advisor = {
 			slot = political_advisor
 			idea_token = FRA_Adolf_Hitler_idea
-			cost = 65
+			cost = @FRA_cheap_advisor
 			traits = { FRA_exiled_outsider_hero }
 		}
 	}
@@ -190,7 +202,7 @@ characters={
 		advisor = {
 			slot = political_advisor
 			idea_token = FRA_Oswald_Mosley_idea
-			cost = 65
+			cost = @FRA_cheap_advisor
 			traits = { FRA_exiled_outsider_hero }
 		}
 	}
@@ -202,6 +214,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Pierre_Laval_idea
 			traits = { FRA_minister_of_labour }
@@ -215,6 +228,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Philippe_Petain_idea
 			traits = { FRA_great_war_hero }
@@ -228,6 +242,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Andre_Tardieu_idea
 			traits = { FRA_Intellectual_Compromiser }
@@ -241,6 +256,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Marcel_Bucard_idea
 			traits = { FRA_National_Syndicalist_Liberator }
@@ -254,6 +270,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Pierre_Taittinger_idea
 			traits = { FRA_Organiser_of_the_Patriotic_Youths }
@@ -267,6 +284,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Marcel_Deat_idea
 			traits = { FRA_Reformed_Socialist }
@@ -280,6 +298,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Jean_Verdier_idea
 			traits = { FRA_Archbishop_of_Paris }
@@ -293,6 +312,7 @@ characters={
 			}
 		}
 		advisor = {
+			cost = @FRA_normal_advisor
 			slot = political_advisor
 			idea_token = FRA_Leon_Daudet_idea
 			traits = { FRA_Monarchist_Journalist }
@@ -385,6 +405,40 @@ characters={
             logistics_skill = 1
         }
     }
+	FRA_Philippe_Leclerc_de_Hauteclocque = {
+        name = FRA_Philippe_Leclerc_de_Hauteclocque
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Philippe_Leclerc_de_Hauteclocque_advisor.png"
+                large = "gfx/characters/FRA/FRA_Philippe_Leclerc_de_Hauteclocque.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 1
+            attack_skill = 1
+            defense_skill = 1
+            planning_skill = 1
+            logistics_skill = 1
+        }
+    }
+	FRA_Raoul_Villain = {
+        name = FRA_Raoul_Villain
+        portraits = {
+            army = {
+                small = "gfx/characters/FRA/FRA_Raoul_Villain_advisor.png"
+                large = "gfx/characters/FRA/FRA_Raoul_Villain.png"
+            }
+        }
+        corps_commander = {
+            traits = { }
+            skill = 3
+            attack_skill = 2
+            defense_skill = 1
+            planning_skill = 2
+            logistics_skill = 3
+        }
+    }
 	FRA_Georges_Catroux = {
         name = FRA_Georges_Catroux
         portraits = {
@@ -455,6 +509,44 @@ characters={
 		}
 		country_leader={
 			ideology=authoritarian_democracy_subtype
+			traits={ }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+	########   #######   ######  ########    ##      ## ##      ##  #######     ##       ########    ###    ########  ######## ########   ######  
+	##     ## ##     ## ##    ##    ##       ##  ##  ## ##  ##  ## ##     ##    ##       ##         ## ##   ##     ## ##       ##     ## ##    ## 
+	##     ## ##     ## ##          ##       ##  ##  ## ##  ##  ##        ##    ##       ##        ##   ##  ##     ## ##       ##     ## ##       
+	########  ##     ##  ######     ##       ##  ##  ## ##  ##  ##  #######     ##       ######   ##     ## ##     ## ######   ########   ######  
+	##        ##     ##       ##    ##       ##  ##  ## ##  ##  ## ##           ##       ##       ######### ##     ## ##       ##   ##         ## 
+	##        ##     ## ##    ##    ##       ##  ##  ## ##  ##  ## ##           ##       ##       ##     ## ##     ## ##       ##    ##  ##    ## 
+	##         #######   ######     ##        ###  ###   ###  ###  #########    ######## ######## ##     ## ########  ######## ##     ##  ######  
+
+
+	IB4_Raoul_Villain={ #Aragon Leader
+		name=FRA_Raoul_Villain
+		portraits={
+			civilian={
+				large="gfx/leaders/FRA/IB4_Raoul_Villain.png"
+			}
+		}
+		country_leader={
+			ideology=despotism_subtype
+			desc = IB4_Raoul_Villain_desc
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=extreme_nationalism_subtype
+			desc = IB4_Raoul_Villain_desc
+			traits={  }
+			expire="1965.1.1.1"
+			id=-1
+		}
+		country_leader={
+			ideology=national_socialism_subtype
+			desc = IB4_Raoul_Villain_desc
 			traits={ }
 			expire="1965.1.1.1"
 			id=-1

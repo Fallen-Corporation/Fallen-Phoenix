@@ -479,6 +479,7 @@ recruit_character = FRA_Henri_Giraud
 recruit_character = FRA_Georges_Catroux
 recruit_character = FRA_Maxime_Weygand
 recruit_character = FRA_Charles_Huntziger
+recruit_character = FRA_Raoul_Villain
 
 add_ideas = {
 	FRA_republican_collapse

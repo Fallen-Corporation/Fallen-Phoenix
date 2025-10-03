@@ -63,6 +63,7 @@ on_actions = {
 								state = 162
 								state = 1034
 								state = 160
+								state = 1217
 								region = 21
 							}
 							is_owned_by = ITA
@@ -80,6 +81,7 @@ on_actions = {
 								state = 162
 								state = 1034
 								state = 160
+								state = 1217
 								region = 21
 							}	
 						}
