@@ -2,7 +2,7 @@ state = { # Poles were deported from here
 	id = 5
 	name = STATE_5
 
-	manpower = 495244
+	manpower = 915724 # Finalized pop - STupidLord
 	state_category = town
 
 	history = {
@@ -15,6 +15,12 @@ state = { # Poles were deported from here
 		victory_points = {
 			11386 1 
 		}
+		victory_points = {
+			3380 3
+		}
+		victory_points = {
+			3295 5
+		}
 
 		buildings = {
 			infrastructure = 3
@@ -22,8 +28,8 @@ state = { # Poles were deported from here
 	}
 
 	provinces = {
-		266 3351 6375 9327 9346 9372 11386
+		266 3295 3351 3380 6347 6375 6402 9327 9346 9372 9398 11245 11386
 	}
 
-	local_supplies = 12.000
+	local_supplies = 12.0
 }

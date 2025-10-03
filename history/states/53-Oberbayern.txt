@@ -1,25 +1,26 @@
+state = {
+	id = 53
+	name = STATE_53
 
-state={
-	id=53
-	name="STATE_53"
-	manpower = 1453365
-	
+	manpower = 2588165 # Finalized pop - STupidLord
 	state_category = city
 
-	history={
+	history = {
 		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			11544 10 
+		}
+
 		buildings = {
 			infrastructure = 3
 		}
-		add_core_of = GER
-		victory_points = {
-			9515 3
-		}
 	}
 
-	provinces={
-		532 571 586 3299 3541 3571 6725 9515 9681 11497 
+	provinces = {
+		532 561 571 586 3299 3541 3571 6540 9416 9557 9572 11497 11529 11544 14037
 	}
 
-	local_supplies=7.0 
+	local_supplies = 7.0
 }

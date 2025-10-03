@@ -1,32 +1,30 @@
+state = {
+	id = 54
+	name = STATE_54
 
-state={
-	id=54
-	name="STATE_54"
-	manpower = 2508159
+	manpower = 1575275 # Finalized pop - STupidLord
+	state_category = town
 
-	state_category = city
-
-	history={
+	history = {
 		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			11404 2 # Bayreuth
+		}
+		victory_points = {
+			11417 1 # Würzburg
+		}
+
 		buildings = {
 			infrastructure = 4
 			industrial_complex = 2
 		}
-		victory_points = {
-			11544 10 
-		}
-		add_core_of = GER
-
-		1939.1.1 = {
-			buildings = {
-				air_base = 3
-			}
-		}
 	}
 
-	provinces={
-		561 3474 6421 6594 9416 9557 9572 11404 11417 11529 11544 13116 
+	provinces = {
+		3474 6421 6594 11404 11417 14038 14039
 	}
 
-	local_supplies=0.0 
+	local_supplies = 0.0
 }

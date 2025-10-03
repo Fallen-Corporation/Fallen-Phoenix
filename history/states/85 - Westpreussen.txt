@@ -1,15 +1,18 @@
-state={
-	id=85
-	name="STATE_85"
-	manpower = 366730
-	
+state = {
+	id = 85
+	name = STATE_85
+
+	manpower = 1262687
 	state_category = city
-	history={
+
+	history = {
 		owner = GER
+		add_core_of = GER
+
 		victory_points = {
 			362 10
 		}
-		
+
 		buildings = {
 			infrastructure = 3
 			arms_factory = 2
@@ -19,14 +22,11 @@ state={
 				naval_base = 5
 			}
 		}
-		add_core_of = GER
-		add_core_of = DNZ
-		add_core_of = KSH
 	}
 
-	provinces={
-		362
+	provinces = {
+		334 362 389 3324 9252 9263 11260 11288
 	}
 
-	local_supplies=0.0 
+	local_supplies = 2.4
 }

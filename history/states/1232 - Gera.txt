@@ -1,0 +1,26 @@
+state = {
+	id = 1232
+	name = STATE_1232
+
+	manpower = 258873 # Finalized pop - STupidLord
+	state_category = pastoral
+
+	history = {
+		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			14073 1 # Gera
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		9497 14073
+	}
+
+	local_supplies = 0
+}

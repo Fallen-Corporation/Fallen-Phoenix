@@ -1,27 +1,28 @@
 state = {
 	id = 912
-	name = "STATE_912"
+	name = STATE_912
 
-	manpower = 418058
+	manpower = 465020 # Finalized pop - STupidLord
 	state_category = rural
 
 	history = {
 		owner = GER
 		add_core_of = GER
+
 		victory_points = {
 			13258 1 
 		}
 
 		buildings = {
-			infrastructure = 3
-			industrial_complex = 2
+			infrastructure = 2
+			industrial_complex = 1
 		}
 	}
 
 
-	provinces={
+	provinces = {
 		332 11251 13258
 	}
 	
-	local_supplies=0.000
+	local_supplies = 0.0
 }

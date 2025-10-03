@@ -1,0 +1,29 @@
+state = {
+	id = 1241
+	name = STATE_1241
+
+	manpower = 80162 # Finalized pop - STupidLord
+	state_category = pastoral
+
+	history = {
+		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			14045 4 # Wilhelmshaven
+		}
+
+		buildings = {
+			infrastructure = 2
+			14045 = {
+				naval_base = 5
+			}
+		}
+	}
+
+	provinces = {
+		14045
+	}
+
+	local_supplies = 2
+}

@@ -1,0 +1,26 @@
+state = {
+	id = 1234
+	name = STATE_1234
+
+	manpower = 247972 # Finalized pop - STupidLord
+	state_category = pastoral
+
+	history = {
+		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			14072 1 # Altenburg
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		14071 14072
+	}
+
+	local_supplies = 0
+}

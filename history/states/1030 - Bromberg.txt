@@ -2,16 +2,14 @@ state = { # Poles were deported from here
 	id = 1030
 	name = STATE_1030
 
-	manpower = 132500
-	state_category = rural
+	manpower = 851104 # Finalized pop - STupidLord
+	# New population handling: 54536 from what was Wloclawek
+	state_category = village
 
 	history = {
 		owner = GER
 		add_core_of = GER
 
-		victory_points = {
-			3295 5
-		}
 		victory_points = {
 			279 1
 		}
@@ -22,8 +20,8 @@ state = { # Poles were deported from here
 	}
 
 	provinces = {
-		388 11232 279 3295 6347
+		17 243 279 388 3381 6401 11232 11515
 	}
 
-	local_supplies = 0.3  
+	local_supplies = 0.2
 }

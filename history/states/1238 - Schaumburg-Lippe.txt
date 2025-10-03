@@ -1,0 +1,26 @@
+state = {
+	id = 1238
+	name = STATE_1238
+
+	manpower = 53587 # Finalized pop - STupidLord
+	state_category = pastoral
+
+	history = {
+		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			14051 1 # Bückeburg
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		14051
+	}
+
+	local_supplies = 1
+}

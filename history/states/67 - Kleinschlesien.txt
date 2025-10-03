@@ -2,11 +2,11 @@ state = { # Poles were deported from here
 	id = 67
 	name = STATE_67
 
-	manpower = 701296
+	manpower = 992522 # Finalized pop - STupidLord
 	state_category = city
 	resources = {
-		steel = 8 #was 11 #was: 11 was 19 # was: 60
-		aluminium = 6 # was: 20
+		steel = 8
+		aluminium = 6
 	}
 
 	history = {
@@ -26,7 +26,7 @@ state = { # Poles were deported from here
 	}
 
 	provinces = {
-		479 6512 9457 9511 11467
+		479 3283 3510 6462 9470 9511 11467
 	}
 
 	local_supplies = 4.0

@@ -2,8 +2,9 @@ state = { # Poles were deported from here
 	id = 86
 	name = STATE_86
 	
-	manpower = 1053250
-	state_category = city
+	manpower = 1364532
+	# New population handling: 331600 from what was Kalisz
+	state_category = large_town
 	
 	history = {
 		owner = GER
@@ -11,6 +12,9 @@ state = { # Poles were deported from here
 
 		victory_points = {
 			6558 10
+		}
+		victory_points = {
+			9546 1
 		}
 
 		buildings = {
@@ -24,7 +28,7 @@ state = { # Poles were deported from here
 	}
 
 	provinces = {
-		17 243 3381 3460 3532 6558 9532 11558
+		3460 3532 6558 9439 9532 9546 11478 11558
 	}
 
 	local_supplies = 0.0 

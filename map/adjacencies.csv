@@ -224,7 +224,7 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 13313;8051;sea;2691;-1;-1;-1;-1;;Bahrain-Qatar
 13313;12702;sea;2691;-1;-1;-1;-1;;Bahrain-Mainland
 13778;8073;sea;2800;-1;-1;-1;-1;;Farasan
-374;13375;sea;2729;-1;-1;-1;-1;;Heligoland
+14048;13375;sea;2729;-1;-1;-1;-1;;Heligoland
 10124;11932;sea;8499;-1;-1;-1;-1;;Okinawa
 2196;13689;sea;5394;-1;-1;-1;-1;;Dar es Salaam-Stone Town
 7423;10272;sea;2876;-1;-1;-1;-1;;Philipino Connections

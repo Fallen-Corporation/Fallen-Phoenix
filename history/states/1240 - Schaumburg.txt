@@ -1,0 +1,26 @@
+state = {
+	id = 1240
+	name = STATE_1240
+
+	manpower = 6540 # Finalized pop - STupidLord
+	state_category = pastoral
+
+	history = {
+		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			14050 1 # Rinteln
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		14050
+	}
+
+	local_supplies = 1
+}

@@ -1,0 +1,32 @@
+state = {
+	id = 1242
+	name = STATE_1242
+
+	manpower = 492732 # Finalized pop - STupidLord
+	state_category = rural
+	resources = {
+		oil = 1
+	}
+
+	history = {
+		owner = GER
+		add_core_of = GER
+
+		victory_points = {
+			374 1 # Stade
+		}
+
+		buildings = {
+			infrastructure = 1
+			374 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces = {
+		374 14046 14047
+	}
+
+	local_supplies = 1
+}

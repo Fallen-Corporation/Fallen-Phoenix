@@ -1,0 +1,31 @@
+state = {
+	id = 42
+	name = STATE_42
+
+	manpower = 1011168 # Finalized pop - STupidLord
+	state_category = large_town
+	resources = {
+		steel = 33 # Was 50
+		aluminium = 8 # Was 14
+	}
+
+	history = {
+		owner = GER
+		add_core_of = GER
+
+		#victory_points = { 3423 3 }
+		#victory_points = { 9575 3 }
+		victory_points = { 11531 5 }
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+		}
+	}
+
+	provinces = {
+		3423 9575 11531
+	}
+
+	local_supplies = 0.4
+}
