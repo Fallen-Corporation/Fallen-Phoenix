@@ -3,7 +3,7 @@ characters = {
 		name = OST_Wilhelm_Solf
 		portraits = {
 			civilian = {
-				large = GFX_portrait_OST_Wilhelm_Solf
+				large = "gfx/leaders/OST/GFX_Leader_OST_Wilhelm_Solf.png"
 			}
 		}
 		country_leader = {
