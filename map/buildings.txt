@@ -67805,3 +67805,4 @@
 1244;nuclear_reactor_spawn;2946.00;11.25;1471.00;0.94;0
 1244;special_project_facility_spawn;2934.00;10.45;1470.00;3.44;0
 1244;rocket_site_spawn;2938.00;11.57;1472.00;0.43;0
+58;naval_base_spawn;2970.00;9.50;1609.00;-4.04;2408
