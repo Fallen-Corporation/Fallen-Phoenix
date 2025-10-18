@@ -25,5 +25,66 @@ ideas = {
 				socialism_drift = -0.01
             }
         }
+		
+		UKR_Cry_of_Galicia = {
+         
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = UKR_Cry_of_Galicia
+            
+            modifier = {
+				
+            }
+        }
+		UKR_Brotfrieden = {
+         
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = UKR_Brotfrieden
+            
+            modifier = {
+				
+            }
+        }
+		UKR_Legacy_of_a_Battlefield = {
+         
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = UKR_Legacy_of_a_Battlefield
+            
+            modifier = {
+				
+            }
+        }
+		UKR_Silent_Autocracy = {
+         
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = UKR_Silent_Autocracy
+            
+            modifier = {
+				
+            }
+        }
     }
 }

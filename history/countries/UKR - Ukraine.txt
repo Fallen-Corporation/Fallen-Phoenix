@@ -48,6 +48,10 @@ set_technology = {
 add_ideas = {
 	german_customs_union_member
 	UKR_BLR_brest_litovsk_treaty
+	UKR_Cry_of_Galicia
+	UKR_Legacy_of_a_Battlefield
+	UKR_Brotfrieden
+	UKR_Silent_Autocracy
 }
 
 if = {

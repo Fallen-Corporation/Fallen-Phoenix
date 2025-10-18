@@ -3,5 +3,21 @@ spriteTypes = {
 		name = "GFX_idea_UKR_BLR_brest_litovsk_treaty"
 		texturefile = "gfx/interface/ideas/UKR/UKR_BLR_brest_litovsk_treaty.png"
 	}
+	spriteType = {
+		name = "GFX_idea_UKR_Brotfrieden"
+		texturefile = "gfx/interface/ideas/UKR/UKR_Brotfrieden.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UKR_Cry_of_Galicia"
+		texturefile = "gfx/interface/ideas/UKR/UKR_Cry_of_Galicia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UKR_Legacy_of_a_Battlefield"
+		texturefile = "gfx/interface/ideas/UKR/UKR_Legacy_of_a_Battlefield.png"
+	}
+	spriteType = {
+		name = "GFX_idea_UKR_Silent_Autocracy"
+		texturefile = "gfx/interface/ideas/UKR/UKR_Silent_Autocracy.png"
+	}
 }
 
