@@ -1,0 +1,77 @@
+ideas = {
+    country = {
+		LIT_Russian_Freedom_Army = {
+         
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = LIT_Russian_Freedom_Army
+            targeted_modifier = {
+				tag = SOV
+				defense_bonus_against = -0.10
+			}
+            modifier = {
+				stability_factor = -0.05
+				surrender_limit = -0.1
+				production_speed_buildings_factor = -0.1 
+            }
+        }
+		LIT_Unpopular_king = {
+         
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = LIT_Unpopular_king
+			
+            modifier = {		
+				conscription = -0.01
+				authoritarian_democracy_drift = -0.01
+				party_popularity_stability_factor = -0.35
+				political_power_factor = -0.10
+            }
+        }
+		LIT_inefficent_army = {
+         
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = LIT_inefficent_army
+            
+            modifier = {
+				army_defence_factor = -0.05
+				army_attack_factor = -0.05
+				army_org_regain = -0.05
+				army_org_factor = -0.1
+            }
+        }
+		LIT_Slavo_Lithuanian_Tensions = {
+          
+            removal_cost = -1
+             
+            allowed = {
+            
+            }
+            
+            
+            picture = LIT_Slavo_Lithuanian_Tensions
+            
+            modifier = {
+				political_power_factor = -0.15
+				research_speed_factor = -0.1
+				war_support_factor = -0.1
+            }
+        }
+    }
+}

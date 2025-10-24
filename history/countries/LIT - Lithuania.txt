@@ -36,6 +36,10 @@ set_research_slots = 3
 add_ideas = {
 	german_customs_union_member
 	UKR_BLR_brest_litovsk_treaty
+	LIT_inefficent_army
+	LIT_Unpopular_king
+	LIT_Russian_Freedom_Army
+	LIT_Slavo_Lithuanian_Tensions
 }
 
 set_technology = {

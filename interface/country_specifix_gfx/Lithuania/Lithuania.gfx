@@ -1,0 +1,19 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_LIT_Russian_Freedom_Army"
+		texturefile = "gfx/interface/ideas/LIT/LIT_Russian_Freedom_Army.png"
+	} 
+	spriteType = { 
+		name = "GFX_idea_LIT_Slavo_Lithuanian_Tensions"
+		texturefile = "gfx/interface/ideas/LIT/LIT_Slavo_Lithuanian_Tensions.png"
+	}
+	spriteType = {
+		name = "GFX_idea_LIT_inefficent_army"
+		texturefile = "gfx/interface/ideas/LIT/LIT_inefficent_army.png"
+	} 
+	spriteType = {
+		name = "GFX_idea_LIT_Unpopular_king"
+		texturefile = "gfx/interface/ideas/LIT/LIT_Unpopular_king.png"
+	}
+}
+
