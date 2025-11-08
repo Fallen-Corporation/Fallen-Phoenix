@@ -8,8 +8,16 @@ add_ideas = {
 every_state = {
     limit = {
         OR = {
-		state= 145
-		is_core_of = NOR
+			state= 145
+			state= 148
+			state= 929
+			state= 149
+			state= 150
+			state= 930
+			state= 111
+			state= 927
+			state= 926
+			is_core_of = NOR
         }
     }
     possible_core = yes

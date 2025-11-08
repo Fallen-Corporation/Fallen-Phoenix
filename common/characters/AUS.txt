@@ -1,13 +1,13 @@
 characters = {
-	AUS_karl = {
-		name = AUS_karl
+	AUS_Karl_Renner = {
+		name = AUS_Karl_Renner
 		portraits = {
 			civilian = {
-				large = GFX_AUS_karl
+				large = gfx/leaders/AUS/AUS_Karl_Renner.png
 			}
 		}
 		country_leader = {
-			ideology = social_conservative_subtype
+			ideology = social_democrat_subtype
 			traits = {  }
 			expire = "1965.1.1.1"
 			id = -1

@@ -34,7 +34,7 @@ set_technology = {
 add_ideas = {
 	german_customs_union_member
 }
-recruit_character = AUS_karl
+recruit_character = AUS_Karl_Renner
 
 set_politics = {
 	ruling_party = socialism

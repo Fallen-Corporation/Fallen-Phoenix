@@ -36,10 +36,10 @@ characters = {
 			ideology = authoritarian_democracy_subtype
 		}
 		field_marshal = {
-			skill = 5
-			attack_skill = 4
-			defense_skill = 5
-			planning_skill = 4
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 2
 			logistics_skill = 2
 			traits = { }
 		}
@@ -53,11 +53,28 @@ characters = {
 	
 		}
 		corps_commander = {
-			skill = 5
+			skill = 3
 			attack_skill = 2
-			defense_skill = 3
-			planning_skill = 3
+			defense_skill = 2
+			planning_skill = 1
 			logistics_skill = 2
+			traits = { }
+		}
+	}
+	UKR_Konstantin_Prisovsky ={
+		name=UKR_Konstantin_Prisovsky 
+		portraits={
+			army={
+				large="gfx/leaders/UKR/UKR_Konstantin_Prisovsky.png"
+			}
+	
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
 			traits = { }
 		}
 	}

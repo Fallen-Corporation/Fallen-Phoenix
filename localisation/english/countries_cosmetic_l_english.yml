@@ -116,6 +116,9 @@
  FRA_latin_empire_DEF:0 "the Latin Republic Of France"
  FRA_latin_empire_ADJ:0 "Latin"
 
+ SWE_swedish_empire:0 "Swedish Empire"
+ SWE_swedish_empire_DEF:0 "the Swedish Empire"
+ SWE_swedish_empire_ADJ:0 "Swedish"
 
  INS_HOL: "Dutch East Indies"
  INS_HOL_DEF: "the Dutch East Indies"

@@ -157,6 +157,73 @@ on_actions = {
 			}
 			if = {
 				limit = {
+					ROOT = { TAG = FIN }
+					FROM = { 
+						is_in_faction_with = SWE
+						or = { 
+							is_in_faction_with = FRA
+							TAG = FRA
+						} 
+					}
+				}
+				
+				create_dynamic_country = {
+					original_tag = EST
+					copy_tag = EST
+					every_state = {
+						limit = {
+							or = {
+								region = 37
+								state = 1063
+							}
+							is_owned_by = FIN
+							NOT = {
+								state = 813
+								state = 810
+								state = 784
+								state = 95
+							}
+						}
+						transfer_state_to = PREV
+						add_core_of = PREV
+					}
+					set_cosmetic_tag = SOV_baltic
+					SOV = {
+						puppet = PREV
+					}
+					set_popularities = {
+						authoritarian_democracy = 100
+					}
+					create_country_leader = {
+						name = SOV_baltic_military_occupation
+						picture = gfx/leaders/SOV/SOV_militar_council.png
+						expire = "1999.1.1"
+						ideology = authoritarian_democracy_subtype
+						traits = {
+						}
+					}
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						elections_allowed = no
+					}
+				}
+				SOV = {
+					transfer_state = 146
+					transfer_state = 1006
+					transfer_state = 147
+					transfer_state = 928
+					transfer_state = 813
+				}
+				SWE = {
+					set_cosmetic_tag = SWE_swedish_empire
+					annex_country = {
+						target = FIN
+						transfer_troops = no
+					}
+				}
+			}
+			if = {
+				limit = {
 					or = {
 						ROOT = { TAG = KSP }
 						ROOT = { TAG = CSP }
@@ -1538,6 +1605,21 @@ on_actions = {
 				}
 				SOV = {
 					white_peace = GER
+				}
+				if = {
+					limit = {
+						FROM = {
+							is_in_faction_with = SWE
+							or = {
+								is_in_faction_with = FRA
+								TAG = FRA
+								}						
+							}
+						}
+					SWE = {
+						transfer_state = 62
+						transfer_state = 1242
+					}
 				}
 			}
 			

@@ -30,9 +30,9 @@
 #                                      where you choose the historical division name.
 #           3rd argument is optional = An URL preferably pointing to the WIKI. It's a future feature that is not currently working in
 #                                      the current game version.
-LIT_INF_01 = 
+LIT_LIT_INF_01 = 
 {
-	name = "Infantry Division"
+	name = "Lithuanian Infantry Division"
 
 	for_countries = { LIT }
 
@@ -40,35 +40,46 @@ LIT_INF_01 =
 
 	division_types = { "infantry" }
 
-	# Number reservation system will tie to another group.
-	#link_numbering_with = { LIT_INF_01 }
+	fallback_name = "%s. Lietuvos Divizija"
 
-	fallback_name = "%s. Divizija"
-
-	# Names with numbers (only one number per entry). 
-	# It's okay to have gaps in numbering.
 	ordered =
 	{
-		1 = { "%s. Divizija" }
-		2 = { "%s. Divizija" }
-		3 = { "%s. Divizija" }
-		4 = { "%s. Divizija" }
-		5 = { "%s. Divizija" }
-		6 = { "%s. Divizija" }
-		7 = { "%s. Divizija" }
-		8 = { "%s. Divizija" }
-		9 = { "%s. Divizija" }
-		10 = { "%s. Divizija" }
-		11 = { "%s. Divizija" }
-		12 = { "%s. Divizija" }
-		13 = { "%s. Divizija" }
-		14 = { "%s. Divizija" }
-		15 = { "%s. Divizija" }
-		16 = { "%s. Divizija" }
-		17 = { "%s. Divizija" }
-		18 = { "%s. Divizija" }
-		19 = { "%s. Divizija" }
-		20 = { "%s. Divizija" }		
+		1 = { "%s. Lietuvos Divizija" }	
+	}
+}
+LIT_BLR_INF_01 = 
+{
+	name = "Bielorussian Infantry Division"
+
+	for_countries = { LIT }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%s. Bielaruskaja Dyvizija"
+
+	ordered =
+	{
+		1 = { "%s. Bielaruskaja Dyvizija" }	
+	}
+}
+
+LIT_GUARD_01 = 
+{
+	name = "Royal Guard"
+
+	for_countries = { LIT }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "%s. Karališkoji Gvardija"
+
+	ordered =
+	{
+		1 = { "%s. Karališkoji Gvardija" }
 	}
 }
 
