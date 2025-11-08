@@ -585,6 +585,392 @@ spriteTypes = {
 			animationtexturescale = { x = 1.0 y = 1.0 } 
 		}
 		legacy_lazy_load = no
+	}  
+
+	spriteType = { 
+		name = "GFX_goal_FRA_support_the_spanish_empire"
+		texturefile = "gfx/interface/goals/FRA/FRA_support_the_spanish_empire.png"
+	} 
+	SpriteType = {     
+		name = "GFX_goal_FRA_support_the_spanish_empire_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_support_the_spanish_empire.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_support_the_spanish_empire.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+ 
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_support_the_spanish_empire.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}  
+	spriteType = { 
+		name = "GFX_goal_FRA_morocco_invitation"
+		texturefile = "gfx/interface/goals/FRA/FRA_morocco_invitation.png"
+	} 
+	SpriteType = {     
+		name = "GFX_goal_FRA_morocco_invitation_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_morocco_invitation.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_morocco_invitation.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+ 
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_morocco_invitation.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
+	spriteType = { 
+		name = "GFX_goal_FRA_morocco_question"
+		texturefile = "gfx/interface/goals/FRA/FRA_morocco_question.png"
+	}  
+	SpriteType = {     
+		name = "GFX_goal_FRA_morocco_question_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_morocco_question.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_morocco_question.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+ 
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_morocco_question.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}    
+	spriteType = { 
+		name = "GFX_goal_FRA_portughese_claim"
+		texturefile = "gfx/interface/goals/FRA/FRA_portughese_claim.png"
+	}  
+	SpriteType = {     
+		name = "GFX_goal_FRA_portughese_claim_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_portughese_claim.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_portughese_claim.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+ 
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_portughese_claim.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}  
+	spriteType = { 
+		name = "GFX_goal_FRA_the_far_west"
+		texturefile = "gfx/interface/goals/FRA/FRA_the_far_west.png"
+	}  
+	SpriteType = {      
+		name = "GFX_goal_FRA_the_far_west_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_the_far_west.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_the_far_west.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+ 
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_the_far_west.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
+	spriteType = { 
+		name = "GFX_goal_FRA_help_venezuela"
+		texturefile = "gfx/interface/goals/FRA/FRA_help_venezuela.png"
+	}  
+	SpriteType = {      
+		name = "GFX_goal_FRA_help_venezuela_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_help_venezuela.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_help_venezuela.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_help_venezuela.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}  
+	spriteType = { 
+		name = "GFX_goal_FRA_support_brazil"
+		texturefile = "gfx/interface/goals/FRA/FRA_support_brazil.png"
+	}  
+	SpriteType = {      
+		name = "GFX_goal_FRA_support_brazil_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_support_brazil.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_support_brazil.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_support_brazil.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
+	spriteType = { 
+		name = "GFX_goal_FRA_request_concessions"
+		texturefile = "gfx/interface/goals/FRA/FRA_request_concessions.png"
+	}  
+	SpriteType = {      
+		name = "GFX_goal_FRA_request_concessions_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_request_concessions.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_request_concessions.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_request_concessions.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
+	spriteType = { 
+		name = "GFX_goal_FRA_equip_the_okhrana"
+		texturefile = "gfx/interface/goals/FRA/FRA_equip_the_okhrana.png"
+	}   
+	SpriteType = {      
+		name = "GFX_goal_FRA_equip_the_okhrana_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_equip_the_okhrana.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_equip_the_okhrana.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_equip_the_okhrana.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
+	spriteType = { 
+		name = "GFX_goal_FRA_support_the_american_legion"
+		texturefile = "gfx/interface/goals/FRA/FRA_support_the_american_legion.png"
+	}   
+	SpriteType = {      
+		name = "GFX_goal_FRA_support_the_american_legion_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_support_the_american_legion.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_support_the_american_legion.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_support_the_american_legion.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
+	spriteType = { 
+		name = "GFX_goal_FRA_american_french_trade"
+		texturefile = "gfx/interface/goals/FRA/FRA_american_french_trade.png"
+	}   
+	SpriteType = {      
+		name = "GFX_goal_FRA_american_french_trade_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_american_french_trade.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_american_french_trade.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_american_french_trade.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
 	} 
 	spriteType = { 
 		name = "GFX_goal_FRA_RoyalistLookInCountrySide"
@@ -1507,6 +1893,112 @@ spriteTypes = {
 		}
 		legacy_lazy_load = no
 	}
+	
+	spriteType = {  
+		name = "GFX_goal_FRA_radicalist_military"
+		texturefile = "gfx/interface/goals/FRA/radicalist_military.png"
+	}  
+	SpriteType = {      
+		name = "GFX_goal_FRA_radicalist_military_shine"
+		texturefile = "gfx/interface/goals/FRA/radicalist_military.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/radicalist_military.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/radicalist_military.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
+	spriteType = { 
+		name = "GFX_goal_FRA_moderate_military"
+		texturefile = "gfx/interface/goals/FRA/moderate_military.png"
+	}  
+	SpriteType = {      
+		name = "GFX_goal_FRA_moderate_military_shine"
+		texturefile = "gfx/interface/goals/FRA/moderate_military.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/moderate_military.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/moderate_military.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}
+	spriteType = { 
+		name = "GFX_goal_FRA_monarchist_military"
+		texturefile = "gfx/interface/goals/FRA/monarchist_military.png"
+	}  
+	SpriteType = {      
+		name = "GFX_goal_FRA_monarchist_military_shine"
+		texturefile = "gfx/interface/goals/FRA/monarchist_military.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/monarchist_military.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+   
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/monarchist_military.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	} 
 
 	# MISC
 	spriteType = {

@@ -3163,7 +3163,7 @@
 	}
 	focus = {
 		id = FRA_the_far_west
-		icon = GFX_
+		icon = GFX_goal_FRA_the_far_west
 		x = -10
 		y = 1
 		
@@ -3195,9 +3195,9 @@
 			}
 		}
 	}
-	focus = {
+	focus = { 
 		id = FRA_help_venezuela
-		icon = GFX_
+		icon = GFX_goal_FRA_help_venezuela
 		x = -1
 		y = 1
 		
@@ -3237,7 +3237,7 @@
 	}
 	focus = {
 		id = FRA_support_brazil
-		icon = GFX_
+		icon = GFX_goal_FRA_support_brazil
 		x = -3
 		y = 1
 		
@@ -3273,9 +3273,9 @@
 	}
 	focus = {
 		id = FRA_request_concessions
-		icon = GFX_
+		icon = GFX_goal_FRA_request_concessions
 		x = 0
-		y = 1
+		y = 1 
 		
 		available = {
 			country_exists = FBR
@@ -3316,7 +3316,7 @@
 	}
 	focus = {
 		id = FRA_support_the_american_legion
-		icon = GFX_
+		icon = GFX_goal_FRA_support_the_american_legion
 		x = 1
 		y = 1
 		
@@ -3351,7 +3351,7 @@
 	}
 	focus = {
 		id = FRA_american_french_trade
-		icon = GFX_
+		icon = GFX_goal_FRA_american_french_trade
 		x = 0
 		y = 1
 		available = {
@@ -3384,7 +3384,7 @@
 	}
 	focus = {
 		id = FRA_morocco_invitation
-		icon = GFX_
+		icon = GFX_goal_FRA_morocco_invitation
 		x = -8
 		y = 1
 		
@@ -3419,7 +3419,7 @@
 	}
 	focus = {
 		id = FRA_support_the_spanish_empire
-		icon = GFX_
+		icon = GFX_goal_FRA_support_the_spanish_empire
 		x = -6
 		y = 1
 		
@@ -3454,18 +3454,18 @@
 	}
 	focus = {
 		id = FRA_morocco_question
-		icon = GFX_
+		icon = GFX_goal_FRA_morocco_question
 		x = 1
 		y = 1
 		
-		available = {
+		available = { 
 			country_exists = FSP
 			is_in_faction_with = FRA
 			not = {
 				country_exists = MOR
 				country_exists = KSP
 			}
-		}
+		} 
 		
 		select_effect = { 
 
@@ -3505,7 +3505,7 @@
 	}
 	focus = {
 		id = FRA_portughese_claim
-		icon = GFX_
+		icon = GFX_goal_FRA_portughese_claim
 		x = 1
 		y = 1
 		
@@ -3539,7 +3539,7 @@
 	}
 	focus = {
 		id = FRA_equip_the_okhrana
-		icon = GFX_
+		icon = GFX_goal_FRA_equip_the_okhrana
 		x = -2
 		y = 1
 		
@@ -5255,7 +5255,17 @@
 	}
 	focus = {
 		id = FRA_military
-		icon = GFX_
+		icon = {
+			trigger = { has_government = national_socialism }
+			value = GFX_goal_FRA_radicalist_military
+		}
+		icon = {
+			trigger = { has_government = despotism }
+			value = GFX_goal_FRA_monarchist_military
+		}
+		icon = {
+			value = GFX_goal_FRA_moderate_military
+		}
 		x = 4
 		y = 12
 		
