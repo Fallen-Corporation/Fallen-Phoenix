@@ -118,20 +118,20 @@ on_actions = {
 			}
 			else_if = {
 				limit = {
-					FROM = { tag = KSP }
-					has_global_flag = CAN_KSP_generals
+					FROM = { tag = RSP }
+					has_global_flag = CAN_RSP_generals
 				}
 				CAN = {
 					remove_targeted_decision = {
-						target = KSP
+						target = RSP
 						decision = CAN_seize_the_canary_islands
 					}
 					remove_targeted_decision = {
-						target = KSP
+						target = RSP
 						decision = CAN_seize_gibraltar
 					}
 				}
-				KSP = {
+				RSP = {
 					every_unit_leader = {
 						every_possible_country = {
 							limit = { has_character = PREV }
@@ -145,16 +145,16 @@ on_actions = {
 			}
 			else_if = {
 				limit = {
-					tag = KSP
-					has_global_flag = CAN_KSP_generals
+					tag = RSP
+					has_global_flag = CAN_RSP_generals
 				}
 				CAN = {
 					remove_targeted_decision = {
-						target = KSP
+						target = RSP
 						decision = CAN_seize_the_canary_islands
 					}
 					remove_targeted_decision = {
-						target = KSP
+						target = RSP
 						decision = CAN_seize_gibraltar
 					}
 				}

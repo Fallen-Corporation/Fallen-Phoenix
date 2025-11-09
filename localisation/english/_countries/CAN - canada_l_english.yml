@@ -150,7 +150,7 @@
  CAN_conservative_democracy_victory: "§BConservative§! Victory"
  had_civil_war: "Had a civil war"
  CAN_BRA_generals: "On a §Y[BRA.GetAdjective]§! defeat:\n §Y[BRA.GetAdjective]§! generals will join §Y[ROOT.GetNameDef]§!"
- CAN_KSP_generals: "On a §Y[KSP.GetAdjective]§! defeat:\n §Y[KSP.GetAdjective]§! generals will join §Y[ROOT.GetNameDef]§!"
+ CAN_RSP_generals: "On a §Y[KSP.GetAdjective]§! defeat:\n §Y[KSP.GetAdjective]§! generals will join §Y[ROOT.GetNameDef]§!"
  CAN_add_CAN_our_backyard: "Add §Y$CAN_our_backyard$§!, which grants \n Attack bonus against enemy §YBrazilian§! factions: §G+10.0%§! \n Defense bonus against enemy §YBrazilian§! factions: §G+10.0%§!"
  CAN_helped_SIA: "On a §Y[SIA.GetAdjective]§! victory:\n §Y[SIA.GetNameDef]§! joins §Y[CAN.GetFactionName]§!"
  CAN_remove_CAN_tensions_with_quebec: "Remove §Y$CAN_tensions_with_quebec$§!"

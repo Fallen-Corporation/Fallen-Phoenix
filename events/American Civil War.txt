@@ -240,7 +240,7 @@ country_event = { #Mexico Takes Lands
 		}
 		
 		ai_chance = {
-			factor = 5
+			factor = 0
 		}
 	}
 	
@@ -254,7 +254,7 @@ country_event = { #Mexico Takes Lands
 		}
 		
 		ai_chance = {
-			factor = 2
+			factor = 0
 		}
 	}
 }
@@ -283,6 +283,12 @@ country_event = { #West Coast Breaks Away
 			transfer_state = 1138
 			transfer_state = 1212
 		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = ALF
+		}
 		WFA = {
 			transfer_state = 385
 			transfer_state = 386
@@ -296,7 +302,7 @@ country_event = { #West Coast Breaks Away
 		}
 		every_state = { 
 			limit = {
-				is_core_of = USA
+				region = 118
 			}
 			add_core_of = JEF
 		}
@@ -400,6 +406,58 @@ country_event = { #Commies Revolt
 		}
 		SUX = {
 			transfer_state = 1214
+			add_state_core = 1214
+			add_state_core = 390
+			add_state_core = 389
+			add_state_core = 384
+			add_state_core = 391
+			add_state_core = 392
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+				}
+			}
+			set_variable = {
+				var = owned_controlled_statesS
+				value = SUX.owned_controlled_states
+			}
+			multiply_variable = {
+				var = owned_controlled_statesS
+				value = 3
+			}
+			1214 = {
+				create_unit = {
+					division = "name = \"Militias\" division_template = \"Militias\" "
+					owner = SUX
+					count = 12
+				}
+			}
+			every_owned_state = {
+				set_variable = {
+					var = state_pop_divisions
+					value = THIS.state_population_k
+				}
+				multiply_variable = {
+					var = state_pop_divisions
+					value = 25
+				}
+				divide_variable = {
+					var = state_pop_divisions
+					value = GLF.max_manpower_k
+				}
+			}
+			declare_war_on = {
+				target = AWG
+				type = annex_everything
+			}
 		}
 		every_state = { 
 			limit = {
@@ -409,7 +467,7 @@ country_event = { #Commies Revolt
 		}
 		every_state = { 
 			limit = {
-				is_core_of = USA
+				region = 198
 			}
 			add_core_of = GLF
 		}
@@ -587,48 +645,6 @@ country_event = {
 		SUX = {
 			add_ideas = {
 				USA_Battle_For_America
-			}
-			division_template = {
-				name = "Militias"
-				is_locked = yes
-				division_names_group = USA_INF_01
-				priority = 0
-				template_counter = 0
-				regiments = {
-					infantry = { x = 0 y = 0 }
-					infantry = { x = 0 y = 1 }
-					infantry = { x = 0 y = 2 }
-					infantry = { x = 0 y = 3 }
-				}
-			}
-			1214 = {
-				create_unit = {
-					division = "name = \"Sioux Tribal Militias\" division_template = \"Militias\" "
-					owner = SUX
-					count = 7
-				}
-			}
-			set_variable = {
-				var = owned_controlled_statesS
-				value = SUX.owned_controlled_states
-			}
-			multiply_variable = {
-				var = owned_controlled_statesS
-				value = 3
-			}
-			every_owned_state = {
-				set_variable = {
-					var = state_pop_divisions
-					value = THIS.state_population_k
-				}
-				multiply_variable = {
-					var = state_pop_divisions
-					value = 25
-				}
-				divide_variable = {
-					var = state_pop_divisions
-					value = SUX.max_manpower_k
-				}
 			}
 		}
 		ALF = {

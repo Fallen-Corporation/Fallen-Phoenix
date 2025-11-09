@@ -584,7 +584,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			KSP = { had_civil_war = yes }
+			RSP = { had_civil_war = yes }
 		}
 		
 		bypass = {
@@ -592,7 +592,6 @@ focus_tree = {
 		
 		completion_reward = {
 			hidden_effect = {
-				add_ideas = CAN_our_backyard
 				add_equipment_to_stockpile = {
 					type = infantry_equipment
 					amount = 2000
@@ -609,11 +608,11 @@ focus_tree = {
 					producer = CAN
 				}
 				activate_targeted_decision = {
-					target = KSP
+					target = RSP
 					decision = CAN_seize_the_canary_islands
 				}
 				activate_targeted_decision = {
-					target = KSP
+					target = RSP
 					decision = CAN_seize_gibraltar
 				}
 			}
@@ -624,20 +623,20 @@ focus_tree = {
 			send_equipment = {
 				equipment = infantry_equipment
 				amount = 2000
-				target = KSP
+				target = RSP
 			}
 			send_equipment = {
 				equipment = artillery_equipment
 				amount = 250
-				target = KSP
+				target = RSP
 			}
 			send_equipment = {
 				equipment = support_equipment
 				amount = 200
-				target = KSP
+				target = RSP
 			}
 			reverse_add_opinion_modifier = {
-				target = KSP
+				target = RSP
 				modifier = CAN_recognise_spain
 			}
 			custom_effect_tooltip = CAN_newline_tt
