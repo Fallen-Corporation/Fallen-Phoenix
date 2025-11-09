@@ -109,6 +109,16 @@ country_event = { #Sokoto Rebels
 	immediate = {
 		hidden_effect = {
 			GHA = {
+				set_politics = {
+					ruling_party = national_communism
+					elections_allowed = no
+					last_election = "1930.12.17"
+					election_frequency = 48
+				}
+				add_popularity = {
+					ideology = national_communism
+					popularity = 0.45
+				}
 				transfer_state = 274
 				transfer_state = 777
 				transfer_state = 776

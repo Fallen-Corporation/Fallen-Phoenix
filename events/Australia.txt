@@ -97,6 +97,7 @@ country_event = {
                 target = WST
                 type = civil_war
             }
+			set_country_flag = CAN_is_my_ast
 			set_popularities = {
 				national_socialism = 0
 				extreme_nationalism = 0
@@ -170,6 +171,7 @@ country_event = {
 			states = {
 				872 521 873
 			}
+			clr_country_flag = CAN_is_my_ast
 			keep_political_party_members = yes
 			division_template = {
 				name = "Militias"

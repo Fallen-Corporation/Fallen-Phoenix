@@ -5,7 +5,7 @@ on_actions = {
 				limit = {
 					original_tag = AST
 					has_civil_war = yes
-					#is_my_ast = yes #TODO find out what this condition is
+					has_country_flag = CAN_is_my_ast #TODO find out what this condition is
 					CAN = { has_completed_focus = CAN_reconfirm_BIN_commitments }
 				}
 				CAN = {
@@ -64,6 +64,37 @@ on_actions = {
 	on_civil_war_end = {
 		effect = {
 			set_country_flag = had_civil_war
+		}
+	}
+	on_new_term_election  = {
+		effect = {
+			if = {
+				limit = {
+					tag = CAN
+					not = {
+						has_country_flag = electionshavehappenedin1930
+					}
+				}
+				set_country_flag = electionshavehappenedin1930
+				if = {
+					limit = {
+						conservative_democracy > 0.5
+					}
+					set_politics = {
+						ruling_party = conservative_democracy
+					}
+					complete_national_focus = CAN_the_1930_election
+				}
+				else_if = {
+					limit = {
+						liberal_democracy > 0.5
+					}
+					set_politics = {
+						ruling_party = liberal_democracy
+					}
+					complete_national_focus = CAN_the_1930_election
+				}
+			}
 		}
 	}
 	on_civil_war_end_before_annexation = {

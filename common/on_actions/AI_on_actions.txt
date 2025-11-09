@@ -9,6 +9,14 @@ on_actions = {
 					set_global_flag = AI_VENEZUELA_RESIST_INTEGRATION
 				}
 			}
+			random_list = {
+				0 = { #Tecnically they should both be 50% but rn it's staying like this cause i said so
+					CAN = { set_country_flag = CAN_conservative_rally }
+				}
+				1 = {
+					CAN = { set_country_flag = CAN_liberal_path }
+				}
+			}
 			IF = {
 				limit = {
 					RSS = { is_ai = yes }

@@ -957,4 +957,29 @@ focus_tree = {
 			}
 		}
 	}
+	focus = {
+		id = CAN_conservabros
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_the_1930_election
+		x = 3
+		y = 1
+		prerequisite = { focus = CAN_the_1930_election }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			has_government = conservative_democracy
+		}
+		
+		completion_reward = {
+			add_political_power = 200
+		}
+	}
 }

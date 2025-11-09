@@ -24,7 +24,30 @@ characters = {
 			expire = "1946.5.7.1"
 		}
 	}
-
+	NG2_regency_council = {
+		name = NG2_regency_council
+		portraits = {
+			civilian = {
+				large = gfx/leaders/africa_shared/portrait_NG2_regency_council.png
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1946.5.7.1"
+		}
+	}
+	GHA_Bankole_Awoonor-Renner = {
+		name = GHA_Bankole_Awoonor-Renner
+		portraits = {
+			civilian = {
+				large = gfx/leaders/africa_shared/portrait_GHA_Bankole_Awoonor-Renner.png
+			}
+		}
+		country_leader = {
+			ideology = national_communism_subtype
+			expire = "1946.5.7.1"
+		}
+	}
 	TG1_Khalifa_bin_Harub = {
 		name = TG1_Khalifa_bin_Harub
 		portraits = {

@@ -8,6 +8,9 @@ CAN_politics_of_canada_cat = {
 		
 		visible = {
 			has_completed_focus = CAN_time_of_time
+			not = {
+				has_completed_focus = CAN_the_1930_election
+			}
 		}
 		
 		complete_effect = {
@@ -17,15 +20,19 @@ CAN_politics_of_canada_cat = {
 		remove_effect = {
 			add_popularity = {
 				ideology = liberal_democracy
-				popularity = 0.03
+				popularity = 0.07
 			}
 		}
 		
 		ai_will_do = {
-			base = 5
+			base = 150
+			modifier = {
+				factor = 1
+				has_country_flag = CAN_liberal_path
+			}
 			modifier = {
 				factor = 0
-				has_country_flag = CAN_conservative_rally
+				liberal_democracy > 0.61
 			}
 		}
 	}
@@ -37,6 +44,9 @@ CAN_politics_of_canada_cat = {
 		
 		visible = {
 			has_completed_focus = CAN_time_of_time
+			not = {
+				has_completed_focus = CAN_the_1930_election
+			}
 		}
 		
 		complete_effect = {
@@ -46,15 +56,19 @@ CAN_politics_of_canada_cat = {
 		remove_effect = {
 			add_popularity = {
 				ideology = conservative_democracy
-				popularity = 0.03
+				popularity = 0.06
 			}
 		}
 		
 		ai_will_do = {
-			base = 3
+			base = 0 # base = 150
+			modifier = {
+				factor = 1
+				has_country_flag = CAN_conservative_path
+			}
 			modifier = {
 				factor = 0
-				has_country_flag = CAN_liberal_rally
+				conservative_democracy > 0.61
 			}
 		}
 	}

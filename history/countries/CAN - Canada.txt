@@ -99,16 +99,16 @@ set_politics = {
 }
 
 set_popularities = {
-	national_socialism = 0
-	extreme_nationalism = 0
-	despotism = 0
-	authoritarian_democracy = 0
-	conservative_democracy = 34
-	liberal_democracy = 38
-	socialism = 21
-	radical_socialist = 7
-	communism = 0
-	national_communism = 0
+	national_socialism = 4
+	extreme_nationalism = 4
+	despotism = 4
+	authoritarian_democracy = 17
+	conservative_democracy = 38
+	liberal_democracy = 30
+	socialism = 0
+	radical_socialist = 1
+	communism = 1
+	national_communism = 1
 }
 add_ideas = {
 	new_york_agreement_member

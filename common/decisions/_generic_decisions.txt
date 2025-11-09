@@ -124,10 +124,10 @@ economy_decisions = {
 			modifier = {
 				add = 1
 				has_stability > 0.74
-				NOT = {
-					original_tag = SWE
-					log = SWE_hungershield
-				}
+			}
+			modifier = {
+				add = -2
+				train_equipment < 45
 			}
 		}
 
