@@ -953,10 +953,6 @@ JTS = {
 	color = rgb { 0 96 128 }
 	color_ui = rgb { 0 96 128 }
 }
-OKR = {
-	color = rgb { 0 60 22 }
-	color_ui = rgb { 0 60 22 }
-}
 BUK = {
 	color = rgb { 156 44 0 }
 	color_ui = rgb { 156 44 0 }
@@ -1165,14 +1161,6 @@ RWA = {
 	color = rgb { 255 255 102 }
 	color_ui = rgb { 255 255 132 }
 }
-OFR = {
-	color = rgb { 95 126 183 }
-	color_ui = rgb { 95 126 183 }
-}
-OBR = {
-	color = rgb { 173 76 97 }
-	color_ui = rgb { 173 76 97 }
-}
 US1 = {
 	color = rgb { 75 135 195 }
 	color_ui = rgb { 60 120 180 }
@@ -1244,4 +1232,28 @@ NG6 = {
 CWL = {
 	color = rgb { 96 95 107 }
 	color_ui = rgb { 96 95 107 }
+}
+RUS = {
+	color = rgb { 39 102 57 }
+	color_ui = rgb { 39 102 57 }
+}
+KAR = {
+	color = rgb { 70 133 113 }
+	color_ui = rgb { 70 133 113 }
+}
+EUK = {
+	color = rgb { 104 164 189 }
+	color_ui = rgb { 104 164 189 }
+}
+IUS = {
+	color = rgb { 96 139 201 }
+	color_ui = rgb { 96 139 201}
+}
+AUK = {
+	color = rgb { 38 33 33 }
+	color_ui = rgb { 38 33 33 }
+}
+OKR = {
+	color = rgb { 0 60 22 }
+	color_ui = rgb { 0 60 22 }
 }

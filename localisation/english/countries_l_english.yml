@@ -808,10 +808,6 @@
  SGA_DEF:0 "Südafrika"
  SGA_ADJ:0 "Südafrikan"
 
- MRC:0 "Mountain Republic"
- MRC_DEF:0 "Mountainous Republic of the Northern Caucasus"
- MRC_ADJ:0 "Caucasian"
-
  NGL:0 "Nagaland"
  NGL_DEF:0 "Nagaland"
  NGL_ADJ:0 "Naga"
@@ -1277,8 +1273,7 @@
  OBR: "British Republic"
  OBR_DEF: "the British Republic"
  OBR_ADJ: "British"
- 
- 
+
  IB3: "National Republic of Leon"
  IB3_DEF: "National Republic of Leon"
  IB3_ADJ: "Leon"
@@ -1291,3 +1286,19 @@
  IB4: "Independent State of Aragon"
  IB4_DEF: "Independent State of Aragon"
  IB4_ADJ: "Aragonian"
+
+ MRC: "Mountain Republic"
+ MRC_DEF: "the Republic of the Union of the Peoples of the North Caucasus"
+ MRC_ADJ: "North Caucasian"
+ KAR: "Karelia"
+ KAR_DEF: "the State of White Sea Karelians"
+ KAR_ADJ: "Karelian"
+ EUK: "TBD"
+ EUK_DEF: "the TBD"
+ EUK_ADJ: "TBD"
+ IUS: "Idel-Ural State"
+ IUS_DEF: "the Idel-Ural State"
+ IUS_ADJ: "Uralic"
+ AUK: "Revolutionary Insurgent Army of Ukraine"
+ AUK_DEF: "the Revolutionary Insurgent Army of Ukraine"
+ AUK_ADJ: "Anarchist Ukrainian"

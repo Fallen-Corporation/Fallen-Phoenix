@@ -151,7 +151,15 @@ GRN = "countries/Greenland.txt"
 BLC = "countries/Balochistan.txt"
 WST = "countries/Westralia.txt"
 
-
+# RUSSIAN CIVIL WAR COUNTRIES
+RUS = "countries/Russian Military Government.txt"
+OKR = "countries/Okhrana.txt"
+SIB = "countries/Siberia.txt"
+MRC = "countries/Mountain Republic.txt"
+KAR = "countries/Karelia.txt"
+EUK = "countries/Eastern Ukraine.txt"
+IUS = "countries/Idel-Ural State.txt"
+AUK = "countries/Free Territory of Ukraine.txt"
 
 # POST WW2 NATIONS
 
