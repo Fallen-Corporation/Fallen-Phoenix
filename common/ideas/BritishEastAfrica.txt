@@ -1,0 +1,66 @@
+ideas = {
+	
+	country = {
+		
+		WAC_Colonial_Economy = {
+
+			picture = LIT_inefficent_army
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				industrial_factory_donations = 2
+				military_factory_donations = 2
+				non_core_manpower = 0.35
+				no_compliance_gain = 1
+				resistance_target = 0.45
+			}
+		}
+		WAC_Colonial_Economy_positive = {
+
+			picture = LIT_inefficent_army
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				industrial_factory_donations = 2
+				military_factory_donations = 2
+				non_core_manpower = 0.35
+			}
+		}
+		WAC_death_before_surrender = {
+
+			picture = LIT_inefficent_army
+			
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				surrender_limit = 1
+			}
+		}
+	}
+}

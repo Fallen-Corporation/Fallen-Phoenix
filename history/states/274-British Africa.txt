@@ -12,7 +12,6 @@ state = {
 
 	history = {
 		owner = WAC
-		add_core_of = WAC
 		add_core_of = GHA
 
 		victory_points = {

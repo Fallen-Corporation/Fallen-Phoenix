@@ -3162,7 +3162,7 @@
 		}
 	}
 	focus = {
-		id = FRA_the_far_west
+		id = FRA_the_far_west 
 		icon = GFX_goal_FRA_the_far_west
 		x = -10
 		y = 1

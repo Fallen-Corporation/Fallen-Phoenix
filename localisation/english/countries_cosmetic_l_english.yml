@@ -119,7 +119,17 @@
  SWE_swedish_empire:0 "Swedish Empire"
  SWE_swedish_empire_DEF:0 "the Swedish Empire"
  SWE_swedish_empire_ADJ:0 "Swedish"
-
+ 
+ LIB_MRU:0 "Mano River Union"
+ LIB_MRU_DEF:0 "the Mano River Union"
+ LIB_MRU_ADJ:0 "Liberian"
+ 
+ WestAfricaFederation:0 "West African Federation"
+ WestAfricaFederation_DEF:0 "West African Federation"
+ WestAfricaFederation_ADJ:0 "Western African"
+ WestAfricaFederation_national_communism:0 "Western Pan-African Republic"
+ WestAfricaFederation_national_communism_DEF:0 "Western Pan-African Republic"
+ WestAfricaFederation_national_communism_ADJ:0 "African"
  INS_HOL: "Dutch East Indies"
  INS_HOL_DEF: "the Dutch East Indies"
  INS_HOL_ADJ: "Indisch"

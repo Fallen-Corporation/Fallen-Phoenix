@@ -7,7 +7,6 @@ state = {
 	
 	history = {
 		owner = WAC
-		add_core_of = WAC
 		add_core_of = NG3
 		set_variable = {
 			var = THIS.revolt_country

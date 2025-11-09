@@ -133,6 +133,74 @@ on_actions = {
 			}
 		}
 	}
+	on_before_peace_conference_start = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = { 
+						OR = {
+							tag = WAC
+							tag = WGA
+						}
+					}
+					FROM = { tag = GHA }
+				}
+				776 = {
+					controller = { 
+						transfer_state = PREV
+					}
+				}
+				777 = {
+					controller = { 
+						transfer_state = PREV
+					}
+				}
+				274 = {
+					controller = { 
+						transfer_state = PREV
+					}
+				}
+			}
+		}
+	}
+	on_before_peace_conference_start = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = { tag = WAC }
+					FROM = { tag = NG2 }
+				}
+				WAC = {
+					annex_country = {
+						target = NG2
+						transfer_troops = yes
+					}
+					swap_ideas = {
+						remove_idea = WAC_Colonial_Economy
+						add_idea = WAC_Colonial_Economy_positive
+					}
+					country_event = { days = 320 id = WAC.5 } 
+				}
+			}
+		}
+	}
+	on_before_peace_conference_start = {
+		effect = {
+			if = {
+				limit = {
+					ROOT = { tag = GHA }
+					FROM = { tag = WAC }
+				}
+				GHA = {
+					annex_country = {
+						target = WAC
+						transfer_troops = yes
+					}
+					country_event = { days = 320 id = WAC.5 } 
+				}
+			}
+		}
+	}
 	on_monthly = {
         effect = {
             for_each_scope_loop = {

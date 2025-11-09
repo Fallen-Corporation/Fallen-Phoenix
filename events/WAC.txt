@@ -1,0 +1,386 @@
+﻿add_namespace = WAC
+
+country_event = { #American Division Leave
+	id = WAC.1
+	title = WAC.1.t
+	desc = WAC.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+
+	immediate = {
+		hidden_effect = {
+			delete_units = {
+				division_template = "American Africa Core"
+				disband = no
+			}
+			every_owned_state = {
+				add_resistance = 20
+				add_compliance = -20
+			}
+			WAC = {
+				country_event = { days = 5 id = WAC.2 } 
+			}
+		}
+	}
+	
+	option = {
+		name = WAC.1.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #Sokoto Rebels
+	id = WAC.2
+	title = WAC.2.t
+	desc = WAC.2.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+
+	immediate = {
+		hidden_effect = {
+			NG2 = {
+				transfer_state = 902
+				transfer_state = 1196
+				transfer_state = 901
+				add_state_core = 902
+				add_state_core = 1196
+				add_state_core = 901
+				division_template = {
+					name = "Militias"
+					is_locked = yes
+					division_names_group = USA_INF_01
+					priority = 0
+					template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				902 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = NG2
+						count = 5
+					}
+				}
+			}
+			WAC = {
+				country_event = { days = 4 id = WAC.3 } 
+			}
+		}
+	}
+	
+	option = {
+		name = WAC.1.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #Sokoto Rebels
+	id = WAC.3
+	title = WAC.3.t
+	desc = WAC.3.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+
+	immediate = {
+		hidden_effect = {
+			GHA = {
+				transfer_state = 274
+				transfer_state = 777
+				transfer_state = 776
+				division_template = {
+					name = "Militias"
+					is_locked = yes
+					division_names_group = USA_INF_01
+					priority = 0
+					template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				add_ideas = {
+					WAC_death_before_surrender
+				}
+				777 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = GHA
+						count = 4
+					}
+				}
+				
+			}
+			WGA = {
+				if = { # I know it probably looks stupid that I have this as two separate ifs... because it probably is, however it is currently 4:45 in the morning.
+					limit = {
+						is_subject = yes
+						has_war_with_major = no
+					}
+					overlord = {
+						add_ai_strategy= {
+							type = send_volunteers_desire
+							id = PREV
+							value = 20000
+						}
+					}
+				}
+				if = {
+					limit = {
+						WGA = {
+							OR = {
+								is_subject = yes
+								is_in_faction = yes
+							}
+							NOT = { has_variable = global.german_africa_faction_leader }
+							has_war_with_major = no
+						}
+					}
+					if = { # If ROOT is in a faction save it's leader
+						limit = {
+							is_in_faction = yes
+						}
+						set_variable = {
+							saved_faction_leader = WGA.faction_leader
+						}
+						custom_override_tooltip = {
+							tooltip = save_and_leave_faction_overlord_autonomy_tt1
+							leave_faction = yes
+						}
+					}
+					else = { # Set to zero if not in a faction, just to make sure it's 0
+						set_variable = {
+							saved_faction_leader = 0
+						}
+					}
+					if = { # If ROOT is a puppet save it's overlord
+						limit = {
+							is_subject = yes
+						}
+						set_variable = {
+							saved_overlord = WGA.overlord
+						}
+						if = { # Save the specific autonomy level of ROOT
+							limit = {
+								has_autonomy_state = autonomy_reichskolonie
+							}
+							set_variable = {
+								saved_autonomy_state = 8
+							}
+						}
+					}
+					custom_override_tooltip = {
+						tooltip = save_and_leave_faction_overlord_autonomy_tt2
+						OVERLORD = {
+							set_autonomy = {
+								target = WGA
+								autonomy_state = autonomy_free
+							}
+						}
+					}
+					hidden_effect = {
+						set_rule = {
+							can_join_factions = no
+						}
+					}
+				}
+				custom_override_tooltip = {
+					FROM = {
+						start_full_afrikan_uprising = yes
+						clr_state_flag = active_afrikan_uprising
+					}
+					add_to_variable = {
+						var = unsuccessfully_suppressed_uprisings
+						value = 1
+					}
+					set_country_flag = active_full_afrikan_uprising
+					tooltip = start_full_afrikan_uprising_tt
+				}
+				GHA = {
+					declare_war_on = {
+						target = WGA
+						type = annex_everything
+					}
+					declare_war_on = {
+						target = WAC
+						type = annex_everything
+					}
+				}
+				set_province_controller = 1951
+				set_province_controller = 10919
+				diplomatic_relation = {
+					country = WAC
+					relation = military_access
+					active = no
+				}
+				add_ai_strategy = {
+					type = antagonize
+					id = WAC
+					value = 2000
+				}
+			}
+			
+			WAC = {
+				leave_faction = yes
+				set_province_controller = 10862
+				diplomatic_relation = {
+					country = WGA
+					relation = military_access
+					active = no
+				}
+				add_ai_strategy = {
+					type = antagonize
+					id = WGA
+					value = 2000
+				}
+				declare_war_on = {
+					target = NG2
+					type = annex_everything
+				}
+				country_event = { days = 2 id = WAC.4 } 
+			}
+		}
+	}
+	
+	option = {
+		name = WAC.3.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { #American Division Leave
+	id = WAC.4
+	title = WAC.4.t
+	desc = WAC.4.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+
+	immediate = {
+		hidden_effect = {
+			LIB = {
+				transfer_state = 700
+				add_state_core = 700
+				add_state_core = 779
+				add_state_core = 780
+				set_cosmetic_tag = LIB_MRU
+			}
+			CAN = { add_to_faction = LIB }
+			FRA = {
+				transfer_state = 701
+			}
+		}
+	}
+	
+	option = {
+		name = WAC.1.a
+		
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+country_event = { #Final Decision
+	id = WAC.5
+	title = WAC.5.t
+	desc = WAC.5.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		
+	}
+
+	immediate = {
+		
+	}
+	
+	option = {
+		name = WAC.1.a
+		add_state_core = 274
+		add_state_core = 777
+		add_state_core = 776
+		add_state_core = 558
+		add_state_core = 900
+		add_state_core = 1201
+		add_state_core = 1200
+		add_state_core = 1199
+		add_state_core = 902
+		add_state_core = 1196
+		add_state_core = 901
+		remove_ideas = WAC_Colonial_Economy_positive
+		if = {
+			limit = {
+				tag = WAC
+			}
+			set_politics = {
+				ruling_party = liberal_democracy
+				elections_allowed = yes
+				last_election = "1930.12.17"
+				election_frequency = 48
+			}
+			add_popularity = {
+				ideology = liberal_democracy
+				popularity = 0.45
+			}
+			CAN = { add_to_faction = WAC }
+		}
+		else_if = {
+			limit = {
+				tag = GHA
+			}
+			ENG = { add_to_faction = GHA }
+		}
+		set_cosmetic_tag = WestAfricaFederation
+		558 = {
+			add_extra_state_shared_building_slots = 4
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+}

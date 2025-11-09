@@ -106,6 +106,10 @@ country_event = { #corpos coup
 		USA = {
 			country_event = { days = 1 id = ACW.2 } 
 		}
+		WAC = {
+			country_event = { days = 5 id = WAC.1 } 
+		}
+		
 		}
 	}
 	

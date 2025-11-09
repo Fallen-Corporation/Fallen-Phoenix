@@ -1,0 +1,109 @@
+﻿division_template = {
+	name = "Garrison"	# For largest Military District Forces (3 brigade forces)
+	
+	
+	division_names_group = USA_GAR_01
+	template_counter = 13
+	priority = 0
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+	}
+	support = {
+	}
+}
+division_template = {
+	name = "American Africa Core"	# For largest Military District Forces (3 brigade forces)
+	is_locked = yes
+	division_cap = 2
+	division_names_group = USA_INF_01
+	template_counter = 99
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 } 	# Heavy Arty Regiment had 2x 155mm battalions
+		engineer = { x = 0 y = 1 }
+	}
+}
+
+
+units = {
+
+	division= {	
+		location = 2038
+		division_template = "Garrison"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division= {	
+		location = 10862
+		division_template = "Garrison"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division= {	
+		location = 9152
+		division_template = "Garrison"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division= {	
+		location = 8109
+		division_template = "Garrison"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division= {	
+		location = 2025
+		division_template = "Garrison"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division= {	
+		location = 8034
+		division_template = "Garrison"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+
+	division= {	
+		location = 2050
+		division_template = "American Africa Core"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+	division= {	
+		location = 2050
+		division_template = "American Africa Core"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1
+	}
+}
+
+
+
+##### Starting Production #####
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+			creator = "CAN"
+		}
+		requested_factories = 1
+		progress = 0.73
+		efficiency = 100
+	}
+}

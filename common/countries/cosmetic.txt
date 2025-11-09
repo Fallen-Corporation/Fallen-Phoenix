@@ -10,11 +10,15 @@ FRA_latin_empire_africa = {
 	color = rgb { 20 20 93 }
 	color_ui = rgb { 20 20 93 }
 }
-
-FRA_spain = {
-	color = rgb { 11 11 102 }
-	color_ui = rgb { 11 11 102 }
+WestAfricaFederation = {
+	color = rgb { 109 95 63 }
+	color_ui = rgb { 109 95 63 }
 }
+LIB_MRU = {
+	color = rgb { 121 80 133 }
+	color_ui = rgb { 121 80 133 }
+}
+
 FRA_portugal = {
 	color = rgb { 11 11 102 }
 	color_ui = rgb { 11 11 102 }

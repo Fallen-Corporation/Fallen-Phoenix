@@ -2,7 +2,7 @@ capital = 558
 
 recruit_character = WAC_Councuil_of_BWAC
 recruit_character = WAC_herbert_macaulay
-
+oob = "WAC_1930"
 set_research_slots = 2
 
 # Starting tech
@@ -27,9 +27,10 @@ set_technology = {
 	electronic_mechanical_engineering = 1
 	radio = 1
 }
-
+set_convoys = 25
 add_ideas = {
 	new_york_agreement_member
+	WAC_Colonial_Economy
 }
 if = {
 	limit = { has_dlc = "By Blood Alone" }
