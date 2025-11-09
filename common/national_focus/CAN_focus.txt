@@ -34,7 +34,7 @@ focus_tree = {
 		available_if_capitulated = no
 		#cancelable = no
 		ai_will_do = {
-			factor = 10
+			factor = 50
 		}
 		available = {}
 		
@@ -60,7 +60,7 @@ focus_tree = {
 		available_if_capitulated = no
 		#cancelable = no
 		ai_will_do = {
-			factor = 10
+			factor = 50
 		}
 		available = {}
 		
@@ -83,7 +83,7 @@ focus_tree = {
 		available_if_capitulated = no
 		#cancelable = no
 		ai_will_do = {
-			factor = 10
+			factor = 50
 		}
 		available = {}
 		
@@ -106,7 +106,7 @@ focus_tree = {
 		available_if_capitulated = no
 		#cancelable = no
 		ai_will_do = {
-			factor = 10
+			factor = 50
 		}
 		available = {}
 		
@@ -129,7 +129,7 @@ focus_tree = {
 		available_if_capitulated = no
 		#cancelable = no
 		ai_will_do = {
-			factor = 10
+			factor = 50
 		}
 		available = {}
 		
@@ -584,7 +584,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			RSP = { had_civil_war = yes }
+			RSP = { exists = yes }
 		}
 		
 		bypass = {
@@ -813,14 +813,10 @@ focus_tree = {
 			every_country = {
 				limit = {
 					OR = {
-						capital_scope = {
-							is_on_continent = middle_east
-						}
-						tag = EGY
-						tag = LBA
+						tag = SYR
+						tag = IRK
+						tag = KRD
 					}
-					NOT = { tag = TUR }
-					is_in_faction = no
 				}
 				country_event = canada_event.10
 			}
@@ -957,7 +953,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = CAN_conservabros
+		id = CAN_Stability_and_Order
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_the_1930_election
 		x = 3
@@ -979,6 +975,524 @@ focus_tree = {
 		
 		completion_reward = {
 			add_political_power = 200
+		}
+	}
+
+	focus = {
+		id = CAN_Shock_of_29
+		icon = GFX_goal_GEN_education
+		
+		x = 20
+		y = 0
+		#prerequisite = { focus = CAN_position_within_the_BIN }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Unemployment_Relief_Camps
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Shock_of_29
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Shock_of_29 }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Utilise_British_Assets
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Unemployment_Relief_Camps
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Unemployment_Relief_Camps }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Expand_the_Railways_of_British_Columbia
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Unemployment_Relief_Camps
+		x = 2
+		y = 1
+		prerequisite = { focus = CAN_Unemployment_Relief_Camps }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Abolish_Tariffs_With_Australia
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Unemployment_Relief_Camps
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_Unemployment_Relief_Camps }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Increase_Alcohol_Tax
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Utilise_British_Assets
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Utilise_British_Assets }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Expand_Resource_Extraction
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Increase_Alcohol_Tax
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_Increase_Alcohol_Tax }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Fund_the_University_of_Ottawa
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Increase_Alcohol_Tax
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_Increase_Alcohol_Tax }
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Air_Flotilla
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Fund_the_University_of_Ottawa
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_Fund_the_University_of_Ottawa }
+		prerequisite = { focus = CAN_Expand_Resource_Extraction }
+		mutually_exclusive = { focus = CAN_Port_of_Our_Own}
+
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Port_of_Our_Own
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Expand_Resource_Extraction
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_Fund_the_University_of_Ottawa }
+		prerequisite = { focus = CAN_Expand_Resource_Extraction }
+		mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Currency_of_the_BIN
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Port_of_Our_Own
+		x = 2
+		y = 1
+		prerequisite = { focus = CAN_Port_of_Our_Own focus = CAN_Air_Flotilla }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Invite_Foreign_Investors
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Currency_of_the_BIN
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_Currency_of_the_BIN }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Encourage_Private_Enterprises
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Invite_Foreign_Investors
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_Invite_Foreign_Investors }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Fund_Maple_Syrup_Production
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Encourage_Private_Enterprises
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Encourage_Private_Enterprises }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Economic_Preparations
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Currency_of_the_BIN
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Currency_of_the_BIN }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Form_the_Bank_of_Canada
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Economic_Preparations
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Economic_Preparations }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_develop_vancouver
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Form_the_Bank_of_Canada
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Form_the_Bank_of_Canada }
+		prerequisite = { focus = CAN_Encourage_Private_Enterprises }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_Danish-Canadian_Cooperation
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Currency_of_the_BIN
+		x = 2
+		y = 1
+		prerequisite = { focus = CAN_Currency_of_the_BIN }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = { 
+		id = CAN_Oil_in_the_Middle_East
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Danish-Canadian_Cooperation
+		x = 1
+		y = 2
+		prerequisite = { focus = CAN_Danish-Canadian_Cooperation }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
+		}
+	}
+	focus = {
+		id = CAN_The_Canadian_golden_age
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_develop_vancouver
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Fund_Maple_Syrup_Production }
+		prerequisite = { focus = CAN_Oil_in_the_Middle_East }
+		prerequisite = { focus = CAN_develop_vancouver }
+		#mutually_exclusive = { focus = CAN_Air_Flotilla}
+		
+		cost = @CAN_focus_cost_for
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			#country_event = canada_event.5 #TODO election results
 		}
 	}
 }
