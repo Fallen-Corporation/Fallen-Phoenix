@@ -64,6 +64,7 @@ country_event = { #corpos coup
 				remove_idea = new_york_agreement_member
 				add_idea = new_york_agreement_leader
 			}
+			remove_ideas = CAN_american_debt
 		}
 		USA = {
 			add_idea = {

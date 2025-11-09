@@ -79,6 +79,13 @@ country_event = {  # Brazil coup and collapse
 				days = 45
 			}
 		}
+		GER = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "DBR"
+				value = 20000
+			}
+		}
 		BRA = {
 			set_political_power = 0
 			add_command_power = -999
@@ -110,6 +117,13 @@ country_event = {  # Brazil coup and collapse
 					owner = PREV
 					count = 36
 				}
+			}
+		}
+		CAN = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "BRA"
+				value = 20000
 			}
 		}
 		FBR = {
@@ -155,6 +169,13 @@ country_event = {  # Brazil coup and collapse
 					owner = PREV
 					count = 36
 				}
+			}
+		}
+		FRA = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "FBR"
+				value = 20000
 			}
 		}
 		CBR = {
@@ -205,6 +226,13 @@ country_event = {  # Brazil coup and collapse
 					owner = PREV
 					count = 36
 				}
+			}
+		}
+		ENG = {
+			add_ai_strategy= {
+				type = send_volunteers_desire
+				id = "CBR"
+				value = 20000
 			}
 		}
 		ABR = {

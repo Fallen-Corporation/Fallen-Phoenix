@@ -10,7 +10,16 @@ country_event = {
 	
 	
 	immediate = {
-		leave_faction = yes
+		if = {
+			limit = {
+				CAN = {
+					not = {
+						has_completed_focus = CAN_reconfirm_BIN_commitments
+					}
+				}
+			}
+			leave_faction = yes
+		}
 		CAN = {
 			add_ai_strategy= {
 				type = send_volunteers_desire

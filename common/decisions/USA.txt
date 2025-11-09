@@ -190,7 +190,202 @@ american_civil_war = {
 }
 
 american_unification = {
-	
+	GLF_peace_out_twin = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			has_global_flag = american_civil_war
+			TAG = GLF
+			all_core_state  = {
+				is_controlled_by = GLF
+			}
+		} 
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = GLF
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			every_enemy_country = { 
+				white_peace = ROOT
+			}
+			set_capital = {state = 393}
+			CAN = { add_to_faction = GLF }
+			every_state = { 
+				limit = {
+					region = 198
+				}
+				transfer_state_to = GLF
+			}
+		}
+	}
+	GLF_reclaim_missing_territories = {
+
+		icon = GFX_decision_icon_default		
+		
+		targets_dynamic = yes
+		
+		state_target = yes
+		
+		available = {
+			has_global_flag = american_civil_war
+			TAG = GLF
+			FROM = {
+				is_core_of = GLF
+				NOT = {
+					is_controlled_by = GLF
+				}
+				controller = {
+					not = {
+						has_war_with = ROOT
+					}
+				}
+			}
+		}
+		
+		target_trigger = {
+			FROM = {
+				is_core_of = GLF
+				NOT = {
+					is_controlled_by = GLF
+				}
+				controller = {
+					not = {
+						has_war_with = ROOT
+					}
+				}
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = GLF
+		}	
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			FROM.controller = {
+				ROOT = {
+					declare_war_on = {
+						target = FROM.controller
+						type = annex_everything
+					}
+				}
+			}
+			
+		}
+	}
+	SUX_peace_out_twin = {
+
+		icon = GFX_decision_icon_default		
+
+		available = {
+			has_global_flag = american_civil_war
+			TAG = SUX
+			all_core_state  = {
+				is_controlled_by = SUX
+			}
+		} 
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = SUX
+		}		
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			every_enemy_country = { 
+				white_peace = ROOT
+			}
+			set_capital = {state = 384}
+			CAN = { add_to_faction = SUX }
+			every_state = { 
+				limit = {
+					is_core_of = SUX
+				}
+				transfer_state_to = SUX
+			}
+		}
+	}
+	SUX_reclaim_missing_territories = {
+
+		icon = GFX_decision_icon_default		
+		
+		targets_dynamic = yes
+		
+		state_target = yes
+		
+		available = {
+			has_global_flag = american_civil_war
+			TAG = SUX
+			FROM = {
+				is_core_of = SUX
+				NOT = {
+					is_controlled_by = SUX
+				}
+				controller = {
+					not = {
+						has_war_with = ROOT
+					}
+				}
+			}
+		}
+		
+		target_trigger = {
+			FROM = {
+				is_core_of = SUX
+				NOT = {
+					is_controlled_by = SUX
+				}
+				controller = {
+					not = {
+						has_war_with = ROOT
+					}
+				}
+			}
+		}
+		
+		fire_only_once = yes
+
+		visible = {
+			has_global_flag = american_civil_war
+			TAG = SUX
+		}	
+		ai_will_do = {
+			base = 90000
+		}
+		cost = 10
+		
+		complete_effect = {
+			FROM.controller = {
+				ROOT = {
+					declare_war_on = {
+						target = FROM.controller
+						type = annex_everything
+					}
+				}
+			}
+			
+		}
+	}
 	AWG_unify_america = {
 
 		icon = GFX_decision_icon_default		
