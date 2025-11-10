@@ -9,3 +9,13 @@ CAN_unified_welfare = {
 
 	compliance_growth = 0.25
 }
+CAN_economy_of_the_free_people = { 
+	icon = GFX_idea_unknown
+
+	production_speed_industrial_complex_factor = CAN_eotfp_production_speed_industrial_complex_factor
+	production_speed_infrastructure_factor = CAN_eotfp_production_speed_infrastructure_factor
+	consumer_goods_factor  =  CAN_eotfp_consumer_goods_factor
+	production_factory_max_efficiency_factor = CAN_eotfp_production_factory_max_efficiency_factor
+	political_power_gain = CAN_eotfp_political_power_gain 
+	research_speed_factor  = CAN_eotfp_research_speed_factor 
+}

@@ -1,5 +1,14 @@
 ﻿capital = 276
 
+set_variable = {
+    var = CAN_eotfp_production_speed_industrial_complex_factor
+    value = 0.05
+}
+set_variable = {
+    var = CAN_eotfp_production_speed_infrastructure_factor
+    value = 0.1
+}
+
 if = {
 	limit = {
 		NOT = {

@@ -1000,7 +1000,8 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			add_political_power = 100
+			add_stability = 0.05
 		}
 	}
 	focus = {
@@ -1025,7 +1026,8 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			add_ideas = CAN_Unemployment_Relief_Camps_idea
+			add_stability = -0.1
 		}
 	}
 	focus = {
@@ -1048,9 +1050,16 @@ focus_tree = {
 		available = { 
 			
 		}
-		
+		 
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			add_dynamic_modifier = {
+				modifier = CAN_economy_of_the_free_people
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = industry
+			}
 		}
 	}
 	focus = {
@@ -1075,17 +1084,44 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			471 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			473 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			build_railway = {
+				level = 3
+				build_only_on_allied = yes
+				start_province = 1408
+				target_province = 3778
+			}
 		}
 	}
 	focus = {
 		id = CAN_Abolish_Tariffs_With_Australia
 		icon = GFX_goal_GEN_education
-		relative_position_id = CAN_Unemployment_Relief_Camps
+		relative_position_id = CAN_Utilise_British_Assets
 		x = -2
 		y = 1
-		prerequisite = { focus = CAN_Unemployment_Relief_Camps }
+		prerequisite = { focus = CAN_Utilise_British_Assets }
 		
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = CAN_australia_not_fallen_tt
+				AST = {
+					has_idea = new_york_agreement_member
+				}
+			}
+		}
 		cost = @CAN_focus_cost_for
 		
 		cancel_if_invalid = yes
@@ -1097,10 +1133,30 @@ focus_tree = {
 		}
 		available = { 
 			
-		}
+		} 
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			custom_effect_tooltip = CAN_Abolish_Tariffs_With_Australia_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_consumer_goods_factor
+					value = -0.05
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_production_factory_max_efficiency_factor
+					value = 0.05
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 100
+				producer = CAN
+			}
+			add_tech_bonus = {
+				bonus = 1
+				uses = 1
+				category = construction_tech
+			}
 		}
 	}
 	focus = {
@@ -1125,7 +1181,18 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			custom_effect_tooltip = CAN_Increase_Alcohol_Tax_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_consumer_goods_factor
+					value = -0.025
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_political_power_gain
+					value = 0.15
+				}
+			}
+			add_stability = -0.1
 		}
 	}
 	focus = {
@@ -1150,7 +1217,36 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			add_resource = {
+				type = oil
+				amount = 4
+				state = 473
+			}
+			add_resource = {
+				type = aluminium
+				amount = 8
+				state = 682
+			}
+			add_resource = {
+				type = steel
+				amount = 8
+				state = 682
+			}
+			add_resource = {
+				type = aluminium
+				amount = 8
+				state = 683
+			}
+			add_resource = {
+				type = aluminium
+				amount = 8
+				state = 468
+			}
+			add_resource = {
+				type = aluminium
+				amount = 8
+				state = 466
+			}
 		}
 	}
 	focus = {
@@ -1175,7 +1271,14 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			add_research_slot = 1
+			custom_effect_tooltip = CAN_Fund_the_University_of_Ottawa_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_research_speed_factor
+					value = 0.075
+				}
+			}
 		}
 	}
 	focus = {
@@ -1424,7 +1527,7 @@ focus_tree = {
 		prerequisite = { focus = CAN_Currency_of_the_BIN }
 		#mutually_exclusive = { focus = CAN_Air_Flotilla}
 		
-		cost = @CAN_focus_cost_for
+		cost = @CAN_focus_cost_for 
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1443,7 +1546,7 @@ focus_tree = {
 	}
 	focus = { 
 		id = CAN_Oil_in_the_Middle_East
-		icon = GFX_goal_GEN_education
+		icon = GFX_goal_GEN_education 
 		relative_position_id = CAN_Danish-Canadian_Cooperation
 		x = 1
 		y = 2
@@ -1453,7 +1556,7 @@ focus_tree = {
 		cost = @CAN_focus_cost_for
 		
 		cancel_if_invalid = yes
-		continue_if_invalid = no
+		continue_if_invalid = no 
 		available_if_capitulated = no
 		#cancelable = no
 		ai_will_do = {
