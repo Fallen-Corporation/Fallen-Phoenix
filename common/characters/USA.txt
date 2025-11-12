@@ -105,4 +105,18 @@ characters={
 			id=-1
 		}
 	}
+	GLF_Charels_Coughlin={
+		name= "Charles Edward Coughlin"
+		portraits={
+			civilian={
+				large="gfx/leaders/GLF/Charles_Coughlin.png"
+			}
+		}
+		country_leader={
+			ideology=social_conservative_subtype
+			traits={  }
+			expire="1936.1.3.1"
+			id=-1
+		}
+	}
 }

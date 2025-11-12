@@ -1,6 +1,5 @@
 ﻿capital = 1213
 
-
 set_research_slots = 2
 OOB = "ALB_1936"
 set_technology = {
@@ -41,6 +40,8 @@ if = {
 		gwtank = 1
 	}
 }
+
+recruit_character = GLF_Charels_Coughlin
 
 set_convoys = 10
 set_politics = {
