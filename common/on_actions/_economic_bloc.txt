@@ -1036,6 +1036,12 @@ on_actions = {
 					}
 				}
 				add_ideas = new_york_agreement_member
+				if = {
+					limit = {
+						has_global_flag = CAN_Created_the_crown
+					}
+					add_ideas = BA_Crown
+				}
 			}
 		}
 	}

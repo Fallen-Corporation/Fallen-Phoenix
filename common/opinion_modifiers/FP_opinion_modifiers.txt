@@ -1,0 +1,7 @@
+opinion_modifiers = {
+	
+	CAN_crown = {
+		value = 30
+	}
+	
+}

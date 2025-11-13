@@ -33,7 +33,8 @@
  CAN_economy_of_the_free_people_desc:0 "Canada has remained one of the only free nations across the globe. The people of Canada deserve the best of the best and must live by the principles of freedom. Our beautiful cities will prosper with the ideas of democracy."
  CAN_Sea_Focused_Economy:0 "Sea Focused Economy"
  CAN_Sea_Focused_Economy_desc:0 "Canadian trade nowadays occurs mostly on sea. While costly, many politicians envision a grand naval buildup to not only facilitate more and easier trade, but to also allow our inherited fleet to more easily manoeuvre between the Pacific and the Atlantic ocean"
-
+ CAN_Expanded_Air_Production:0 "Expanded Air Production"
+ CAN_Expanded_Air_Production_desc:0 "While trade in the air isn’t as rampant or useful as on sea, many within the military would favour an expansion of our air capabilities, as a strong civilian air production, they argue, can be easily converted into a military one."
 
 
 
@@ -183,7 +184,11 @@
  canada_event.10.t: "Canada invites us to the BIN"
  canada_event.10.d: "Canada has decided to invite us to their military alliance in the name of peace!"
  canada_event.10.a: "How could we say no!"
- 
+ canada_event.11.t:0 "Currency Debate"
+ canada_event.11.d:0 "In the past few days, the parliament has once again argued, this time, over if Canada should commence with the “Crown” or not. Critics argue that other BA members will see more gains from the currency than Canada will and some even argue that the Canadian dollar should be strengthened instead."
+ canada_event.11.a:0 "The BIN already has a currency; The Canadian dollar!"
+ canada_event.11.b:0 "BIN will flourish with the new currency, so will Canada!"
+  
  ##TOOLTIPS##
  CAN_newline_tt: " \n"
  CAN_on_war: "\nOn §YWar§!:"
@@ -204,9 +209,13 @@
  CAN_helped_SIA: "On a §Y[SIA.GetAdjective]§! victory:\n §Y[SIA.GetNameDef]§! joins §Y[CAN.GetFactionName]§!"
  CAN_remove_CAN_tensions_with_quebec: "Remove §Y$CAN_tensions_with_quebec$§!"
  CAN_australia_not_fallen_tt:0 "§Y[AST.GetNonIdeologyName]§! must not have fallen."
+ CAN_america_has_fallen:0 "§Y[USA.GetNonIdeologyName]§! must not have fallen into a civil war."
+ CAN_Invite_Foreign_Investors_tt:0 "Modify §YThe Economy of Free People§! by \n - §YInfrastructure§! construction speed: §G+10.00%§!\n - §YCivilian Factory§! construction speed: §G+10.00%§!\n - §YSupply Hub§! construction speed: §G+10.00%§!"
  CAN_Abolish_Tariffs_With_Australia_tt:0 "Modify §YThe Economy of Free People§! by \n - Consumer Goods Factories factor: §Y-5.00%§!\n - £prod_eff_cap Production Efficiency Cap: §G+5.00%§!"
  CAN_Increase_Alcohol_Tax_tt:0 "Modify §YThe Economy of Free People§! by \n - Consumer Goods Factories factor: §Y-2.50%§!\n - Daily Political Power Gain: §G+0.15§!"
  CAN_Fund_the_University_of_Ottawa_tt:0 "Modify §YThe Economy of Free People§! by \n - Research Speed: §G+7.50%§!"
+ 
+ 
  
  ##TRAITS##
  CAN_liberal_giant: "Liberal Giant"

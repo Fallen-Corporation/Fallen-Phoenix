@@ -125,6 +125,72 @@ keep_current_politics = {
 	country_event = { id = generic.26 hours = 1 }
 }
 
+increase_conscription_law = {
+	if = {
+		limit = {
+			ROOT = {
+				has_idea = disarmed_nation
+			}
+		}
+		
+		swap_ideas = {
+			remove_idea = disarmed_nation
+			add_idea = volunteer_only
+		}
+	}
+	else_if = {
+		limit = {
+			ROOT = {
+				has_idea = volunteer_only
+			}
+		}
+		
+		swap_ideas = {
+			remove_idea = volunteer_only
+			add_idea = limited_conscription
+		}
+	}
+	else_if = {
+		limit = {
+			ROOT = {
+				has_idea = limited_conscription
+			}
+		}
+		
+		swap_ideas = {
+			remove_idea = limited_conscription
+			add_idea = extensive_conscription
+		}
+	}
+	else_if = {
+		limit = {
+			ROOT = {
+				has_idea = extensive_conscription
+			}
+		}
+		
+		swap_ideas = {
+			remove_idea = extensive_conscription
+			add_idea = service_by_requirement
+		}
+	} 
+	else_if = {
+		limit = {
+			ROOT = {
+				has_idea = service_by_requirement
+			}
+		}
+		swap_ideas = {
+			remove_idea = service_by_requirement
+			add_idea = all_adults_serve
+		}
+	}
+	else = {
+		add_political_power = 200
+	}
+}
+
+
 #This is going to give misleading and ugly tooltips. Making it nice will take effort. TODO_WTT_CD make nice or ignore and remove comment. Easiest solution is just making a custom tooltip that says "5 civilian factories will be converted to military factories" and ignore telling the player the states where it will happen.
 
 replace_civ_with_arms_factories = {

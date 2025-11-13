@@ -439,3 +439,33 @@ country_event = {
 		}
 	}
 }
+## Currency Debate
+country_event = {
+	id = canada_event.11
+	title = canada_event.11.t
+	desc = canada_event.11.d
+	picture = GFX_report_event_hitler_handshake
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# The Canadian dollar
+	option = {
+		name = canada_event.11.a
+		add_ideas = CAN_Strengthened_Canadian_Dollar
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# The Crown
+	option = {
+		name = canada_event.11.b
+		add_ideas = CAN_Crown
+		set_global_flag = CAN_Created_the_crown
+		ai_chance = {
+			base = 10
+		}
+	}
+}

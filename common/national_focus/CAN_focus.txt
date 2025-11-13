@@ -1308,6 +1308,7 @@ focus_tree = {
 			random_owned_controlled_state = {
 				limit = {
 					is_core_of = CAN
+					state_population > 30000 
 				}
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -1319,6 +1320,7 @@ focus_tree = {
 			random_owned_controlled_state = {
 				limit = {
 					is_core_of = CAN
+					state_population > 30000 
 				}
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -1327,6 +1329,7 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			add_ideas = CAN_Expanded_Air_Production
 			add_equipment_to_stockpile = {
 				type = transport_plane_equipment_1
 				amount = 25
@@ -1397,11 +1400,14 @@ focus_tree = {
 			factor = 10
 		}
 		available = { 
-			
+			custom_trigger_tooltip = {
+				tooltip = CAN_america_has_fallen
+				has_idea = new_york_agreement_leader
+			}
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			country_event = canada_event.11
 		}
 	}
 	focus = {
@@ -1427,7 +1433,42 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			276 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			463 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_Invite_Foreign_Investors_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_industrial_complex_factor
+					value = 0.1
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_infrastructure_factor
+					value = 0.1
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_supply_node_factor
+					value = 0.1
+				}
+			}
 		}
 	}
 	focus = {
@@ -1491,7 +1532,7 @@ focus_tree = {
 		prerequisite = { focus = CAN_Currency_of_the_BIN }
 		#mutually_exclusive = { focus = CAN_Air_Flotilla}
 		
-		cost = @CAN_focus_cost_for
+		cost = @CAN_focus_cost_for 
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1501,11 +1542,12 @@ focus_tree = {
 			factor = 10
 		}
 		available = { 
-			
-		}
+			 
+		} 
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			upgrade_economy_law = yes
+			increase_conscription_law = yes
 		}
 	}
 	focus = {
