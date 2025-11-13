@@ -44,23 +44,6 @@ characters = {
 			traits = { }
 		}
 	}
-	UKR_Yevhen_Konovalets ={
-		name=UKR_Yevhen_Konovalets 
-		portraits={
-			army={
-				large="gfx/leaders/UKR/UKR_Yevhen_Konovalets.png"
-			}
-	
-		}
-		corps_commander = {
-			skill = 3
-			attack_skill = 2
-			defense_skill = 2
-			planning_skill = 1
-			logistics_skill = 2
-			traits = { }
-		}
-	}
 	UKR_Konstantin_Prisovsky ={
 		name=UKR_Konstantin_Prisovsky 
 		portraits={
@@ -78,4 +61,22 @@ characters = {
 			traits = { }
 		}
 	}
+	UKR_Yevhen_Konovalets ={
+		name=UKR_Yevhen_Konovalets 
+		portraits={
+			army={
+				large="gfx/leaders/UKR/UKR_Yevhen_Konovalets.png"
+			}
+	
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+			traits = { }
+		}
+	}
+	
 }

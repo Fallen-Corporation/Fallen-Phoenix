@@ -137,8 +137,3 @@ set_popularities = {
 	communism = 2
 	national_communism = 0
 }
-
-recruit_character = UKR_pavlo_skoropadskyi
-recruit_character = UKR_Vasyl_Vyshyvanyi
-recruit_character = UKR_Yevhen_Konovalets
-recruit_character = UKR_Konstantin_Prisovsky

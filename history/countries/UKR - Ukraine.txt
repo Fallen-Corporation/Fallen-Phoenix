@@ -1,5 +1,8 @@
 ﻿capital = 202
-
+recruit_character = UKR_pavlo_skoropadskyi
+recruit_character = UKR_Vasyl_Vyshyvanyi
+recruit_character = UKR_Yevhen_Konovalets
+recruit_character = UKR_Konstantin_Prisovsky
 oob = "UKR_1930"
 
 set_research_slots = 3
@@ -138,7 +141,3 @@ set_popularities = {
 	national_communism = 0
 }
 
-recruit_character = UKR_pavlo_skoropadskyi
-recruit_character = UKR_Vasyl_Vyshyvanyi
-recruit_character = UKR_Yevhen_Konovalets
-recruit_character = UKR_Konstantin_Prisovsky

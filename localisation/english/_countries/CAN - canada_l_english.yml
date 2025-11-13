@@ -29,10 +29,16 @@
  CAN_rationing_desc: "Rationing has been implemented as a form of measure against hoarding and heavy inflation caused by the war. This will allow workers to easily afford the exact amount of nutrients and calories they need to fulfil their work."
  CAN_Unemployment_Relief_Camps_idea:0 "Unemployment Relief Camps"
  CAN_Unemployment_Relief_Camps_idea_desc:0 "To aid Canadians in such heavy times, the government has established work relief camps where workers can earn a wage and have somewhere to sleep, even if the conditions are disagreeable."
- 
  CAN_economy_of_the_free_people:0 "The Economy of Free People"
  CAN_economy_of_the_free_people_desc:0 "Canada has remained one of the only free nations across the globe. The people of Canada deserve the best of the best and must live by the principles of freedom. Our beautiful cities will prosper with the ideas of democracy."
+ CAN_Sea_Focused_Economy:0 "Sea Focused Economy"
+ CAN_Sea_Focused_Economy_desc:0 "Canadian trade nowadays occurs mostly on sea. While costly, many politicians envision a grand naval buildup to not only facilitate more and easier trade, but to also allow our inherited fleet to more easily manoeuvre between the Pacific and the Atlantic ocean"
+
+
+
+
  ##DECISIONS##
+ 
  CAN_politics_of_canada_cat: "The Politics of Canada"
  CAN_liberal_rally: "Liberal Rally"
  CAN_conservative_rally: "Conservative Rally"
