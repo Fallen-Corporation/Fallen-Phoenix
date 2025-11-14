@@ -33,13 +33,24 @@
  CAN_economy_of_the_free_people_desc:0 "Canada has remained one of the only free nations across the globe. The people of Canada deserve the best of the best and must live by the principles of freedom. Our beautiful cities will prosper with the ideas of democracy."
  CAN_Sea_Focused_Economy:0 "Sea Focused Economy"
  CAN_Sea_Focused_Economy_desc:0 "Canadian trade nowadays occurs mostly on sea. While costly, many politicians envision a grand naval buildup to not only facilitate more and easier trade, but to also allow our inherited fleet to more easily manoeuvre between the Pacific and the Atlantic ocean"
+ CAN_Sea_Focused_Economy_2:0 "Sea Focused Economy"
+ CAN_Sea_Focused_Economy_2_desc:0 "Canadian trade nowadays occurs mostly on sea. While costly, many politicians envision a grand naval buildup to not only facilitate more and easier trade, but to also allow our inherited fleet to more easily manoeuvre between the Pacific and the Atlantic ocean"
  CAN_Expanded_Air_Production:0 "Expanded Air Production"
  CAN_Expanded_Air_Production_desc:0 "While trade in the air isn’t as rampant or useful as on sea, many within the military would favour an expansion of our air capabilities, as a strong civilian air production, they argue, can be easily converted into a military one."
+ CAN_Expanded_Air_Production_2:0 "Expanded Air Production"
+ CAN_Expanded_Air_Production_2_desc:0 "While trade in the air isn’t as rampant or useful as on sea, many within the military would favour an expansion of our air capabilities, as a strong civilian air production, they argue, can be easily converted into a military one."
+ CAN_Standardized_Train_Building:0 "Standardized Train Building"
+ CAN_Bank_of_Canada:0 "Bank of Canada"
+ CAN_Bank_of_Canada_desc:0 "The Bank of Canada has finally been formed and has already begun regulating and safeguarding our economy from possible disasters by intervening when it is necessary. The Canadian citizens can rest easy now, knowing that their savings are in safe hands"
+
+
+
 
 
 
  ##DECISIONS##
- 
+ CAN_economy:0 "The Canadian Economy"
+ CAN_economy_desc:0 "The Canadian economy has slowly become better and better, especially due to recent reforms, our industrial sector has been opened to several possibilities and expansions to increase our production and accommodate for our needs."
  CAN_politics_of_canada_cat: "The Politics of Canada"
  CAN_liberal_rally: "Liberal Rally"
  CAN_conservative_rally: "Conservative Rally"
@@ -50,6 +61,20 @@
  CAN_seize_gibraltar_desc: "The Gibraltar straight is one of the key entries into the Mediterranean. Allowing it to be lost would severely damage our reclamation attempts and possible wars against France and Germany. We must move in and  take Gibraltar, so that it cannot fall to enemy hands."
  CAN_war_measures: "Canadian War Measures"
  CAN_abandon_rationing: "Abandon Rationing"
+ CAN_Expand_Military_Production:0 "Expand Military Production"
+ CAN_Strengthen_the_New_Foundland_Fishing_Industry:0 "Strengthen the New Foundland Fishing Industry"
+ CAN_Exploit_the_Resources_of_Alaska:0 "Exploit the Resources of Alaska"
+ CAN_Subsidize_Small_Businesses:0 "Subsidize Small Businesses"
+ CAN_Saskatchewan_Grain_Field_Funding:0 "Saskatchewan Grain Field Funding"
+ CAN_Small_Arms_Factories:0 "Small Arms Factories"
+ CAN_Standardise_Train_Building:0 "Standardise Train Building"
+ CAN_print_money:0 "Print Money"
+ CAN_print_money_desc:0 "The government has decided that it needs to print money to maintain the current economic situation of Canada. This has a short term bonus, but in the long run, this could be detrimental to our economy"
+ CAN_Currency_Reform:0 "Currency Reform"
+ CAN_Increased_Ship_Building:0 "Increased Ship Building"
+ CAN_Canadian_Air_Production:0 "Canadian Air Production"
+ CAN_Land_Reform:0 "Land Reform"
+ 
  
  ##GENERAL##
  CAN_separate_welfare: "Separate Welfare"
@@ -188,7 +213,24 @@
  canada_event.11.d:0 "In the past few days, the parliament has once again argued, this time, over if Canada should commence with the “Crown” or not. Critics argue that other BA members will see more gains from the currency than Canada will and some even argue that the Canadian dollar should be strengthened instead."
  canada_event.11.a:0 "The BIN already has a currency; The Canadian dollar!"
  canada_event.11.b:0 "BIN will flourish with the new currency, so will Canada!"
-  
+ canada_event.12.t:0 "Canada offers aid"
+ canada_event.12.d:0 "Our Canadian ambassador has recently requested a meeting with prime minister. They outlined an extensive project idea to purchase Greenland from us and to develop the island. In return, we would receive a great amount of capital or at least enough to drag the Danish economy out of recession.\n\nStill, many Danish nationalists refuse to move an inch or give up a part of the Danish realm. That, combined with Greenland being our own province with resources for war, the move is also risky. What should our answer be?"
+ canada_event.12.a:0 "Deal."
+ canada_event.12.b:0 "Greenland will never be sold!"
+ canada_event.12.c:0 "Make a counter offer; Sell just the resource rights."
+ canada_event.13.t:0 "Denmark accepted our offer"
+ canada_event.13.d:0 "The Danish accepted our offer to sell us the island of Greenland."
+ canada_event.13.a:0 "Great!"
+ canada_event.14.t:0 "Denmark makes a counter offer"
+ canada_event.14.d:0 "Our diplomat has reported back to us, stating that the Danish instead offer to sell us the resource extraction rights while Greenland is to remain a part of the Danish Realm."
+ canada_event.14.a:0 "We only wanted the resources anyway."
+ canada_event.14.b:0 "Island AND resources only!"
+ canada_event.15.t:0 "Denmark refused our offer"
+ canada_event.15.d:0 "The Danish has refused to sign any treaty that sells Greenland to us and hurriedly sent our ambassador away."
+ canada_event.15.a:0 "Not unexpected"
+ canada_event.16.t:0 "End of the Depression"
+ canada_event.16.d:0 "The Canadian economy has, after so long, finally managed to drag itself out of the hole which it was pushed into. The Canadian citizens' living standards have slowly returned to normal and the economy, while still worse off than it was before, has now mostly recovered to a manageable level."
+ canada_event.16.a:0 "Our job is far from over"
  ##TOOLTIPS##
  CAN_newline_tt: " \n"
  CAN_on_war: "\nOn §YWar§!:"
@@ -214,6 +256,19 @@
  CAN_Abolish_Tariffs_With_Australia_tt:0 "Modify §YThe Economy of Free People§! by \n - Consumer Goods Factories factor: §Y-5.00%§!\n - £prod_eff_cap Production Efficiency Cap: §G+5.00%§!"
  CAN_Increase_Alcohol_Tax_tt:0 "Modify §YThe Economy of Free People§! by \n - Consumer Goods Factories factor: §Y-2.50%§!\n - Daily Political Power Gain: §G+0.15§!"
  CAN_Fund_the_University_of_Ottawa_tt:0 "Modify §YThe Economy of Free People§! by \n - Research Speed: §G+7.50%§!"
+ CAN_Saskatchewan_Grain_Field_Funding_tt:0 "Modify §YThe Economy of Free People§! by \n - Consumer Goods Factories factor: §Y-5.00%§!\n - Monthly Population: §G+10%§!"
+ CAN_Small_Arms_Factories_tt:0 "Modify §YThe Economy of Free People§! by \n - §YMilitary Factory§! construction speed: §G+10.00%§!"
+ CAN_Fund_Maple_Syrup_Production_tt:0 "Modify §YThe Economy of Free People§! by \n - Stability: §G+10.00%§!"
+ CAN_Encourage_Private_Enterprises_tt:0 "Modify §YThe Economy of Free People§! by \n - Daily Political Power Gain: §R-0.20§!\n - Consumer Goods Factories factor: §Y-2.50%§!\n - Construction Speed: §G+5.00%§!"
+ CAN_Currency_Reform_tt:0 "Modify §YThe Economy of Free People§! by \n - Daily Political Power Gain: §G+0.15§!\n - Consumer Goods Factories factor: §Y-5.00%§!\n - Construction Speed: §G+5.00%§!"
+ CAN_Land_Reform_tt:0 "Modify §YThe Economy of Free People§! by \n - Construction Speed: §G+5.00%§!\n - Factory Output: §G+5.00%§!\n - Recruitable Population: §Y+0.40%§!"
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  
  
  

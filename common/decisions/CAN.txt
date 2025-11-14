@@ -138,3 +138,553 @@ CAN_war_measures = {
 		}
 	}
 }
+CAN_economy = {
+	CAN_print_money = {
+		icon = GFX_decision_hol_attract_foreign_investors
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 0
+		available = {
+			has_completed_focus = CAN_Form_the_Bank_of_Canada
+		}
+		allowed = {
+			tag = CAN
+		}
+		remove_effect  = {
+			add_political_power = 100
+		}
+		days_remove = 90
+		days_re_enable = 365
+		modifier = { 
+			stability_weekly = -0.01
+			stability_factor = -0.2
+			consumer_goods_factor = -0.35
+		}
+		ai_will_do = {
+			base = 1
+			modifier = {
+				factor = 1000
+				or = {
+					has_political_power < -99
+					has_stability > 0.9
+				}
+			}
+		}
+	}
+	CAN_Expand_Military_Production = {
+		icon = GFX_decision_generic_industry
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 75
+		
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Strengthen_the_New_Foundland_Fishing_Industry = {
+		icon = GFX_decision_generic_naval
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 50
+		
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			331 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 30
+				producer = CAN
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Saskatchewan_Grain_Field_Funding = {
+		icon = GFX_decision_POL_looming_peasants_strike
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 80
+		
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			custom_effect_tooltip = CAN_Saskatchewan_Grain_Field_Funding_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_consumer_goods_factor
+					value = -0.05
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_monthly_population
+					value = 0.1
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Exploit_the_Resources_of_Alaska = {
+		icon = GFX_decision_steel
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 40
+		state_target = yes
+		targets = { 463 } 
+		
+		allowed = {
+			tag = CAN
+		}
+		available = {
+			463 = {
+				is_controlled_by = CAN
+			}
+		}
+		fire_only_once = yes
+		complete_effect = {
+			463 = {
+				add_resource = {
+					type = oil
+					amount = 4
+				}
+				add_resource = {
+					type = tungsten
+					amount = 6
+				}
+				add_resource = {
+					type = steel
+					amount = 8
+				}
+				add_resource = {
+					type = chromium
+					amount = 4
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Small_Arms_Factories = {
+		icon = GFX_decision_generic_merge_plant_tank
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 130
+		
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = artillery
+			}
+			
+			custom_effect_tooltip = CAN_Small_Arms_Factories_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_arms_factory_factor
+					value = 0.1
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Standardise_Train_Building = {
+		icon = GFX_decision_generic_construction
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 30
+		
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = train_equipment_1
+				amount = 20
+				producer = CAN
+			}
+			add_ideas = CAN_Standardized_Train_Building
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Subsidize_Small_Businesses = {
+		icon = GFX_decision_gre_paying_ifc_debt
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 60
+		
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		 
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Currency_Reform = {
+		icon = GFX_decision_generic_fundraising
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 120
+		available = {
+			has_completed_focus = CAN_Form_the_Bank_of_Canada
+		}
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			custom_effect_tooltip = CAN_Currency_Reform_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_political_power_gain
+					value = 0.15
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_consumer_goods_factor
+					value = -0.05
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_buildings_factor
+					value = 0.05
+				}
+			}
+		}
+		 
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Increased_Ship_Building = {
+		icon = GFX_decision_generic_merge_plant_ship
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 150
+		available = {
+			has_completed_focus = CAN_Port_of_Our_Own
+		}
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = CAN_Sea_Focused_Economy
+				add_idea = CAN_Sea_Focused_Economy_2
+			}
+			add_tech_bonus = {
+				ahead_reduction = 2
+				uses = 2
+				category = naval_equipment
+			}
+			473 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = dockyard
+					level = 4
+					instant_build = yes
+				}
+			}
+		}
+		 
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Canadian_Air_Production = {
+		icon = GFX_decision_generic_merge_plant_aircraft
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 200
+		available = {
+			has_completed_focus = CAN_Air_Flotilla
+		}
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			swap_ideas = {
+				remove_idea = CAN_Expanded_Air_Production
+				add_idea = CAN_Expanded_Air_Production_2
+			}
+			add_tech_bonus = {
+				ahead_reduction = 2
+				uses = 2
+				category = air_equipment
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		 
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_Land_Reform = {
+		icon = GFX_decision_FIN_weapon_caches
+		visible = {
+			has_completed_focus = CAN_Economic_Preparations
+		}
+		cost = 80
+		available = {
+			has_completed_focus = CAN_Form_the_Bank_of_Canada
+		}
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 276
+						state = 468
+						state = 682
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_Land_Reform_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_buildings_factor
+					value = 0.05
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_industrial_capacity_factory
+					value = 0.05
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_conscription
+					value = 0.005
+				}
+			}
+		}
+		 
+		ai_will_do = {
+			base = 150
+		}
+	}
+}
