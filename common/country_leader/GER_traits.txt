@@ -58,6 +58,7 @@ leader_traits = {
 		political_power_factor = 0.05
 		socialism_drift = 0.02
 	}
+
 	# Military Advisors
 	GER_asian_strategist = {
 		random = no
@@ -65,5 +66,14 @@ leader_traits = {
 		initiative_factor = 0.5
 		org_loss_when_moving = -0.2
 		planning_speed = 0.2
+	}
+	GER_political_appointee = {
+		random = no
+		sprite = 5
+		political_power_factor = 0.15
+		experience_gain_army = 0.02
+		experience_gain_army_factor = -0.25
+		party_popularity_stability_factor = 0.05
+		communist_drift = -0.2
 	}
 }
