@@ -1,22 +1,6 @@
 ideas = {
 	# New and cool shit
 	country = {
-		GER_the_dormant_eagle_fake = {
-			picture = GER_the_dormant_eagle
-
-			name = GER_the_dormant_eagle
-			
-			modifier = {	
-				conscription_factor = -0.33
-			}
-		}
-		GER_the_young_empire = {
-			picture = GER_the_young_empire
-
-			modifier = {
-				political_power_factor = -0.15
-			}
-		}
 		GER_building_the_east = {
 			picture = GER_building_the_east
 
@@ -71,7 +55,7 @@ ideas = {
 			}
 		}
 		GER_pax_germanica = {
-			picture = PLACEHOLDER_idea_icon
+			picture = GER_the_dormant_eagle
 
 			modifier = {
                 consumer_goods_factor = -0.12
