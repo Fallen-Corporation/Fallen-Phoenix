@@ -254,6 +254,7 @@ add_ideas = {
 	GER_the_young_empire
 	GER_building_the_east
 	GER_army_of_elites
+    GER_pax_germanica
 	
 	# Eco, mob, trade
 	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord
