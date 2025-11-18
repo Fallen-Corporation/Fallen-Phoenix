@@ -10,7 +10,7 @@ characters = {
 		country_leader = {
 			ideology = social_democrat_subtype
 			expire = "1939.9.16.1"
-			traits = { resolute_social_democrat }
+			traits = { GER_reichskanzler resolute_social_democrat }
 		}
 	}
 	GER_Erich_Ludendorff = {
@@ -495,4 +495,82 @@ characters = {
 			traits = { GER_royal_prussian_army_trait }
 		}
 	}
+	GER_franz_von_papen = {
+		name = GER_franz_von_papen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_opponent_of_the_reichstag }
+			idea_token = GER_franz_von_papen
+			can_be_fired = yes
+		}
+	}
+
+	GER_alfred_hugenberg = {
+		name = GER_alfred_hugenberg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_minister_of_economy }
+			idea_token = GER_alfred_hugenberg
+			can_be_fired = yes
+		}
+	}
+	GER_heinrich_bruning = {
+		name = GER_heinrich_bruning
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_forerunner_of_austerity }
+			idea_token = GER_heinrich_bruning
+			can_be_fired = yes
+		}
+	}
+	GER_carl_friedrich_goerdeler = {
+		name = GER_carl_friedrich_goerdeler
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_price_commissioner }
+			idea_token = GER_carl_friedrich_goerdeler
+			can_be_fired = yes
+		}
+	}
+
+	GER_hermann_muller = {
+		name = GER_hermann_muller
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_premier_of_social_democracy }
+			idea_token = GER_hermann_muller
+			can_be_fired = yes
+		}
+	}
+
 }
