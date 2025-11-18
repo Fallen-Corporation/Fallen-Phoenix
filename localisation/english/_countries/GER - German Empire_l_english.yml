@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
  generic_empty_line: " " # This is to make effects in state scope (i.e. capital_scope) format better.
 
  ## PARTIES ##
@@ -22,6 +22,50 @@
  # GER_communism_party_long: "Vanguardism"
  # GER_national_communism_party: "National Communism"
  # GER_national_communism_party_long: "National Communism"
+
+### NATIONAL FOCUSES ###
+GER_power_to_wilheim:0 "Power To Wilheim"
+GER_power_to_wilheim_desc:0 ""
+GER_a_shaky_compromise:0 "A Shaky Compromise"
+GER_a_shaky_compromise_desc:0 ""
+GER_the_reichstag_agreement:0 "The Reichstag Agreement"
+GER_the_reichstag_agreement_desc:0 ""
+GER_fill_the_cracks:0 "Fill The Cracks"
+GER_fill_the_cracks_desc:0 ""
+GER_peace_in_our_time:0 "Peace In Our Time"
+GER_peace_in_our_time_desC:0 ""
+GER_the_compromise_successful:0 "The Compromise Successful"
+GER_the_compromise_successful_desC:0 ""
+GER_remember_versailles:0 "Remember Versailles"
+GER_remember_versailles_desc:0 ""
+GER_support_of_the_military:0 "Support of The Military"
+GER_support_of_the_military_desc:0 ""
+GER_topple_otto:0 "Topple Otto"
+GER_topple_otto_desC:0 ""
+GER_install_papen:0 "Install Papen"
+GER_install_papen_desc:0 ""
+GER_ban_the_spd:0 "Ban The SPD"
+GER_ban_the_spd_desc:0 ""
+GER_reign_in_the_reichstag:0 "Reign In The Reichstag"
+GER_reign_in_the_reichstag_desc:0 ""
+GER_the_kaiser_victorious:0 "The Kaiser Victorious"
+GER_the_kaiser_victorious_desc:0 ""
+GER_power_to_otto:0 "Power To Otto"
+GER_power_to_otto_desc:0 ""
+GER_free_elections:0 "Free Elections"
+GER_free_elections_desc:0 ""
+GER_support_of_the_people:0 "Support of The People"
+GER_support_of_the_people_desc:0 ""
+GER_pass_the_reichstag_law:0 "Pass The Reichstag Law"
+GER_pass_the_reichstag_law_desc:0 ""
+GER_otto_as_leader:0 "Otto As Leader"
+GER_otto_as_leader_desc:0 ""
+GER_domination_of_the_spd:0 "Domination of The SPD"
+GER_domination_of_the_spd_desC:0 ""
+GER_reign_in_the_kaiser:0 "Reign In The Kaiser"
+GER_reign_in_the_kaiser_desC:0 ""
+GER_otto_victorious:0 "Otto Victorious"
+GER_otto_victorious_desC:0 ""
 
  ## CHARACTERS ##
     # Leaders
@@ -59,6 +103,7 @@
     GER_walther_von_brauchitsch: "Walther von Brauchitsch"
     GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
     GER_johannes_blaskowitz: "Johannes Blaskowitz"
+    GER_franz_von_papen:0 "Franz Von Papen"
 
  ## DECISIONS & CATEGORIES ##
  GER_build_the_east_gui_cat: "$GER_building_the_east$"
@@ -130,7 +175,7 @@
  GER_building_the_east: "Ostaufbauplan"
  GER_building_the_east_tt: "§GGrants options to invest in the Oststaats.§!\n\n§Y$GER_walther_rathenau$§! §Rcannot be fired while this plan is active.§!"
  GER_building_the_east_desc: ""
- GER_army_of_elites: "Army of Elites"
+ GER_army_of_elites: "Ehrengarde Der Armee"
  GER_army_of_elites_desc: ""
 
  ## EVENTS ##
@@ -148,7 +193,6 @@
  germany_state.0.f: "Marine Exercise"
 
  ## LEADER TRAITS ##
-
  ## ADVISOR TRAITS ## Technically leader smh
  GER_ceremonial_monarch: "Deutscher Kaiser"
  GER_industrial_statesman: "Industrial Statesman"
