@@ -76,6 +76,11 @@ GER_otto_victorious_desC:0 ""
     # Advisors
     GER_wilhelm_ii: "Wilhelm II"
     GER_walther_rathenau: "Walther Rathenau"
+    GER_franz_von_papen: "Franz Von Papen"
+    GER_heinrich_bruning: "Heinrich Bruning"
+    GER_franz_von_papen:0 "Franz Von Papen"
+    GER_carl_friedrich_goerdeler: "Carl Friedrich Goerdeler"
+    GER_hermann_muller: "Hermann Muller"
 
     # Field Marshalls
     GER_gunther_von_kluge: "Günther von Kluge"
@@ -103,7 +108,6 @@ GER_otto_victorious_desC:0 ""
     GER_walther_von_brauchitsch: "Walther von Brauchitsch"
     GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
     GER_johannes_blaskowitz: "Johannes Blaskowitz"
-    GER_franz_von_papen:0 "Franz Von Papen"
 
  ## DECISIONS & CATEGORIES ##
  GER_build_the_east_gui_cat: "$GER_building_the_east$"
@@ -199,6 +203,12 @@ GER_otto_victorious_desC:0 ""
  GER_ceremonial_monarch: "Deutscher Kaiser"
  GER_industrial_statesman: "Industrial Statesman"
  GER_asian_strategist: "Asian Strategist"
+ GER_opponent_of_the_reichstag: "Gegner Des Reichstag"
+ GER_reichskanzler: "Reichskanzler"
+ GER_minister_of_economy: "Wirtschaftsminister"
+ GER_forerunner_of_austerity: "Vorläufer Der Sparmaßnahmen"
+ GER_price_commissioner: "Preiskommissar"
+ GER_premier_of_social_democracy: "Premierminister Der Sozialdemokratie"
 
  ## UNIT TRAITS ##
  GER_national_german_army_trait: "National German Army"
