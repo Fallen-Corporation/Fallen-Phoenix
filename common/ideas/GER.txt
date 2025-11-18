@@ -70,5 +70,18 @@ ideas = {
 				max_planning_factor = 0.2
 			}
 		}
+		GER_pax_germanica = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                consumer_goods_factor = -0.12
+                drift_defence_factor = 0.15
+                authoritarian_democracy_drift = 0.06
+                stability = 0.08
+                generate_wargoal_tension = 0.9
+                lend_lease_tension = 0.9
+				war_support_factor = -0.25
+			}
+		}
 	}
 }
