@@ -250,8 +250,6 @@ add_to_faction = AUS
 
 add_ideas = {
 	german_customs_union_leader
-	GER_the_dormant_eagle_fake
-	GER_the_young_empire
 	GER_building_the_east
 	GER_army_of_elites
     GER_pax_germanica
