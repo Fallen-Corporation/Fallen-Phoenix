@@ -1,4 +1,4 @@
-﻿capital = 64
+capital = 64
 
 set_variable = { tde_conscription_factor = -0.33 }
 
@@ -252,7 +252,7 @@ add_ideas = {
 	german_customs_union_leader
 	GER_building_the_east
 	GER_army_of_elites
-    GER_pax_germanica
+	GER_pax_germanica
 	
 	# Eco, mob, trade
 	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord
@@ -290,6 +290,12 @@ recruit_character = GER_walter_heitz
 recruit_character = GER_walther_von_brauchitsch
 recruit_character = GER_kurt_von_hammerstein_equord
 recruit_character = GER_johannes_blaskowitz
+recruit_character = GER_franz_von_papen
+recruit_character = GER_alfred_hugenberg
+recruit_character = GER_heinrich_bruning
+recruit_character = GER_carl_friedrich_goerdeler
+recruit_character = GER_hermann_muller
+recruit_character = GER_gustav_noske
 
 activate_advisor = GER_wilhelm_ii
 activate_advisor = GER_walther_rathenau
@@ -915,3 +921,4 @@ if = {
 		icon = "GFX_GER_naval_bomber1_medium"
 	}
 }
+
