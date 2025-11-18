@@ -87,6 +87,7 @@ GER_otto_victorious_desC:0 ""
     GER_werner_von_blomberg: "Werner von Blomberg"
     GER_crown_prince_wilhelm: "Wilhelm, German Crown Prince"
     GER_crown_prince_rupprecht: "Rupprecht, King of Bavaria"
+    GER_gustav_noske: "Gustav Noske"
 
     # Generals
     GER_erwin_rommel: "Erwin Rommel"
@@ -209,6 +210,7 @@ GER_otto_victorious_desC:0 ""
  GER_forerunner_of_austerity: "Vorläufer Der Sparmaßnahmen"
  GER_price_commissioner: "Preiskommissar"
  GER_premier_of_social_democracy: "Premierminister Der Sozialdemokratie"
+ GER_political_appointee: "Political Appointee"
 
  ## UNIT TRAITS ##
  GER_national_german_army_trait: "National German Army"
