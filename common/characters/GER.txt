@@ -573,4 +573,29 @@ characters = {
 		}
 	}
 
+	GER_gustav_noske = {
+		name = GER_gustav_noske 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		field_marshal = {
+			traits = { inflexible_strategist trait_cautious war_hero trickster defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			traits = { GER_political_appointee }
+			idea_token = GER_gustav_noske
+			can_be_fired = no
+			cost = 75
+		}
+	}
+
 }
