@@ -177,6 +177,8 @@ GER_otto_victorious_desC:0 ""
  GER_building_the_east_desc: ""
  GER_army_of_elites: "Ehrengarde Der Armee"
  GER_army_of_elites_desc: ""
+ GER_pax_germanica:0 "Pax Germanica"
+ GER_pax_germanica_desc:0 ""
 
  ## EVENTS ##
  germany_death.1.title: "Death of $GER_otto_wels$"
