@@ -1,16 +1,63 @@
 leader_traits = {
+	# Leader Traits
+	GER_installed_puppet = {
+		sprite = 1
+		stability_factor = -0.1
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+	}
 	# Advisors
 	GER_ceremonial_monarch = {
 		random = no
 		stability_factor = 0.05
-		authoritarian_democracy_drift = 0.005
+		authoritarian_democracy_drift = 0.03
 	}
 	GER_industrial_statesman = {
 		random = no
 		political_power_gain = 0.15
 		global_building_slots_factor = 0.1
 	}
-
+	GER_opponent_of_the_reichstag = {
+		random = no
+		political_power_gain = 0.08
+		stability_factor = -0.05
+		authoritarian_democracy_drift = 0.02
+	}
+	GER_reichskanzler = {
+		random = no
+		political_power_gain = 0.12
+		stability_factor = 0.08
+		consumer_goods_factor = -0.08
+		drift_defence_factor = -0.15
+	}
+	GER_minister_of_economy = {
+		random = no
+		consumer_goods_factor = -0.12
+		political_power_factor = 0.08
+		production_speed_buildings_factor = 0.1
+		trade_opinion_factor = 0.08
+	}
+	GER_forerunner_of_austerity = {
+		random = no
+		consumer_goods_factor = 0.08
+		political_power_factor = 0.1
+		production_speed_buildings_factor = 0.05
+		trade_opinion_factor = 0.12
+	}
+	GER_price_commissioner = {
+		random = no
+		consumer_goods_factor = -0.15
+		political_power_factor = 0.05
+	}
+	GER_premier_of_social_democracy = {
+		random = no
+		production_lack_of_resource_penalty_factor = 0.08
+		trade_opinion_factor = 0.1
+		faction_trade_opinion_factor = 0.06
+		political_power_factor = 0.05
+		socialism_drift = 0.02
+	}
 	# Military Advisors
 	GER_asian_strategist = {
 		random = no
