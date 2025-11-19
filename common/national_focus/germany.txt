@@ -341,7 +341,7 @@ focus = {
         id = GER_assemble_the_16th_reichstag_session
         icon = GFX_
         x = 3
-        y = 7.5
+        y = 7
         cost = 10
 
         completion_reward = {
@@ -360,8 +360,8 @@ focus = {
         prerequisite = { focus = GER_assemble_the_16th_reichstag_session }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            activate_advisor = GER_gustav_noske
+
         }
 }
 
@@ -522,7 +522,7 @@ focus = {
         id = GER_form_a_united_front
         icon = GFX_
         relative_position_id = GER_our_old_friends
-        x = 0
+        x = -2
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_our_old_friends }
@@ -677,6 +677,22 @@ focus = {
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_heroes_of_our_time }
+
+        completion_reward = {
+            add_political_power = 75
+            add_stability = 0.12
+        }
+}
+
+focus = {
+        id = GER_vanishment_of_the_vanishing_chief
+        icon = GFX_
+        relative_position_id = GER_rehabiliate_the_moderates
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_behead_the_snake }
+        prerequisite = { focus = GER_rehabiliate_the_moderates }
 
         completion_reward = {
             add_political_power = 75

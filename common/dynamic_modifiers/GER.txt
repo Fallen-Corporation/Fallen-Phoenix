@@ -1,13 +1,13 @@
-GER_the_dormant_eagle = {
-	icon = GFX_idea_GER_the_dormant_eagle
-
-	enable = {
-		original_tag = GER
-	}
-
+GER_red_rising_1 = {
+	enable = { always = yes }
 	remove_trigger = {
-		has_war_with_major = yes
+		has_completed_focus = GER_behead_the_snake
 	}
-	
-	conscription_factor = tde_conscription_factor
+	icon = GFX_modifiers_generic_construction   
+	state_production_speed_industrial_complex_factor = -0.3
+	local_manpower = -0.2
+	attrition_for_controller = 0.1
+    local_building_slots = -3
+    mobilization_speed = -0.25
+    resistance_growth = 0.15
 }

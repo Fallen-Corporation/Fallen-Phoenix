@@ -111,6 +111,8 @@ GER_people_to_arms:0 "People, To Arms!"
 GER_people_to_arms_desc:0 ""
 GER_god_is_with_us:0 "God is With Us!"
 GER_god_is_with_us_desc:0 ""
+GER_vanishment_of_the_vanishing_chief:0 "Vanishment of The Vanishing Chief"
+GER_vanishment_of_the_vanishing_chief_desc:0 ""
 
  ## CHARACTERS ##
     # Leaders
@@ -154,6 +156,7 @@ GER_god_is_with_us_desc:0 ""
     GER_walther_von_brauchitsch: "Walther von Brauchitsch"
     GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
     GER_johannes_blaskowitz: "Johannes Blaskowitz"
+    GER_ernst_thalmann: "Ernst Thalmann"
 
  ## DECISIONS & CATEGORIES ##
  GER_build_the_east_gui_cat: "$GER_building_the_east$"
@@ -184,6 +187,20 @@ GER_god_is_with_us_desc:0 ""
  GER_training_camp_programs: "Launch War Games in [FROM.GetName]"
  GER_showhide_training_camp_programs: "Toggle Visibility of War Games"
  showhide_training: "Toggle visibility of War Games"
+ GER_communists: "Purge of The Communists"
+ GER_communists_desc: ""
+ GER_crackdown_on_communists: "Crackdown on The Communists"
+ GER_crackdown_on_communists_desc: ""
+ GER_onto_kiel: "Onto Kiel"
+ GER_onto_kiel_desc: ""
+ GER_onto_hamburg: "Onto Hamburg"
+ GER_onto_hamburg_desc: ""
+ GER_onto_munich: "Onto Munich"
+ GER_onto_munich_desc:0 ""
+ GER_onto_berlin: "Onto Berlin"
+ GER_onto_berlin_desc: ""
+ GER_onto_the_rhine: "Onto The Rhine"
+ GER_onto_the_rhine_desc: ""
    # Decision Investment Points tts
    decision_cost_IP_50: "£GFX_goldmark  §Y50§!"
    decision_cost_IP_50_blocked: "£GFX_goldmark  §R50§!"
@@ -256,6 +273,7 @@ GER_god_is_with_us_desc:0 ""
  GER_price_commissioner: "Preiskommissar"
  GER_premier_of_social_democracy: "Premierminister Der Sozialdemokratie"
  GER_political_appointee: "Political Appointee"
+ GER_foundation_of_marxism: "Grundlage Des Marxismus"
 
  ## UNIT TRAITS ##
  GER_national_german_army_trait: "National German Army"
@@ -295,3 +313,4 @@ GER_god_is_with_us_desc:0 ""
 
  ## MISC ##
  GER_central_powers: "WeltBund"
+ GER_red_rising_1: "Red Rising"

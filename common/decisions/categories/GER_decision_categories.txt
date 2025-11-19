@@ -20,6 +20,29 @@ GER_build_the_east_gui_cat = {
 
 	scripted_gui = GER_build_the_east_gui
 }
+
+GER_communists = {
+    visible = {
+        has_completed_focus = GER_purge_of_the_communists
+    }
+    icon = GFX_decision_category_SOV_permanent_revolution
+    highlight_states = {
+        highlight_states_trigger = {
+            is_owned_by = ROOTs
+        }
+    }
+    on_map_area = {
+        state = 51
+		state = 64
+		state = 58
+		state = 909
+		state = 52
+		state = 807
+        zoom = 350
+		name = GER_communist_leaning_states
+    }
+}
+
 GER_invest_in_the_east = {
 	icon = GFX_decision_category_GER_ostaufbauplan
 

@@ -12,6 +12,10 @@ state = {
 		owner = GER
 		add_core_of = GER
 
+		add_dynamic_modifier = {
+			modifier = GER_red_rising_1
+		}
+
 		victory_points = {
 			692 20
 		}

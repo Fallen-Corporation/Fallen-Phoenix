@@ -593,8 +593,27 @@ characters = {
 			slot = army_chief
 			traits = { GER_political_appointee }
 			idea_token = GER_gustav_noske
+			allowed = {
+				   has_completed_focus = GER_purge_of_the_communists
+			}
 			can_be_fired = no
 			cost = 75
+		}
+	}
+
+	GER_ernst_thalmann = {
+		name = GER_ernst_thalmann
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_foundation_of_marxism }
+			idea_token = GER_ernst_thalmann
+			can_be_fired = yes
 		}
 	}
 
