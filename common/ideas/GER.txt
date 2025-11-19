@@ -67,5 +67,17 @@ ideas = {
 				war_support_factor = -0.25
 			}
 		}
+		GER_bloody_easter = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                communism_drift = 0.3
+				radical_socialist_drift = 0.3
+				political_power_factor = -0.12
+				trade_opinion_factor = -0.15
+				ai_join_ally_desire_factor = -0.2
+				ai_focus_defense_factor = 0.4
+			}
+		}
 	}
 }

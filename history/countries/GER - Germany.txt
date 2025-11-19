@@ -253,6 +253,7 @@ add_ideas = {
 	GER_building_the_east
 	GER_army_of_elites
 	GER_pax_germanica
+    GER_bloody_easter
 	
 	# Eco, mob, trade
 	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord

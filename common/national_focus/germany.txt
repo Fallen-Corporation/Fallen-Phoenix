@@ -360,7 +360,11 @@ focus = {
         prerequisite = { focus = GER_assemble_the_16th_reichstag_session }
 
         completion_reward = {
-            activate_advisor = GER_gustav_noske
+            hidden_effect = {
+                activate_advisor = GER_gustav_noske
+            }
+            custom_effect_tooltip = gustav_noske_tt
+            custom_effect_tooltip = communist_decisions_tt
 
         }
 }

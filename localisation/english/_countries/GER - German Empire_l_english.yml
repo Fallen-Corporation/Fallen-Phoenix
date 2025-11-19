@@ -22,6 +22,8 @@ l_english:
  # GER_communism_party_long: "Vanguardism"
  # GER_national_communism_party: "National Communism"
  # GER_national_communism_party_long: "National Communism"
+ GER_freikorps: "Freikorps"
+ GER_socialist_party_of_the_militarist_freikorps: "Sozialistische Partei des Freikorps"
 
 ### NATIONAL FOCUSES ###
 GER_power_to_wilheim:0 "Power To Wilheim"
@@ -244,8 +246,10 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_building_the_east_desc: ""
  GER_army_of_elites: "Ehrengarde Der Armee"
  GER_army_of_elites_desc: ""
- GER_pax_germanica:0 "Pax Germanica"
- GER_pax_germanica_desc:0 ""
+ GER_pax_germanica: "Pax Germanica"
+ GER_pax_germanica_desc: ""
+ GER_bloody_easter: "Bloody Easter"
+ GER_bloody_easter_desc: ""
 
  ## EVENTS ##
  germany_death.1.title: "Death of $GER_otto_wels$"
@@ -310,6 +314,12 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  investment_points_millions: "[?InvestmentPointsMillions]"
  modifier_investment_points_gain: "Weekly £GFX_goldmark  Investment Points"
  modifier_investment_points_gain_tt: "$modifier_investment_points_gain$: $RIGHT|+=0$"
+
+## CUSTOM EFFECT TOOLTIPS ##
+ gustav_noske_tt: "§GHires Gustav Noske"
+ communist_decisions_tt: "§RActivates Purge of The Communists Decisions"
+ behead_the_snake_tt: "§GBeheaded The Snake§"
+ completed_communist_decisions_tt: "§RCompletes The Purge of The Communists§"
 
  ## MISC ##
  GER_central_powers: "WeltBund"

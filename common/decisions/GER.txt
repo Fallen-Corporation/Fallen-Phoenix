@@ -1062,6 +1062,32 @@ GER_military_buildup = {
 }
 
 GER_communists = {
+	GER_countdown_to_the_coup = {
+    available = {
+        has_country_flag = GER_beheaded_the_snake
+		custom_effect_tooltip = behead_the_snake_tt
+    }
+    cancel_trigger = {
+        has_war = no
+    }
+    icon = GFX_decision_SWI_consolidate_council_power
+    is_good = yes
+    days_mission_timeout = 730
+    selectable_mission = yes
+    complete_effect = {
+        set_country_flag = completed_communist_decisions
+		custom_effect_tooltip = completed_communist_decisions_tt
+    }
+    timeout_effect = {
+        set_politics = {
+        ruling_party = radical_socialist
+        elections_allowed = no
+        long_name = GER_socialist_party_of_the_militarist_freikorps
+        name = GER_freikorps
+}
+    }
+}
+
     GER_onto_the_rhine = {
         allowed = {
             tag = GER
@@ -1257,7 +1283,9 @@ GER_communists = {
         modifier = {
             political_power_factor = -0.04
 			weekly_manpower = -1250
-			stability_weekly = 0.04
+			stability_weekly = 0.02
+			radical_socialist_drift = -0.08
+			communism_drift = -0.08
         }
         remove_effect = {
             add_popularity = {
@@ -1269,6 +1297,39 @@ GER_communists = {
 				popularity = -0.1
 			}
 			add_stability = 0.1
+        }
+		hidden_trigger = {
+		cancel_trigger = {
+            GER = {
+                communism > 0.99
+				radical_socialist > 0.99
+            }
+        }
+		}
+    }
+
+    GER_behead_the_snake = {
+        visible = {
+            has_completed_focus = GER_behead_the_snake
+        }
+        icon = GFX_decision_SWI_expand_covert_operations
+        days_re_enable = 70
+        days_remove = 42
+		cost = 125
+        modifier = {
+            radical_socialist_drift = -0.1
+			communism_drift = -0.1
+        }
+        remove_effect = {
+            add_popularity = {
+				ideology = radical_socialist
+				popularity = -0.99
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -0.99
+			}
+			set_country_flag = GER_beheaded_the_snake
         }
 		hidden_trigger = {
 		cancel_trigger = {
