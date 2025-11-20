@@ -1067,7 +1067,6 @@ GER_communists = {
 		has_completed_focus = GER_purge_of_the_communists
 	}
     available = {
-        has_war = no
 		has_country_flag = GER_beheaded_the_snake
 		has_country_flag = crackdown_on_the_communists
 	    }
