@@ -131,13 +131,17 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
     GER_carl_friedrich_goerdeler: "Carl Friedrich Goerdeler"
     GER_hermann_muller: "Hermann Muller"
     GER_ernst_thalmann: "Ernst Thalmann"
+    GER_theodor_heuss: "Theodor Heuss"
+
+    # Army Chiefs
+    GER_kurt_von_schleicher: "Kurt Von Schleicher"
+    GER_gustav_noske: "Gustav Noske"
 
     # Field Marshalls
     GER_gunther_von_kluge: "Günther von Kluge"
     GER_werner_von_blomberg: "Werner von Blomberg"
     GER_crown_prince_wilhelm: "Wilhelm, German Crown Prince"
     GER_crown_prince_rupprecht: "Rupprecht, King of Bavaria"
-    GER_gustav_noske: "Gustav Noske"
 
     # Generals
     GER_erwin_rommel: "Erwin Rommel"
@@ -159,6 +163,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
     GER_walther_von_brauchitsch: "Walther von Brauchitsch"
     GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
     GER_johannes_blaskowitz: "Johannes Blaskowitz"
+    
 
  ## DECISIONS & CATEGORIES ##
  GER_build_the_east_gui_cat: "$GER_building_the_east$"
@@ -282,6 +287,8 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_premier_of_social_democracy: "Premierminister Der Sozialdemokratie"
  GER_political_appointee: "Political Appointee"
  GER_foundation_of_marxism: "Grundlage Des Marxismus"
+ GER_beacon_of_liberty: "Leuchtfeuer Der Freiheit"
+ GER_minister_of_defense: "Verteidigungsminister"
 
  ## UNIT TRAITS ##
  GER_national_german_army_trait: "National German Army"
@@ -328,6 +335,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
 ## COUNTRY FLAGS ##
   GER_beheaded_the_snake: "§RHas Beheaded The Snake"
   crackdown_on_the_communists: "§RHas Cracked down on The Communists"
+  power_to_wilheim: "Has Supported Wilheim"
 
  ## MISC ##
  GER_central_powers: "WeltBund"

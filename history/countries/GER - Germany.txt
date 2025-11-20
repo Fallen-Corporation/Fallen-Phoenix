@@ -294,6 +294,8 @@ recruit_character = GER_carl_friedrich_goerdeler
 recruit_character = GER_hermann_muller
 recruit_character = GER_gustav_noske
 recruit_character = GER_ernst_thalmann
+recruit_character = GER_kurt_von_schleicher
+recruit_character = GER_theodor_heuss
 
 activate_advisor = GER_wilhelm_ii
 activate_advisor = GER_walther_rathenau

@@ -617,4 +617,48 @@ characters = {
 		}
 	}
 
+	GER_theodor_heuss = {
+		name = GER_theodor_heuss
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_beacon_of_liberty }
+			idea_token = GER_theodor_heuss
+			can_be_fired = yes
+		}
+	}
+
+	GER_kurt_von_schleicher = {
+		name = GER_kurt_von_schleicher
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		field_marshal = {
+			traits = { inflexible_strategist trait_cautious war_hero trickster defensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			traits = { GER_minister_of_defense }
+			idea_token = GER_kurt_von_schleicher
+			available = {
+				if = {
+					has_country_flag = power_to_wilheim
+				}
+			}
+			cost = 150
+		}
+	}
 }

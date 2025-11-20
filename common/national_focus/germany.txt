@@ -27,6 +27,9 @@ focus = {
         completion_reward = {
             add_political_power = 75
             add_stability = 0.12
+            hidden_effect = {
+                set_country_flag = power_to_wilheim
+            }
         }
 }
 
@@ -41,6 +44,9 @@ focus = {
         completion_reward = {
             add_political_power = 75
             add_stability = 0.12
+            hidden_effect = {
+                set_country_flag = a_shaky_compromise
+            }
         }
 }
 
