@@ -130,6 +130,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
     GER_franz_von_papen:0 "Franz Von Papen"
     GER_carl_friedrich_goerdeler: "Carl Friedrich Goerdeler"
     GER_hermann_muller: "Hermann Muller"
+    GER_ernst_thalmann: "Ernst Thalmann"
 
     # Field Marshalls
     GER_gunther_von_kluge: "Günther von Kluge"
@@ -158,7 +159,6 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
     GER_walther_von_brauchitsch: "Walther von Brauchitsch"
     GER_kurt_von_hammerstein_equord: "Kurt von Hammerstein-Equord"
     GER_johannes_blaskowitz: "Johannes Blaskowitz"
-    GER_ernst_thalmann: "Ernst Thalmann"
 
  ## DECISIONS & CATEGORIES ##
  GER_build_the_east_gui_cat: "$GER_building_the_east$"
@@ -190,7 +190,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_showhide_training_camp_programs: "Toggle Visibility of War Games"
  showhide_training: "Toggle visibility of War Games"
  GER_communists: "Purge of The Communists"
- GER_communists_desc: ""
+ GER_communists_desc: "e"
  GER_crackdown_on_communists: "Crackdown on The Communists"
  GER_crackdown_on_communists_desc: ""
  GER_onto_kiel: "Onto Kiel"
@@ -203,6 +203,10 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_onto_berlin_desc: ""
  GER_onto_the_rhine: "Onto The Rhine"
  GER_onto_the_rhine_desc: ""
+ GER_countdown_to_the_coup: "Countdown To The Counter-Coup"
+ GER_countdown_to_the_coup_desc: ""
+ GER_communist_leaning_states: "Communist Supportive States"
+ GER_communist_leaning_states_desc: ""
    # Decision Investment Points tts
    decision_cost_IP_50: "£GFX_goldmark  §Y50§!"
    decision_cost_IP_50_blocked: "£GFX_goldmark  §R50§!"
@@ -320,6 +324,10 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  communist_decisions_tt: "§RActivates Purge of The Communists Decisions"
  behead_the_snake_tt: "§GBeheaded The Snake§"
  completed_communist_decisions_tt: "§RCompletes The Purge of The Communists§"
+
+## COUNTRY FLAGS ##
+  GER_beheaded_the_snake: "§RHas Beheaded The Snake"
+  crackdown_on_the_communists: "§RHas Cracked down on The Communists"
 
  ## MISC ##
  GER_central_powers: "WeltBund"

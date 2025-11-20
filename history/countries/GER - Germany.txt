@@ -11,10 +11,6 @@ set_variable = { MilFactoriesBuiltInTheEast = 0 }
 set_variable = { NavFactoriesBuiltInTheEast = 0 }
 set_variable = { OtherBuiltInTheEast = 0 }
 
-add_dynamic_modifier = {
-	modifier = GER_the_dormant_eagle
-}
-
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 		set_air_oob = "GER_1936_air_bba"
