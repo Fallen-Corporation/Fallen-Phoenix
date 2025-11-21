@@ -22,3 +22,14 @@ CAN_war_measures = {
 		tag = CAN
 	}
 }
+CAN_economy = {
+	priority = 7
+	icon = GFX_decision_category_generic_economy
+	picture = GFX_decision_cat_CAN_economy
+	available = {
+		has_completed_focus = CAN_Economic_Preparations
+	}
+	allowed = {
+		tag = CAN
+	}
+}

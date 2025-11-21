@@ -1,0 +1,8 @@
+spriteTypes = {	
+	
+	spriteType = {
+		name = "GFX_decision_cat_CAN_economy"
+		texturefile = "gfx/interface/decisions/CAN/decision_cat_CAN_economy.png"
+	}
+  
+} 

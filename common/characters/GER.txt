@@ -10,7 +10,7 @@ characters = {
 		country_leader = {
 			ideology = social_democrat_subtype
 			expire = "1939.9.16.1"
-			traits = { resolute_social_democrat }
+			traits = { GER_reichskanzler resolute_social_democrat }
 		}
 	}
 	GER_Erich_Ludendorff = {
@@ -493,6 +493,172 @@ characters = {
 			planning_skill = 1
 			logistics_skill = 1
 			traits = { GER_royal_prussian_army_trait }
+		}
+	}
+	GER_franz_von_papen = {
+		name = GER_franz_von_papen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_opponent_of_the_reichstag }
+			idea_token = GER_franz_von_papen
+			can_be_fired = yes
+		}
+	}
+
+	GER_alfred_hugenberg = {
+		name = GER_alfred_hugenberg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_minister_of_economy }
+			idea_token = GER_alfred_hugenberg
+			can_be_fired = yes
+		}
+	}
+	GER_heinrich_bruning = {
+		name = GER_heinrich_bruning
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_forerunner_of_austerity }
+			idea_token = GER_heinrich_bruning
+			can_be_fired = yes
+		}
+	}
+	GER_carl_friedrich_goerdeler = {
+		name = GER_carl_friedrich_goerdeler
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_price_commissioner }
+			idea_token = GER_carl_friedrich_goerdeler
+			can_be_fired = yes
+		}
+	}
+
+	GER_hermann_muller = {
+		name = GER_hermann_muller
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_premier_of_social_democracy }
+			idea_token = GER_hermann_muller
+			can_be_fired = yes
+		}
+	}
+
+	GER_gustav_noske = {
+		name = GER_gustav_noske 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		field_marshal = {
+			traits = { inflexible_strategist trait_cautious war_hero trickster defensive_doctrine }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			traits = { GER_political_appointee }
+			idea_token = GER_gustav_noske
+			allowed = {
+				   has_completed_focus = GER_purge_of_the_communists
+			}
+			can_be_fired = no
+			cost = 75
+		}
+	}
+
+	GER_ernst_thalmann = {
+		name = GER_ernst_thalmann
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_foundation_of_marxism }
+			idea_token = GER_ernst_thalmann
+			can_be_fired = yes
+		}
+	}
+
+	GER_theodor_heuss = {
+		name = GER_theodor_heuss
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_beacon_of_liberty }
+			idea_token = GER_theodor_heuss
+			can_be_fired = yes
+		}
+	}
+
+	GER_kurt_von_schleicher = {
+		name = GER_kurt_von_schleicher
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		field_marshal = {
+			traits = { inflexible_strategist trait_cautious war_hero trickster defensive_doctrine }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 5
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = army_chief
+			traits = { GER_minister_of_defense }
+			idea_token = GER_kurt_von_schleicher
+			available = {
+				if = {
+					has_country_flag = power_to_wilheim
+				}
+			}
+			cost = 150
 		}
 	}
 }

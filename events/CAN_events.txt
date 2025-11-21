@@ -469,3 +469,203 @@ country_event = {
 		}
 	}
 }
+
+
+## Danish_Canadian event chain 
+country_event = { # Canada offers aid
+	id = canada_event.12
+	title = canada_event.12.t
+	desc = canada_event.12.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# Accept the canadian offer
+	option = {
+		name = canada_event.12.a
+		add_political_power = 300
+		101 = {
+			transfer_state_to = CAN
+			add_resource = {
+				type = aluminium
+				amount = 12
+			}
+			add_resource = {
+				type = tungsten
+				amount = 8
+			}
+			add_resource = {
+				type = steel
+				amount = 12
+			}
+			add_resource = {
+				type = chromium
+				amount = 8
+			}
+		}
+		CAN = {
+			country_event = {
+				id = canada_event.13
+				days = 1
+				random_hours = 24
+			}
+		}
+		ai_chance = {
+			base = 8
+			modifier = {
+				factor = 15
+				or = {
+					has_political_power < 100
+				}
+			}
+		}
+	}
+	
+	# Make A Counter Offer
+	option = {
+		name = canada_event.12.b
+		CAN = {
+			country_event = {
+				id = canada_event.14
+				days = 1
+				random_hours = 24
+			}
+		}
+		ai_chance = {
+			base = 8
+			modifier = {
+				factor = 5
+				or = {
+					has_political_power < 175
+				}
+			}
+		}
+	}
+	# Slime they hopes n dreams cuh
+	option = {
+		name = canada_event.12.c
+		CAN = {
+			country_event = {
+				id = canada_event.15
+				days = 1
+				random_hours = 24
+			}
+		}
+		ai_chance = {
+			base = 10
+			
+		}
+	}
+}
+
+country_event = { # They've accepted the offer
+	id = canada_event.13
+	title = canada_event.13.t
+	desc = canada_event.13.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# Great!
+	option = {
+		name = canada_event.13.a
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+country_event = { # They've Proposed a counter offer
+	id = canada_event.14
+	title = canada_event.14.t
+	desc = canada_event.14.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	
+	option = { #We only wanted the resources anyway.
+		name = canada_event.14.a
+		101 = {
+			add_resource = {
+				type = aluminium
+				amount = 12
+			}
+			add_resource = {
+				type = tungsten
+				amount = 8
+			}
+			add_resource = {
+				type = steel
+				amount = 12
+			}
+			add_resource = {
+				type = chromium
+				amount = 8
+			}
+		}
+		DEN = {
+			add_political_power = 100
+			give_resource_rights = {
+				receiver = CAN
+				state = 101
+				resources = { chromium steel tungsten aluminium }
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	option = { #Island AND resources only!
+		name = canada_event.14.b
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+country_event = { # They've Refused
+	id = canada_event.15
+	title = canada_event.15.t
+	desc = canada_event.15.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# Great!
+	option = {
+		name = canada_event.15.a
+		
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # End of the Depression
+	id = canada_event.16
+	title = canada_event.16.t
+	desc = canada_event.16.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	immediate = {}
+
+	# Great!
+	option = {
+		name = canada_event.16.a
+		add_stability = 0.03
+		ai_chance = {
+			base = 10
+		}
+	}
+}

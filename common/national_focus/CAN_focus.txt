@@ -1494,7 +1494,22 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			country_event = canada_event.16
+			custom_effect_tooltip = CAN_Encourage_Private_Enterprises_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_political_power_gain
+					value = -0.2
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_consumer_goods_factor
+					value = -0.025
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_buildings_factor
+					value = 0.05
+				}
+			}
 		}
 	}
 	focus = {
@@ -1520,7 +1535,61 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 468
+						state = 682
+						state = 860
+						state = 861
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 468
+						state = 682
+						state = 860
+						state = 861
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 468
+						state = 682
+						state = 860
+						state = 861
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_Fund_Maple_Syrup_Production_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_stability_factor
+					value = 0.1
+				}
+			}
 		}
 	}
 	focus = {
@@ -1548,6 +1617,7 @@ focus_tree = {
 		completion_reward = {
 			upgrade_economy_law = yes
 			increase_conscription_law = yes
+			unlock_decision_category_tooltip = CAN_economy
 		}
 	}
 	focus = {
@@ -1573,7 +1643,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			add_ideas = CAN_Bank_of_Canada
 		}
 	}
 	focus = {
@@ -1600,7 +1670,46 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 471
+						state = 473
+						state = 740
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					or = {
+						state = 471
+						state = 473
+						state = 740
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -1626,7 +1735,13 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			DEN = {
+				country_event = {
+					id = canada_event.12
+					days = 1
+					random_hours = 24
+				}
+			}
 		}
 	}
 	focus = { 

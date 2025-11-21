@@ -1,22 +1,6 @@
 ideas = {
 	# New and cool shit
 	country = {
-		GER_the_dormant_eagle_fake = {
-			picture = GER_the_dormant_eagle
-
-			name = GER_the_dormant_eagle
-			
-			modifier = {	
-				conscription_factor = -0.33
-			}
-		}
-		GER_the_young_empire = {
-			picture = GER_the_young_empire
-
-			modifier = {
-				political_power_factor = -0.15
-			}
-		}
 		GER_building_the_east = {
 			picture = GER_building_the_east
 
@@ -68,6 +52,31 @@ ideas = {
 				army_attack_factor = 0.05
 				army_defence_factor = 0.05
 				max_planning_factor = 0.2
+			}
+		}
+		GER_pax_germanica = {
+			picture = GER_the_dormant_eagle
+
+			modifier = {
+                consumer_goods_factor = -0.12
+                drift_defence_factor = 0.15
+                authoritarian_democracy_drift = 0.06
+                stability = 0.08
+                generate_wargoal_tension = 0.9
+                lend_lease_tension = 0.9
+				war_support_factor = -0.25
+			}
+		}
+		GER_bloody_easter = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                communism_drift = 0.3
+				radical_socialist_drift = 0.3
+				political_power_factor = -0.12
+				trade_opinion_factor = -0.15
+				ai_join_ally_desire_factor = -0.2
+				ai_focus_defense_factor = 0.4
 			}
 		}
 	}
