@@ -25,4 +25,6 @@ CAN_economy_of_the_free_people = {
 	production_speed_buildings_factor =  CAN_eotfp_production_speed_buildings_factor
 	industrial_capacity_factory = CAN_eotfp_industrial_capacity_factory 
 	conscription = CAN_eotfp_conscription
+	global_building_slots = CAN_eotfp_global_building_slots 
+	war_support_factor = CAN_eotfp_war_support_factor
 }

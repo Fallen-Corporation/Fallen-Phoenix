@@ -38,7 +38,7 @@ SPAN_INF_01 =
 {
 	name = "Infantry Division"
 
-	for_countries = { COS DOM ECU GUA HON MEX NIC PAN PAR PRU URG VEN }
+	for_countries = { COS DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -80,7 +80,7 @@ SPAN_INFB_01 =
 {
 	name = "Infantry Brigade"
 
-	for_countries = { COS DOM ECU GUA HON MEX NIC PAN PAR PRU URG VEN }
+	for_countries = { COS DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -121,7 +121,7 @@ SPAN_INFB_01 =
 SPAN_INF_02 = {
 	name = "Infantry Division"
 
-	for_countries = { ARG BOL CHL COL CUB ELS }
+	for_countries = { ARG BOL CHL COL CUB }
 
 	can_use = { always = yes }
 
@@ -163,7 +163,7 @@ SPAN_INFB_02 =
 {
 	name = "Infantry Brigade"
 
-	for_countries = { ARG BOL CHL COL CUB ELS }
+	for_countries = { ARG BOL CHL COL CUB }
 
 	can_use = { always = yes }
 
@@ -205,7 +205,7 @@ SPAN_CAV_01 =
 {
 	name = "Cavalry Division"
 
-	for_countries = { ARG BOL CHL COL COS CUB DOM ECU ELS GUA HON MEX NIC PAN PAR PRU URG VEN }
+	for_countries = { ARG BOL CHL COL COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -237,7 +237,7 @@ SPAN_CAVB_01 =
 {
 	name = "Cavalry Brigade"
 
-	for_countries = { ARG BOL CHL COL COS CUB DOM ECU ELS GUA HON MEX NIC PAN PAR PRU URG VEN }
+	for_countries = { ARG BOL CHL COL COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -269,7 +269,7 @@ SPAN_MOT_01 =
 {
 	name = "Motorized Division"
 
-	for_countries = { BOL CHL COS CUB DOM ECU ELS GUA HON MEX NIC PAN PAR URG }
+	for_countries = { ARG BOL CHL COL COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -333,7 +333,7 @@ SPAN_MEC_01 =
 {
 	name = "Mechanized Division"
 
-	for_countries = { BOL CHL COS CUB DOM ECU ELS GUA HON MEX NIC PAN PAR URG }
+	for_countries = { ARG BOL CHL COL COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -397,7 +397,7 @@ SPAN_ARM_01 =
 {
 	name = "Armored Division"
 
-	for_countries = { ARG BOL CHL COL COS CUB DOM ECU ELS GUA HON MEX NIC PAN PAR PRU URG VEN }
+	for_countries = { ARG BOL CHL COL COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -429,7 +429,7 @@ SPAN_PAR_01 =
 {
 	name = "Parachute Division"
 
-	for_countries = { ARG BOL CHL COL COS DOM ECU ELS GUA HON MEX NIC PAN PAR PRU URG }
+	for_countries = { ARG BOL CHL COL COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -493,7 +493,7 @@ SPAN_MAR_01 =
 {
 	name = "Marine Infantry Division"
 
-	for_countries = { ARG BOL CHL COL COS CUB DOM ECU ELS GUA HON MEX NIC PAN PAR PRU URG VEN }
+	for_countries = { ARG BOL CHL COL COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -525,7 +525,7 @@ SPAN_MNT_01 =
 {
 	name = "Mountain Division"
 
-	for_countries = { BOL CHL COS CUB DOM ECU ELS GUA HON MEX NIC PAN PAR PRU URG }
+	for_countries = { BOL CHL COS CUB DOM ECU MEX PAN PAR PRU URG }
 
 	can_use = { always = yes }
 
@@ -589,7 +589,7 @@ SPAN_GAR_01 =
 {
 	name = "Garrison Division"
 
-	for_countries = { COS DOM ECU GUA HON MEX NIC PAN PAR PRU URG VEN }
+	for_countries = { COS CUB DOM ECU MEX PAN PAR PRU URG VEN }
 
 	can_use = { always = yes }
 
@@ -631,7 +631,7 @@ SPAN_GAR_02 =
 {
 	name = "Garrison Division"
 
-	for_countries = { ARG BOL CHL COL CUB ELS }
+	for_countries = { ARG BOL CHL COL CUB }
 
 	can_use = { always = yes }
 

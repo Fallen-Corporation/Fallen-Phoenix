@@ -42,8 +42,8 @@
  CAN_Standardized_Train_Building:0 "Standardized Train Building"
  CAN_Bank_of_Canada:0 "Bank of Canada"
  CAN_Bank_of_Canada_desc:0 "The Bank of Canada has finally been formed and has already begun regulating and safeguarding our economy from possible disasters by intervening when it is necessary. The Canadian citizens can rest easy now, knowing that their savings are in safe hands"
-
-
+ CAN_Overstretched_Law_Enforcement:0 "Overstretched Law Enforcement"
+ CAN_Overstretched_Law_Enforcement_desc:0 "New England alone has a population almost the size of the entirety of Canada. Our government was not prepared for the degree of resistance showcased by the Americans and as a result, police had to be called from all corners of Canada, leading to a severe police man shortage across all of Canada and even with that, New England is still not fully subdued."
 
 
 
@@ -74,8 +74,11 @@
  CAN_Increased_Ship_Building:0 "Increased Ship Building"
  CAN_Canadian_Air_Production:0 "Canadian Air Production"
  CAN_Land_Reform:0 "Land Reform"
- 
- 
+ CAN_handling_the_usa:0 "Handling American Territories"
+ CAN_new_england_integrating:0 "Integrate [FROM.GetName]"
+ CAN_new_england_state_selecting:0 "Select [FROM.GetName] To Integrate"
+ CAN_alaska_integrating:0 "Integrate Alaska"
+ CAN_washington_integrating:0 "Integrate Washington"
  ##GENERAL##
  CAN_separate_welfare: "Separate Welfare"
  CAN_unified_welfare: "Unified Welfare"
@@ -231,6 +234,10 @@
  canada_event.16.t:0 "End of the Depression"
  canada_event.16.d:0 "The Canadian economy has, after so long, finally managed to drag itself out of the hole which it was pushed into. The Canadian citizens' living standards have slowly returned to normal and the economy, while still worse off than it was before, has now mostly recovered to a manageable level."
  canada_event.16.a:0 "Our job is far from over"
+ canada_event.17.t:0 "Canadian Forces Enter America"
+ canada_event.17.d:0 "New England is a region that is as Canadian as mainland Canada itself. Sadly for the New Englanders, they do not see this and view themselves as American and try to resist us. It is our glorious duty to make them see the truth and remember who their true mothernation is.\n\nAlaska, on the other hand, should always have been Canadian. It was a simple mistake that it did not become Canadian and instead, became a part of the USA. Many people in Alaska yearn for representation that the central government up until now denied. It is high time Canada steps in and gives the citizens of Canada what they truly deserve; Representation within Canada.\n\nWashington state has been a borderland between Canada and the USA ever since the founding of our nations. The Americans, vile as always, forced our Canadian fathers to give up the region, for false promises. It is truly time we undo the mistake of the past."
+ canada_event.17.a:0 "Take only New England and Alaska."
+ canada_event.17.b:0 "Take Everything!"
  ##TOOLTIPS##
  CAN_newline_tt: " \n"
  CAN_on_war: "\nOn §YWar§!:"
@@ -251,7 +258,7 @@
  CAN_helped_SIA: "On a §Y[SIA.GetAdjective]§! victory:\n §Y[SIA.GetNameDef]§! joins §Y[CAN.GetFactionName]§!"
  CAN_remove_CAN_tensions_with_quebec: "Remove §Y$CAN_tensions_with_quebec$§!"
  CAN_australia_not_fallen_tt:0 "§Y[AST.GetNonIdeologyName]§! must not have fallen."
- CAN_america_has_fallen:0 "§Y[USA.GetNonIdeologyName]§! must not have fallen into a civil war."
+ CAN_america_has_fallen:0 "This focus becomes avaiable after the §Y[USA.GetNonIdeologyName]§! have fallen to §CInstability§!"
  CAN_Invite_Foreign_Investors_tt:0 "Modify §YThe Economy of Free People§! by \n - §YInfrastructure§! construction speed: §G+10.00%§!\n - §YCivilian Factory§! construction speed: §G+10.00%§!\n - §YSupply Hub§! construction speed: §G+10.00%§!"
  CAN_Abolish_Tariffs_With_Australia_tt:0 "Modify §YThe Economy of Free People§! by \n - Consumer Goods Factories factor: §Y-5.00%§!\n - £prod_eff_cap Production Efficiency Cap: §G+5.00%§!"
  CAN_Increase_Alcohol_Tax_tt:0 "Modify §YThe Economy of Free People§! by \n - Consumer Goods Factories factor: §Y-2.50%§!\n - Daily Political Power Gain: §G+0.15§!"
@@ -262,8 +269,8 @@
  CAN_Encourage_Private_Enterprises_tt:0 "Modify §YThe Economy of Free People§! by \n - Daily Political Power Gain: §R-0.20§!\n - Consumer Goods Factories factor: §Y-2.50%§!\n - Construction Speed: §G+5.00%§!"
  CAN_Currency_Reform_tt:0 "Modify §YThe Economy of Free People§! by \n - Daily Political Power Gain: §G+0.15§!\n - Consumer Goods Factories factor: §Y-5.00%§!\n - Construction Speed: §G+5.00%§!"
  CAN_Land_Reform_tt:0 "Modify §YThe Economy of Free People§! by \n - Construction Speed: §G+5.00%§!\n - Factory Output: §G+5.00%§!\n - Recruitable Population: §Y+0.40%§!"
- 
- 
+ CAN_The_Canadian_golden_age_tt:0 "Modify §YThe Economy of Free People§! by \n - War Support: §G+5.00%§!\n - Max Factories in a State: §G+2§!\n - §YMilitary Factory§! construction speed: §G+15.00%§!"
+ CAN_annexing_the_usa_tooltip:0 "\n\n§RNew England alone has a population almost the size of the entirety of Canada. Our government was not prepared for the degree of resistance showcased by the Americans and as a result, police had to be called from all corners of Canada, leading to a severe police man shortage across all of Canada and even with that, New England is still not fully subdued.§!\n"
  
  
  
