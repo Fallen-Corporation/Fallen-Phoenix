@@ -240,6 +240,7 @@ add_ideas = {
 	GER_german_airforce
 	GER_german_army
 	GER_german_navy
+	GER_conflict_in_the_reichstag
 	
 	# Eco, mob, trade
 	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord

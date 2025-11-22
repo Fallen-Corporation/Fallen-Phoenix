@@ -167,7 +167,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
 
  ## DECISIONS & CATEGORIES ##
  GER_communists: "Purge of The Communists"
- GER_communists_desc:0 "GFX_decision_category_GER_purge_of_the_communists"
+ GER_communists_desc:0 "decision_cat_picture_purge_of_the_communists"
  GER_crackdown_on_communists: "Crackdown on The Communists"
  GER_crackdown_on_communists_desc: ""
  GER_onto_kiel: "Onto Kiel"
@@ -201,6 +201,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_german_navy_desc: ""
  GER_german_airforce: "Luftstreitkrafte"
  GER_german_airforce_desc: ""
+ GER_conflict_in_the_reichstag: "Conflict In The Reichstag"
  
 
  ## EVENTS ##

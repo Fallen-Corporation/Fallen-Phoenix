@@ -53,6 +53,16 @@ ideas = {
 				consumer_goods_factor = 0.2
 			}
 		}
+		GER_conflict_in_the_reichstag = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                stability_factor = -0.12
+				political_power_factor = -0.08
+				political_advisor_cost_factor = 0.25
+				drift_defence_factor = -0.25
+			}
+		}
 		GER_german_airforce = {
 			picture = PLACEHOLDER_idea_icon
 
