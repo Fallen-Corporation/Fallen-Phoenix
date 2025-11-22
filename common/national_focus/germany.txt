@@ -41,6 +41,16 @@ focus = {
         y = 1.5
         cost = 10
 
+        custom_trigger_tooltip = {
+            tooltip = a_shaky_compromise_requirements_tt
+            available = {
+            NOT = {
+                has_country_flag = power_to_otto
+                has_country_flag = power_to_wilheim
+            }
+        }
+        }
+
         completion_reward = {
             add_political_power = 75
             add_stability = 0.12
@@ -232,6 +242,7 @@ focus = {
         completion_reward = {
             add_political_power = 75
             add_stability = 0.12
+            set_country_flag = power_to_otto
         }
 }
 
