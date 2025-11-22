@@ -715,6 +715,11 @@ focus = {
         prerequisite = { focus = GER_behead_the_snake }
         prerequisite = { focus = GER_rehabiliate_the_moderates }
 
+        custom_trigger_tooltip = {
+            tooltip = vanishment_of_the_vanishing_chief_tt
+            always = no
+        }
+
         completion_reward = {
             add_political_power = 75
             add_stability = 0.12

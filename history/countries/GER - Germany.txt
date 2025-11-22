@@ -1,16 +1,5 @@
 capital = 64
 
-set_variable = { tde_conscription_factor = -0.33 }
-
-set_variable = { InvestmentPointsGain = 0 }
-set_variable = { InvestmentPointsMillionsGain = 0 }
-set_variable = { InvestmentPoints = 0 }
-set_variable = { InvestmentPointsMillions = 0 }
-set_variable = { FactoriesBuiltInTheEast = 0 }
-set_variable = { MilFactoriesBuiltInTheEast = 0 }
-set_variable = { NavFactoriesBuiltInTheEast = 0 }
-set_variable = { OtherBuiltInTheEast = 0 }
-
 if = {
 	limit = { has_dlc = "By Blood Alone" }
 		set_air_oob = "GER_1936_air_bba"
