@@ -252,7 +252,7 @@ CAN_economy = {
 		}
 	}
 	CAN_Saskatchewan_Grain_Field_Funding = {
-		icon = GFX_decision_POL_looming_peasants_strike
+		icon = GFX_decision_generic_forestry
 		visible = {
 			has_completed_focus = CAN_Economic_Preparations
 		}
@@ -608,7 +608,7 @@ CAN_economy = {
 		}
 	}
 	CAN_Land_Reform = {
-		icon = GFX_decision_FIN_weapon_caches
+		icon = GFX_decision_generic_independence
 		visible = {
 			has_completed_focus = CAN_Economic_Preparations
 		}
@@ -683,6 +683,175 @@ CAN_economy = {
 			}
 		}
 		 
+		ai_will_do = {
+			base = 150
+		}
+	}
+}
+CAN_handling_the_usa = {
+	CAN_new_england_state_selecting = {
+		icon = GFX_decision_generic_merge_plant_tank
+		cost = 35
+		state_target = yes
+		targets = { 358 357 1145 1144 } 
+		available = {
+			463 = {
+				is_core_of = CAN
+			}
+			if = {
+				limit = {
+					has_country_flag = CAN_took_washington
+				}
+				386 = {
+					is_core_of = CAN
+				}
+			}
+			NEG = {
+				all_core_state = {
+					not = {
+						is_owned_by = CAN
+					}
+				}
+			}
+			
+		}
+		allowed = {
+			tag = CAN
+		}
+		visible = {
+			FROM = {
+				is_owned_by = NEG
+			}
+		}		
+		fire_only_once = yes
+		complete_effect = {
+			FROM = {
+				transfer_state_to = CAN
+			}
+			set_variable  = {
+				var  = CAN_new_england_selected_state
+				value = FROM.id
+			}
+			hidden_effect = {
+				ROOT = {
+					FROM = {
+						possible_core = yes
+						remove_dynamic_modifier = { modifier = Integration }
+					}
+				}
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_new_england_integrating = {
+		icon = GFX_decision_generic_merge_plant_tank
+		cost = 10
+		state_target = yes
+		targets = { CAN_new_england_selected_state } 
+		available = {
+			FROM = {
+				not = {
+					is_core_of = CAN
+				}
+				compliance < 51
+			}
+		}
+		visible = {
+			FROM = {
+				not = {
+					is_core_of = CAN
+				}
+			}
+		}
+		allowed = {
+			tag = CAN
+		}
+		days_re_enable = 0
+		days_remove = 35
+		remove_effect = {
+			FROM = {
+				add_compliance = 10
+				add_resistance = -10
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_alaska_integrating = {
+		icon = GFX_decision_generic_merge_plant_tank
+		cost = 15
+		state_target = yes
+		days_re_enable = 0
+		targets = { 463 } 
+		available = {
+			463 = {
+				not = {
+					is_core_of = CAN
+				}
+				compliance < 51
+			}
+		}
+		visible = {
+			463 = {
+				not = {
+					is_core_of = CAN
+				}
+			}
+		}
+		allowed = {
+			tag = CAN
+		}
+		days_remove = 45
+		remove_effect = {
+			463 = {
+				add_compliance = 5
+				add_resistance = -5
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_washington_integrating = {
+		icon = GFX_decision_generic_merge_plant_tank
+		cost = 15
+		state_target = yes
+		days_re_enable = 0
+		targets = { 386 } 
+		available = {
+			has_country_flag = CAN_took_washington
+			386 = {
+				not = {
+					is_core_of = CAN
+				}
+				compliance < 51
+			}
+		}
+		visible = { 
+			has_country_flag = CAN_took_washington
+			386 = {
+				not = {
+					is_core_of = CAN
+				}
+			}
+		}
+		allowed = {
+			tag = CAN
+		}
+		days_remove = 45
+		remove_effect = {
+			386 = {
+				add_compliance = 5
+				add_resistance = -5
+			}
+		}
+		
 		ai_will_do = {
 			base = 150
 		}

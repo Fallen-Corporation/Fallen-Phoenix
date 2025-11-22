@@ -669,3 +669,81 @@ country_event = { # End of the Depression
 		}
 	}
 }
+
+
+country_event = { # Collapse Of America
+	id = canada_event.17
+	title = canada_event.17.t
+	desc = canada_event.17.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = CAN_has_cracked_america
+			complete_national_focus = CAN_Chaos_in_America
+		}
+	}
+	after = { 
+		custom_effect_tooltip = CAN_annexing_the_usa_tooltip
+		add_ideas = CAN_Overstretched_Law_Enforcement
+		hidden_effect = {
+			CAN = {
+				puppet = NEG
+			}
+			every_owned_state = {
+				remove_dynamic_modifier = { modifier = Integration }
+			}
+		}
+	} 
+	# Take New England and alaska
+	option = {
+		name = canada_event.17.a
+		add_stability = 0.05
+		NEG = {
+			transfer_state = 358
+			transfer_state = 357
+			transfer_state = 1144
+			transfer_state = 1145
+			set_cosmetic_tag = NEG_canadian_military_dictatorship
+			every_owned_state = {
+				add_core_of = NEG
+			}
+		}
+		CAN = {
+			transfer_state = 463
+			transfer_state = 650
+		}
+		hidden_effect = {
+		
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	# Take New England, alaska and washington
+	option = {
+		name = canada_event.17.b
+		add_stability = -0.15
+		NEG = {
+			transfer_state = 358
+			transfer_state = 357
+			transfer_state = 1144
+			transfer_state = 1145
+			set_cosmetic_tag = NEG_canadian_military_dictatorship
+			every_owned_state = {
+				add_core_of = NEG
+			}
+		}
+		CAN = {
+			transfer_state = 463
+			transfer_state = 386
+			transfer_state = 650
+		}
+		set_country_flag = CAN_took_washington
+		ai_chance = {
+			base = 10
+		}
+	}
+}

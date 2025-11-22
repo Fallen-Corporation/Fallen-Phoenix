@@ -633,6 +633,41 @@ ideas = {
 				economy_cost_factor = -0.5
 			}
 		}
+		CAN_Overstretched_Law_Enforcement = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				resistance_garrison_penetration_chance = 0.15
+				required_garrison_factor = 0.15
+				resistance_target = 0.1
+				political_power_gain = -0.15
+				local_factory_sabotage = 0.5
+			}
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
 		
 		
 		

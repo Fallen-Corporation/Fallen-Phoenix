@@ -201,7 +201,7 @@ on_actions = {
 			}
 		}
 	}
-	on_monthly = {
+	on_daily  = {
         effect = {
             for_each_scope_loop = {
                 array = possiblecores
@@ -223,6 +223,30 @@ on_actions = {
                         value = THIS.id
                     }
                     clr_state_flag = possible_core_of@ROOT
+					if = {
+						limit = {
+							controller = { tag = CAN }
+							or = {
+								state = 386
+								state = 463
+								state = 358 
+								state = 357 
+								state = 1144
+								state = 1145
+							}
+						}
+						every_possible_country = {
+							limit = {
+								not = {
+									or = {
+										tag = CAN
+										tag = DPC
+									}
+								}
+							}
+							remove_state_core = PREV
+						}
+					}
                 }
             }
         }

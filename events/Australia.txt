@@ -167,7 +167,7 @@ country_event = {
 			create_unit = {
 				division = "name = \"Militias\" division_template = \"Militias\" "
 				owner = AST
-				count = 8
+				count = 24
 			}
 		}
 		start_civil_war = {

@@ -23,11 +23,25 @@ CAN_war_measures = {
 	}
 }
 CAN_economy = {
-	priority = 7
+	priority = 67
 	icon = GFX_decision_category_generic_economy
 	picture = GFX_decision_cat_CAN_economy
 	available = {
 		has_completed_focus = CAN_Economic_Preparations
+	}
+	allowed = {
+		tag = CAN
+	}
+}
+CAN_handling_the_usa = {
+	priority = 68
+	icon = GFX_decision_category_generic_economy
+	picture = GFX_decision_cat_CAN_economy
+	available = {
+		has_completed_focus = CAN_Chaos_in_America
+	}
+	visible = {
+		has_completed_focus = CAN_Chaos_in_America
 	}
 	allowed = {
 		tag = CAN

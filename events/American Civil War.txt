@@ -64,7 +64,6 @@ country_event = { #corpos coup
 				remove_idea = new_york_agreement_member
 				add_idea = new_york_agreement_leader
 			}
-			remove_ideas = CAN_american_debt
 		}
 		USA = {
 			add_idea = {
@@ -149,19 +148,8 @@ country_event = { #New England Leaves
 					remember_old_capital = no
 				}
 			}
-			NEG = {
-			transfer_state = 358
-			transfer_state = 357
-			transfer_state = 1144
-			transfer_state = 1145
-			set_cosmetic_tag = NEG_canadian_military_dictatorship
-			every_owned_state = {
-				add_core_of = NEG
-			}
-		}
 		CAN = {
-			transfer_state = 463
-			transfer_state = 650
+			country_event = { days = 13 id = canada_event.17 } 
 		}
 		JAP = {
 			transfer_state = 632
@@ -292,7 +280,14 @@ country_event = { #West Coast Breaks Away
 		}
 		WFA = {
 			transfer_state = 385
-			transfer_state = 386
+			if = {
+				limit = {
+					386 = {
+						is_owned_by = USA
+					}
+				}
+				transfer_state = 386
+			}
 		}
 		USA = {
 			puppet = WFA

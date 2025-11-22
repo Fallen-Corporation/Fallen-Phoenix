@@ -27,7 +27,7 @@ focus_tree = {
 		y = 0
 		#prerequisite = { focus =  }
 		
-		cost = @CAN_focus_cost_pol
+		cost = 2
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -53,7 +53,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = CAN_time_of_time }
 		
-		cost = @CAN_focus_cost_pol
+		cost = 2
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -76,7 +76,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = CAN_time_of_time }
 		
-		cost = @CAN_focus_cost_pol
+		cost = 2
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -99,7 +99,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = CAN_time_of_time }
 		
-		cost = @CAN_focus_cost_pol
+		cost = 2
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -122,7 +122,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = CAN_time_of_time }
 		
-		cost = @CAN_focus_cost_pol
+		cost = 2
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -172,7 +172,7 @@ focus_tree = {
 		id = CAN_four_more_years_of_mackenzie
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_the_1930_election
-		x = -3
+		x = -6
 		y = 1
 		prerequisite = { focus = CAN_the_1930_election }
 		
@@ -332,7 +332,10 @@ focus_tree = {
 			factor = 10
 		}
 		available = { 
-			
+			custom_trigger_tooltip = {
+				tooltip = CAN_america_has_fallen
+				has_idea = new_york_agreement_leader
+			}
 		}
 		
 		completion_reward = {
@@ -783,7 +786,7 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = CAN_ties_with_the_middle_eastern_kingdoms
+		id = CAN_visit_rome
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_spain_is_in_need
 		x = 1
@@ -792,44 +795,6 @@ focus_tree = {
 			focus = CAN_spain_is_in_need
 			focus = CAN_eye_for_an_eye
 		}
-		
-		cost = @CAN_focus_cost_pol
-		
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		#cancelable = no
-		ai_will_do = {
-			factor = 10
-		}
-		available = {
-			is_in_faction = yes
-		}
-		
-		bypass = {
-		}
-		
-		completion_reward = {
-			every_country = {
-				limit = {
-					OR = {
-						tag = SYR
-						tag = IRK
-						tag = KRD
-					}
-				}
-				country_event = canada_event.10
-			}
-		}
-	}
-	focus = {
-		id = CAN_visit_rome
-		icon = GFX_goal_GEN_education
-		relative_position_id = CAN_ties_with_the_middle_eastern_kingdoms
-		x = 0
-		y = 1
-		prerequisite = { focus = CAN_ties_with_the_middle_eastern_kingdoms }
-		
 		cost = @CAN_focus_cost_pol
 		
 		cancel_if_invalid = yes
@@ -956,7 +921,7 @@ focus_tree = {
 		id = CAN_Stability_and_Order
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_the_1930_election
-		x = 3
+		x = 6
 		y = 1
 		prerequisite = { focus = CAN_the_1930_election }
 		
@@ -977,7 +942,34 @@ focus_tree = {
 			add_political_power = 200
 		}
 	}
-
+	focus = {
+		id = CAN_Chaos_in_America
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_the_1930_election
+		x = 0
+		y = 2
+		prerequisite = { focus = CAN_the_1930_election }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = CAN_america_has_fallen
+				has_idea = new_york_agreement_leader
+			}
+		}
+		
+		completion_reward = {
+			unlock_decision_category_tooltip = CAN_handling_the_usa
+		}
+	}
 	focus = {
 		id = CAN_Shock_of_29
 		icon = GFX_goal_GEN_education
@@ -1516,7 +1508,7 @@ focus_tree = {
 		id = CAN_Fund_Maple_Syrup_Production
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Encourage_Private_Enterprises
-		x = 0
+		x = 1
 		y = 1
 		prerequisite = { focus = CAN_Encourage_Private_Enterprises }
 		#mutually_exclusive = { focus = CAN_Air_Flotilla}
@@ -1596,7 +1588,7 @@ focus_tree = {
 		id = CAN_Economic_Preparations
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Currency_of_the_BIN
-		x = 0
+		x = 2
 		y = 1
 		prerequisite = { focus = CAN_Currency_of_the_BIN }
 		#mutually_exclusive = { focus = CAN_Air_Flotilla}
@@ -1624,7 +1616,7 @@ focus_tree = {
 		id = CAN_Form_the_Bank_of_Canada
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Economic_Preparations
-		x = 0
+		x = 1
 		y = 1
 		prerequisite = { focus = CAN_Economic_Preparations }
 		#mutually_exclusive = { focus = CAN_Air_Flotilla}
@@ -1650,7 +1642,7 @@ focus_tree = {
 		id = CAN_develop_vancouver
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Form_the_Bank_of_Canada
-		x = 0
+		x = -1
 		y = 1
 		prerequisite = { focus = CAN_Form_the_Bank_of_Canada }
 		prerequisite = { focus = CAN_Encourage_Private_Enterprises }
@@ -1716,7 +1708,7 @@ focus_tree = {
 		id = CAN_Danish-Canadian_Cooperation
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Currency_of_the_BIN
-		x = 2
+		x = 0
 		y = 1
 		prerequisite = { focus = CAN_Currency_of_the_BIN }
 		#mutually_exclusive = { focus = CAN_Air_Flotilla}
@@ -1744,37 +1736,11 @@ focus_tree = {
 			}
 		}
 	}
-	focus = { 
-		id = CAN_Oil_in_the_Middle_East
-		icon = GFX_goal_GEN_education 
-		relative_position_id = CAN_Danish-Canadian_Cooperation
-		x = 1
-		y = 2
-		prerequisite = { focus = CAN_Danish-Canadian_Cooperation }
-		#mutually_exclusive = { focus = CAN_Air_Flotilla}
-		
-		cost = @CAN_focus_cost_for
-		
-		cancel_if_invalid = yes
-		continue_if_invalid = no 
-		available_if_capitulated = no
-		#cancelable = no
-		ai_will_do = {
-			factor = 10
-		}
-		available = { 
-			
-		}
-		
-		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
-		}
-	}
 	focus = {
 		id = CAN_The_Canadian_golden_age
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_develop_vancouver
-		x = 0
+		x = -2
 		y = 1
 		prerequisite = { focus = CAN_Fund_Maple_Syrup_Production }
 		prerequisite = { focus = CAN_Oil_in_the_Middle_East }
@@ -1795,7 +1761,21 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			#country_event = canada_event.5 #TODO election results
+			custom_effect_tooltip = CAN_The_Canadian_golden_age_tt
+			hidden_effect = {
+				add_to_variable  = {
+					var = CAN_eotfp_global_building_slots
+					value = 2
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_war_support_factor
+					value = 0.05
+				}
+				add_to_variable  = {
+					var = CAN_eotfp_production_speed_arms_factory_factor
+					value = 0.15
+				}
+			}
 		}
 	}
 }
