@@ -167,7 +167,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
 
  ## DECISIONS & CATEGORIES ##
  GER_communists: "Purge of The Communists"
- GER_communists_desc:0 "decision_cat_picture_purge_of_the_communists"
+ GER_communists_desc:0 "placeholder"
  GER_crackdown_on_communists: "Crackdown on The Communists"
  GER_crackdown_on_communists_desc: ""
  GER_onto_kiel: "Onto Kiel"
@@ -184,6 +184,8 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_countdown_to_the_coup_desc: ""
  GER_communist_leaning_states: "Communist Supportive States"
  GER_communist_leaning_states_desc: ""
+  parliament_gui_decision_category:0 "The Reichstag"
+  parliament_gui_decision_category_desc:0 "placeholder text\nplaceholder text\nplaceholder text"
 
 
  ## IDEAS ##
@@ -256,18 +258,32 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  behead_the_snake_tt: "§GBeheaded The Snake"
  completed_communist_decisions_tt: "§RCompletes The Purge of The Communists"
  a_shaky_compromise_requirements_tt: "§YHas not supported Wilheim or Otto"
- the_freikorps_takes_over_tt: "§RThe Freikorps Takes Over"
+ the_freikorps_takes_over_tt: "§GThe Freikorps Takes Over"
  vanishment_of_the_vanishing_chief: "§RHas Completed The Purge of The Communists"
 
 ## COUNTRY FLAGS ##
-  GER_beheaded_the_snake: "§RHas Beheaded The Snake"
-  crackdown_on_the_communists: "§RHas Cracked down on The Communists"
+  GER_beheaded_the_snake: "Has Beheaded The Snake"
+  crackdown_on_the_communists: "Has Cracked down on The Communists"
   power_to_wilheim: "Has Supported Wilheim"
+
+## SCRIPTED GUI ##
+  semicircle_parliament_gui_title:0 "Semicircle Parliament"
+  parliament_main_icon_tt:0 "[GetParliamentSeatName] - [GetParliamentPartyName]"
+  parliament_seat_text:0 "Seat [?temp_seat|Y0]"
+  parliament_member_text:0 "[GetParliamentPartyName] - [?parliament_seat_array^parliament_member_index] Seats"
+  parliament_modify_button_tt:0 "§GCtrl+Click§! to add §Y5§! Seats from [GetParliamentPartyName]\n§GShift+Click§! to subtract §Y5§! Seats from [GetParliamentPartyName]"
+
+  party_1_text:0 "Party §RA§!"
+  party_2_text:0 "Party §YB§!"
+  party_3_text:0 "Party §GC§!"
+  party_4_text:0 "Party §BD§!"
+
 
 ## EVENTS ##
  GER.1.t: "Pax Germanica"
- GER.1.desc: "It has been 14 years since the Great War ended, we stand at a crossroad in history, not even the Romans of the old can match us, we are truly in a Pax Germanica, one that will be ruled by only one Kaiser and one Empire. \n In the Americas, our once long feared enemy is in chaos, they are in an economic crash, their army in shambles and they could only wish to compete against us, not only that, but even their common citizen cannot drink! A tragedy indeed. \n To the west, into France and Britain, they are in shambles, the once mighty British Empire has fallen into the depths of communism and populism, while the French still reel from the loss in the Great War, they can no longer stand up to us, alone or together. \n In the East, to Siberia, the Russians are no better, even though they may have posed the greatest threat in the Great War, they are no longer themselves, corruption is rampant, surrounded by enemies and an increasingly overconfident military, they pose no threat. \n Our enemies are many, our equals are none."
+ GER.1.desc: "It has been 14 years since the Great War ended, we stand at a crossroad in history, not even the Romans of the old can match us, we are truly in a Pax Germanica, one that will be ruled by only one Kaiser and one Empire. \n\n In the Americas, our once long feared enemy is in chaos, they are in an economic crash, their army in shambles and they could only wish to compete against us, not only that, but even their common citizen cannot drink! A tragedy indeed. \n\nTo the west, into France and Britain, they are in shambles, the once mighty British Empire has fallen into the depths of communism and populism, while the French still reel from the loss in the Great War, they can no longer stand up to us, alone or together. \n\nIn the East, to Siberia, the Russians are no better, even though they may have posed the greatest threat in the Great War, they are no longer themselves, corruption is rampant, surrounded by enemies and an increasingly overconfident military, they pose no threat. \n\nOur enemies are many, our equals are none."
  GER.1.a: "FOR KAISER! FOR EMPIRE!"
+
 
  ## MISC ##
  GER_central_powers: "WeltBund"
