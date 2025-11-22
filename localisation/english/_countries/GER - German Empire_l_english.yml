@@ -191,19 +191,17 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  german_customs_union_member: "Europäische Zollverein Member"
  GER_cheaper_stuff: "§GTrade with members of our customs union is cheaper.§!"
  german_workers_economy: "Worker's Economy"
- GER_the_dormant_eagle: "The Dormant Eagle"
- GER_the_dormant_eagle_desc: ""
- GER_the_young_empire: "The Young Empire"
- GER_the_young_empire_desc: ""
- GER_building_the_east: "Ostaufbauplan"
- GER_building_the_east_tt: "§GGrants options to invest in the Oststaats.§!\n\n§Y$GER_walther_rathenau$§! §Rcannot be fired while this plan is active.§!"
- GER_building_the_east_desc: ""
- GER_army_of_elites: "Ehrengarde Der Armee"
- GER_army_of_elites_desc: ""
  GER_pax_germanica: "Pax Germanica"
  GER_pax_germanica_desc: ""
  GER_bloody_easter: "Bloody Easter"
  GER_bloody_easter_desc: ""
+ GER_german_army: "Deutsches Heer"
+ GER_german_army_desc: ""
+ GER_german_navy: "Kaiserliche Marine"
+ GER_german_navy_desc: ""
+ GER_german_airforce: "Luftstreitkrafte"
+ GER_german_airforce_desc: ""
+ 
 
  ## EVENTS ##
  germany_death.1.title: "Death of $GER_otto_wels$"
@@ -264,6 +262,11 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
   GER_beheaded_the_snake: "§RHas Beheaded The Snake"
   crackdown_on_the_communists: "§RHas Cracked down on The Communists"
   power_to_wilheim: "Has Supported Wilheim"
+
+## EVENTS ##
+ GER.1.t: "Pax Germanica"
+ GER.1.desc: "It has been 14 years since the Great War ended, we stand at a crossroad in history, not even the Romans of the old can match us, we are truly in a Pax Germanica, one that will be ruled by only one Kaiser and one Empire. \n In the Americas, our once long feared enemy is in chaos, they are in an economic crash, their army in shambles and they could only wish to compete against us, not only that, but even their common citizen cannot drink! A tragedy indeed. \n To the west, into France and Britain, they are in shambles, the once mighty British Empire has fallen into the depths of communism and populism, while the French still reel from the loss in the Great War, they can no longer stand up to us, alone or together. \n In the East, to Siberia, the Russians are no better, even though they may have posed the greatest threat in the Great War, they are no longer themselves, corruption is rampant, surrounded by enemies and an increasingly overconfident military, they pose no threat. \n Our enemies are many, our equals are none."
+ GER.1.a: "FOR KAISER! FOR EMPIRE!"
 
  ## MISC ##
  GER_central_powers: "WeltBund"

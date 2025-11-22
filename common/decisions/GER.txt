@@ -31,8 +31,8 @@ GER_communists = {
         name = GER_freikorps
 		set_global_flag = the_freikorps_has_taken_over_germany
 }
-        custom_effect_tooltip = the_freikorps_takes_over_tt
 		}
+        custom_effect_tooltip = the_freikorps_takes_over_tt
     }
 }
 

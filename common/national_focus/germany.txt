@@ -18,11 +18,14 @@ focus_tree = {
 focus = {
         id = GER_power_to_wilheim
         icon = GFX_
-        x = 0
-        y = 0
+        prerequisite = { focus = GER_pax_germanica }
+        x = -3
+        y = 1.5
         cost = 10
+        relative_position_id = GER_pax_germanica
 
         mutually_exclusive = { focus = GER_power_to_otto }
+        mutually_exclusive = { focus = GER_a_shaky_compromise }
 
         completion_reward = {
             add_political_power = 75
@@ -34,22 +37,30 @@ focus = {
 }
 
 focus = {
+        id = GER_pax_germanica
+        icon = GFX_
+        x = 3
+        y = 0
+        cost = 10
+
+        completion_reward = {
+            add_political_power = 75
+            add_stability = 0.12
+            country_event = { id = GER.1 hours = 24 }
+        }
+}
+
+focus = {
         id = GER_a_shaky_compromise
         icon = GFX_
         relative_position_id = GER_power_to_otto
         x = -3
-        y = 1.5
+        y = 0
         cost = 10
+        prerequisite = { focus = GER_pax_germanica }
 
-        custom_trigger_tooltip = {
-            tooltip = a_shaky_compromise_requirements_tt
-            available = {
-            NOT = {
-                has_country_flag = power_to_otto
-                has_country_flag = power_to_wilheim
-            }
-        }
-        }
+        mutually_exclusive = { focus = GER_power_to_otto }
+        mutually_exclusive = { focus = GER_power_to_wilheim }
 
         completion_reward = {
             add_political_power = 75
@@ -233,11 +244,14 @@ focus = {
 focus = {
         id = GER_power_to_otto
         icon = GFX_
-        x = 6
-        y = 0
+        prerequisite = { focus = GER_pax_germanica }
+        x = 3
+        y = 1.5
         cost = 10
+        relative_position_id = GER_pax_germanica
 
         mutually_exclusive = { focus = GER_power_to_the_kaiser }
+        mutually_exclusive = { focus = GER_a_shaky_compromise }
 
         completion_reward = {
             add_political_power = 75
