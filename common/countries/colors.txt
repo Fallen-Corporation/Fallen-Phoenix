@@ -500,23 +500,23 @@ PRC = {
 }
 
 LEV = {
-	color = rgb { 65 135 170 }
-	color_ui = rgb { 65 135 170 }
+	color = rgb { 165 102 51 }
+	color_ui = rgb { 165 102 51 }
 }
 
 KRD = {
-	color = rgb { 75 125 180 }
-	color_ui = rgb { 75 125 180 }
+	color = rgb { 82 168 88 }
+	color_ui = rgb { 82 168 88 }
 }
 
 IRK = {
-	color = rgb { 75 135 180 }
-	color_ui = rgb { 75 135 180 }
+	color = rgb { 170 119 99 }
+	color_ui = rgb { 170 119 99 }
 }
 
 SYR = {
-	color = rgb { 75 125 170 }
-	color_ui = rgb { 75 125 170 }
+	color = rgb { 163 147 115 }
+	color_ui = rgb { 163 147 115 }
 }
 
 GXC = {
@@ -1256,4 +1256,12 @@ AUK = {
 OKR = {
 	color = rgb { 0 60 22 }
 	color_ui = rgb { 0 60 22 }
+}
+ISR = {
+	color = rgb { 117 140 255 }
+	color_ui = rgb { 117 140 255 }
+}
+JBS = {
+	color = rgb { 168 21 29 }
+	color_ui = rgb { 168 21 29 }
 }

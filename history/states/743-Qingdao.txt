@@ -4,7 +4,9 @@ state=
 	name="STATE_743"
 	manpower = 985000
 	state_category = large_town
-	
+	resources = {
+		aluminium = 8 
+	}
 	
 	history=
 	{

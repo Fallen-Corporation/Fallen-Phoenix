@@ -5,7 +5,9 @@ state = {
 	manpower = 1891200
 
 	state_category  = town
-
+	resources={
+		coal =1
+	}
 	history = {
 		owner = COL
 		add_core_of = COL

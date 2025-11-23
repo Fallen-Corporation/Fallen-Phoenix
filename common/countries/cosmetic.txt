@@ -274,3 +274,8 @@ INS_HOL = {
 	color = rgb { 226 154 118 }
 	color_ui = rgb { 255 184 148 }
 }
+SYR_Great = {
+	color = rgb { 24 38 25 }
+	color_ui = rgb { 24 38 25 }
+}
+

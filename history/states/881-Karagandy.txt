@@ -2,7 +2,9 @@
 state={
 	id=881
 	name="STATE_881"
-
+	resources = {
+		coal = 6 # initial distribution
+	}
 	history={
 		owner = SOV
 		add_core_of = KAZ

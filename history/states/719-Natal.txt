@@ -4,6 +4,7 @@ state={
 	name="STATE_719"
 	resources={
 		chromium=60.000
+		coal = 4
 	}
 
 	history={

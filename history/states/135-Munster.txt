@@ -5,7 +5,9 @@ state={
 	manpower = 1241400
 
 	state_category = town
-
+	resources={
+		coal = 1 # initial distribution
+	}
 	history={
 		owner = ENG
 		buildings = {

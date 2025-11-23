@@ -6,6 +6,7 @@ state = {
 	state_category = megalopolis
 	resources = {
 		steel = 35
+		coal = 55
 	}
 
 	history={

@@ -1,8 +1,9 @@
 state={
 	id=1097
 	name="STATE_1097"
-	resources={
-		steel=10
+	resources = {
+		steel = 8 # was: 30
+		tungsten = 8 # was: 52 - moved 10 to South Korea and the Sangdong province
 	}
 	
 	history={

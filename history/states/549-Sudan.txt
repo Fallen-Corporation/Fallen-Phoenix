@@ -6,14 +6,8 @@ state = {
 	state_category = rural
 
 	history = {
-		owner = EGY
-		add_core_of = EGY
+		owner = SUD
 		add_core_of = SUD
-		add_core_of = SUD
-		set_variable = {
-			var = THIS.revolt_country
-			value = SUD
-		}
 
 		victory_points = {
 			10827 1 # Al-Fulah

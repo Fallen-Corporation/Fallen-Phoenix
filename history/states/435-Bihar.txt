@@ -1,7 +1,9 @@
 state={
 	id=435
 	name="STATE_435"
-
+	resources = {
+		coal = 15 # initial distribution
+	}
 	history={
 		owner = INR
 		add_core_of = INR

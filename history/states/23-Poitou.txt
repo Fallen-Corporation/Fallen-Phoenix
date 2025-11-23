@@ -8,8 +8,8 @@ state={
 	
 	resources={
 		steel=12 #was:30 was: 48
+		coal = 2
 	}
-
 	history={
 		owner = FRA
 		victory_points = {

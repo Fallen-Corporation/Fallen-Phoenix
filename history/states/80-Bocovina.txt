@@ -4,7 +4,9 @@ state = { # Has deported poles
 	
 	manpower = 651756
 	state_category = rural
-
+	resources = {
+		coal = 1
+	}
 	history = {
 		owner = POL
 		add_core_of = POL

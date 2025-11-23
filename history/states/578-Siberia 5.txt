@@ -5,7 +5,9 @@ state={
 	manpower = 609304
 	
 	state_category = rural
-
+	resources = {
+		coal = 16 #initial distirbution
+	}
 	history={
 		add_core_of = SIB
 		add_core_of = SIB

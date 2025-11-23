@@ -137,6 +137,10 @@
  INS_HOL: "Dutch East Indies"
  INS_HOL_DEF: "the Dutch East Indies"
  INS_HOL_ADJ: "Indisch"
+
+ SYR_Great: "Greater Syrian State"
+ SYR_Great_DEF: "the Greater Syrian State"
+ SYR_Great_ADJ: "Syrian"
  
  # Autonomy
  COUNTRY_GER_autonomy_reichskolonie: "$autonomy_reichskolonie$ von $NONIDEOLOGY$"

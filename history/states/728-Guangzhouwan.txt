@@ -4,7 +4,9 @@ state={
 	manpower = 200000
 	
 	state_category = enclave
-	
+	resources = {
+		coal = 6 # Guangzhouwan was notable for its coal mines
+	}
 	history={
 		owner = GPI
 		add_core_of = GXC

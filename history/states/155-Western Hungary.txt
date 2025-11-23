@@ -5,6 +5,7 @@ state={
 	resources={
 		oil=2.000
 		aluminium=67.000
+		coal = 3
 	}
 
 	history={
