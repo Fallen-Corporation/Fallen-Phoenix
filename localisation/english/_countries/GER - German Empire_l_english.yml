@@ -16,12 +16,12 @@
  GER_liberal_democracy_party_long: "Nationalliberale Partei"
  GER_socialism_party: "SPD - FVP"
  GER_socialism_party_long: "Sozialdemokratische Union" # Sozialdemokratische Partei Deutschlands + Fortschrittliche Volkspartei
- # GER_radical_socialist_party: ""
- # GER_radical_socialist_party_long: ""
- # GER_communism_party: "Vanguardism"
- # GER_communism_party_long: "Vanguardism"
- # GER_national_communism_party: "National Communism"
- # GER_national_communism_party_long: "National Communism"
+ GER_radical_socialist_party: "SAPD"
+ GER_radical_socialist_party_long: "Sozialdemokratische Partei Deutschland"
+ GER_communism_party: "KPD"
+ GER_communism_party_long: "Kommunistische Partei Deutschlands"
+ GER_national_communism_party: "KPO"
+ GER_national_communism_party_long: "Opposition Kommunistische Partei Deutschlands"
  GER_freikorps: "Freikorps"
  GER_socialist_party_of_the_militarist_freikorps: "Sozialistische Partei des Freikorps"
 
@@ -279,16 +279,27 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
   parliament_main_icon_tt:0 "[GetParliamentSeatName] - [GetParliamentPartyName]"
   parliament_seat_text:0 "Seat [?temp_seat|Y0]"
   parliament_member_text:0 "[GetParliamentPartyName] - [?parliament_seat_array^parliament_member_index] Seats"
-  parliament_modify_button_tt:0 "§GCtrl+Click§! to add §Y5§! Seats from [GetParliamentPartyName]\n§GShift+Click§! to subtract §Y5§! Seats from [GetParliamentPartyName]"
   GER_total_count:0 "[?parliament_seats] Seats"
   GER_the_centre:0 "The Centre \n[?parliament_centre_seats] Seats"
   GER_the_left:0 "The §RLeft§ \n[?parliament_left_seats] Seats"
   GER_the_right:0 "The §gRight§ \n[?parliament_right_seats] Seats"
 
-  party_1_text:0 "SPD"
-  party_2_text:0 "Nationalists"
-  party_3_text:0 "Royalists"
-  party_4_text:0 "Liberals"
+  party_1_text:0 "KPD"
+  party_2_text:0 "KPO"
+  party_3_text:0 "SPD"
+  party_4_text:0 "SAPD"
+
+  party_5_text:0 "NLP"
+  party_6_text:0 "DkP"
+  party_7_text:0 "FVP"
+  party_8_text:0 "DZP"
+
+  party_9_text:0 "DRP"
+  party_10_text:0 "DVP"
+  party_11_text:0 "CSP "
+  
+  
+  
 
 
 ## EVENTS ##
