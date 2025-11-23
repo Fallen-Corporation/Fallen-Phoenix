@@ -1,7 +1,9 @@
 state={
 	id=1142
 	name="STATE_1142"
-	
+	resources = {
+		coal = 4 
+	}
 	history={
 		owner = USA
 		buildings = {
