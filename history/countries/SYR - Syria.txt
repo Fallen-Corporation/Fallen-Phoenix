@@ -8,9 +8,6 @@ add_ideas = {
     
 }
 
-create_faction = SYR_acu
-add_to_faction = IRK
-add_to_faction = KRD
 
 # Starting tech
 set_technology = {
@@ -33,8 +30,10 @@ if = {
 
 set_convoys = 10
 
+recruit_character = SYR_anton_saadeg
+
 set_politics = {
-	ruling_party = conservative_democracy
+	ruling_party = extreme_nationalism
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
@@ -42,13 +41,13 @@ set_politics = {
 
 set_popularities = {
 	national_socialism = 0
-	extreme_nationalism = 0
-	despotism = 10
-	authoritarian_democracy = 20
-	conservative_democracy = 55
-	liberal_democracy = 5
+	extreme_nationalism = 70
+	despotism = 20
+	authoritarian_democracy = 10
+	conservative_democracy = 0
+	liberal_democracy = 0
 	socialism = 0
-	radical_socialist = 10
+	radical_socialist = 0
 	communism = 0
 	national_communism = 0
 }
