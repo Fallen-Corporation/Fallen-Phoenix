@@ -5,7 +5,9 @@ state={
 	manpower = 1388400
 
 	state_category = city
-
+	resources={
+		coal = 2
+	}
 	history={
 		owner = FRA
 		victory_points = {

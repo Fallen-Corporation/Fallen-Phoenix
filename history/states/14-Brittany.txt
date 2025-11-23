@@ -5,7 +5,9 @@ state={
 	manpower = 2396600
 	
 	state_category = metropolis
-
+	resources={
+		coal = 5
+	}
 	history={
 		owner = BRT
 		victory_points = {
