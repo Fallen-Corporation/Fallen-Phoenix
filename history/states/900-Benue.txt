@@ -4,7 +4,9 @@ state = {
 
 	manpower = 4749150 # Was 1163674
 	state_category = pastoral 
-
+	resources = {
+		coal = 2 #initial distribution
+	}
 	history = {
 		owner = WAC
 		add_core_of = NG1
