@@ -2,7 +2,9 @@
 state={
 	id=1013
 	name="STATE_1013"
-
+	resources = {
+		coal = 10 # initial distribution
+	}
 	history={
 		owner = SOV
 		buildings = {

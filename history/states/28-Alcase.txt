@@ -3,7 +3,9 @@ state={
 	id=28
 	name="STATE_28" # Alsace-Lorraine
 	manpower = 1915600
-	
+	resources = {
+		coal = 5
+	}
 	state_category = city
 	resources={
 		steel=83 #was 100 # was: 236

@@ -1,7 +1,11 @@
 state={
 	id=1035
 	name="STATE_1035"
-
+	resources = {
+		steel = 15 # was: 8
+		aluminium = 1 # was: 1
+		coal = 1 #initial distribution /5 total
+	}
 	history={
 		owner = AUS
 		buildings = {

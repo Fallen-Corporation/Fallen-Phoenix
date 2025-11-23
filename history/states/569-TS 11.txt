@@ -2,7 +2,9 @@
 state={
 	id=569
 	name="STATE_569"
-
+	resources = {
+		coal = 16 #initial distirbution
+	}
 	history={
 		add_core_of = SIB
 		add_core_of = SIB

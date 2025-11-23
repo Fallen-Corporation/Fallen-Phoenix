@@ -4,13 +4,12 @@ state={
 	name="STATE_845"
 	resources={
 		aluminium=18.000
+		coal = 1
 	}
 
 	history={
 		owner = SWI
-		victory_points = {
-			9638 5 
-		}
+		
 		victory_points = {
 			6666 5 
 		}

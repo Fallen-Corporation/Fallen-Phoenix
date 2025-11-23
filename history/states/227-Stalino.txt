@@ -5,7 +5,9 @@ state={
 	resources={
 		steel=40.000
 	}
-
+	resources = {
+		coal = 10 # initial distribution
+	}
 	history={
 		owner = SOV
 		buildings = {
