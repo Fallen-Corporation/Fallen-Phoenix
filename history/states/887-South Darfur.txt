@@ -6,13 +6,8 @@ state = {
 	state_category = wasteland
 
 	history = {
-		owner = EGY
-		add_core_of = EGY
-		add_core_of = EA8
-		set_variable = {
-			var = THIS.revolt_country
-			value = EA8
-		}
+		owner = SUD
+		add_core_of = SUD
 
 		victory_points = {
 			8052 2 # Al-Fashir

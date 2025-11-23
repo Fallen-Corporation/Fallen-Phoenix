@@ -6,12 +6,8 @@ state = {
 	state_category = rural
 
 	history = {
-		owner = EGY
-		add_core_of = EGY
-		set_variable = {
-			var = THIS.revolt_country
-			value = EGY
-		}
+		owner = SUD
+		add_core_of = SUD
 
 		victory_points = {
 			4963 1 # Karima

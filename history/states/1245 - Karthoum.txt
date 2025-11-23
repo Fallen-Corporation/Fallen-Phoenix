@@ -1,0 +1,26 @@
+state = {
+	id = 1245
+	name = STATE_1245
+
+	manpower = 245800 
+	state_category = pastoral
+
+	history = {
+		owner = SUD
+		add_core_of = SUD
+
+		victory_points = {
+			12881 2 # Kartoum
+		}
+
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		10743 12806 12881 13695 13728
+	}
+
+	local_supplies = 0.0
+}

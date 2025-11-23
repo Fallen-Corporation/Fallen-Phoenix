@@ -65,10 +65,6 @@ if = {
 		transport = 1
 	}
 }
-declare_war_on = {
-	target = LEV
-	type = annex_everything
-}
 set_convoys = 20
 recruit_character = EGY_Michel_Aflaq
 set_politics = {
