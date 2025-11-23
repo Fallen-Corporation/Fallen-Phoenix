@@ -5,7 +5,9 @@ state={
 	manpower = 6400000
 	
 	state_category = town
-
+	resources = {
+		coal = 2
+	}
 	history={
 		owner = PRC
 		add_core_of = PRC

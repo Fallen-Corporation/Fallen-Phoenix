@@ -4,7 +4,10 @@ state = {
 
 	manpower = 3343244
 	state_category = town
-
+	resources = {
+		chromium = 4 # was: 8
+		tungsten = 7
+	}
 	history = {
 		owner = VIN
 		add_core_of = VIN

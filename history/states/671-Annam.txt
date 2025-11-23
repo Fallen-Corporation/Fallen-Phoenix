@@ -2,9 +2,10 @@
 state={
 	id=671
 	name="STATE_671"
-	resources={
-		chromium=2.000
-		tungsten=3.000
+	resources = {
+		chromium = 2 # was: 8, then 6
+		tungsten = 20 # was: 38, then 27
+		coal = 3
 	}
 
 	history={

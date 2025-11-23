@@ -1,7 +1,11 @@
 state={
 	id=1098
 	name="STATE_1098"
-	
+	resources = {
+		steel = 10 # was: 30
+		tungsten = 10 # was: 52 - moved 10 to South Korea and the Sangdong province
+		coal = 4 # Chosen Sekitan KK at Eian was a small low temperature carbonization plant which was processed about 600 tons of coal per day. This plant yielded from 15,000 to 20,000 tons per annum of coal tar.
+	}
 	history={
 		owner = KOR
 		buildings = {
