@@ -641,14 +641,6 @@ characters = {
 				small = GFX_idea_GER_johannes_blaskowitz
 			}
 		}
-		field_marshal = {
-			traits = { inflexible_strategist trait_cautious war_hero trickster defensive_doctrine }
-			skill = 4
-			attack_skill = 4
-			defense_skill = 3
-			planning_skill = 5
-			logistics_skill = 4
-		}
 		advisor = {
 			slot = army_chief
 			traits = { GER_minister_of_defense }
@@ -661,4 +653,81 @@ characters = {
 			cost = 150
 		}
 	}
+
+	GER_erich_koch_weser = {
+		name = GER_erich_koch_weser
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_minister_of_the_interior }
+			idea_token = GER_erich_koch_weser
+			available = {
+				has_manpower > 50000
+			}
+			cost = 150
+		}
+	}
+
+	GER_hermann_dietrich = {
+		name = GER_hermann_dietrich
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_minister_of_finance }
+			idea_token = GER_hermann_dietrich
+			available = {
+				has_manpower > 50000
+			}
+			cost = 150
+		}
+	}
+
+	GER_philipp_scheidemann = {
+		name = GER_philipp_scheidemann
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_minister_for_the_colonies }
+			idea_token = GER_philipp_scheidemann
+			available = {
+				has_manpower > 50000
+			}
+			cost = 150
+		}
+	}
+
+	GER_oskar_gustav_hergt = {
+		name = GER_oskar_gustav_hergt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_deputy_to_the_imperial_chancellor }
+			idea_token = GER_oskar_gustav_hergt
+			available = {
+				has_manpower > 50000
+			}
+			cost = 150
+		}
+	}
+
 }

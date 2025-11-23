@@ -253,7 +253,8 @@ recruit_character = GER_Erich_Ludendorff
 recruit_character = GER_hans_luther
 
 recruit_character = GER_wilhelm_ii
-recruit_character = GER_walther_rathenau
+recruit_character = GER_oskar_gustav_hergt
+recruit_character = GER_walther_rathenau #fuck this guy man - qwes
 
 recruit_character = GER_gunther_von_kluge
 recruit_character = GER_werner_von_blomberg
@@ -287,9 +288,12 @@ recruit_character = GER_gustav_noske
 recruit_character = GER_ernst_thalmann
 recruit_character = GER_kurt_von_schleicher
 recruit_character = GER_theodor_heuss
+recruit_character = GER_erich_koch_weser
+recruit_character = GER_hermann_dietrich
+recruit_character = GER_philipp_scheidemann
 
 activate_advisor = GER_wilhelm_ii
-activate_advisor = GER_walther_rathenau
+activate_advisor = GER_oskar_gustav_hergt
 
 if = {
 	limit = {

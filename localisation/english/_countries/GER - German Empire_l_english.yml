@@ -132,6 +132,10 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
     GER_hermann_muller: "Hermann Muller"
     GER_ernst_thalmann: "Ernst Thalmann"
     GER_theodor_heuss: "Theodor Heuss"
+    GER_erich_koch_weser: "Erich Koch-Weser"
+    GER_hermann_dietrich: "Hermann Dietrich"
+    GER_philipp_scheidemann: "Philip Scheidemann"
+    GER_oskar_gustav_hergt: "Oskar Gustav Hergt"
 
     # Army Chiefs
     GER_kurt_von_schleicher: "Kurt Von Schleicher"
@@ -223,7 +227,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  ## LEADER TRAITS ##
  ## ADVISOR TRAITS ## Technically leader smh
  GER_ceremonial_monarch: "Deutscher Kaiser"
- GER_industrial_statesman: "Industrial Statesman"
+ GER_industrial_statesman: "Industrieller Staatsmann"
  GER_asian_strategist: "Asian Strategist"
  GER_opponent_of_the_reichstag: "Gegner Des Reichstag"
  GER_reichskanzler: "Reichskanzler"
@@ -235,6 +239,10 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_foundation_of_marxism: "Grundlage Des Marxismus"
  GER_beacon_of_liberty: "Leuchtfeuer Der Freiheit"
  GER_minister_of_defense: "Verteidigungsminister"
+ GER_minister_of_the_interior: "Staatssekretar Des Innern"
+ GER_minister_of_finance: "Reichsfinanzminister"
+ GER_minister_for_the_colonies: "Kolonialminister"
+ GER_deputy_to_the_imperial_chancellor: "Stellvertreter Des Reichskanzler"
 
  ## UNIT TRAITS ##
  GER_national_german_army_trait: "National German Army"
