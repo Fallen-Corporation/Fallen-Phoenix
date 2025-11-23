@@ -7,9 +7,9 @@ state={
 	state_category = city
 	
 	resources={
-		steel=11 # was: 20
+		steel = 11 # was: 20
+		coal = 8 #initial distribution
 	}
-
 	history={
 		owner = ENG
 		victory_points = {

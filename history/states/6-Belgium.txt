@@ -4,7 +4,8 @@ state={
 	name="STATE_6" # Flanders
 	manpower = 4747700
 	resources={
-		steel=25 # was: 48
+		steel=4 # was: 48
+		coal = 2
 	}
 	
 	state_category = metropolis

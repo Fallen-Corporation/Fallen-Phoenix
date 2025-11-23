@@ -7,6 +7,7 @@ state = { # Poles were deported from here
 	resources = {
 		steel = 8
 		aluminium = 6
+		coal = 30
 	}
 
 	history = {
