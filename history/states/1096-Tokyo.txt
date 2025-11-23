@@ -21,18 +21,6 @@ state={
 		victory_points = {
 			1182 40 
 		}
-		victory_points = {
-			9998 20
-		}
-		victory_points = {
-			13896 20 
-		}
-		victory_points = {
-			1097 20 
-		}
-		victory_points = {
-			13895 20 
-		}
 
 	}
 

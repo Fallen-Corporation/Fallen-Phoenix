@@ -1,7 +1,12 @@
 state={
 	id=1105
 	name="STATE_1105"
-	
+	resources = {
+		steel = 10 # was: 35, then 15
+		oil = 3 #Should be located in the northern state after the split
+		coal = 2 #initial distribution
+	}
+
 	history={
 		owner = JAP
 		add_core_of = JAP

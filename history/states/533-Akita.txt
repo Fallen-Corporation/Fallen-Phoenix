@@ -2,8 +2,9 @@
 state={
 	id=533
 	name="STATE_533"
-	resources={
-		steel=27.000
+	resources = {
+		steel = 5
+		coal = 1 #initial distribution
 	}
 
 	history={
