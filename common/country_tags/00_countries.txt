@@ -150,6 +150,8 @@ KHI = "countries/Khiva.txt"
 GRN = "countries/Greenland.txt"
 BLC = "countries/Balochistan.txt"
 WST = "countries/Westralia.txt"
+ISR = "countries/Israel.txt"
+JBS = "countries/Jabal Shammar.txt"
 
 # RUSSIAN CIVIL WAR COUNTRIES
 RUS = "countries/Russian Military Government.txt"
