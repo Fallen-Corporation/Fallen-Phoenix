@@ -6,11 +6,11 @@ state={
 	state_category = pastoral
 
 	history={
-		owner = SAU
+		owner = IRK
 		buildings = {
 			infrastructure = 1
 		}
-		add_core_of = SAU
+		add_core_of = IRK
 	}
 	
 	provinces={
