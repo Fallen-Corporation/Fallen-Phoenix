@@ -188,8 +188,8 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_countdown_to_the_coup_desc: ""
  GER_communist_leaning_states: "Communist Supportive States"
  GER_communist_leaning_states_desc: ""
- parliament_gui_decision_category:0 "The Reichstag"
- parliament_gui_decision_category_desc:0 "The Reichstag is the Lower House of the German Empire, founded in 1871 by Otto Von Bismarck it serves a key purpose in stabilizing and ensuring democratic elements in the still monarchist German Empire. \n\n It holds a"
+ parliament_gui_decision_category:0 "The Lower House"
+ parliament_gui_decision_category_desc:0 "The Reichstag is the Lower House of the German Empire, founded in 1871 by Otto Von Bismarck it serves a key purpose in stabilizing and ensuring democratic elements in the still monarchist German Empire. \n\nIt holds the Office of The Chancellor and the Vice Chancellor, being more popular then the Bundesrat, it has secured political dominion in the German Empire by 1924, in September 1928, Kaiser Wilheim decided the Bundesrat is of no use and dissolved it, marking the Reichstag as the offical parliament of The German Empire"
 
 
  ## IDEAS ##
@@ -309,5 +309,5 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
 
 
  ## MISC ##
- GER_central_powers: "WeltBund"
+ GER_central_powers: "Eiserner Internationaler Pakt"
  GER_red_rising_1: "Red Rising"

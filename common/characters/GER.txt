@@ -1,5 +1,4 @@
 characters = {
-	# Leaders
 	GER_otto_wels = {
 		name = GER_otto_wels
 		portraits = {
@@ -10,7 +9,7 @@ characters = {
 		country_leader = {
 			ideology = social_democrat_subtype
 			expire = "1939.9.16.1"
-			traits = { GER_reichskanzler resolute_social_democrat }
+			traits = { GER_reichskanzler }
 		}
 	}
 	GER_Erich_Ludendorff = {

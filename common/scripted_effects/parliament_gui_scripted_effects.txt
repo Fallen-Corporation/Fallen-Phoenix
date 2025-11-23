@@ -1,6 +1,4 @@
-# The following scripted effect sets-up the parliament at game start.
 parliament_gui_initial = {
-	# Put simply an array stores a list of things, used here to store the list of parties and list of seats.
 
 	# parliament_seat_array stores the list of seat numbers for each party
 	add_to_array = { parliament_seat_array = 14 } # KPD = note from qwes, finalized
@@ -40,7 +38,6 @@ parliament_gui_initial = {
 
 # The following scripted effect does the main job of generating the gui, by adding the seats for each party in a grid.
 # This should be called every time you need to update the gui, when you add/subtract seats for example.
-# Read the comments if you're interested in how it works
 reload_parliament_gui = {
 	# Clears what's currently on the gui, if there's anything there.
 	clear_array = parliament_main_array
@@ -192,10 +189,6 @@ clear_parliament_gui_arrays = {
 	clear_array = parliament_x_array
 	clear_array = parliament_y_array
 }
-
-# parliament_x_array and parliament_y_array stores the list of x and y positions of the parliament dots in the grid, these are generated from this lovely tool by Flaxbeard:
-# https://github.com/Flaxbeard/hoi4-parliament-diagram
-# I'll be using 200 seats as an example only (you'd have to generate your own if you have a different number of seats)
 parliament_gui_positions = {
 add_to_array = { parliament_x_array = 0 }
 add_to_array = { parliament_y_array = 223 }

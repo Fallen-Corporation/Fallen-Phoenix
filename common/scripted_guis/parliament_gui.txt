@@ -2,6 +2,7 @@ scripted_gui = {
 	parliament_gui = {
 		context_type = decision_category
 		window_name = "parliament_gui_container"
+		dirty = ger_variable_parliament_update
 
 		dynamic_lists = {
 			parliament_semicircle_main_grid = {
