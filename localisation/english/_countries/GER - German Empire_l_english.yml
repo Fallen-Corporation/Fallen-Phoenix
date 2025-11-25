@@ -189,7 +189,7 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
  GER_communist_leaning_states: "Communist Supportive States"
  GER_communist_leaning_states_desc: ""
  parliament_gui_decision_category:0 "The Lower House"
- parliament_gui_decision_category_desc:0 "The Reichstag is the Lower House of the German Empire, founded in 1871 by Otto Von Bismarck it serves a key purpose in stabilizing and ensuring democratic elements in the still monarchist German Empire. \n\nIt holds the Office of The Chancellor and the Vice Chancellor, being more popular then the Bundesrat, it has secured political dominion in the German Empire by 1924, in September 1928, Kaiser Wilheim decided the Bundesrat is of no use and dissolved it, marking the Reichstag as the offical parliament of The German Empire"
+ parliament_gui_decision_category_desc:0 "The Reichstag is the Lower House of the German Empire, founded in 1871 by Otto Von Bismarck it serves a key purpose in stabilizing and ensuring democratic elements in the still monarchist German Empire. \n\nIt holds The Office of The Chancellor and the Vice Chancellor, The Kaiser has the power to appoint these offices at will, and has the power to reject laws passed by the Reichstag, which would cause a §RConstitutional Crisis§"
 
 
  ## IDEAS ##
@@ -281,8 +281,8 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
   parliament_member_text:0 "[GetParliamentPartyName] - [?parliament_seat_array^parliament_member_index] Seats"
   GER_total_count:0 "[?parliament_seats] Seats"
   GER_the_centre:0 "The Centre \n[?parliament_centre_seats] Seats"
-  GER_the_left:0 "The §RLeft§ \n[?parliament_left_seats] Seats"
-  GER_the_right:0 "The §gRight§ \n[?parliament_right_seats] Seats"
+  GER_the_left:0 "The §RLeft§! \n[?parliament_left_seats] Seats"
+  GER_the_right:0 "The §gRight§! \n[?parliament_right_seats] Seats"
 
   party_1_text:0 "KPD"
   party_2_text:0 "KPO"
@@ -299,15 +299,23 @@ GER_vanishment_of_the_vanishing_chief_desc:0 ""
   party_11_text:0 "CSP "
   
   
-  
-
-
 ## EVENTS ##
  GER.1.t: "Pax Germanica"
  GER.1.desc: "It has been 14 years since the Great War ended, we stand at a crossroad in history, not even the Romans of the old can match us, we are truly in a Pax Germanica, one that will be ruled by only one Kaiser and one Empire. \n\n In the Americas, our once long feared enemy is in chaos, they are in an economic crash, their army in shambles and they could only wish to compete against us, not only that, but even their common citizen cannot drink! A tragedy indeed. \n\nTo the west, into France and Britain, they are in shambles, the once mighty British Empire has fallen into the depths of communism and populism, while the French still reel from the loss in the Great War, they can no longer stand up to us, alone or together. \n\nIn the East, to Siberia, the Russians are no better, even though they may have posed the greatest threat in the Great War, they are no longer themselves, corruption is rampant, surrounded by enemies and an increasingly overconfident military, they pose no threat. \n\nOur enemies are many, our equals are none."
  GER.1.a: "FOR KAISER! FOR EMPIRE!"
+ GER.2.t: "Passing The 1932 Federal Budget"
+ GER.2.desc: "" #Todo: Event LOC
+ GER.2.a: "Follow The SPD"
+ GER.2.b: "Follow The Kaiser"
+ GER.3.t: "Consitutional Crisis"
+ GER.3.desc: "" #Todo: Event LOC
+ GER.3.a: "The Great Disgrace.."
+ GER.4.t: "A Meeting in Nuremberg"
+ GER.4.desc: "Two of the most powerful men in Europe sit down, they had been enemies for years, each one impeding the others power, but now they sit, almost as if it never happened, in a room almost as derelict and as grand as the Versailles Palace. \n\nThe fate of the world would be decided today, in blood or in glory, Kaiser Wilheim II and Otto Wels of the SPD finally meet in a private space for the first time in years, each one hoping to win over the other, and finally stop the Reichstag Conflict which had destroyed Germany for so long."
+ GER.4.a: "To The Fate of The World"
 
 
  ## MISC ##
- GER_central_powers: "Eiserner Internationaler Pakt"
+ GER_central_powers: "Stahlpakt"
  GER_red_rising_1: "Red Rising"
+ the_isolated_superpower:0 "Isolated Superpower"

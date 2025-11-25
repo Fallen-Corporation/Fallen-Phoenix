@@ -19,3 +19,70 @@ country_event = {
         }
 	}
 }
+
+country_event = {
+    id = GER.2
+    title = GER.2.t
+    desc = GER.2.desc
+
+    picture = GFX_report_event_ITA_democratic_parlament
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    timeout_days = 60
+    days = 14
+
+    option = {
+        name = GER.2.a
+        ai_chance = {
+            base = 200
+        }
+	}
+    option = {
+        name = GER.2.b
+        ai_chance = {
+            base = 0
+        }
+	}
+}
+
+country_event = {
+    id = GER.3
+    title = GER.3.t
+    desc = GER.3.desc
+
+    picture = GFX_report_event_fascist_gathering
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    timeout_days = 60
+    days = 14
+
+    option = {
+        name = GER.3.a
+        ai_chance = {
+            base = 200
+        }
+	}
+}
+
+
+country_event = {
+    id = GER.4
+    title = GER.4.t
+    desc = GER.4.desc
+
+    picture = GFX_report_event_fascist_gathering
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    timeout_days = 60
+    days = 14
+
+    option = {
+        name = GER.4.a
+        ai_chance = {
+            base = 200
+        }
+	}
+}

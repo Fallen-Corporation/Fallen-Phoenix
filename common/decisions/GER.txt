@@ -290,3 +290,52 @@ GER_communists = {
 		}
     }
 }
+
+parliament_gui_decision_category = {
+    GER_countdown_to_the_1932_federal_budget = {
+    activation = {
+        always = yes
+    }
+    available = {
+        always = no
+    }
+    cancel_trigger = {
+        always = no
+    }
+    icon = GFX_decision_CHL_mapuche_liberate_hawaii
+    is_good = yes
+    days_mission_timeout = 930
+    selectable_mission = no
+    complete_effect = {
+        country_event = GER.3
+    }
+    timeout_effect = {
+        country_event = GER.2
+    }
+}
+}
+
+GER_resolve_the_dispute = {
+	GER_a_meeting_in_nuremberg = {
+        allowed = {
+            tag = GER
+        }
+        visible = {
+            tag = GER
+        }
+        available = {
+            always = no
+        }
+        icon = GFX_decision_CHL_grant_full_rights_to_the_mapuche
+        priority = 10
+        fire_only_once = yes
+        cost = 75
+        fixed_random_seed = no
+        complete_effect = {
+            country_event = GER.4
+			hidden_effect = {
+				set_country_flag = a_meeting_in_nuremberg
+			}
+        }
+    }
+}

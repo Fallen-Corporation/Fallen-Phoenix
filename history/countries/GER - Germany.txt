@@ -251,6 +251,7 @@ add_ideas = {
 	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord
 	volunteer_only
 	export_focus
+        the_isolated_superpower
 }
 
 recruit_character = GER_otto_wels
