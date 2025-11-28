@@ -1,0 +1,30 @@
+﻿l_english:
+
+secret_khanat_events.1.t: "An Old Man Appears"
+secret_khanat_events.1.desc: "He appears to be a random person, who appeared out of nowhere and is suddenly asking for control of the government, he claims to be the reincarnation of god, and even claims that it is his destiny to rule the world and claim it all for Khanat."
+secret_khanat_events.1.a: "Imprison Him and Execute His Followers!"
+secret_khanat_events.1.b: "Perhaps we should listen to what he has to say.."
+
+BHL_no_return: "§RTHERE SHALL BE NO RETURN FROM THIS"
+
+secret_khanat_events.2.t: "He Truly was God.."
+secret_khanat_events.2.desc: "So it has come to this, the man has taken over all functions of government and has even proclaimed a new dynasty, we are finished sire. \n\nNo, it is not over yet, the people will still listen to us! He must be overthrown, he is a threat to world security! We must not let him beyond these walls! \n\nSire.. It is over."
+secret_khanat_events.2.a: "So be it."
+
+BLC_the_god_of_the_khanate_of_mankind: "The God of The Sultunate of Mankind"
+BLC_god: "God"
+
+BLC_the_party_of_god_and_his_sultunate_of_mankind: "The Party of God And His Sultunate of Mankind"
+BLC_the_party_of_god: "The Party of God"
+
+BLC_nukes:0 "§RNUKES!§!"
+BLC_it_is_time_for_freedom:0 "IT IS TIME FOR FREEDOM!"
+BLC_the_divine_will_of_the_worker:0 "THE DIVINE WILL OF THE WORKERS"
+BLC_amass_the_divine_will_of_god:0 "WE SHALL AMASS THE WILL OF GOD!"
+
+BLC_amass_the_divine_will_of_god:0 "THE DIVINE WILL OF GOD!"
+BLC_it_is_time_for_freedom:0 "FREEDOM, IT SHALL BE!"
+BLC_the_divine_will_of_the_workers:0 "THE WORKERS SHALL BE BLESSED"
+
+BLC_war_on_the_world: "WAR ON THE WORLD"
+blc_war_on_the_world: "§RTHERE IS NO COMING BACK§!"

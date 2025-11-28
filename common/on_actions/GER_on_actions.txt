@@ -2,7 +2,8 @@ on_actions = {
 	on_startup = {
 		effect = {
 			GER = {
-                                parliament_gui_initial = yes
+                parliament_gui_initial = yes
+				country_event = { id = GER.1 days = 16 random_days = 12 } # 
 			}
 		}
 	}

@@ -304,7 +304,7 @@ parliament_gui_decision_category = {
     }
     icon = GFX_decision_CHL_mapuche_liberate_hawaii
     is_good = yes
-    days_mission_timeout = 930
+    days_mission_timeout = 913
     selectable_mission = no
     complete_effect = {
         country_event = GER.3

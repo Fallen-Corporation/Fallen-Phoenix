@@ -63,6 +63,55 @@ ideas = {
 				drift_defence_factor = -0.25
 			}
 		}
+		GER_conflict_in_the_reichstag_2 = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                stability_factor = -0.08
+				political_power_factor = -0.05
+				political_advisor_cost_factor = 0.25
+				drift_defence_factor = -0.25
+			}
+		}
+		GER_conflict_in_the_reichstag_3 = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                stability_factor = -0.05
+				political_power_factor = -0.02
+				political_advisor_cost_factor = 0.1
+				drift_defence_factor = -0.25
+			}
+		}
+		GER_conflict_in_the_reichstag_4 = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                stability_factor = -0.02
+				political_advisor_cost_factor = 0.05
+				drift_defence_factor = -0.1
+			}
+		}
+		GER_conflict_in_the_reichstag_5 = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+				political_power_factor = 0.05
+				political_advisor_cost_factor = 0.05
+				drift_defence_factor = -0.1
+			}
+		}
+		GER_conflict_in_the_reichstag_6 = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+				stability_factor = 0.08
+				surrender_limit = 0.05
+				political_power_factor = 0.05
+				political_advisor_cost_factor = -0.1
+				drift_defence_factor = 0.08
+			}
+		}
 		GER_german_airforce = {
 			picture = PLACEHOLDER_idea_icon
 
@@ -76,5 +125,5 @@ ideas = {
 				air_fuel_consumption_factor = 0.3
 			}
 		}
-	}
+}
 }

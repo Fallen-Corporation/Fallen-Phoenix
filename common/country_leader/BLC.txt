@@ -1,0 +1,13 @@
+leader_traits = {
+	BLC_the_god_of_the_khanate_of_mankind = {
+		sprite = 1
+        random = no
+		stability_factor = 0.99
+        political_power_factor = 1
+        war_support_factor = 0.99
+        monthly_population = 3
+        research_speed_factor = 0.8
+        local_resources_factor = 1
+        surrender_limit = 1
+	}
+}

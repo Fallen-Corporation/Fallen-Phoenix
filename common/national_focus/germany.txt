@@ -16,368 +16,15 @@ focus_tree = {
 }
 
 focus = {
-        id = GER_power_to_wilheim
-        icon = GFX_
-        prerequisite = { focus = GER_pax_germanica }
-        x = -3
-        y = 1.5
-        cost = 10
-        relative_position_id = GER_pax_germanica
-
-        mutually_exclusive = { focus = GER_power_to_otto }
-        mutually_exclusive = { focus = GER_a_shaky_compromise }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-            hidden_effect = {
-                set_country_flag = power_to_wilheim
-            }
-        }
-}
-
-focus = {
-        id = GER_pax_germanica
-        icon = GFX_
-        x = 3
-        y = 0
-        cost = 10
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-            country_event = { id = GER.1 hours = 24 }
-        }
-}
-
-focus = {
-        id = GER_a_shaky_compromise
-        icon = GFX_
-        relative_position_id = GER_power_to_otto
-        x = -3
-        y = 0
-        cost = 10
-        prerequisite = { focus = GER_pax_germanica }
-
-        mutually_exclusive = { focus = GER_power_to_otto }
-        mutually_exclusive = { focus = GER_power_to_wilheim }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-            hidden_effect = {
-                set_country_flag = a_shaky_compromise
-            }
-        }
-}
-
-focus = {
-        id = GER_the_reichstag_agreement
-        icon = GFX_
-        relative_position_id = GER_a_shaky_compromise
-        x = 1.5
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_a_shaky_compromise}
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_fill_the_cracks
-        icon = GFX_
-        relative_position_id = GER_a_shaky_compromise
-        x = -1.5
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_a_shaky_compromise}
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_peace_in_our_time
-        icon = GFX_
-        relative_position_id = GER_the_reichstag_agreement
-        x = -1.5
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_the_reichstag_agreement }
-        prerequisite = { focus = GER_fill_the_cracks }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_the_compromise_successful
-        icon = GFX_
-        relative_position_id = GER_peace_in_our_time
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_peace_in_our_time }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_remember_versailles
-        icon = GFX_
-        relative_position_id = GER_power_to_wilheim
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_power_to_wilheim }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_support_of_the_military
-        icon = GFX_
-        relative_position_id = GER_power_to_wilheim
-        x = -2
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_power_to_wilheim }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_topple_otto
-        icon = GFX_
-        relative_position_id = GER_support_of_the_military
-        x = 1
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_remember_versailles }
-        prerequisite = { focus = GER_support_of_the_military }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_install_papen
-        icon = GFX_
-        relative_position_id = GER_topple_otto
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_topple_otto }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_ban_the_spd
-        icon = GFX_
-        relative_position_id = GER_topple_otto
-        x = 2
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_topple_otto }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_reign_in_the_reichstag
-        icon = GFX_
-        relative_position_id = GER_topple_otto
-        x = -2
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_topple_otto }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_the_kaiser_victorious
-        icon = GFX_
-        relative_position_id = GER_install_papen
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_reign_in_the_reichstag }
-        prerequisite = { focus = GER_install_papen }
-        prerequisite = { focus = GER_ban_the_spd }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-
-focus = {
-        id = GER_power_to_otto
-        icon = GFX_
-        prerequisite = { focus = GER_pax_germanica }
-        x = 3
-        y = 1.5
-        cost = 10
-        relative_position_id = GER_pax_germanica
-
-        mutually_exclusive = { focus = GER_power_to_the_kaiser }
-        mutually_exclusive = { focus = GER_a_shaky_compromise }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-            set_country_flag = power_to_otto
-        }
-}
-
-focus = {
-        id = GER_free_elections
-        icon = GFX_
-        relative_position_id = GER_power_to_otto
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_power_to_otto }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_support_of_the_people
-        icon = GFX_
-        relative_position_id = GER_power_to_otto
-        x = 2
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_power_to_otto }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_domination_of_the_spd
-        icon = GFX_
-        relative_position_id = GER_support_of_the_people
-        x = -1
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_support_of_the_people }
-        prerequisite = { focus = GER_free_elections }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_pass_the_reichstag_law
-        icon = GFX_
-        relative_position_id = GER_domination_of_the_spd
-        x = -2
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_domination_of_the_spd}
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_otto_as_leader
-        icon = GFX_
-        relative_position_id = GER_domination_of_the_spd
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_domination_of_the_spd }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_reign_in_the_kaiser
-        icon = GFX_
-        relative_position_id = GER_domination_of_the_spd
-        x = 2
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_domination_of_the_spd }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
-        id = GER_otto_victorious
-        icon = GFX_
-        relative_position_id = GER_reign_in_the_kaiser
-        x = -2
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_reign_in_the_kaiser }
-        prerequisite = { focus = GER_otto_as_leader }
-        prerequisite = { focus = GER_pass_the_reichstag_law }
-
-        completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
-        }
-}
-
-focus = {
         id = GER_assemble_the_16th_reichstag_session
         icon = GFX_
-        x = 3
-        y = 7
+        x = 10
+        y = 0
         cost = 10
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+
+            custom_effect_tooltip = reichstag_decisions_tt
         }
 }
 
@@ -600,7 +247,7 @@ focus = {
 }
 
 focus = {
-        id = GER_the_coming_storm
+        id = GER_solve_the_impending_crisis
         icon = GFX_
         relative_position_id = GER_assemble_the_16th_reichstag_session
         x = 8
@@ -615,13 +262,13 @@ focus = {
 }
 
 focus = {
-        id = GER_restart_the_hindenburg_line
+        id = GER_a_meeting_in_nuremberg
         icon = GFX_
-        relative_position_id = GER_the_coming_storm
+        relative_position_id = GER_solve_the_impending_crisis
         x = -2
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_the_coming_storm }
+        prerequisite = { focus = GER_solve_the_impending_crisis }
 
         completion_reward = {
             add_political_power = 75
@@ -630,13 +277,13 @@ focus = {
 }
 
 focus = {
-        id = GER_the_army_with_a_state
+        id = GER_plant_the_seeds_of_unity
         icon = GFX_
-        relative_position_id = GER_the_coming_storm
+        relative_position_id = GER_solve_the_impending_crisis
         x = 0
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_the_coming_storm }
+        prerequisite = { focus = GER_solve_the_impending_crisis }
 
         completion_reward = {
             add_political_power = 75
@@ -645,13 +292,13 @@ focus = {
 }
 
 focus = {
-        id = GER_heroes_of_our_time
+        id = GER_join_the_coalition
         icon = GFX_
-        relative_position_id = GER_the_army_with_a_state
+        relative_position_id = GER_plant_the_seeds_of_unity
         x = 0
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_the_army_with_a_state }
+        prerequisite = { focus = GER_plant_the_seeds_of_unity }
 
         completion_reward = {
             add_political_power = 75
@@ -660,13 +307,13 @@ focus = {
 }
 
 focus = {
-        id = GER_frederick_bismarck_wilheim
+        id = GER_a_rally_in_berlin
         icon = GFX_
-        relative_position_id = GER_the_army_with_a_state
+        relative_position_id = GER_plant_the_seeds_of_unity
         x = 2
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_the_army_with_a_state }
+        prerequisite = { focus = GER_plant_the_seeds_of_unity }
 
         completion_reward = {
             add_political_power = 75
@@ -675,13 +322,13 @@ focus = {
 }
 
 focus = {
-        id = GER_for_germany_for_kaiser
+        id = GER_pass_the_reichstag_law
         icon = GFX_
-        relative_position_id = GER_heroes_of_our_time
+        relative_position_id = GER_join_the_coalition
         x = -2
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_heroes_of_our_time }
+        prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
             add_political_power = 75
@@ -690,13 +337,13 @@ focus = {
 }
 
 focus = {
-        id = GER_people_to_arms
+        id = GER_mend_relations_with_the_spd
         icon = GFX_
-        relative_position_id = GER_heroes_of_our_time
+        relative_position_id = GER_join_the_coalition
         x = 0
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_heroes_of_our_time }
+        prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
             add_political_power = 75
@@ -705,13 +352,30 @@ focus = {
 }
 
 focus = {
-        id = GER_god_is_with_us
+        id = GER_sparks_of_unity
         icon = GFX_
-        relative_position_id = GER_heroes_of_our_time
+        relative_position_id = GER_join_the_coalition
         x = 2
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_heroes_of_our_time }
+        prerequisite = { focus = GER_join_the_coalition }
+
+        completion_reward = {
+            add_political_power = 75
+            add_stability = 0.12
+        }
+}
+
+focus = {
+        id = GER_national_unity_achieved
+        icon = GFX_
+        relative_position_id = GER_mend_relations_with_the_spd
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_mend_relations_with_the_spd }
+        prerequisite = { focus = GER_sparks_of_unity }
+        prerequisite = { focus = GER_pass_the_reichstag_law }
 
         completion_reward = {
             add_political_power = 75

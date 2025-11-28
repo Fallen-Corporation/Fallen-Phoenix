@@ -1,0 +1,40 @@
+ideas = {
+	# New and cool shit
+	country = {
+		BLC_amass_the_divine_will_of_god = {
+			picture = SPR_appropriate_church_riches
+
+			modifier = {
+                consumer_goods_factor = -0.25
+                production_speed_arms_factory_factor = 0.15
+                political_power_factor = 0.15
+                max_training = 0.2
+			}
+		}
+		BLC_the_divine_will_of_the_workers = {
+			picture = raj_rifle_factory_ishapore
+
+			modifier = {
+                consumer_goods_factor = -0.5
+                production_speed_arms_factory_factor = 0.35
+                production_lack_of_resource_penalty_factor = -0.75
+                production_speed_buildings_factor = 0.5
+                production_speed_industrial_complex_factor = 0.4
+			}
+		}
+		BLC_it_is_time_for_freedom = {
+			picture = RAJ_a_tiger_unchained
+            targeted_modifier = {
+                tag = AFG
+                attack_bonus_against = 0.8
+                defense_bonus_against = 0.8
+                breakthrough_bonus_against = 0.75
+}
+
+			modifier = {
+                defence = 3
+                offence = 3 
+			}
+		}
+    }
+}

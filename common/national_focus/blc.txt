@@ -1,0 +1,575 @@
+focus_tree = {
+    id = khanate_focus
+
+    country = {
+        factor = 0
+        modifier = {
+            add = 10
+            tag = BLC
+        }
+    }
+    continuous_focus_position = { x = -200 y = 10000 }
+
+    initial_show_position = {
+    x = 30
+    y = 0
+}
+
+focus = {
+        id = BLC_amass_the_divine_will_of_god
+        icon = GFX_
+        x = 10
+        y = 0
+        cost = 10
+
+        allow_branch = {
+            has_country_flag = the_will_of_god
+        }
+
+        completion_reward = {
+            add_ideas = BLC_amass_the_divine_will_of_god
+        }
+}
+focus = {
+        id = BLC_the_divine_will_of_the_workers
+        prerequisite = { focus = BLC_amass_the_divine_will_of_god }
+        icon = GFX_
+        x = 0
+        y = 1.5
+        cost = 10
+        relative_position_id = BLC_amass_the_divine_will_of_god
+
+        completion_reward = {
+            add_ideas = BLC_the_divine_will_of_the_workers
+        }
+}
+focus = {
+        id = BLC_it_is_time_for_freedom
+        icon = GFX_
+        prerequisite = { focus = BLC_amass_the_divine_will_of_god }
+        x = 2
+        y = 1.5
+        cost = 10
+        relative_position_id = BLC_amass_the_divine_will_of_god
+
+        completion_reward = {
+            add_ideas = BLC_it_is_time_for_freedom
+            declare_war_on = {
+            target = AFG
+            type = annex_everything
+}
+        }
+}
+
+focus = {
+        id = BLC_nukes
+        icon = GFX_
+        prerequisite = { focus = BLC_amass_the_divine_will_of_god }
+        x = -2
+        y = 1.5
+        cost = 10
+        relative_position_id = BLC_amass_the_divine_will_of_god
+        completion_reward = {
+            add_nuclear_bombs = 750
+        }
+}
+
+focus = {
+        id = BLC_war_on_the_world
+        icon = GFX_
+        prerequisite = { focus = BLC_the_divine_will_of_the_workers }
+        prerequisite = { focus = BLC_nukes }
+        prerequisite = { focus = BLC_it_is_time_for_freedom }
+        x = 0
+        y = 1.5
+        cost = 10
+        relative_position_id = BLC_the_divine_will_of_the_workers
+        completion_reward = {
+        custom_effect_tooltip = blc_war_on_the_world
+        hidden_effect = {
+            declare_war_on = {
+            target = KAJ
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CHL
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = PAR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = WAC
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = FSP
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = RSP
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CSP
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BNG
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CPS
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CIR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = INR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SAP
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = COL
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SEF
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = KRL
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = MIT
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = WGA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = OST
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SGA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = NGL
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = ANA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = RTU
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = DPA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = JAK
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = KAP
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SWZ
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SAR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = LST
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = KRD
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = IRK
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = ALA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = UZN
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = KIV
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TRK
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BSM
+            type = annex_everything
+            }
+            declare_war_on = {
+            target = BKE
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = KRP
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BUK
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SCO
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = GHA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = NGA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CAR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = COG
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SOM
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = ERI
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = NM1
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = NM2
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = NM3
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BT1
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BT2
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BT3
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = EA1
+            type = annex_everything
+            }
+            declare_war_on = {
+            target = EA2
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = EA3
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = EA4
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = EA5
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = EA6
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = EA7
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = EA8
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = MA1
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = MA2
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = MA3
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = MA4
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG1
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG2
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG3
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG4
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG5
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG6
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG7
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG8
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CG9
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TZN
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TG1
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TG2
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TG3
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TG4
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TG5
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TG6
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TG7
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = RWA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BRD
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = KEN
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = UGA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = ORO
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SUD
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CMR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CA1
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CA2
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = OBR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = OFR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BRT
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = FWA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CFR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = YUG
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CZE
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SLO
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = TUN
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = WST
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = ALB
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = FNG
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = CHA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = WNA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = NUS
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = AMR
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = NEG
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = USF
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = DES
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = LEV
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = USA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = KSP
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = FRA
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = RUS
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = MAN
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = SIK
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = MON
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = ENG
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = BEL
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = HOL
+            type = annex_everything
+    }
+            declare_war_on = {
+            target = GER
+            type = annex_everything
+    }
+        }
+        }
+}
+
+
+}
