@@ -1,19 +1,64 @@
 parliament_gui_initial = {
 
+	set_variable = {
+		var = KPD #Kommunistische Partei Deutschlands
+		value = 14
+	}
+	set_variable = {
+		var = KPO #Unabhängige Sozialdemokraten
+		value = 5
+	}
+	set_variable = {
+		var = SPD #Sozialdemokraten
+		value = 182
+	}
+	set_variable = {
+		var = SAPD #Fortschrittliche Volkspartei
+		value = 15
+	}
+	set_variable = {
+		var = NLP #Nationalliberale 
+		value = 66
+	}
+	set_variable = {
+		var = DkP #Regional Parties
+		value = 51
+	}
+	set_variable = {
+		var = FVP #National Minorities
+		value = 81
+	}  
+	set_variable = {
+		var = DZP #Non-affiliated
+		value = 56
+	}
+	set_variable = {
+		var = DRP #Zentrum
+		value = 12
+	}
+	set_variable = {
+		var = DVP #Deutsche Reichspartei
+		value = 18
+	}
+	set_variable = {
+		var = CSP #Deutschkonservative
+		value = 7
+	}
+
 	# parliament_seat_array stores the list of seat numbers for each party
-	add_to_array = { parliament_seat_array = 14 } # KPD = note from qwes, finalized
-	add_to_array = { parliament_seat_array = 5 } # KPO = note from qwes, finalized
-	add_to_array = { parliament_seat_array = 182 } # SPD = note from qwes, finalized 
-	add_to_array = { parliament_seat_array = 19 } # SAPD = note from qwes, finalized
+	add_to_array = { parliament_seat_array = KPD } # KPD = note from qwes, finalized
+	add_to_array = { parliament_seat_array = KPO } # KPO = note from qwes, finalized
+	add_to_array = { parliament_seat_array = SPD } # SPD = note from qwes, finalized 
+	add_to_array = { parliament_seat_array = SAPD } # SAPD = note from qwes, finalized
 
-	add_to_array = { parliament_seat_array = 66 } # NLP  = note from qwes, finalized
-	add_to_array = { parliament_seat_array = 51 } # DkP  = note from qwes, finalized
-	add_to_array = { parliament_seat_array = 81 } # FVP = note from qwes, finalized
-	add_to_array = { parliament_seat_array = 56 } # DZP = note from qwes, finalized
+	add_to_array = { parliament_seat_array = NLP } # NLP  = note from qwes, finalized
+	add_to_array = { parliament_seat_array = DkP } # DkP  = note from qwes, finalized
+	add_to_array = { parliament_seat_array = FVP } # FVP = note from qwes, finalized
+	add_to_array = { parliament_seat_array = DZP } # DZP = note from qwes, finalized
 
-	add_to_array = { parliament_seat_array = 12 } # DRP = note from qwes, finalized
-	add_to_array = { parliament_seat_array = 18 } # DVP = note from qwes, finalized
-	add_to_array = { parliament_seat_array = 7 } # CSP = note from qwes, finalized
+	add_to_array = { parliament_seat_array = DRP } # DRP = note from qwes, finalized
+	add_to_array = { parliament_seat_array = DVP } # DVP = note from qwes, finalized
+	add_to_array = { parliament_seat_array = CSP } # CSP = note from qwes, finalized
 
 	# parliament_member_array stores the list of parties
 	# This basically assigns an id for each party, so Party A = 1, Party B = 2, etc. (must start from 1 and is in order)
@@ -29,11 +74,62 @@ parliament_gui_initial = {
 	add_to_array = { parliament_member_array = 10 }
 	add_to_array = { parliament_member_array = 11 }
 
+	GER_recalculate_faction_seats = yes
+
 	# Set up the positions of the dots for the semicircle parliament
 	parliament_gui_positions = yes
 
 	# Modify what shows up in the gui
 	reload_parliament_gui = yes
+}
+
+GER_recalculate_faction_seats = {
+	set_variable = {
+		var = GER_left_faction
+		value = KPD
+	}
+	add_to_variable = {
+		var = GER_left_faction
+		value = KPO
+	}
+	add_to_variable = {
+		var = GER_left_faction
+		value = SPD
+	}
+	add_to_variable = {
+		var = GER_left_faction
+		value = SAPD
+	}
+
+	set_variable = {
+		var = GER_center_faction
+		value = NLP
+	}
+	add_to_variable = {
+		var = GER_center_faction
+		value = DkP
+	}
+	add_to_variable = {
+		var = GER_center_faction
+		value = FVP
+	}
+	add_to_variable = {
+		var = GER_center_faction
+		value = DZP
+	}
+
+	set_variable = {
+		var = GER_right_faction
+		value = DRP
+	}
+	add_to_variable = {
+		var = GER_right_faction
+		value = DVP
+	}
+	add_to_variable = {
+		var = GER_right_faction
+		value = CSP
+	}
 }
 
 # The following scripted effect does the main job of generating the gui, by adding the seats for each party in a grid.

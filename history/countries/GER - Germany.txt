@@ -1,9 +1,6 @@
 capital = 64
 
 set_variable = { parliament_seats = 511 }
-set_variable = { parliament_centre_seats = 254 }
-set_variable = { parliament_left_seats = 220 }
-set_variable = { parliament_right_seats = 37 }
 
 if = {
 	limit = { has_dlc = "By Blood Alone" }

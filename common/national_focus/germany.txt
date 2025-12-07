@@ -16,14 +16,845 @@ focus_tree = {
 }
 
 focus = {
-        id = GER_assemble_the_16th_reichstag_session
+        id = GER_weltpolitik
         icon = GFX_
-        x = 10
+        x = 0
         y = 0
         cost = 10
 
         completion_reward = {
+        }
+}
 
+focus = {
+        id = GER_passing_the_federal_budget_of_1932
+        icon = GFX_
+        relative_position_id = GER_weltpolitik
+        x = -5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_weltpolitik }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_restart_the_prussian_academy_of_sciences
+        icon = GFX_
+        relative_position_id = GER_passing_the_federal_budget_of_1932
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_passing_the_federal_budget_of_1932 }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_propose_the_free_road_bill
+        icon = GFX_
+        relative_position_id = GER_passing_the_federal_budget_of_1932
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_passing_the_federal_budget_of_1932 }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_rewrite_the_tax_code
+        icon = GFX_
+        relative_position_id = GER_propose_the_free_road_bill
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_propose_the_free_road_bill }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_religious_crisis
+        icon = GFX_
+        relative_position_id = GER_restart_the_prussian_academy_of_sciences
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_restart_the_prussian_academy_of_sciences }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_introduce_the_gesetzestext
+        icon = GFX_
+        relative_position_id = GER_rewrite_the_tax_code
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_rewrite_the_tax_code }
+        prerequisite = { focus = GER_the_religious_crisis }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_austrian_issue
+        icon = GFX_
+        relative_position_id = GER_weltpolitik
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_weltpolitik }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_negotiate_with_the_twin_governments
+        icon = GFX_
+        relative_position_id = GER_the_austrian_issue
+        x = -1.5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_austrian_issue }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_pressure_czechia
+        icon = GFX_
+        relative_position_id = GER_the_austrian_issue
+        x = 1.5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_austrian_issue }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_on_a_fine_monday_morning
+        icon = GFX_
+        relative_position_id = GER_pressure_czechia
+        x = -1.5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_pressure_czechia }
+        prerequisite = { focus = GER_negotiate_with_the_twin_governments }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_mittelafrika_schism
+        icon = GFX_
+        relative_position_id = GER_weltpolitik
+        x = 4
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_weltpolitik }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_entrust_scheidemann
+        icon = GFX_
+        relative_position_id = GER_the_mittelafrika_schism
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_mittelafrika_schism }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_compensation_to_ostafrika
+        icon = GFX_
+        relative_position_id = GER_entrust_scheidemann
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_entrust_scheidemann }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_finalize_the_treaty_of_yaounde
+        icon = GFX_
+        relative_position_id = GER_compensation_to_ostafrika
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_compensation_to_ostafrika }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_coming_storm
+        icon = GFX_
+        relative_position_id = GER_on_a_fine_monday_morning
+        x = 0
+        y = 3
+        cost = 10
+        prerequisite = { focus = GER_on_a_fine_monday_morning }
+        prerequisite = { focus = GER_introduce_the_gesetzestext }
+        prerequisite = { focus = GER_finalize_the_treaty_of_yaounde }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_order_112
+        icon = GFX_
+        relative_position_id = GER_the_coming_storm
+        x = 22
+        y = 2
+        cost = 10
+        prerequisite = { focus = GER_the_coming_storm }
+
+        completion_reward = {
+          country_event = GER.6
+        }
+}
+
+focus = {
+        id = GER_war_plan_west
+        icon = GFX_
+        relative_position_id = GER_order_112
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_order_112 }
+
+
+        available = {
+                OR = {
+			NOT = { has_completed_focus = GER_war_plan_east }
+			has_completed_focus = GER_completion_of_war_plan_east
+		}
+        }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_finalization_of_the_monopolies
+        icon = GFX_
+        relative_position_id = GER_war_plan_west
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_war_plan_west }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_startup_the_ig_farben_buna_rubber_plants
+        icon = GFX_
+        relative_position_id = GER_finalization_of_the_monopolies
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_finalization_of_the_monopolies }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_breakup_of_the_auto_union
+        icon = GFX_
+        relative_position_id = GER_finalization_of_the_monopolies
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_finalization_of_the_monopolies }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_resource_war
+        icon = GFX_
+        relative_position_id = GER_breakup_of_the_auto_union
+        x = -1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_breakup_of_the_auto_union focus = GER_startup_the_ig_farben_buna_rubber_plants }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_completion_of_war_plan_west
+        icon = GFX_
+        relative_position_id = GER_the_german_maginot
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_german_maginot focus = GER_the_call_for_the_people focus = GER_the_resource_war }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_introduce_the_hindenburg_line
+        icon = GFX_
+        relative_position_id = GER_war_plan_west
+        x = -4
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_war_plan_west }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_integration_of_alsace_lorraine
+        icon = GFX_
+        relative_position_id = GER_introduce_the_hindenburg_line
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_introduce_the_hindenburg_line }
+        prerequisite = { focus = GER_finalization_of_the_monopolies focus = GER_mandatory_conscription }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_german_maginot
+        icon = GFX_
+        relative_position_id = GER_integration_of_alsace_lorraine
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_integration_of_alsace_lorraine }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_mandatory_conscription
+        icon = GFX_
+        relative_position_id = GER_war_plan_west
+        x = -8
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_war_plan_west }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_formation_of_the_72nd_division
+        icon = GFX_
+        relative_position_id = GER_mandatory_conscription
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_mandatory_conscription }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_introduction_of_the_civil_milita
+        icon = GFX_
+        relative_position_id = GER_mandatory_conscription
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_mandatory_conscription }
+
+        available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_call_for_the_people
+        icon = GFX_
+        relative_position_id = GER_formation_of_the_72nd_division
+        x = 1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_formation_of_the_72nd_division focus = GER_introduction_of_the_civil_milita }
+
+         available = {
+		NOT = { has_completed_focus = GER_completion_of_war_plan_west }
+	}
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_war_plan_east
+        icon = GFX_
+        relative_position_id = GER_order_112
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_order_112 }
+
+        available = {
+                OR = {
+			NOT = { has_completed_focus = GER_war_plan_west }
+			has_completed_focus = GER_completion_of_war_plan_west
+		}
+        }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_fortifications_on_the_dnieper
+        icon = GFX_
+        relative_position_id = GER_war_plan_east
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_war_plan_east }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_negotiate_with_vasyl
+        icon = GFX_
+        relative_position_id = GER_fortifications_on_the_dnieper
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_fortifications_on_the_dnieper }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_forceful_conscription_in_ukraine
+        icon = GFX_
+        relative_position_id = GER_fortifications_on_the_dnieper
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_fortifications_on_the_dnieper }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_tear_the_treaty_of_minsk
+        icon = GFX_
+        relative_position_id = GER_negotiate_with_vasyl
+        x = -1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_negotiate_with_vasyl focus = GER_forceful_conscription_in_ukraine }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_raise_the_vilnius_militia
+        icon = GFX_
+        relative_position_id = GER_war_plan_east
+        x = 4
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_war_plan_east }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_project_ostwall
+        icon = GFX_
+        relative_position_id = GER_raise_the_vilnius_militia
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_raise_the_vilnius_militia }
+        prerequisite = { focus = GER_fortifications_on_the_dnieper focus = GER_deal_with_the_railway_companies }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_bulwark_of_the_east
+        icon = GFX_
+        relative_position_id = GER_project_ostwall
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_project_ostwall }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_deal_with_the_railway_companies
+        icon = GFX_
+        relative_position_id = GER_war_plan_east
+        x = 8
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_war_plan_east }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_cooperation_with_the_deutsche_reichsbahn
+        icon = GFX_
+        relative_position_id = GER_deal_with_the_railway_companies
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_deal_with_the_railway_companies }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_supply_nodes_in_warsaw
+        icon = GFX_
+        relative_position_id = GER_deal_with_the_railway_companies
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_deal_with_the_railway_companies }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_logistics_war
+        icon = GFX_
+        relative_position_id = GER_supply_nodes_in_warsaw
+        x = 1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_supply_nodes_in_warsaw focus = GER_cooperation_with_the_deutsche_reichsbahn }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_completion_of_war_plan_east
+        icon = GFX_
+        relative_position_id = GER_bulwark_of_the_east
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_bulwark_of_the_east focus = GER_tear_the_treaty_of_minsk focus = GER_the_logistics_war }
+
+        completion_reward = {
+        }
+}
+
+
+focus = {
+        id = GER_the_stahlpakt
+        icon = GFX_
+        relative_position_id = GER_the_coming_storm
+        x = -22
+        y = 2
+        cost = 10
+        prerequisite = { focus = GER_the_coming_storm }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_looking_inwards
+        icon = GFX_
+        relative_position_id = GER_the_stahlpakt
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_stahlpakt }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_expansion_of_the_civil_rights_act
+        icon = GFX_
+        relative_position_id = GER_looking_inwards
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_looking_inwards }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_matter_of_brotfrieden
+        icon = GFX_
+        relative_position_id = GER_looking_inwards
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_looking_inwards }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_equality_above_all
+        icon = GFX_
+        relative_position_id = GER_the_matter_of_brotfrieden
+        x = -1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_matter_of_brotfrieden }
+        prerequisite = { focus = GER_expansion_of_the_civil_rights_act }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_amsterdam_berlin_railway
+        icon = GFX_
+        relative_position_id = GER_equality_above_all
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_equality_above_all }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_call_for_action
+        icon = GFX_
+        relative_position_id = GER_equality_above_all
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_equality_above_all }
+
+        completion_reward = {
+        }
+}
+
+
+focus = {
+        id = GER_looking_outwards
+        icon = GFX_
+        relative_position_id = GER_the_stahlpakt
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_stahlpakt }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_intervention_in_america
+        icon = GFX_
+        relative_position_id = GER_looking_outwards
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_looking_outwards }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_recontinuation_of_the_naval_arms_race
+        icon = GFX_
+        relative_position_id = GER_looking_outwards
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_looking_outwards }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_intervention_in_spain
+        icon = GFX_
+        relative_position_id = GER_looking_outwards
+        x = 4
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_looking_outwards }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_spanish_cause
+        icon = GFX_
+        relative_position_id = GER_intervention_in_spain
+        x = -1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_intervention_in_spain }
+        prerequisite = { focus = GER_intervention_in_america focus = GER_recontinuation_of_the_naval_arms_race }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_american_cause
+        icon = GFX_
+        relative_position_id = GER_intervention_in_america
+        x = 1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_intervention_in_america }
+        prerequisite = { focus = GER_intervention_in_spain focus = GER_recontinuation_of_the_naval_arms_race }
+
+        completion_reward = {
+        }
+}
+
+
+focus = {
+        id = GER_the_stahlpakt_protected
+        icon = GFX_
+        relative_position_id = GER_the_american_cause
+        x = 1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_american_cause }
+        prerequisite = { focus = GER_the_spanish_cause }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_unity_amongst_death
+        icon = GFX_
+        relative_position_id = GER_the_amsterdam_berlin_railway
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_stahlpakt_protected }
+        prerequisite = { focus = GER_the_amsterdam_berlin_railway focus = GER_the_call_for_action }
+
+        completion_reward = {
+        }
+}
+
+
+
+focus = {
+        id = GER_assemble_the_16th_reichstag_session
+        icon = GFX_
+        relative_position_id = GER_the_coming_storm
+        x = 0
+        y = 2
+        cost = 10
+        prerequisite = { focus = GER_the_coming_storm }
+
+        completion_reward = {
             custom_effect_tooltip = reichstag_decisions_tt
         }
 }
