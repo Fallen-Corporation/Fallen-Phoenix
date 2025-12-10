@@ -4,7 +4,7 @@ GER_communists = {
     }
     priority = 15
     icon = GFX_decision_category_SOV_permanent_revolution
-	picture = decision_cat_picture_purge_of_the_communists
+	picture = GFX_decision_category_GER_purge_of_the_communists
     highlight_states = {
         highlight_states_trigger = {
             is_owned_by = ROOTs
@@ -28,6 +28,34 @@ GER_resolve_the_dispute = {
     }
     priority = 20
     icon = GFX_decision_category_hol_gateway_to_europe
+    visible_when_empty = yes
+}
+
+GER_order_112_cat = {
+    visible = {
+        has_completed_focus = GER_order_112
+    }
+    priority = 20
+    icon = GFX_decision_category_hol_gateway_to_europe
+    visible_when_empty = yes
+}
+
+GER_south_african_civil_war_cat = {
+    visible = {
+        always = yes
+    }
+    priority = 20
+    picture = GFX_decision_category_GER_south_african_intervention
+    icon = GFX_decision_category_power_struggleategory_hol_gateway_to_europe
+    visible_when_empty = yes
+}
+
+GER_war_plan_west = {
+    visible = {
+        has_completed_focus = GER_war_plan_west
+    }
+    priority = 20
+    icon = GFX_decision_category_generic_propaganda
     visible_when_empty = yes
 }
 

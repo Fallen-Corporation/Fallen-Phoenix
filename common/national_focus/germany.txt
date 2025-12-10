@@ -69,10 +69,10 @@ focus = {
         id = GER_rewrite_the_tax_code
         icon = GFX_
         relative_position_id = GER_propose_the_free_road_bill
-        x = 0
+        x = -2
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_propose_the_free_road_bill }
+        prerequisite = { focus = GER_restart_the_prussian_academy_of_sciences focus = GER_propose_the_free_road_bill }
 
         completion_reward = {
         }
@@ -82,7 +82,7 @@ focus = {
         id = GER_the_religious_crisis
         icon = GFX_
         relative_position_id = GER_restart_the_prussian_academy_of_sciences
-        x = 0
+        x = -2
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_restart_the_prussian_academy_of_sciences }
@@ -92,14 +92,28 @@ focus = {
 }
 
 focus = {
+        id = GER_expand_the_social_security_act
+        icon = GFX_
+        relative_position_id = GER_propose_the_free_road_bill
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_propose_the_free_road_bill }
+
+        completion_reward = {
+        }
+}
+
+focus = {
         id = GER_introduce_the_gesetzestext
         icon = GFX_
         relative_position_id = GER_rewrite_the_tax_code
-        x = -2
+        x = 0
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_rewrite_the_tax_code }
         prerequisite = { focus = GER_the_religious_crisis }
+        prerequisite = { focus = GER_expand_the_social_security_act }
 
         completion_reward = {
         }
@@ -109,7 +123,7 @@ focus = {
         id = GER_the_austrian_issue
         icon = GFX_
         relative_position_id = GER_weltpolitik
-        x = 0
+        x = 5
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_weltpolitik }
@@ -159,58 +173,6 @@ focus = {
 }
 
 focus = {
-        id = GER_the_mittelafrika_schism
-        icon = GFX_
-        relative_position_id = GER_weltpolitik
-        x = 4
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_weltpolitik }
-
-        completion_reward = {
-        }
-}
-
-focus = {
-        id = GER_entrust_scheidemann
-        icon = GFX_
-        relative_position_id = GER_the_mittelafrika_schism
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_the_mittelafrika_schism }
-
-        completion_reward = {
-        }
-}
-
-focus = {
-        id = GER_compensation_to_ostafrika
-        icon = GFX_
-        relative_position_id = GER_entrust_scheidemann
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_entrust_scheidemann }
-
-        completion_reward = {
-        }
-}
-
-focus = {
-        id = GER_finalize_the_treaty_of_yaounde
-        icon = GFX_
-        relative_position_id = GER_compensation_to_ostafrika
-        x = 0
-        y = 1.5
-        cost = 10
-        prerequisite = { focus = GER_compensation_to_ostafrika }
-
-        completion_reward = {
-        }
-}
-
-focus = {
         id = GER_the_coming_storm
         icon = GFX_
         relative_position_id = GER_on_a_fine_monday_morning
@@ -235,7 +197,9 @@ focus = {
         prerequisite = { focus = GER_the_coming_storm }
 
         completion_reward = {
-          country_event = GER.6
+                country_event = GER.6
+                set_variable = { war_plan_west_points = 0 }
+                set_variable = { war_plan_east_points = 0 }
         }
 }
 
@@ -874,7 +838,7 @@ focus = {
             }
             custom_effect_tooltip = gustav_noske_tt
             custom_effect_tooltip = communist_decisions_tt
-
+            set_variable = { communist_cells_smoked_out = 0 }
         }
 }
 

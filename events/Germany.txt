@@ -126,3 +126,85 @@ country_event = {
         }
 	}
 }
+
+country_event = {
+    id = GER.7
+    title = GER.7.t
+    desc = GER.7.desc
+
+    picture = GFX_report_event_fascist_gathering
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    timeout_days = 60
+    days = 14
+
+    option = {
+        name = GER.7.a
+        ai_chance = {
+            base = 200
+        }
+        complete_national_focus = GER_war_plan_west
+	}
+}
+
+country_event = {
+    id = GER.8
+    title = GER.8.t
+    desc = GER.8.desc
+
+    picture = GFX_report_event_fascist_gathering
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    timeout_days = 60
+    days = 14
+
+    option = {
+        name = GER.8.a
+        ai_chance = {
+            base = 200
+        }
+	}
+}
+
+country_event = {
+    id = GER.9
+    title = GER.9.t
+    desc = GER.9.desc
+
+    picture = GFX_report_event_fascist_gathering
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    timeout_days = 60
+    days = 14
+
+    option = {
+        name = GER.9.a
+        ai_chance = {
+            base = 200
+        }
+	}
+}
+
+country_event = {
+    id = GER.10
+    title = GER.10.t
+    desc = GER.10.desc
+
+    picture = GFX_report_event_fascist_gathering
+
+    fire_only_once = yes
+    is_triggered_only = yes
+    timeout_days = 60
+    days = 14
+
+    option = {
+        name = GER.10.a
+        ai_chance = {
+            base = 200
+        }
+        complete_national_focus = GER_war_plan_east
+	}
+}
