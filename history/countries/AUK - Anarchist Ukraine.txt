@@ -39,11 +39,10 @@ set_technology = {
 	synth_oil_experiments = 1
 	fuel_silos = 1
 
-	# Doctrine
-	superior_firepower = 1
-	trade_interdiction = 1
-	force_rotation = 1
 }
+set_grand_doctrine = superior_firepower
+set_grand_doctrine = new_convoy_raiding
+set_grand_doctrine = new_operational_integrity
 
 add_ideas = {
 	german_customs_union_member

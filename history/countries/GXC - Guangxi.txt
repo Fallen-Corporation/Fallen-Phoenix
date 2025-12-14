@@ -9,9 +9,8 @@ set_war_support = 0.4
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
-	mass_assault = 1
 }
-
+set_grand_doctrine = mass_assault
 add_ideas = {
 	east_asia_trade_membership
 }

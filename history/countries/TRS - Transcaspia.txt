@@ -13,7 +13,7 @@ set_technology = {
 	superior_firepower = 1
 	basic_train = 1
 }
-
+set_grand_doctrine = superior_firepower
 set_research_slots = 3
 
 #set_technology = {

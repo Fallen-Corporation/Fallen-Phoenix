@@ -18,15 +18,15 @@ set_technology = {
 	gw_artillery = 1
 	interwar_artillery = 1
 	basic_train = 1
-	superior_firepower = 1
-	trade_interdiction = 1
-	force_rotation = 1
 	synth_oil_experiments = 1
 	fuel_silos = 1
 	fuel_refining = 1
 	electronic_mechanical_engineering = 1
 	radio = 1
 }
+set_grand_doctrine = new_convoy_raiding
+set_grand_doctrine = superior_firepower
+set_grand_doctrine = new_operational_integrity
 set_convoys = 25
 add_ideas = {
 	new_york_agreement_member
