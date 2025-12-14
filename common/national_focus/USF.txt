@@ -108,7 +108,7 @@
 	focus = {
 		id = USF_Everything_For_The_army
 		icon = GFX_
-		x = 3
+		x = 5
 		y = 1
 		
 		available = {
@@ -138,7 +138,7 @@
 	focus = {
 		id = USF_Traitors_Must_Perish
 		icon = GFX_USF_No_Traitors
-		x = 1
+		x = 2
 		y = 1
 		
 		available = {
@@ -168,7 +168,37 @@
 	focus = {
 		id = USF_Better_Dead_Than_Red
 		icon = GFX_USF_Better_Dead_Than_Red
-		x = -1
+		x = 0
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Everything_For_The_army}
+		relative_position_id = USF_Everything_For_The_army
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USF_Incoporate_National_Gaurd
+		icon = GFX_USF_Integrate_National_Gaurd
+		x = -2
 		y = 1
 		
 		available = {
@@ -196,10 +226,42 @@
 		}
 	}
 
+
+	focus = {
+		id = USF_Internal_Conflicts
+		x = 0
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Americas_Only_Saviours}
+		relative_position_id = USF_Americas_Only_Saviours
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4.5
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+
+
 	focus = {
 		id = USF_The_American_Triumvirate
 		icon = GFX_USF_American_Triumvirate
-		x = -3
+		x = -4
 		y = 1
 		
 		available = {

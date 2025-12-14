@@ -2,6 +2,25 @@ ideas = {
 
 	country = {
 
+		USF_Militia_Army = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+			}
+			
+			removal_cost = -1
+
+			modifier = {
+				army_defence_factor = -0.2
+				army_org_factor = -0.1
+				army_speed_factor = 0.03
+				army_attack_factor = 0.07
+			}
+		}
+
 		USF_Mormon_resistance = {
 
 			picture = USF_Mormon_Resistance

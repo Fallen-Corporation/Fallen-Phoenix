@@ -108,7 +108,7 @@ country_event = { # Rebels Rise
 	is_triggered_only = yes
 	
 	option = {
-		name = "The Fire Rises."	
+		name = "The Fire Shall Rise"	
 		hidden_effect = {
 			set_party_name = {
 				ideology = national_communism
@@ -150,7 +150,7 @@ country_event = { # Rebels Rise
 	}
 }
 
-country_event = { # Rebels Rise
+country_event = {
 	id = USF_Collapse.4
 	title = "Who To Side With?"
 	desc = USF_Collapse.4.d

@@ -1,6 +1,6 @@
 ﻿l_english:
  ### Ideas
-
+ USF_Militia_Army: "Militia-Based Army"
 
  ### Political Parties
  USF_authoritarian_democracy_party: "American Legion - M"
@@ -37,6 +37,8 @@
  USF_Traitors_Must_Perish: "Traitors Must Perish"
  USF_The_American_Triumvirate: "The American Triumvirate"
  USF_The_Mormon_war: "The Mormon War"
+ USF_Internal_Conflicts: "Focus On Internal Conflicts"
+ USF_Incoporate_National_Gaurd: "Incorporate The National Gaurd"
 
  ### Decisions
  USF_mormon_resistance_category: "Mormon Resistance"

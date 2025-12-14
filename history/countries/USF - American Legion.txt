@@ -76,6 +76,7 @@ if = {
 
 add_ideas = {
 	USF_Mormon_resistance
+	USF_Militia_Army
 }
 
 if = {
