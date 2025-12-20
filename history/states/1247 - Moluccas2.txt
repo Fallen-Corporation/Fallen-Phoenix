@@ -1,0 +1,25 @@
+
+state={
+	id=1247
+	name="STATE_1247"
+	manpower = 100
+	
+	state_category = pastoral
+
+	history={
+		owner = INS
+		add_core_of = PNG
+		buildings = {
+			infrastructure = 2
+			1574 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		1574 10409 
+	}
+
+	local_supplies=0.0 
+}
