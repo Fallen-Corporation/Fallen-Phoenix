@@ -25,22 +25,83 @@ scripted_gui = {
 		}
 		triggers = {
 			ENG_the_workers_liberation_force_button_click_enabled = {
-				command_power > 39.9
+				command_power > 29.9
 				NOT = { has_country_flag = ENG_the_workers_liberation_force_reduced }
 			}
 		}
 		effects = {
 			ENG_the_workers_liberation_force_button_click = {
-				add_command_power = -40
-				reduce_focus_completion_cost = {
-					focus = { 
-						ENG_the_grand_union_army
-						ENG_standardize_equipment_production
-						ENG_train_the_new_officer_corps
+				add_command_power = -30
+				hidden_effect = {
+					reduce_focus_completion_cost = {
+						focus = { 
+							ENG_the_grand_union_army
+							ENG_standardize_equipment_production
+							ENG_train_the_new_officer_corps
+							ENG_aggressive_assault_doctrine 
+							ENG_hammer_of_the_proletariat
+							ENG_mass_combat_schools
+							ENG_victory_through_sacrifice
+							ENG_smash_the_bourgeois_lines
+							ENG_expand_shock_battalions
+							ENG_proletarian_bayonet_tactics
+							ENG_storming_doctrine
+							ENG_red_banner_forever_forward
+							ENG_combined_arms_suprise
+							ENG_mechanize_the_revolution
+							ENG_carden_lloyd_carriers
+							ENG_strike_coordinators_network 
+							ENG_doctrine_of_unpredictability
+							ENG_red_lightning_doctrine
+							ENG_workers_in_the_sky
+							ENG_crush_reaction_with_steel
+							ENG_revolutionary_blitz
+							ENG_red_tank_factories
+							ENG_defensive_tactics
+							ENG_home_guard_revival
+							ENG_we_shall_not_be_moved
+							ENG_tunnel_warfare_experiments
+							ENG_build_the_red_wall
+							ENG_island_fortress_doctrine
+							ENG_dig_trenches_not_graves
+							ENG_every_street_a_bastion
+							ENG_redcoats_reforged
+							ENG_for_the_global_revolution
+							ENG_the_revolutionary_airforce
+							ENG_manchester_union_airforce_academy
+							ENG_leyland_design_bureau
+							ENG_build_new_airports
+							ENG_the_cutting_edge_of_socialist_science
+							ENG_home_made_army_planes
+							ENG_red_rawring_fighters
+							ENG_tactical_revolution
+							ENG_flying_socialist_bastion
+							ENG_expand_plane_production_lines
+							ENG_radar_technology
+							ENG_advanced_air_tech_research
+							ENG_our_american_connections
+							ENG_revolution_without_borders
+							ENG_the_union_navy
+							ENG_reinforce_the_naval_republican_academy
+							ENG_new_naval_base_construction
+							ENG_fortify_the_shores
+							ENG_expand_repair_yards
+							ENG_invite_foreign_socialist_advisors
+							ENG_old_habits_die_hard
+							ENG_enlarged_naval_research_facilities
+							ENG_high_seas_fleet
+							ENG_coastal_guards
+							ENG_PNS_hood_our_pride
+							ENG_new_minelayers
+							ENG_rapid_firing_destroyers
+							ENG_red_torpedos_everywhere
+							ENG_mystery_box_underwater_edition
+							ENG_the_never_sunken_fleet
+						}
+						cost = 21
 					}
-					cost = 21
 				}
-				#reduce time of military foci by 21 days
+				custom_effect_tooltip = ENG_the_workers_liberation_force_reduced
 				set_country_flag = ENG_the_workers_liberation_force_reduced
 			}
 		}

@@ -363,8 +363,8 @@ focus_tree = {
 		id = ENG_the_workers_liberation_force
 		icon = GFX_goal_GEN_education
 		#relative_position_id = 
-		x = 20
-		y = 8
+		x = 10
+		y = 7
 		#prerequisite = { focus =  }
 		
 		cost = @ENG_focus_cost_army
@@ -2121,12 +2121,12 @@ focus_tree = {
 		relative_position_id = ENG_red_banner_forever_forward
 		x = 0
 		y = 2
-		prerequisite = { 
+		prerequisite = {
 			focus = ENG_redcoats_reforged
 			focus = ENG_red_banner_forever_forward
 			focus = ENG_red_tank_factories
 		}
-		prerequisite = { 
+		prerequisite = {
 			focus = ENG_the_never_sunken_fleet
 			focus = ENG_revolution_without_borders
 		}
@@ -2161,7 +2161,7 @@ focus_tree = {
 		id = ENG_1930_international_summit
 		icon = GFX_goal_GEN_education
 		#relative_position_id = 
-		x = 36
+		x = 16
 		y = 0
 		#prerequisite = { focus = }
 		

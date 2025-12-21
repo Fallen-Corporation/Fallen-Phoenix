@@ -33,7 +33,7 @@ guiTypes = {
 	
 	containerWindowType = {
 		name = "ENG_the_workers_liberation_force_window"
-		position = { x = 1350 y = 1280 }
+		position = { x = 750 y = 1140 }
 		size = { width = 399 height = 83 }
 		
 		# background = {
