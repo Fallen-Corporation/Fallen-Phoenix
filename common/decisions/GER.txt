@@ -785,9 +785,9 @@ GER_south_african_civil_war_cat = {
         days_re_enable = 52
         days_remove = 63
 		custom_cost_trigger = { 
-        has_equipment = {
-        light_tank_equipment > 125
-        }
+        # has_equipment = {
+        # #light_tank_equipment > 125
+        # }
         } 
         custom_cost_text = 125_tanks
         modifier = {

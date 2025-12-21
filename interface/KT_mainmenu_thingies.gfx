@@ -69,4 +69,8 @@ spriteTypes = {
 		name = "GFX_update_02"
 		textureFile = "gfx/interface/update_02.png"
 	}
+	SpriteType = {
+		name = "GFX_british_workers_bg"
+		textureFile = "gfx/interface/british_workers_bg.png"
+	}
 }

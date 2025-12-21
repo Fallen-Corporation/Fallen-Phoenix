@@ -19,3 +19,21 @@ ENG_army_balance_cat = {
 		has_country_flag = ENG_army_balance_cat
 	}
 }
+ENG_the_workers_liberation_force_reset = {
+	hidden_effect = {
+		if = {
+			limit = {
+				has_country_flag = ENG_the_workers_liberation_force_reduced 
+			}
+			reduce_focus_completion_cost = {
+				focus = { 
+					ENG_the_grand_union_army
+					ENG_standardize_equipment_production
+					ENG_train_the_new_officer_corps
+				}
+				cost = -21
+			}
+			clr_country_flag = ENG_the_workers_liberation_force_reduced
+		}
+	}
+}

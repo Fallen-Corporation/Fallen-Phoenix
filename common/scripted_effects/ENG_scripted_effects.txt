@@ -29,3 +29,6 @@ ENG_army_balance_cat_neg = {
 		add_stability = -0.02
 	}
 }
+ENG_the_workers_liberation_force_reset = {
+	#reset the days it takes to do the army foci
+}

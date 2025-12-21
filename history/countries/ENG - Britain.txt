@@ -59,18 +59,18 @@ if = {
 	}
 }
 
-complete_national_focus = ENG_break_the_chains
-complete_national_focus = ENG_a_man_for_the_people
-complete_national_focus = ENG_merge_rpg_and_nao
-complete_national_focus = ENG_consolidate_homefront
-complete_national_focus = ENG_workers_nation
-complete_national_focus = ENG_form_the_red_guards
-complete_national_focus = ENG_state_security
-complete_national_focus = ENG_inner_circle
-complete_national_focus = ENG_heed_becketts_concerns
-complete_national_focus = ENG_to_each_their_own
-complete_national_focus = ENG_reopen_new_parliament
-complete_national_focus = ENG_the_ia_office
+# complete_national_focus = ENG_break_the_chains
+# complete_national_focus = ENG_a_man_for_the_people
+# complete_national_focus = ENG_merge_rpg_and_nao
+# complete_national_focus = ENG_consolidate_homefront
+# complete_national_focus = ENG_workers_nation
+# complete_national_focus = ENG_form_the_red_guards
+# complete_national_focus = ENG_state_security
+# complete_national_focus = ENG_inner_circle
+# complete_national_focus = ENG_heed_becketts_concerns
+# complete_national_focus = ENG_to_each_their_own
+# complete_national_focus = ENG_reopen_new_parliament
+# complete_national_focus = ENG_the_ia_office
 
 load_oob = "ENG_Motorized"
 

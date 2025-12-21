@@ -30,4 +30,43 @@ guiTypes = {
 			pdx_tooltip = ENG_enemies_of_the_revolution_MacDonalds_tt
 		}
 	}
+	
+	containerWindowType = {
+		name = "ENG_the_workers_liberation_force_window"
+		position = { x = 1350 y = 1280 }
+		size = { width = 399 height = 83 }
+		
+		# background = {
+			# name = "ENG_the_workers_liberation_force_bg"
+			# quadTextureSprite = "GFX_tiled_research_bg"
+		# }
+		
+		iconType = {  
+			name ="ENG_the_workers_liberation_force_bg"
+			spriteType = "GFX_british_workers_bg"
+			position = { x= 0 y = 0 } 
+		}
+		
+		instantTextboxType = {
+			name = "ENG_the_workers_liberation_force_text"
+			position = { x = 100 y = 14 }
+			font = "hoi_30header"
+			text = ENG_the_workers_liberation_force_text
+			maxWidth = 300
+			maxHeight = 60
+			format = center
+			orientation = "UPPER_CENTER"
+			pdx_tooltip = ENG_the_workers_liberation_force_button_tt_delay
+		}
+		
+		buttonType = {
+			name = "ENG_the_workers_liberation_force_button"
+			quadTextureSprite = "GFX_idea_generic_morale_bonus"
+			position = { x = 18 y = 5 }
+			orientation = "UPPER_LEFT"
+			pdx_tooltip = ENG_the_workers_liberation_force_button_tt
+			pdx_tooltip_delayed = ENG_the_workers_liberation_force_button_tt_delay
+			scale = 1.2
+		}
+	}
 }

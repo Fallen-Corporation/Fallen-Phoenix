@@ -1,0 +1,48 @@
+scripted_gui = {
+	ENG_enemies_of_the_revolution = {
+		context_type = player_context
+		window_name = "ENG_enemies_of_the_revolution"
+		
+		visible = {
+		
+		}
+		triggers = {
+		
+		}
+		effects = {
+		
+		}		
+	}		
+	ENG_the_workers_liberation_force = {
+		#context_type = national_focus_context
+		parent_window_token = national_focus
+		window_name = "ENG_the_workers_liberation_force_window"
+		
+		visible = {
+			original_tag = ENG
+			is_communist = yes
+			has_country_flag = ENG_the_workers_liberation_force_flag
+		}
+		triggers = {
+			ENG_the_workers_liberation_force_button_click_enabled = {
+				command_power > 39.9
+				NOT = { has_country_flag = ENG_the_workers_liberation_force_reduced }
+			}
+		}
+		effects = {
+			ENG_the_workers_liberation_force_button_click = {
+				add_command_power = -40
+				reduce_focus_completion_cost = {
+					focus = { 
+						ENG_the_grand_union_army
+						ENG_standardize_equipment_production
+						ENG_train_the_new_officer_corps
+					}
+					cost = 21
+				}
+				#reduce time of military foci by 21 days
+				set_country_flag = ENG_the_workers_liberation_force_reduced
+			}
+		}
+	}
+}
