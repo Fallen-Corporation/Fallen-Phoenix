@@ -586,6 +586,77 @@ spriteTypes = {
 		}
 		legacy_lazy_load = no
 	}  
+	spriteType = {  
+		name = "GFX_goal_FRA_legionary_units"
+		texturefile = "gfx/interface/goals/FRA/FRA_legionary_units.png"
+	} 
+	SpriteType = {     
+		name = "GFX_goal_FRA_legionary_units_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_legionary_units.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_legionary_units.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+ 
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_legionary_units.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}   
+	spriteType = {  
+		name = "GFX_goal_FRA_legionary_command"
+		texturefile = "gfx/interface/goals/FRA/FRA_legionary_command.png"
+	} 
+	SpriteType = {     
+		name = "GFX_goal_FRA_legionary_command_shine"
+		texturefile = "gfx/interface/goals/FRA/FRA_legionary_command.png"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {  
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_legionary_command.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		} 
+ 
+		animation = {
+			animationmaskfile = "gfx/interface/goals/FRA/FRA_legionary_command.png"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;)
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+	}  
+
 
 	spriteType = { 
 		name = "GFX_goal_FRA_support_the_spanish_empire"

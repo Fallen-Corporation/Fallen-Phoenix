@@ -8,4 +8,8 @@ spriteTypes = {
 		name = "GFX_idea_SPAIN_dogshiteco"
 		texturefile = "gfx/interface/ideas/KSP/SPAIN_dogshiteco.png"
 	}
+	spriteType = {
+		name = "GFX_idea_SPAIN_paramilitaries"
+		texturefile = "gfx/interface/ideas/KSP/SPAIN_paramilitaries.png"
+	} 
 }  

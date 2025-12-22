@@ -19,7 +19,7 @@ ideas = {
 		}
 		SPAIN_Violent_Paramilitaries = {
 
-			picture = generic_disjointed_gov
+			picture = SPAIN_paramilitaries
 
 			allowed = {
 			}
@@ -46,7 +46,7 @@ ideas = {
 		}
 		KSP_Unpopular_Dictatorship = {
 
-			picture = generic_disjointed_gov
+			picture = generic_politcal_culling
 
 			allowed = {
 			

@@ -815,7 +815,7 @@
 	}
 	focus = {
 		id = FRA_legionary_command
-		icon = GFX_
+		icon = GFX_goal_FRA_legionary_command
 		x = -2
 		y = 1
 		mutually_exclusive = { focus = FRA_legionary_units}
@@ -933,7 +933,7 @@
 
 		cost = 5
 		
-		ai_will_do = {
+		ai_will_do = { 
 			factor = 1
 		}
 
@@ -952,7 +952,7 @@
 	}
 	focus = {
 		id = FRA_legionary_units
-		icon = GFX_
+		icon = GFX_goal_FRA_legionary_units
 		x = 2
 		y = 1
 		mutually_exclusive = { focus = FRA_legionary_command}
