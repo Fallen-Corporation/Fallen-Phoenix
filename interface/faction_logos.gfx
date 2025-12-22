@@ -10,7 +10,7 @@ spriteTypes = {
 	} 
 	
 	spriteType = {
-		name = "GFX_faction_SFSP"
+		name = "GFX_faction_SFSP"  
 		texturefile = "gfx/interface/factionlogos/GFX_faction_SFSP.png"
 		noOfFrames = 2
 	}
@@ -22,7 +22,7 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_faction_stahlpakt"
 		texturefile = "gfx/interface/factionlogos/GFX_faction_stahlpakt.png"
-		noOfFrames = 2
+		noOfFrames = 2 
 	}
 	spriteType = {
 		name = "GFX_faction_stahlpakt_miniature"  

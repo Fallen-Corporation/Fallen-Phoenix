@@ -1,0 +1,11 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_SPAIN_rif_war"
+		texturefile = "gfx/interface/ideas/KSP/SPAIN_rif_war.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPAIN_dogshiteco"
+		texturefile = "gfx/interface/ideas/KSP/SPAIN_dogshiteco.png"
+	}
+}  

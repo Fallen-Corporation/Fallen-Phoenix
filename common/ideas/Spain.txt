@@ -4,7 +4,7 @@ ideas = {
 
 		SPAIN_Legacy_of_the_Rift_War = {
 
-			picture = generic_disjointed_gov
+			picture = SPAIN_rif_war
 
 			allowed = {
 			
@@ -32,7 +32,7 @@ ideas = {
 		}
 		SPAIN_Collapsed_Economy = {
 
-			picture = generic_disjointed_gov
+			picture = SPAIN_dogshiteco
 
 			allowed = {
 			}

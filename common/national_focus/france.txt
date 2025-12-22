@@ -3586,7 +3586,7 @@
 	}
 	focus = {
 		id = FRA_push_for_switzerlands_death
-		icon = GFX_
+		icon = GFX_goal_FRA_push_for_switzerlands_death
 		x = 2
 		y = 1
 		
@@ -3616,7 +3616,7 @@
 	}
 	focus = {
 		id = FRA_improve_the_russofrench_deal
-		icon = GFX_
+		icon = GFX_goal_FRA_improve_the_russofrench_deal
 		x = -1
 		y = 1
 		
@@ -3629,7 +3629,7 @@
 		allow_branch = { 
 			
 		}
-		cost = 2
+		cost = 2 
 			ai_will_do = {
 			factor = 1
 		}
@@ -3645,7 +3645,7 @@
 	}
 	focus = {
 		id = FRA_destroy_the_deal
-		icon = GFX_
+		icon = GFX_goal_FRA_destroy_the_deal
 		x = 1
 		y = 1
 		
@@ -3811,97 +3811,7 @@
 		}
 	}
 	
-	focus = {
-		id = FRA_the_arabian_countries
-		icon = GFX_
-		x = 4
-		y = 1
-		
-		available = {
-			OR = {
-				country_exists = SAU
-				country_exists = YEM
-				country_exists = OMN
-			}
-		}
-		prerequisite = { focus = FRA_foreign_divisions}
-		relative_position_id = FRA_foreign_divisions
-		allow_branch = { 
-			
-		}
-		cost = 1
-			ai_will_do = {
-			factor = 1
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			FRA = { add_to_faction = SAU }
-			FRA = { add_to_faction = YEM }
-			FRA = { add_to_faction = OMN }
-		}
-	}
-	focus = {
-		id = FRA_arabian_oil
-		icon = GFX_
-		x = 0
-		y = 1
-		
-		available = {
-			
-		}
-		prerequisite = { focus = FRA_the_arabian_countries}
-		relative_position_id = FRA_the_arabian_countries
-		allow_branch = { 
-			
-		}
-		cost = 2
-			ai_will_do = {
-			factor = 1
-		}
-		cancel_if_invalid = no
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			SAU = {
-				give_resource_rights = {
-					receiver = FRA
-					state = 859
-					resources = { oil }
-				}
-				give_resource_rights = {
-					receiver = FRA
-					state = 658
-					resources = { oil }
-				}
-			}
-			OMN = {
-				give_resource_rights = {
-					receiver = FRA
-					state = 1086
-					resources = { oil }
-				}
-				give_resource_rights = {
-					receiver = FRA
-					state = 1093
-					resources = { oil }
-				}
-				give_resource_rights = {
-					receiver = FRA
-					state = 294
-					resources = { oil }
-				}
-			}
-			YEM = {
-				give_resource_rights = {
-					receiver = FRA
-					state = 293
-					resources = { oil }
-				}
-			}
-		}
-	}
+	
 	focus = {
 		id = FRA_the_economy_of_france
 		icon = {
