@@ -61,10 +61,6 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_faction = SAU_ual
-add_to_faction = HEJ
-add_to_faction = OMN
-add_to_faction = YEM
 
 set_popularities = {
 	national_socialism = 0

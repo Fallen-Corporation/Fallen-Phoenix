@@ -1,0 +1,41 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_faction_Fraternite"
+		texturefile = "gfx/interface/factionlogos/GFX_faction_Fraternite.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_Fraternite_miniature"
+		texturefile = "gfx/interface/factionlogos/GFX_faction_Fraternite_miniature.png"
+	} 
+	
+	spriteType = {
+		name = "GFX_faction_SFSP"
+		texturefile = "gfx/interface/factionlogos/GFX_faction_SFSP.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_SFSP_miniature"  
+		texturefile = "gfx/interface/factionlogos/GFX_faction_SFSP_miniature.png"
+	} 
+	
+	spriteType = {
+		name = "GFX_faction_stahlpakt"
+		texturefile = "gfx/interface/factionlogos/GFX_faction_stahlpakt.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_stahlpakt_miniature"  
+		texturefile = "gfx/interface/factionlogos/GFX_faction_stahlpakt_miniature.png"
+	} 
+	
+	spriteType = {
+		name = "GFX_faction_TIU"
+		texturefile = "gfx/interface/factionlogos/GFX_faction_TIU.png"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_faction_TIU_miniature"  
+		texturefile = "gfx/interface/factionlogos/GFX_faction_TIU_miniature.png"
+	} 
+}

@@ -428,7 +428,11 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_faction = FRA_Axis
+create_faction_from_template = {
+   template = faction_template_generic_dominance
+   name = FRA_Axis
+   icon = GFX_faction_Fraternite
+}
 add_to_faction = COL
 set_popularities = {
 	national_socialism = 14
