@@ -368,6 +368,7 @@ focus_tree = {
 		#prerequisite = { focus =  }
 		
 		cost = @ENG_focus_cost_army
+		#select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -394,6 +395,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_workers_liberation_force }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -406,6 +408,8 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			navy_experience = 75
+			add_command_power = 50
 		}
 	}
 	
@@ -418,6 +422,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_union_navy }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -430,6 +435,20 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			if = {
+				limit = {
+					any_unit_leader = {
+						is_navy_leader = yes
+					}
+				}
+				every_unit_leader = {
+					gain_xp = 300
+					add_coordination = 1
+				}
+			}
+			else = {
+				custom_effect_tooltip = ENG_we_will_add_naval_leaders_eventually
+			}
 		}
 	}
 	
@@ -442,6 +461,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_union_navy }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -466,6 +486,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_new_naval_base_construction }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -490,6 +511,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_new_naval_base_construction }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -514,6 +536,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_reinforce_the_naval_republican_academy }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -539,6 +562,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_expand_repair_yards }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -563,6 +587,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_expand_repair_yards }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -588,6 +613,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_coastal_guards }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -613,6 +639,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_high_seas_fleet }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -637,6 +664,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_high_seas_fleet }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -661,6 +689,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_high_seas_fleet focus = ENG_coastal_guards }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -685,6 +714,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_coastal_guards }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -710,6 +740,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_PNS_hood_our_pride }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -735,6 +766,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_rapid_firing_destroyers }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -760,6 +792,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_mystery_box_underwater_edition }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -784,6 +817,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_workers_liberation_force }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -796,6 +830,8 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			air_experience = 75
+			add_command_power = 50
 		}
 	}
 	
@@ -808,6 +844,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_revolutionary_airforce }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -820,6 +857,7 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			add_ideas = independent_air_force_spirit
 		}
 	}
 	
@@ -832,6 +870,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_revolutionary_airforce }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -844,6 +883,14 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			mio:ENG_supermarine_organization = {
+				add_mio_funds = 400
+				add_mio_research_bonus = 0.1
+			}
+			mio:ENG_hawker_organization = {
+				add_mio_funds = 800
+				add_mio_research_bonus = 0.05
+			}
 		}
 	}
 	
@@ -857,6 +904,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_leyland_design_bureau }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -869,6 +917,30 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			random_owned_controlled_state = {
+				limit = { air_base < 9 }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { air_base < 9 }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { air_base < 9 }
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -881,6 +953,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_leyland_design_bureau }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -893,6 +966,15 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			132 = {
+				construct_building_in_random_province = {
+					air_facility = 1
+				}
+			}
+			add_breakthrough_points = {
+				specialization = specialization_air
+				value = 1
+			}
 		}
 	}
 	
@@ -905,6 +987,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_build_new_airports }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -917,6 +1000,33 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -931,6 +1041,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_tactical_revolution }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -943,6 +1054,13 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = mio_cat_all_cas_and_modules
+			}
+			custom_effect_tooltip = ENG_newline_tt
+			add_ideas = steel_wings_steel_hearts_spirit
 		}
 	}
 	
@@ -957,6 +1075,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_flying_socialist_bastion }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -969,6 +1088,13 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 3
+				category = air_equipment
+			}
+			custom_effect_tooltip = ENG_newline_tt
+			add_ideas = centralized_control_spirit
 		}
 	}
 	
@@ -984,6 +1110,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_flying_socialist_bastion }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -996,6 +1123,13 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 3
+				category = mio_cat_all_light_fighter_and_modules
+			}
+			custom_effect_tooltip = ENG_newline_tt
+			add_ideas = home_defence_spirit
 		}
 	}
 	
@@ -1008,6 +1142,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_tactical_revolution focus = ENG_flying_socialist_bastion }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1020,6 +1155,24 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = { can_construct_building = arms_factory }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1032,6 +1185,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_tactical_revolution focus = ENG_red_rawring_fighters }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1041,9 +1195,37 @@ focus_tree = {
 			factor = 10
 		}
 		available = {}
+		bypass = {
+			is_special_project_completed = sp:sp_air_radar
+		}
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			air_experience = 50
+			random_scientist = {
+				limit = {
+					has_scientist_level = {
+						level > 0
+						specialization = specialization_air
+					}
+				}
+				add_scientist_trait = scientist_trait_electronics_specialist
+			}
+			if = {
+				limit = { is_special_project_completed = sp:sp_air_radar }
+				capital_scope = {
+					add_building_construction = {
+						type = radar
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+			else = {
+				sp:sp_air_radar = {
+					add_project_progress_ratio = 0.3
+				}
+			}
 		}
 	}
 	
@@ -1057,6 +1239,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_red_rawring_fighters }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1069,6 +1252,19 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 2
+				ahead_reduction = 2
+				category = air_equipment
+			}
+			custom_effect_tooltip = ENG_newline_tt
+			mio:ENG_supermarine_organization = {
+				add_mio_research_bonus = 0.2
+			}
+			mio:ENG_hawker_organization = {
+				add_mio_research_bonus = 0.2
+			}
 		}
 	}
 	
@@ -1082,6 +1278,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_flying_socialist_bastion }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1094,6 +1291,25 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			add_resource = {
+				type = aluminium
+				amount = 25
+				state = 123
+			}
+			add_resource = {
+				type = rubber
+				amount = 20
+				state = 123
+			}
+			custom_effect_tooltip = ENG_newline_tt
+			add_popularity = {
+				ideology = USA
+				popularity = 0.05
+			}
+			add_opinion_modifier = {
+				target = USA
+				modifier = medium_increase
+			}
 		}
 	}
 	
@@ -1107,6 +1323,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_expand_plane_production_lines focus = ENG_radar_technology }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1119,6 +1336,7 @@ focus_tree = {
 		
 		completion_reward = {
 			ENG_the_workers_liberation_force_reset = yes
+			add_ideas = ENG_revolution_without_borders
 		}
 	}
 	
@@ -1132,6 +1350,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_workers_liberation_force }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1159,6 +1378,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_grand_union_army }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1188,6 +1408,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_the_grand_union_army }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1227,6 +1448,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_defensive_tactics }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1257,6 +1479,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_aggressive_assault_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1284,6 +1507,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_hammer_of_the_proletariat }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1314,6 +1538,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_hammer_of_the_proletariat }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1343,6 +1568,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_victory_through_sacrifice }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1373,6 +1599,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_aggressive_assault_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1403,6 +1630,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_expand_shock_battalions }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1438,6 +1666,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_proletarian_bayonet_tactics }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1467,6 +1696,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_storming_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1500,6 +1730,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_defensive_tactics }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1530,6 +1761,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_combined_arms_suprise }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1561,6 +1793,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_mechanize_the_revolution }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1594,6 +1827,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_mechanize_the_revolution }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1624,6 +1858,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_strike_coordinators_network }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1654,6 +1889,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_combined_arms_suprise }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1689,6 +1925,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_red_lightning_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1721,6 +1958,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_red_lightning_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1749,6 +1987,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_crush_reaction_with_steel }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1780,6 +2019,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_crush_reaction_with_steel }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1834,6 +2074,7 @@ focus_tree = {
 		mutually_exclusive = { focus = ENG_aggressive_assault_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1864,6 +2105,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_defensive_tactics }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1890,6 +2132,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_home_guard_revival }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1917,6 +2160,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_home_guard_revival }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1946,6 +2190,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_defensive_tactics }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -1986,6 +2231,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_build_the_red_wall }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -2017,6 +2263,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_island_fortress_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -2049,6 +2296,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_island_fortress_doctrine }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -2096,6 +2344,7 @@ focus_tree = {
 		prerequisite = { focus = ENG_every_street_a_bastion }
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -2132,6 +2381,7 @@ focus_tree = {
 		}
 		
 		cost = @ENG_focus_cost_army
+		select_effect = { set_country_flag = ENG_army_focus_in_progress }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no

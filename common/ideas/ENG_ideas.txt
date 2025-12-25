@@ -2,8 +2,6 @@ ideas = {
 
 	country = {
 	
-	
-	
 		ENG_scottish_resistance = {
 			picture = ENG_scottish_resistance
 			
@@ -108,6 +106,27 @@ ideas = {
 				production_speed_buildings_factor = -0.10
 				consumer_goods_factor = 0.1
 				global_building_slots = -1				
+			}
+		}
+		ENG_revolution_without_borders = {
+			picture = generic_air_fighter
+			
+			allowed = {
+				 
+			}
+			
+            visible = {  }
+			
+			allowed_civil_war = {
+			
+			}
+			removal_cost = -1
+			
+			modifier = {
+				air_ace_generation_chance_factor = 0.25
+				air_mission_xp_gain_factor = 0.2
+				air_attack_factor = 0.1
+				air_cas_efficiency = 0.1
 			}
 		}
 		

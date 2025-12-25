@@ -30,6 +30,7 @@ ENG_army_balance_cat_neg = {
 	}
 }
 ENG_the_workers_liberation_force_reset = {
+	clr_country_flag = ENG_army_focus_in_progress
 	if = {
 		limit = { has_country_flag = ENG_the_workers_liberation_force_reduced }
 		clr_country_flag = ENG_the_workers_liberation_force_reduced

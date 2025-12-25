@@ -27,6 +27,7 @@ scripted_gui = {
 			ENG_the_workers_liberation_force_button_click_enabled = {
 				command_power > 29.9
 				NOT = { has_country_flag = ENG_the_workers_liberation_force_reduced }
+				NOT = { has_country_flag = ENG_army_focus_in_progress }
 			}
 		}
 		effects = {
