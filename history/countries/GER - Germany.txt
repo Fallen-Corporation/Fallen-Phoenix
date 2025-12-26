@@ -1,7 +1,8 @@
 capital = 64
 
 set_variable = { parliament_seats = 511 }
-set_variable = { south_african_influence = 0 }
+set_variable = { global.south_african_influence = 0 }
+
 
 if = {
 	limit = { has_dlc = "By Blood Alone" }

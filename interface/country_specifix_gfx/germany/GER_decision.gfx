@@ -4,10 +4,6 @@ spriteTypes = {
 		name = GFX_decision_category_GER_purge_of_the_communists
 		textureFile = "gfx/interface/decisions/GER/decision_cat_picture_purge_of_the_communists.png"
 	}
-	spriteType = {
-		name = GFX_decision_category_GER_south_african_intervention
-		textureFile = "gfx/interface/decisions/GER/decision_cat_picture_south_africa_intervention.png"
-	}
 
 	# Decisions
 	spriteType = {
