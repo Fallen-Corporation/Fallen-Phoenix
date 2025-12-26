@@ -1,22 +1,51 @@
 ﻿l_english:
+ ##MAJOR FACTIONS##
+ ENG_international_union_faction: "The International Union"
+ ENG_international_union_manifest: "World Revolution"
+ ENG_international_union_manifest_desc: "The International Union, also known as the Third International or as the Communist International, is a communist-socialist alliance led by the United Socialist Isles, formally known as England.\n\nFormed after the revolution in Britain, the International represents the workers' struggle across the globe, from the impoverished cities in Africa to America, where the bourgeoisie steps on the innocent workers. \n\nWhile seemingly united by a just cause, the International’s divide between the old Japanese communism and the new “Fresh” style of socialism in England clashes at every turn. Perhaps, the workers’ cause is not so united as one could see from a simple look..?"
+ FRA_fraternite_faction: "Le Fraternité Internationale"
+ FRA_fraternite_manifest: "Crush the Enemies of France"
+ FRA_fraternite_manifest_desc: "La Franité Internationale, referred to as Franité, to avoid confusion with the leftist International, is a faction that was born in the fires of the Great War, in the heart of those who were most burned by it.\n\nThe humiliation of the Great War set a match in the hearts of the French people, and today, the faction has a single goal: Crush the barbaric Huns and expel them, not just from the lands that belong to France, but from all of Europe.\n\nTo aid in this goal, the Franité takes part in almost any wars, seeking to gain allies who recognise that, without unquestonable love for your nation and the will to do anything for it, nations are doomed to collapse."
+ USA_san_fran_faction: "San Francisco Security Protocols"
+ USA_san_fran_manifest: "End of Radicalism"
+ USA_san_fran_manifest_desc: "The San Francisco Security Protocols, often shortened to SFSP or just “Security Protocols”, is the last bastion of democracy, rule of law and the people. Formed after the bitter loss of the Entente in the Great War, the United States took over the mantle of guardian of the old order, if begrudgingly.\n\nThe goal of the faction is to protect the remaining fire of democracy and to pick a fight anywhere where radicalism wishes to claim more victims and to aid those brave enough to take up arms against tyranny."
+ GER_european_union_faction: "European Union"
+ GER_european_union_manifest: "European Order"
+ GER_european_union_manifest_desc: "The European Union is a military-economic alliance of the German Empire and its rump and puppet states. Formed after the defeat of the Entente in the Great War, it has remained the dominant force in Europe for a decade, dictating order and law from Berlin.\n\nWhile many view it as a blessing, many see the European Union as nothing more than a collective organisation of Germany and its puppet, using the pact as nothing more than a leash, throwing a bone to these states to make them feel like they are equal to Germany, while the reality highly differs…"
+ 
+ ##MAJOR GOALS##
+ FRA_fraternite_faction_short: "Prepare for the Liberation"
+ FRA_fraternite_faction_short_desc: ""
+ FRA_fraternite_faction_medium: "Surround the Enemy"
+ FRA_fraternite_faction_medium_desc: ""
+ FRA_fraternite_faction_long: "Dismantle the German Order"
+ FRA_fraternite_faction_long_desc: ""
+ 
+ ##TOOLTIPS##
+ COLLECTION_BORDERING_THE_EUROPEAN_UNION: "Number of §YFaction Members§! in §YEurope§! bordering §Ythe $GER_european_union_faction$§!"
+ COLLECTION_IS_IN_THE_EUROPEAN_UNION: "§YMembers§! of §Ythe $GER_european_union_faction$§!"
+ AT_LEAST_15_MILS: "Every §YFaction Member§! with at least §Y15 Military Factories§!"
+ GER_surrounded_on_all_sides: "Surrounded On All Sides"
+ FRA_victory_in_europe: "Victory in Europe"
+ 
+ ##OTHER FACTIONS##
  JAP_asian_communism_alliance: "Pan-Asian Liberation Front"
  SAU_ual: "United Arab League"
  SYR_acu: "Arab Constitutional Union"
- USA_san_fran: "San Francisco Security Protocols"
  CAN_independent_nations: "Bulwark of Independent Nations"
- AUS_triple_monarchy: "Triple monarchy"
- ENG_international_union: "The International Union"
+ AUS_triple_monarchy: "Triple Monarchy"
  FSP_national_front: "National Front"
  CSP_peoples_union: "People's Union"
  USA_national_liberation_front: "National Liberation Front"
- GPI_asia_faction:0 "United Asian Colonies"
- POL_eastern_bloc:0 "Krakow Pact"
+ GPI_asia_faction: "United Asian Colonies"
+ POL_eastern_bloc: "Krakow Pact"
  
- FACTION_LEADER:0 "Faction leader: §Y$COUNTRY$§!"
- FACTION_MEMBER:0 "Faction member: §Y$COUNTRY$§!"
- FACTION_CREATED_UNDER_MASTER_TITLE:0 "Joined Master's Faction"
- FACTION_CREATED_UNDER_MASTER_MESSAGE:0 "We have joined $FACTION|H$ faction together under our master"
- FACTION_NAME_IDEOLOGY_DEFAULT:0 "Supporters of $IDEOLOGY$"
+ ##WHY DO WE HAVE ALL THIS BASE GAME STUFF IN HERE?##
+ FACTION_LEADER: "Faction leader: §Y$COUNTRY$§!"
+ FACTION_MEMBER: "Faction member: §Y$COUNTRY$§!"
+ FACTION_CREATED_UNDER_MASTER_TITLE: "Joined Master's Faction"
+ FACTION_CREATED_UNDER_MASTER_MESSAGE: "We have joined $FACTION|H$ faction together under our master"
+ FACTION_NAME_IDEOLOGY_DEFAULT: "Supporters of $IDEOLOGY$"
 
  FACTION_TITLE: "Faction"
  RULE_TYPE_ITEM_TOOLTIP: "Rule Type: $RULE_TYPE|H$"
@@ -650,11 +679,11 @@
 
  # Goal Effect Tooltips
  FACTION_NAME: "§Y[ROOT.GetFactionName]§!"
- ALL_FACTION_MEMBERS: "§YEvery Faction Member:§!"
- THE_FACTION_LEADER: "§YThe Faction Leader:§!"
- THE_SPY_MASTER: "§YThe Spy Master:§!"
- TARGET_STATE_CONTROLLERS: "§YTarget State Controllers:§!"
- FACTION_CONTROLLED_STATES: "§YFaction Controlled States:§!"
+ ALL_FACTION_MEMBERS: "§YEvery Faction Member§!"
+ THE_FACTION_LEADER: "§YThe Faction Leader§!"
+ THE_SPY_MASTER: "§YThe Spy Master§!"
+ TARGET_STATE_CONTROLLERS: "§YTarget State Controllers§!"
+ FACTION_CONTROLLED_STATES: "§YFaction Controlled States§!"
  INFLUENCE_TOP_THREE: "The §Y3 Faction Members§! with the highest influence:"
  INFLUENCE_TOP_TWO: "The §Y2 Faction Members§! with the highest influence:"
  INFLUENCE_ABOVE_30_PERCENT: "§YEvery Faction Member§! with at least 30% Influence:"

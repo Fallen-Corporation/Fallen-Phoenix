@@ -125,5 +125,13 @@ ideas = {
 				air_fuel_consumption_factor = 0.3
 			}
 		}
-}
+		GER_surrounded_on_all_sides = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+                stability_factor = -0.05
+				political_power_factor = -0.1
+			}
+		}
+	}
 }

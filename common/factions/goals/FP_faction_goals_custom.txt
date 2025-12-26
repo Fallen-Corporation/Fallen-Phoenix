@@ -1,0 +1,157 @@
+#FRANCE FACTION
+FRA_fraternite_faction_short = {
+	name = FRA_fraternite_faction_short
+	description = FRA_fraternite_faction_short_desc
+	category = short_term
+	group = FOCUS_FILTER_INDUSTRY
+	available = {
+		#
+	}
+	visible = {
+		has_faction_template = faction_template_fraternite
+	}
+	select_effect = {
+		#
+	}
+	completed = {
+		count_in_collection = {
+			collection = {
+				input = game:scope
+				operators = { faction_members }
+				name = FACTION_NAME
+			}
+			buildings = { arms_factory }
+			size > 79
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 200
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_faction_member = {
+			tooltip = AT_LEAST_15_MILS
+			visible_when_empty = yes 
+			limit = {
+				num_of_military_factories > 24
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 3
+				category = mio_cat_tech_medium_armor_and_modules
+				category = infantry_weapons
+			}
+		}
+	}
+	ai_will_do = {
+		base = 1000 # They should always do this if they can
+	}
+}
+FRA_fraternite_faction_medium = {
+	name = FRA_fraternite_faction_medium
+	description = FRA_fraternite_faction_medium_desc
+	category = medium_term
+	group = FOCUS_FILTER_POLITICAL_CHARACTER
+	available = {
+		#
+	}
+	visible = {
+		has_faction_template = faction_template_fraternite
+	}
+	select_effect = {
+		#
+	}
+	completed = {
+		OR = {
+			collection_size = {
+				input = collection:bordering_the_european_union
+				value > 3
+			}
+			collection_size = {
+				input = {
+					input = game:all_countries
+					operators = {
+						limit = {
+							has_faction_template = faction_template_european_union
+						}
+					}
+					name = COLLECTION_IS_IN_THE_EUROPEAN_UNION
+				}
+				value < 1
+			}
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 250
+		custom_effect_tooltip = generic_skip_one_line_tt
+		add_faction_initiative = 2
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_faction_member = {
+			tooltip = ALL_FACTION_MEMBERS
+			add_political_power = 100
+			add_war_support = 0.1
+		}
+		custom_effect_tooltip = generic_skip_one_line_tt
+		GER = {
+			every_faction_member = {
+				tooltip = ALL_FACTION_MEMBERS
+				add_timed_idea = {
+					idea = GER_surrounded_on_all_sides
+					days = 365
+				}
+			}
+		}
+	}
+	ai_will_do = {
+		base = 1000 # They should always do this if they can
+	}
+}
+FRA_fraternite_faction_long = {
+	name = FRA_fraternite_faction_long
+	description = FRA_fraternite_faction_long_desc
+	category = long_term
+	group = FOCUS_FILTER_ANNEXATION
+	available = {
+		#
+	}
+	visible = {
+		has_faction_template = faction_template_fraternite
+	}
+	select_effect = {
+		#
+	}
+	completed = {
+		GER = {
+			OR = {
+				exists = no
+				is_subject = yes
+			}
+		}
+		collection_size = {
+			input = {
+				input = game:all_countries
+				operators = {
+					limit = {
+						has_faction_template = faction_template_european_union
+					}
+				}
+				name = COLLECTION_IS_IN_THE_EUROPEAN_UNION
+			}
+			value < 1
+		}
+	}
+	complete_effect = {
+		add_faction_power_projection = 500
+		custom_effect_tooltip = generic_skip_one_line_tt
+		add_faction_initiative = 3
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_faction_member = {
+			tooltip = ALL_FACTION_MEMBERS
+			add_timed_idea = {
+				idea = FRA_victory_in_europe
+				days = 365
+			}
+		}
+	}
+	ai_will_do = {
+		base = 1000 # They should always do this if they can
+	}
+}

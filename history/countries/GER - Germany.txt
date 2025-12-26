@@ -216,11 +216,7 @@ set_popularities = {
 	national_communism = 1
 }
 
-create_faction_from_template = {
-   template = faction_template_generic_dominance
-   name = GER_central_powers
-   icon = GFX_faction_stahlpakt
-}
+create_faction_from_template = faction_template_european_union
 add_to_faction = GER
 add_to_faction = POL
 add_to_faction = BEL

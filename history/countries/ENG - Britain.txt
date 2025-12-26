@@ -212,15 +212,9 @@ add_ideas = {
 	ENG_Ellen_Wilkinson_idea
 }
 
-create_faction_from_template = {
-   template = faction_template_generic_dominance
-   name = ENG_international_union
-   icon = GFX_faction_TIU
-}
+create_faction_from_template = faction_template_international_union
 add_to_faction = PAN
 add_to_faction = MEX
-
-
 
 set_convoys = 150
 

@@ -1,0 +1,84 @@
+#FRANCE FACTION
+faction_template_fraternite = {
+	name = FRA_fraternite_faction
+	manifest = FRA_fraternite_manifest
+	
+	goals = {
+		# Short term goals
+		FRA_fraternite_faction_short
+		# Medium term goals
+		FRA_fraternite_faction_medium
+		# Long term goals
+		FRA_fraternite_faction_long
+	}
+	
+	default_rules = {
+		joining_rule_same_continent_only
+		generate_wargoal_threat_reduction_20
+	}
+	
+	icon = GFX_faction_Fraternite
+}
+#UNITED KINGDOM FACTION
+faction_template_international_union = {
+	name = ENG_international_union_faction
+	manifest = ENG_international_union_manifest
+	
+	goals = {
+		# Short term goals
+		
+		# Medium term goals
+		
+		# Long term goals
+		
+	}
+	
+	default_rules = {
+		joining_rule_same_continent_only
+		generate_wargoal_threat_reduction_20
+	}
+	
+	icon = GFX_faction_TIU
+}
+#UNITED STATES FACTION
+faction_template_sanfrancisco = {
+	name = USA_san_fran_faction
+	manifest = USA_san_fran_manifest
+	
+	goals = {
+		# Short term goals
+		
+		# Medium term goals
+		
+		# Long term goals
+		
+	}
+	
+	default_rules = {
+		joining_rule_same_continent_only
+		generate_wargoal_threat_reduction_20
+	}
+	
+	icon = GFX_faction_SFSP
+}
+#GERMANY FACTION
+faction_template_european_union = {
+	name = GER_european_union_faction
+	manifest = GER_european_union_manifest
+	
+	goals = {
+		# Short term goals
+		
+		# Medium term goals
+		
+		# Long term goals
+		
+	}
+	
+	default_rules = {
+		joining_rule_same_continent_only
+		generate_wargoal_threat_reduction_20
+	}
+	
+	icon = GFX_faction_stahlpakt
+}

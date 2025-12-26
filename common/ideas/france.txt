@@ -441,7 +441,18 @@ ideas = {
 			}
 			removal_cost = -1
 		}
-		
+		FRA_victory_in_europe = {
+			picture = PLACEHOLDER_idea_icon
+			
+			allowed = { always = no }
+			
+			modifier = {
+                stability_factor = 0.1
+				political_power_factor = 0.05
+				drift_defence_factor = 0.5
+				army_morale_factor = 0.15
+			}
+		}
 	}
 	hidden_ideas = {
 		FRA_a_new_era_idea = {

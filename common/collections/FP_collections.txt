@@ -1,0 +1,27 @@
+########################################
+
+ ##   ##  #  # #  # ### ###  ### ###  ##     
+#  # #  # #  # ## #  #  #  #  #  #   #       
+#    #  # #  # # ##  #  ###   #  ##   #      
+#  # #  # #  # #  #  #  #  #  #  #     #     
+ ##   ##   ##  #  #  #  #  # ### ### ## 
+
+########################################     
+
+bordering_the_european_union = {
+	input = game:scope
+	operators = {
+		faction_members
+		limit = {
+			THIS = {
+				capital_scope = {
+					is_on_continent = europe
+				}
+				any_neighbor_country = {
+					has_faction_template = faction_template_european_union
+				}
+			}
+		}
+	}
+	name = COLLECTION_BORDERING_THE_EUROPEAN_UNION
+}

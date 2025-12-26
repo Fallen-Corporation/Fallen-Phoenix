@@ -185,12 +185,7 @@ recruit_character = USA_Frances_Perkins
 recruit_character = USA_Burton_Wheeler
 activate_advisor = USA_Burton_Wheeler
 
-create_faction_from_template = {
-   template = faction_template_generic_dominance
-   name = USA_san_fran
-   icon = GFX_faction_SFSP
-}
-
+create_faction_from_template = faction_template_sanfrancisco
 add_to_faction = CAN
 add_to_faction = NAT
 add_to_faction = AST
