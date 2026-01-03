@@ -10,3 +10,14 @@
  SPAIN_Collapsed_Economy_desc:0 "The Spanish economy has been in a downturn ever since the Spanish-American war, almost fifty years ago. Inflation is growing, unemployment has risen, the living standards of the Spanish citizens are one of the worst in Europe."
  
  KSP_Unpopular_Dictatorship_desc:0 "The dictatorship of Miguel Primo de Rivera has failed to materialise any benefits: The economy is worse than it was seven years ago, the military is outdated and weak and Spain’s place in world politics is uncertain. Many call for Rivera to resign and for fresh elections to be called. Alfonso XIII on the other hand has other ideas..."
+ 
+ spain_new.2.t: "State of the Nation"
+ spain_new.2.d: "Spain has undoubtedly seen better years, better decades. The dictatorship of Rivera has left much to be desired, and both he and the king know this. All foreign powers of Europe have a hand in the politics of Spain, seeking to destabilise the nation and gain an ally for themselves."
+ spain_new.2.a: "Spain will prevail"
+ spain_new.3.t: "The King’s Visit"
+ spain_new.3.d: "Alfonso XIII, blessed king of Spain, head of its glorious army, navy, airforce and people, has summoned Prime Minister and long time dictator-ally, Primo de Rivera. In a private meeting, the general and the king convinced over the state of the nation, both economically and politically. Alfonso expressed frustration with the general’s lack of achievements and has now begun seriously considering his options.\n\nPressure on the nation is high, and the dictatorship proved both ineffective and unpopular. The attempts to modernise Spain only got the nation in deep debt, limitations of political freedoms fueled liberal and leftist groups, military failures in the Rif War enraged the military and public and anti-corruption efforts were neither sufficient nor thorough.\n\nIn the end, the only question that remains is whether Rivera still has the king’s trust or not. Removing him would be an opening towards other political groups and a sign that the monarchy is willing to negotiate and reform. Tho that might be too late, as many groups call for the end of Bourbon rule altogether, meaning Rivera might be the last shield against radicals who would love to see an end to the monarchy."
+ spain_new.3.a: "We have made our choice; The Fires of Spain will be put out through force."
+ spain_new.3.b: "Rivera and his son will remember this, but to avoid bloodshed, we must take steps"
+ 
+ event_spain_3a: "§YRivera and his support are necessary. Whatever the military has to offer must be kept.§!"
+ event_spain_3b: "§YRemove Rivera and appoint José Calvo Sotelo, and order him to reach out to all political parties and groups. We have to show a willingness to reform to try to save the nation.§!"

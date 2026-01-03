@@ -1,4 +1,5 @@
 add_namespace = spain
+add_namespace = spain_new
 add_namespace = spain_CW
 
 country_event = { #Choosin your character
@@ -42,6 +43,41 @@ country_event = { #Choosin your character
 	option = {
 		name = spain.1.e
 		
+	}
+}
+
+country_event = {
+	id = spain_new.2
+	title = spain_new.2.t
+	desc = spain_new.2.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = spain_new.2.a
+		add_political_power = 50
+		add_stability = 0.03
+		country_event = spain_new.3
+	}
+}
+
+country_event = {
+	id = spain_new.3
+	title = spain_new.3.t
+	desc = spain_new.3.d
+	picture = GFX_report_event_german_volunteers
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = spain_new.3.a
+		custom_effect_tooltip = event_spain_3a
+	}
+
+	option = {
+		name = spain_new.3.b
+		custom_effect_tooltip = event_spain_3b
 	}
 }
 
