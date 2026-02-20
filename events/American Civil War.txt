@@ -1,17 +1,18 @@
 ﻿add_namespace = ACW
+add_namespace = ACW_West_Indies
 add_namespace = ACW_Unified
 
 country_event = { #corpos coup
 	id = ACW.1
 	title = ACW.1.t
 	desc = ACW.1.d
-	picture = GFX_report_event_bul_ff_troops_yugoslavia
+	picture = GFX_event_USA_civil_war
 
 	fire_only_once = yes
 	
 	trigger = {
 		tag = USA
-		check_variable = { coporate_influence = 100 }
+		check_variable = { corporate_influence = 100 }
 	}
 
 	immediate = {
@@ -167,6 +168,10 @@ country_event = { #New England Leaves
 				}
 			}
 			transfer_state_to = US2
+		}
+		US2 = {
+			transfer_state = 686
+			transfer_state = 463
 		}
 		PAN = {
 			transfer_state = 685
@@ -595,6 +600,10 @@ country_event = {
 			add_ideas = {
 				USA_Battle_For_America
 			}
+			remove_ideas = {
+				USA_prohibition
+				Economic_Crash
+			}
 			division_template = {
 				name = "Militias"
 				is_locked = yes
@@ -1007,12 +1016,12 @@ country_event = {
 	}
 }
 
-## American Indies Collapse ##
+## American West Indies Collapse ##
 
 country_event = {
-	id = ACW.7
-	title = ACW.7.t
-	desc = ACW.7.d
+	id = ACW_West_Indies.1
+	title = ACW_West_Indies.1.t
+	desc = ACW_West_Indies.1.d
 	picture = GFX_report_event_bul_ff_troops_yugoslavia
 
 	is_triggered_only = yes
@@ -1032,9 +1041,7 @@ country_event = {
 		}
 	}
 	option = {
-		name = ACW.7.a
-		
-		
+		name = ACW_West_Indies.1.a
 		ai_chance = {
 			factor = 50
 		}
@@ -1135,6 +1142,7 @@ news_event = { # Coporatists Unify America
 	id = ACW_Unified.4
 	title = ACW_Unified.4.t
 	desc = ACW_Unified.4.d
+	picture = GFX_event_USA_Coporate_Unification
 
 	major = yes
 	is_triggered_only = yes
@@ -1206,35 +1214,6 @@ news_event = { # National Communists Unify America
 
 	option = {
 		name = ACW_Unified.6.a
-		ai_will_do = {
-			factor = 50
-		}
-	}
-}
-
-news_event = { # Longists Unite America
-	id = ACW_Unified.7
-	title = ACW_Unified.7.t
-	desc = ACW_Unified.7.d
-
-	major = yes
-	is_triggered_only = yes
-
-	immediate = {
-		hidden_effect = {
-			clr_global_flag = american_civil_war
-			set_global_flag = SE_USA_Longists_Unification
-			every_country = {
-				limit = {
-					is_ai = no
-				}
-				play_song = "Longist_Unification"
-			}
-		}
-	}
-
-	option = {
-		name = ACW_Unified.7.a
 		ai_will_do = {
 			factor = 50
 		}

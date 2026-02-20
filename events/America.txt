@@ -1,18 +1,19 @@
 ﻿add_namespace = USA
 add_namespace = USA_Custom
-add_namespace = USA_Coporate
+add_namespace = USA_Companies
+add_namespace = USA_Legion
 
-country_event = { # Company Of America Established
-	id = USA.1
-	title = USA.1.t
-	desc = USA.1.d
+country_event = { # Corporate Cotalition Established
+	id = USA_Companies.1
+	title = USA_Companies.1.t
+	desc = USA_Companies.1.d
 	picture = GFX_report_event_bul_ff_troops_yugoslavia
 
 	fire_only_once = yes
 	
 	trigger = {
 		tag = USA
-		check_variable = { coporate_influence = 30 }
+		check_variable = { corporate_influence = 30 }
 	}
 
 	immediate = {
@@ -26,10 +27,10 @@ country_event = { # Company Of America Established
 	}
 	
 	option = {
-		name = USA.1.a
+		name = USA_Companies.1.a
 		swap_ideas = {
-    		remove_idea = USA_coporate_influence
-    		add_idea = USA_coporate_influence1
+    		remove_idea = USA_corporate_influence
+    		add_idea = USA_corporate_influence1
 		}
 		set_country_flag = USA_Company_Of_America
 		ai_chance = {
@@ -38,7 +39,7 @@ country_event = { # Company Of America Established
 	}
 }
 
-country_event = { # Coporate Revolt
+country_event = { # Corporate Revolt
 	id = USA.2
 	title = USA.2.t
 	desc = USA.2.d
@@ -46,7 +47,7 @@ country_event = { # Coporate Revolt
 	
 	trigger = {
 		tag = USA
-		check_variable = { coporate_influence = 50 }
+		check_variable = { corporate_influence = 50 }
 	}
 	fire_only_once = yes
 	
@@ -72,6 +73,38 @@ country_event = { # Coporate Revolt
 	
 	option = {
 		name = USA.2.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Disunity Within Our Military
+	id = USA_Legion.1
+	title = USA_Legion.1.t
+	desc = USA_Legion.1.d
+	picture = GFX_report_event_bul_ff_troops_yugoslavia
+
+	fire_only_once = yes
+	
+	option = {
+		name = USA_Legion.1.a
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+country_event = { # Creation Of The American Legion
+	id = USA_Legion.2
+	title = USA_Legion.2.t
+	desc = USA_Legion.2.d
+	picture = GFX_event_USA_george_patton
+
+	fire_only_once = yes
+	
+	option = {
+		name = USA_Legion.2.a
 		ai_chance = {
 			factor = 50
 		}

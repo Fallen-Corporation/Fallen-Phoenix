@@ -158,7 +158,7 @@ unified_america_without_NEG = {
 		386 = { is_controlled_by_ROOT_or_subject = yes }
 		385 = { is_controlled_by_ROOT_or_subject = yes }
 
-		### WFA
+		### SUX
 
 		1214 = { is_controlled_by_ROOT_or_subject = yes }
 
@@ -174,7 +174,7 @@ unified_america_without_NEG = {
 }
 
 
-unified_america_without_NEG = {
+unified_america_without_minor_factions = {
 	### USF
 
 	375 = { is_controlled_by_ROOT_or_subject = yes }
@@ -208,11 +208,6 @@ unified_america_without_NEG = {
 	384 = { is_controlled_by_ROOT_or_subject = yes }
 	390 = { is_controlled_by_ROOT_or_subject = yes }
 	389 = { is_controlled_by_ROOT_or_subject = yes }
-
-	### GLF
-
-	1213 = { is_controlled_by_ROOT_or_subject = yes }
-	1215 = { is_controlled_by_ROOT_or_subject = yes }
 
 	### NUS
 

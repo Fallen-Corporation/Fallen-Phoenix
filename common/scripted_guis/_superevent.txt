@@ -14,7 +14,7 @@ scripted_gui = {
 				has_global_flag = SE_USF_Unification
 				has_global_flag = SE_USA_Unification
 				has_global_flag = SE_USA_Army_Unification
-				has_global_flag = SE_USA_Longists_Unification
+				has_global_flag = SE_NUS_Unification
 				has_global_flag = se_arab_federation
 				has_global_flag = SE_ww2_start
 				has_global_flag = SE_german_death
@@ -57,8 +57,8 @@ scripted_gui = {
 			SE_USA_Army_Unification_visible = {
 				has_global_flag = SE_USA_Army_Unification
 			}
-			SE_USA_Longists_Unification_visible = {
-				has_global_flag = SE_USA_Longists_Unification
+			SE_NUS_Unification_visible = {
+				has_global_flag = SE_NUS_Unification
 			}
 		}
 		effects = {
@@ -71,7 +71,7 @@ scripted_gui = {
 				clr_global_flag = SE_AWG_natcom_Unification
 				clr_global_flag = SE_USF_Unification
 				clr_global_flag = SE_USA_Unification
-				clr_global_flag = SE_USA_Longists_Unification
+				clr_global_flag = SE_NUS_Unification
 				clr_global_flag = se_arab_federation
 				clr_global_flag = SE_ww2_start
 				clr_global_flag = SE_german_death

@@ -20,3 +20,23 @@
  SE_german_death_T:0 "Collapse of The Weltbund"
  SE_german_death_Q:0 "It is our choice of good or evil that determines our character, not our opinion about good or evil.\n-Aristotle"
  SE_german_death_A:0 "the New Order has Begun"
+
+ SE_ACW_T: "Collapse Of The United States"
+ SE_ACW_Q: ""A house divided against itself cannot stand."\n-Abraham Lincon"
+ SE_ACW_A: "The Mighty Eagle Has Fallen."
+
+ SE_USF_T: "America Under A New Banner"
+ SE_USF_Q: ""It is better to live one day as a lion than 100 years as a sheep."\n-Benito Mussolini"
+ SE_USF_A: "The Birth Of Something New"
+
+ SE_USA_T: "Federalists Unite America"
+ SE_USA_Q: ""Give me liberty, or give me death"\n-Patrick Henry"
+ SE_USA_A: "American Rebrth"
+
+ SE_USA_Army_T: "Douglas Macarthur Restores America"
+ SE_USA_Army_Q: ""In war, you win or lose, live or die – and the difference is just an eyelash"\n-Douglas MacArthur"
+ SE_USA_Army_A: "Embrace The Stratocracy"
+
+ SE_NUS_T: "A New America"
+ SE_NUS_Q: ""Good management consists in showing average people how to do the work of superior people."\n-John D. Rockefeller Jr"
+ SE_NUS_A: "The Power Of The Dollar"

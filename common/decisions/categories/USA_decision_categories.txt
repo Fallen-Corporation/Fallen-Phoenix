@@ -11,7 +11,7 @@ america_custom_stuff = {
 	}
 }
 
-american_coporate_influence = {
+american_corporate_influence = {
 	
 	priority = 9
 	icon = GFX_category_icon

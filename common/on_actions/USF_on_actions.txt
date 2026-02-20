@@ -1,0 +1,40 @@
+on_actions = {
+	### Scripted Peace Deals ###
+	on_capitulation = { 
+        effect = { 
+	        if = { 
+				limit = {
+					ROOT = {
+						original_tag = MEX
+					}
+					FROM = {
+						original_tag = USF
+					}
+				}
+				if = {
+					limit = {
+
+					}
+					MEX = {
+						leave_faction = yes
+					}
+					USF = {
+						white_peace = MEX
+						set_autonomy = {
+							target = MEX
+							autonomous_state = autonomy_military_occupation
+						}
+					}
+					MEX = {
+						set_cosmetic_tag = MEX_USF_Occupation
+						set_popularities = {
+							extreme_nationalism = 80
+							despotism = 10
+							authoritarian_democracy = 10
+						}
+					}
+				}
+			}
+        }
+    }
+}

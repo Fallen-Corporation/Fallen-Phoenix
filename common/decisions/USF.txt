@@ -65,3 +65,48 @@ USF_balance_of_power_category = {
 		}
 	}
 }
+
+USF_Reorganize_Military_category = {
+	Integrate_National_Gaurd = {
+
+		icon = GFX_decision_icon_default		
+		state_target = yes
+
+		complete_effect = {
+
+		}
+		remove_effect = {
+
+		}
+	}
+	Purge_Socialists_From_Military = {
+
+		icon = GFX_decision_icon_default		
+
+		visible = {
+			has_completed_focus = USF_Better_Dead_Than_Red
+		}
+
+		complete_effect = {
+			
+		}
+		remove_effect = {
+
+		}
+	}
+	Purge_Traitors_From_Military = {
+
+		icon = GFX_decision_icon_default		
+
+		visible = {
+			has_completed_focus = USF_Traitors_Must_Perish
+		}
+
+		complete_effect = {
+			
+		}
+		remove_effect = {
+
+		}
+	}
+}

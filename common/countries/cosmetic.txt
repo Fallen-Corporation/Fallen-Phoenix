@@ -279,3 +279,9 @@ SYR_Great = {
 	color_ui = rgb { 24 38 25 }
 }
 
+
+
+MEX_USF_Occupation = {
+	color = rgb { 161 64 32 }
+	color_ui = rgb { 161 64 32 }
+}

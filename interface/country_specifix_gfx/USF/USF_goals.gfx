@@ -31,4 +31,9 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/USF/Death_Of_Leader.png"			
 	}
 
+	SpriteType = {
+		name = "GFX_USF_America_World_Stage"
+		texturefile = "gfx/interface/goals/USF/America_On_World_Stage.png"			
+	}
+
 }

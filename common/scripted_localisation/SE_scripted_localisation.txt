@@ -81,12 +81,6 @@ defined_text = {
 		}
 		localization_key = SE_NUS_T
 	}
-	text = { 
-		trigger = {
-			has_global_flag = SE_USA_Longists_Unification
-		}
-		localization_key = SE_USA_Longists_T
-	}
 }
 defined_text = {
 	name = GetSupereventQuote
@@ -170,12 +164,6 @@ defined_text = {
 		}
 		localization_key = SE_NUS_Q
 	}
-	text = { 
-		trigger = {
-			has_global_flag = SE_USA_Longists_Unification
-		}
-		localization_key = SE_USA_Longists_Q
-	}
 }
 defined_text = { 
 	name = GetSupereventOption
@@ -258,11 +246,5 @@ defined_text = {
 			has_global_flag = SE_NUS_Unification
 		}
 		localization_key = SE_NUS_A
-	}
-	text = { 
-		trigger = {
-			has_global_flag = SE_USA_Longists_Unification
-		}
-		localization_key = SE_USA_Longists_A
 	}
 }	

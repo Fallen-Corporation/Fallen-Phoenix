@@ -25,4 +25,20 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/USA/Economic_Crash.png"
 	}
 
+	## Events ##
+
+	spriteType = {
+		name = "GFX_event_USA_civil_war"
+		texturefile = "gfx/event_pictures/USA/USA_Civil_War.png"
+	}
+
+	spriteType = {
+		name = "GFX_event_USA_george_patton"
+		texturefile = "gfx/event_pictures/USA/USA_George_Patton.png"
+	}
+
+	spriteType = {
+		name = "GFX_event_USA_Coporate_Unification"
+		texturefile = "gfx/event_pictures/USA/News_USA_Corporate_Unification.png"
+	}
 }

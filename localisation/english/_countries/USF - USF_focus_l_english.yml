@@ -1,6 +1,7 @@
 ﻿l_english:
  ### Ideas
  USF_Militia_Army: "Militia-Based Army"
+ USF_Mormon_resistance: "Mormon Resistance"
 
  ### Political Parties
  USF_authoritarian_democracy_party: "American Legion - M"
@@ -9,6 +10,8 @@
  USF_despotism_party_long: "The American Legion - Crommelin"
  USF_extreme_nationalism_party: "American Legion - P"
  USF_extreme_nationalism_party_long: "The American Legion - Patton"
+ USF_military_party: "American Legion - L"
+ USF_military_party_long: "The American Legion - Legionary Forces"
  USF_collapse_party: "-"
  USF_collapse_party_long: "-"
  USF_Anti_Legion_party: "§RANTI-LEGION FACTIONS§!"
@@ -17,7 +20,6 @@
  USF_American_Ceaser: "The American Caesar"
 
  ### Events
- USF_Collapse.1.d: "man idk what to put here"
  USF_Collapse.1.a: "The End Of Pattons Story."
 
  USF_Collapse.2.d: "Patton never chose a succesor, as the Nation was commanded by the Turmirivate, which collapsed after Pattons death.\n\nNow, this has become an issue, as the nation is now divided by MacArthur and Crommelin, causing a power struggle in the nation."
@@ -27,6 +29,9 @@
  USF_Unified_DEF: "the United Leigons Of America"
  USF_Unified_ADJ: "American"
  
+ MEX_USF_Occupation: "Military Government of Mexico"
+ MEX_USF_Occupation_DEF: "the Military Government of Mexico"
+ MEX_USF_Occupation_ADJ: "Mexican"
 
  ### Focus Tree
  USF_American_Struggle: "The American Struggle"
@@ -37,8 +42,13 @@
  USF_Traitors_Must_Perish: "Traitors Must Perish"
  USF_The_American_Triumvirate: "The American Triumvirate"
  USF_The_Mormon_war: "The Mormon War"
- USF_Internal_Conflicts: "Focus On Internal Conflicts"
+ USF_Reunify_America: "Begin American Reunification"
  USF_Incoporate_National_Gaurd: "Incorporate The National Gaurd"
+
+ USF_End_Federalist_Threat: "End The Federalist Threat"
+ USF_End_Federalist_Threat_desc: ""I have given you authority to trample on §Ysnakes§! and scorpions and to overcome all the power of the enemy; nothing will harm you."\n\nLuke 10:19"
+
+ USF_America_On_The_World_Stage: "America On The World Stage"
 
  ### Decisions
  USF_mormon_resistance_category: "Mormon Resistance"
@@ -46,3 +56,12 @@
 
  USF_balance_of_power_category: "The Power Struggle"
  america_custom_stuff: "Custom Additions"
+
+ USF_Reorganize_Military_category: "Reorganize Our Military"
+ Integrate_Texas_Gaurd: "Integrate The Texan National Guard"
+ Integrate_Utah_Gaurd: "Integrate The Utah National Guard"
+ Purge_Traitors_From_Military: "Purge Traitors From The Legion"
+ Purge_Socialists_From_Military: "Trial Suspected Socialists"
+
+ ### Tooltips
+ National_Gaurd_Decisions_tt: "§gThis Focus Unlocks Decisions To Integrate Parts Of The National Gaurd Into Our Military.§!"

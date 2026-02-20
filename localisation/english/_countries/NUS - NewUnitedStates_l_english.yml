@@ -1,4 +1,25 @@
 ﻿l_english:
- NUS_hired_mercenaries:0 "The Prices Of Mercenaries"
- NUS_prices_going_down_tt:0 "Modify §YThe Prices Of Mercenaries§! by \n - Consumer Goods Factories factor: §Y-10.0%§!\n"
- NUS_hired_mercenaries_cgf_tt:0 "Modify §YThe Prices Of Mercenaries§! by \n - Consumer Goods Factories factor: §Y+15.0%§!\n"
+ NUS_hired_mercenaries: "The Prices Of Mercenaries"
+ NUS_prices_going_down_tt: "Modify §YThe Prices Of Mercenaries§! by \n - Consumer Goods Factories factor: §Y-10.0%§!\n"
+ NUS_hired_mercenaries_cgf_tt: "Modify §YThe Prices Of Mercenaries§! by \n - Consumer Goods Factories factor: §Y+15.0%§!\n"
+
+ NUS_Coporate_Cliques_Category: "Coporate Cliques"
+
+ ### Country Names
+ NUS_Unified: "United States Of America"
+ NUS_Unified_DEF: "the United States Of America"
+ NUS_Unified_ADJ: "American"
+
+ NUS_extreme_nationalism: "Fordist Company Of America"
+ NUS_extreme_nationalism_DEF: "the Fordist Company Of America"
+ NUS_extreme_nationalism_ADJ: "Fordist"
+
+ ### Political Parties 
+ NUS_conservative_democracy_party: "Mellon Financial Corporation"
+ NUS_conservative_democracy_party_long: "Mellon Financial Corporation"
+ NUS_authoritarian_democracy_party: "Company Of America"
+ NUS_authoritarian_democracy_party_long: "United Company Of American Salvation"
+ NUS_despotism_party: "Pinkerton National Detective Agency"
+ NUS_despotism_party_long: "Pinkerton National Detective Agency"
+ NUS_extreme_nationalism_party: "Ford Motors Company"
+ NUS_extreme_nationalism_party_long: "Ford Motors Company"

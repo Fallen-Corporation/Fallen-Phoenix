@@ -32,6 +32,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/SE_american_civil_war.png"
 	}
 	spriteType = {
+		name = "GFX_SE_NUS_Unify"
+		texturefile = "gfx/interface/SE_NUS_Unify.png"
+	}
+	spriteType = {
 		name = "GFX_SE_AWG_Unify"
 		texturefile = "gfx/interface/SE_AWG_Unify.png"
 	}
@@ -46,10 +50,6 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_SE_USA_Army_Unify"
 		texturefile = "gfx/interface/SE_USA_Army_Unify.png"
-	}
-	spriteType = {
-		name = "GFX_SE_USA_Longists_Unification"
-		texturefile = "gfx/interface/SE_USA_Longists_Unify.png"
 	}
 
 }

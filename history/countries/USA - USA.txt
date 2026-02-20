@@ -130,9 +130,9 @@ if = {
 }
 set_politics = {
 	ruling_party = socialism
-	last_election = "1936.1.1"
+	last_election = "1928.11.6"
 	election_frequency = 48
-	elections_allowed = no
+	elections_allowed = yes
 }
 
 set_popularities = {
@@ -153,17 +153,17 @@ add_ideas = {
 
 	USA_outdatedarmy_mockup
 	USA_prohibition
-	USA_coporate_influence
+	USA_Corporate_influence
 	Economic_Crash
 }
-set_country_flag = USA_Coporate_factions_enabled
+set_country_flag = USA_Corporate_factions_enabled
 
 set_variable = {
-    var = coporate_influence
+    var = corporate_influence
     value = 10
 }
 clamp_variable = {
-    var = coporate_influence
+    var = corporate_influence
     max = 100
 }
 
@@ -194,15 +194,15 @@ add_to_faction = WAC
 # DIPLOMACY
 set_autonomy = {
 	target = PHI
-	autonomous_state =  autonomy_dominion
+	autonomous_state = autonomy_dominion
 }
 set_autonomy = {
 	target = US1
-	autonomous_state =  autonomy_integrated_puppet
+	autonomous_state = autonomy_military_occupation
 }
 set_autonomy = {
 	target = US2
-	autonomous_state =  autonomy_integrated_puppet
+	autonomous_state = autonomy_military_occupation
 }
 
 add_dynamic_modifier = { 

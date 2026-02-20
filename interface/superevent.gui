@@ -33,6 +33,11 @@ guiTypes = {
 			position = { x = 38 y = 80 }
 		}
 		iconType = {
+			name = "SE_NUS_Unification" 
+			spriteType = "GFX_SE_NUS_Unify" 
+			position = { x = 38 y = 80 }
+		}
+		iconType = {
 			name = "SE_AWG_Unification" 
 			spriteType = "GFX_SE_AWG_Unify" 
 			position = { x = 38 y = 80 }
@@ -55,11 +60,6 @@ guiTypes = {
 		iconType = {
 			name = "SE_USA_Army_Unification" 
 			spriteType = "GFX_SE_USA_Army_Unify" 
-			position = { x = 38 y = 80 }
-		}
-		iconType = {
-			name = "SE_USA_Longists_Unification" 
-			spriteType = "GFX_SE_USA_Longists_Unification" 
 			position = { x = 38 y = 80 }
 		}
 		iconType = {

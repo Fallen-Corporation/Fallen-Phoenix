@@ -34,7 +34,7 @@ ideas = {
 			}
 		}
 
-		USA_coporate_influence = {
+		USA_Corporate_influence = {
 
 			allowed = {
 				always = no
@@ -51,7 +51,7 @@ ideas = {
 				authoritarian_democracy_drift = 0.01
 			}
 		}
-		USA_coporate_influence1 = {
+		USA_Corporate_influence1 = {
 
 			allowed = {
 				always = no

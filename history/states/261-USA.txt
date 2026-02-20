@@ -19,10 +19,16 @@ state={
 		}
 		add_core_of = USA
 		victory_points = {
-			6855 5 
+			6855 10
 		}
 		victory_points = {
-			6890 10 
+			6874 9
+		}
+		victory_points = {
+			4601 10
+		}
+		victory_points = {
+			6890 20
 		}
 		1939.1.1 = {
 			buildings = {

@@ -77,7 +77,7 @@
 	}
 	focus = {
 		id = USF_Americas_Only_Saviours
-		icon = GFX_USF_American_Saviours_shine
+		icon = GFX_USF_American_Saviours
 		x = 0
 		y = 1
 		
@@ -132,7 +132,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			
+			unlock_decision_category_tooltip = USF_Reorganize_Military_category
 		}
 	}
 	focus = {
@@ -162,7 +162,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			
+			unlock_decision_tooltip = Purge_Traitors_From_Military
 		}
 	}
 	focus = {
@@ -192,7 +192,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			
+			unlock_decision_tooltip = Purge_Socialists_From_Military
 		}
 	}
 	focus = {
@@ -222,13 +222,13 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-			
+			custom_effect_tooltip = National_Gaurd_Decisions_tt
 		}
 	}
 
 
 	focus = {
-		id = USF_Internal_Conflicts
+		id = USF_Reunify_America
 		x = 0
 		y = 1
 		
@@ -256,12 +256,42 @@
 			
 		}
 	}
+	focus = {
+		id = USF_End_Federalist_Threat
+
+		x = -2
+		y = 1
+		
+		available = {
+
+		}
+
+		prerequisite = {focus = USF_Reunify_America}
+		relative_position_id = USF_Reunify_America
+
+		allow_branch = { 
+			
+		}
+
+		cost = 3
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
 
 
 	focus = {
 		id = USF_The_American_Triumvirate
 		icon = GFX_USF_American_Triumvirate
-		x = -4
+		x = -5
 		y = 1
 		
 		available = {
@@ -297,7 +327,10 @@
 		y = 0
 		
 		available = {
-			always = no
+			custom_override_tooltip = {
+				tooltip = completed_by_event
+				always = no
+			}
 		}
 
 		prerequisite = {
@@ -322,6 +355,56 @@
 		}
 	}
 }
+
+focus_tree = {
+	id = american_legion_post_war_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 12
+			tag = USF
+		}
+	}
+	
+	default = no
+
+	continuous_focus_position = { x = 50 y = 2000 }
+
+	focus = {
+		id = USF_America_On_The_World_Stage
+		icon = GFX_USF_America_World_Stage
+		x = 10
+		y = 0
+		
+		available = {
+
+		}
+
+		prerequisite = {
+			
+		}
+
+		allow_branch = { 
+			
+		}
+
+		cost = 4
+		ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+		}
+	}
+}
+
 
 focus_tree = {
 	id = american_legion_power_stuggle_focus

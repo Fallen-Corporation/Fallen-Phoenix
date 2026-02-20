@@ -35,3 +35,26 @@ USF_balance_of_power_category = {
 		always = yes
 	}
 }
+
+USF_Reorganize_Military_category = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	visible = {
+		TAG = USF
+		has_completed_focus = USF_Everything_For_The_army
+	}
+	visible_when_empty = yes
+}
+
+USF_Place_In_New_World_category = {
+	
+	priority = 9
+	icon = GFX_category_icon
+	
+	visible = {
+		TAG = USF
+	}
+	visible_when_empty = yes
+}
