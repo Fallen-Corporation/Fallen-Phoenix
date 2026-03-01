@@ -658,8 +658,88 @@ ideas = {
 				stability_weekly = 0.001
 			}
 		}
-		
-		
+		CAN_Order_and_Stability_2 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.001
+				national_communism_drift = -0.03
+				radical_socialist_drift = -0.03
+				communism_drift = -0.03
+			}
+		}
+		CAN_Order_and_Stability_98 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.002
+				operative_slot = 1
+				agency_upgrade_time = -0.2
+				national_communism_drift = -0.03
+				radical_socialist_drift = -0.03
+				communism_drift = -0.03
+			}
+		}
+		CAN_Order_and_Stability_eye = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.001
+				national_communism_drift = -0.03
+				radical_socialist_drift = -0.03
+				communism_drift = -0.03
+				surrender_limit = 0.2
+				resistance_target_on_our_occupied_states = 0.15
+				resistance_growth_on_our_occupied_states = 0.15
+			}
+		}
+		CAN_Laissez-faire = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.30 
+				consumer_goods_factor = -0.1
+				military_industrial_organization_funds_gain = 0.15
+			}
+		}
+		CAN_Public_Works = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.1
+				stability_weekly = 0.001
+			}
+		}
+		CAN_Laissez-faire_2 = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = -0.30 
+				consumer_goods_factor = -0.2
+				military_industrial_organization_funds_gain = 0.15
+			}
+		}
 		
 		
 		

@@ -28,3 +28,11 @@ CAN_economy_of_the_free_people = {
 	global_building_slots = CAN_eotfp_global_building_slots 
 	war_support_factor = CAN_eotfp_war_support_factor
 }
+CAN_state_of_new_england = { 
+	icon = GFX_idea_unknown
+
+	compliance_growth = 0.1
+	local_building_slots_factor = 0.2
+	local_manpower = 0.1
+	state_production_speed_buildings_factor = 0.1
+}

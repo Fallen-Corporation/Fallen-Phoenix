@@ -198,7 +198,7 @@ focus_tree = {
 		id = CAN_abandon_the_gold_standard
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_four_more_years_of_mackenzie
-		x = -2
+		x = -1
 		y = 1
 		prerequisite = { focus = CAN_four_more_years_of_mackenzie }
 		
@@ -318,7 +318,7 @@ focus_tree = {
 		id = CAN_reconfirm_BIN_commitments
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_four_more_years_of_mackenzie
-		x = 1
+		x = 2
 		y = 1
 		prerequisite = { focus = CAN_four_more_years_of_mackenzie }
 		
@@ -942,6 +942,424 @@ focus_tree = {
 			add_political_power = 50
 			add_ideas = CAN_Order_and_Stability
 		}
+	}
+	focus = {
+		id = CAN_Laissez_faire
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Stability_and_Order
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_Stability_and_Order }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			add_ideas = CAN_Laissez-faire
+		}
+	}
+	focus = {
+		id = CAN_Unemployment_Relief_Act
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Laissez_faire
+		x = 2
+		y = 1
+		prerequisite = { focus = CAN_Laissez_faire }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			add_timed_idea = {
+				idea = CAN_Public_Works
+				days = 365
+			}
+		}
+	}
+	focus = {
+		id = CAN_Unemployment_and_Farm_Relief_Act
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Unemployment_Relief_Act
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Unemployment_Relief_Act }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			468 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			add_political_power = 150
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = CAN_Form_the_CRBC
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Laissez_faire
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Laissez_faire }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			has_tech = electronic_mechanical_engineering
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_tech = radio
+					not = {
+						has_tech = improved_radio
+					}
+				}
+				set_technology = {
+					improved_radio = 1
+				}
+			}
+			else_if = {
+				limit = {
+					has_tech = improved_radio
+				}
+				add_tech_bonus = {
+					bonus = 0.5
+					uses = 1
+					category = radar_tech
+				}
+			}
+			else = {
+				set_technology = {
+					radio = 1
+				}
+			}
+			add_popularity = {
+				ideology = conservative_democracy
+				popularity = 0.05
+			}
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = CAN_Use_the_Chaos
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Stability_and_Order
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_Stability_and_Order }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = CAN_america_has_fallen
+				has_idea = new_york_agreement_leader
+			}
+		}
+		
+		completion_reward = {
+			276 = {
+				add_extra_state_shared_building_slots = 6
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
+			add_political_power = 100
+			every_country = {
+				limit = {
+					or = {
+						TAG = NUS
+						TAG = USA
+						TAG = ALF
+						TAG = AWG
+						TAG = USF
+					}
+				}
+				add_opinion_modifier = {
+					target = CAN
+					modifier = hostile_status
+				}
+			}
+		}
+	}
+	focus = {
+		id = CAN_statehood_for_new_england
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Use_the_Chaos
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_Use_the_Chaos }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+		}
+		
+		completion_reward = {
+			1144 = {
+				add_dynamic_modifier = {
+					modifier = CAN_state_of_new_england
+					scope = CAN
+				}
+			}
+			1145 = {
+				add_dynamic_modifier = {
+					modifier = CAN_state_of_new_england
+					scope = CAN
+				}
+			}
+			358 = {
+				add_dynamic_modifier = {
+					modifier = CAN_state_of_new_england
+					scope = CAN
+				}
+			}
+			357 = {
+				add_dynamic_modifier = {
+					modifier = CAN_state_of_new_england
+					scope = CAN
+				}
+			}
+		}
+	}
+	focus = {
+		id = CAN_increase_tariffs
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Laissez_faire
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_Laissez_faire }
+		prerequisite = { focus = CAN_Use_the_Chaos }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = CAN_Laissez-faire
+				add_idea = CAN_Laissez-faire_2
+			}
+		}
+	}
+	focus = {
+		id = CAN_subvert_communist_activities
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Form_the_CRBC
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Form_the_CRBC }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = CAN_Order_and_Stability
+				add_idea = CAN_Order_and_Stability_2
+			}
+			add_country_leader_trait = CAN_Iron_Heel_Bennett
+		} 
+	}
+	focus = {
+		id = CAN_Utilise_Section_98
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_subvert_communist_activities
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_subvert_communist_activities }
+		mutually_exclusive = { focus = CAN_Turn_a_Blind_Eye}
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			add_stability = -0.1
+			add_popularity = {
+				ideology = national_communism
+				popularity = -0.1
+			}
+			add_popularity = {
+				ideology = radical_socialist
+				popularity = -0.1
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -0.1
+			}
+			swap_ideas = {
+				remove_idea = CAN_Order_and_Stability_2
+				add_idea = CAN_Order_and_Stability_98
+			}
+			create_intelligence_agency = {
+				name = "CSIS"
+				icon = GFX_intelligence_agency_logo_CAN_royal_canadian_mounted_police
+			}
+		} 
+	}
+	focus = {
+		id = CAN_Turn_a_Blind_Eye
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_subvert_communist_activities
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_subvert_communist_activities }
+		mutually_exclusive = { focus = CAN_Utilise_Section_98}
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			add_stability = 0.2
+			swap_ideas = {
+				remove_idea = CAN_Order_and_Stability_2
+				add_idea = CAN_Order_and_Stability_eye
+			}
+		} 
+	}
+	focus = {
+		id = CAN_Crush_Resistance_in_Quebec
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_subvert_communist_activities
+		x = 0
+		y = 2
+		prerequisite = { focus = CAN_subvert_communist_activities }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = CAN_remove_CAN_tensions_with_quebec
+			hidden_effect = {
+				remove_ideas = CAN_tensions_with_quebec
+				remove_ideas = CAN_tensions_with_quebec_2a
+				remove_ideas = CAN_tensions_with_quebec_2b
+				remove_ideas = CAN_tensions_with_quebec_2a_3b
+				remove_ideas = CAN_tensions_with_quebec_2b_3b
+			}
+		} 
 	}
 	focus = {
 		id = CAN_Chaos_in_America
