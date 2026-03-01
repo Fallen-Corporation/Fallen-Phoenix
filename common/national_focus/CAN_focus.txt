@@ -1198,6 +1198,54 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = CAN_Reach_Out_to_France
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Use_the_Chaos
+		x = 0
+		y = 2
+		prerequisite = { focus = CAN_Use_the_Chaos }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = CAN_destroy_the_communists_in_england
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Reach_Out_to_France
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Reach_Out_to_France }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
 		id = CAN_increase_tariffs
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Laissez_faire
