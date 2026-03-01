@@ -747,3 +747,93 @@ country_event = { # Collapse Of America
 		}
 	}
 }
+
+country_event = { # Canada Proposes Mutual-Assisatance
+	id = canada_event.18
+	title = canada_event.18.t
+	desc = canada_event.18.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# We accept this deal
+	option = {
+		name = canada_event.18.a
+		CAN = {
+			country_event = canada_event.19
+		}
+		set_global_flag = CanadianFrenchDealPassed
+		diplomatic_relation = {
+			country = CAN
+			relation = non_aggression_pact
+			active = yes
+		}
+		diplomatic_relation = {
+			country = CAN
+			relation = military_access
+			active = yes
+		}
+		CAN = {
+			diplomatic_relation = {
+				country = FRA
+				relation = military_access
+				active = yes
+			}
+		}
+		add_offsite_building = { type = industrial_complex level = 6 }
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				has_opinion = {
+					target = CAN
+					value < 50
+				}
+			}
+		}
+	}
+	# We don't accept this deal
+	option = {
+		name = canada_event.18.b
+		CAN = {
+			country_event = canada_event.20
+		}
+		ai_chance = {
+			base = 3
+		}
+	}
+}
+
+country_event = { # France accepted
+	id = canada_event.19
+	title = canada_event.19.t
+	desc = canada_event.19.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# We accept this deal
+	option = {
+		name = canada_event.19.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # France refused to answer
+	id = canada_event.20
+	title = canada_event.20.t
+	desc = canada_event.20.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# We accept this deal
+	option = {
+		name = canada_event.20.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
