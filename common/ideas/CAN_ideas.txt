@@ -647,7 +647,17 @@ ideas = {
 				local_factory_sabotage = 0.5
 			}
 		}
-		
+		CAN_Order_and_Stability = {
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.15
+				stability_weekly = 0.001
+			}
+		}
 		
 		
 		

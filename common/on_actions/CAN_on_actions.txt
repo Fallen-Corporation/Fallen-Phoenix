@@ -84,6 +84,7 @@ on_actions = {
 						ruling_party = conservative_democracy
 						elections_allowed = yes
 					}
+					has_country_flag = CAN_conservative_democracy_victory
 					complete_national_focus = CAN_the_1930_election
 				}
 				else_if = {
@@ -94,6 +95,7 @@ on_actions = {
 						ruling_party = liberal_democracy
 						elections_allowed = yes
 					}
+					set_country_flag = CAN_liberal_democracy_victory
 					complete_national_focus = CAN_the_1930_election
 				}
 			}

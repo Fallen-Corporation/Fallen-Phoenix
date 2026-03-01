@@ -939,7 +939,8 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			add_political_power = 200
+			add_political_power = 50
+			add_ideas = CAN_Order_and_Stability
 		}
 	}
 	focus = {

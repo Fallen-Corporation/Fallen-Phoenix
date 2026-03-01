@@ -12,7 +12,19 @@ characters = {
 			id = -1
 		}
 	}
-
+	CAN_Richard_Bedford_Bennett = {
+		name = CAN_Richard_Bedford_Bennett
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/CAN_Richard_Bedford_Bennett.png"
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
 	CAN_Ernest_Lapointe = {
 		name = CAN_Ernest_Lapointe
 		portraits = {

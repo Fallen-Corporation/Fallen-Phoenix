@@ -85,6 +85,8 @@ set_stability = 0.8
 set_war_support = 0.1
 
 recruit_character = CAN_W_L_Mackenzie_King
+recruit_character = CAN_Richard_Bedford_Bennett
+
 recruit_character = CAN_Ernest_Lapointe
 recruit_character = CAN_Charles_Dunning
 recruit_character = CAN_Raoul_Dandurand
