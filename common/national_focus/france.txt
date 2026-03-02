@@ -3771,6 +3771,7 @@
 			hidden_effect = {
 				play_song = "World_War_2_start"
 				set_global_flag = SE_ww2_start
+				set_global_flag = WW2START
 				declare_war_on = {
 					target = HOL
 					type = annex_everything

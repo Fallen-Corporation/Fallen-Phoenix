@@ -56,3 +56,14 @@ CAN_state_of_new_york = {
 	local_manpower = 0.1
 	state_production_speed_buildings_factor = 0.1
 }
+
+CAN_plan_benedict = { 
+	icon = GFX_idea_unknown
+	local_supplies = 0.2
+	army_speed_factor = 0.2
+}
+CAN_plan_benedict_usa = { 
+	icon = GFX_idea_unknown
+	local_supplies = -0.2
+	army_speed_factor = -0.2
+}

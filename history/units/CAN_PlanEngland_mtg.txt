@@ -1,0 +1,16 @@
+﻿units = {
+	fleet = {
+		name = "English Destroyer Force"			
+		naval_base = 736
+		task_force = {					
+			name = "English Destroyer Force"
+			location = 7361
+			ship = { name = "HMCS St. Clair" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class" } } }
+			ship = { name = "HMCS Niagara" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class" } } }
+			ship = { name = "HMCS Hamilton" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class" } } }
+			ship = { name = "HMCS Annapolis" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class" } } }
+			ship = { name = "HMCS Columbia" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class" } } }
+			ship = { name = "St. Croix" definition = destroyer equipment = { ship_hull_light_1 = { amount = 1 owner = CAN version_name = "River Class" } } }
+		}
+	}
+}

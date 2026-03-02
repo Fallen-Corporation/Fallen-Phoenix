@@ -189,4 +189,69 @@ on_actions = {
 			}
 		} 
 	}
+	on_declare_war = { 
+		effect = { 
+			if = {
+				limit = {
+					or = {
+						and = {
+							FROM = { 
+								tag = CAN 	
+							}
+							ROOT = {
+								or = {
+									tag = USA
+									tag = AWG
+									tag = NUS
+									tag = USF
+									tag = ALF
+								}
+							}
+						}
+						and = {
+							ROOT = { 
+								tag = CAN 	
+							}
+							FROM = {
+								or = {
+									tag = USA
+									tag = AWG
+									tag = NUS
+									tag = USF
+									tag = ALF
+								}
+							}
+						}
+					}
+					CAN = {
+						or = {
+							has_country_flag = CAN_Plan_Washington_Mission_Taken
+							has_country_flag = CAN_Plan_War_Plan_Guardian
+						}
+					}	
+				}
+				if = {
+					limit = {
+						CAN = {
+							has_country_flag = CAN_Plan_Washington_Mission_Taken
+						}
+					}
+					CAN = {
+						add_timed_idea = {
+							idea = CAN_rush_washington
+							days = 90
+						}
+					}	
+				}
+				else = {
+					CAN = {
+						add_timed_idea = {
+							idea = CAN_war_plan_guardian
+							days = 900
+						}
+					}
+				}
+			}
+		} 
+	}
 }

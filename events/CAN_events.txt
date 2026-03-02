@@ -837,3 +837,136 @@ country_event = { # France refused to answer
 		}
 	}
 }
+
+country_event = { # The Canadians Abandon US!
+	id = canada_event.21
+	title = canada_event.21.t
+	desc = canada_event.21.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# OH NOES!
+	option = {
+		name = canada_event.21.a
+		add_political_power = -75
+		add_stability = -0.1
+		add_war_support = -0.15
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # The Canadians Abandon our enemies!
+	id = canada_event.22
+	title = canada_event.22.t
+	desc = canada_event.22.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# OH NOES!
+	option = {
+		name = canada_event.22.a
+		add_war_support = 0.10
+		add_timed_idea = {
+			idea = USA_demoralized_enemies
+			days = 180
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Canada prevents Help
+	id = canada_event.23
+	title = canada_event.23.t
+	desc = canada_event.23.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# We accept this deal
+	option = {
+		name = canada_event.23.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Deciding the horse to bet on
+	id = canada_event.24
+	title = canada_event.24.t
+	desc = canada_event.24.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# Democrats
+	option = {
+		name = canada_event.24.a
+		USA = {
+			division_template = {
+				name = "Maple Leaf Eagles"
+				is_locked = yes
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+				}
+			}
+		}
+		371 = {
+			create_unit = {
+				division = "name = \"Maple Leaf Eagles\" division_template = \"Maple Leaf Eagles\" "
+				owner = USA
+				count = 3
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	# Corpocrats
+	option = {
+		name = canada_event.24.b
+		NUS = {
+			division_template = {
+				name = "Maple Leaf Eagles"
+				is_locked = yes
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+				}
+			}
+		}
+		1143 = {
+			create_unit = {
+				division = "name = \"Maple Leaf Eagles\" division_template = \"Maple Leaf Eagles\" "
+				owner = NUS
+				count = 3
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}

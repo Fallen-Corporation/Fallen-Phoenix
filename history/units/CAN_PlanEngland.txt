@@ -1,0 +1,17 @@
+﻿units = {
+	fleet = {
+		name = "English Destroyer Force"			
+		naval_base = 736
+		task_force = {					
+			name = "English Destroyer Force"
+			location = 7361
+			ship = { name = "HMCS St. Clair" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = CAN creator = CAN } } }		# USS Williams	
+			ship = { name = "HMCS Niagara" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = CAN creator = CAN } } }			# USS Thatcher	
+			ship = { name = "HMCS Hamilton" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = CAN creator = CAN } } }			# USS Kalk	
+			ship = { name = "HMCS Annapolis" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = CAN creator = CAN } } }		# USS Mackenzie	
+			ship = { name = "HMCS Columbia" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = CAN creator = CAN } } }			# USS Haraden	
+			ship = { name = "St. Croix" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = CAN creator = CAN } } }			# USS Haraden
+		}
+	}
+}
+					

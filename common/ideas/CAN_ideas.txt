@@ -740,6 +740,61 @@ ideas = {
 				military_industrial_organization_funds_gain = 0.15
 			}
 		}
+		CAN_failed_operation = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = -0.15
+				army_attack_factor = -0.15
+				army_org_regain = -0.12
+			}
+		}
+		CAN_rush_washington = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_attack_factor = 0.2
+				army_speed_factor = 0.2
+				army_defence_factor = -0.10
+				supply_consumption_factor = -0.1
+				army_org_regain = -0.04
+			}
+		}
+		CAN_war_plan_guardian = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_defence_factor = 0.15
+				army_org_regain = 0.04
+				army_attack_speed_factor = -0.15
+				dig_in_speed_factor = 0.1
+				max_dig_in_factor = 0.05
+				industrial_capacity_factory = 0.1
+			}
+		}
+		USA_demoralized_enemies = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_speed_factor = 0.1
+				army_defence_factor = 0.15
+				army_attack_factor = 0.15
+				supply_factor = -0.1
+				army_morale_factor = 0.08
+			}
+		}
 		
 		
 		
@@ -760,8 +815,18 @@ ideas = {
 		
 		
 		
-		
-		
+		CAN_american_debt_2 = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			on_add = { clr_country_flag = cannot_change_economy_law }
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+			}
+		}
 		
 		
 		

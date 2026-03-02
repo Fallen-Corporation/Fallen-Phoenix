@@ -689,6 +689,50 @@ CAN_economy = {
 	}
 }
 CAN_handling_the_usa = {
+	CAN_Jean_Olivier_Chenier_Brigade_Forming = { # Chénier
+		activation = {
+			AWG = {
+				exists = yes
+			}
+		}
+		available = {
+			or = {
+				AWG = {
+					exists = no
+					has_completed_focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+				}
+			}
+		}
+		icon = mission_icon
+		days_mission_timeout = 250
+		
+		timeout_effect = {
+			AWG = {
+				division_template = {
+					name = "Jean Olivier Chenier Brigade"
+					is_locked = yes
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+					}
+				}
+			}
+			395 = {
+				create_unit = {
+					division = "name = \"Jean Olivier Chenier Brigade\" division_template = \"Jean Olivier Chenier Brigade\" "
+					owner = AWG
+					count = 6
+				}
+			}
+			unlock_national_focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+		}
+	}
 	CAN_new_england_state_selecting = {
 		icon = GFX_decision_generic_merge_plant_tank
 		cost = 35
@@ -849,6 +893,104 @@ CAN_handling_the_usa = {
 			386 = {
 				add_compliance = 5
 				add_resistance = -5
+			}
+		}
+		
+		ai_will_do = {
+			base = 150
+		}
+	}
+	CAN_plan_washington = {
+		
+		activation = {
+			361 = {
+				owner = {
+					has_war_with = ROOT
+				}
+			}
+		}
+		available = {
+			361 = {
+				is_controlled_by = CAN
+			}
+		}
+		cancel_trigger = {
+			361 = {
+				owner = {
+					not = {
+						has_war_with = ROOT
+					}
+				}
+			}
+		}
+		icon = mission_icon
+		days_mission_timeout = 90
+		fire_only_once = yes
+		timeout_effect = {
+			add_timed_idea = {
+				idea = CAN_failed_operation
+				days = 180
+			}
+			add_stability = -0.15
+			add_war_support = -0.15
+			
+		}
+		complete_effect = {
+			361 = {
+				owner = {
+					add_stability = -0.5
+					add_war_support = -0.5
+				}
+			}
+		}
+	}
+}
+
+CAN_Join_THe_war = {
+	CAN_decleare_war_on_the_united_kingdom = {
+		icon = GFX_decision_generic_industry
+		visible = {
+			has_country_flag = CAN_WW2_CanDecleare
+		}
+		cost = 0
+		available = {
+			has_global_flag = WW2START
+		}
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			declare_war_on = {
+				target = ENG
+				type = annex_everything
+			}
+		}
+		
+		ai_will_do = {
+			base = 15000
+		}
+	}
+	CAN_decleare_war_on_the_japanese = {
+		icon = GFX_decision_generic_industry
+		visible = {
+			has_country_flag = CAN_WW2_CanDecleare
+		}
+		cost = 0
+		available = {
+			has_global_flag = WW2START
+			not = {
+				has_war_with = ENG
+			}
+		}
+		allowed = {
+			tag = CAN
+		}
+		fire_only_once = yes
+		complete_effect = {
+			declare_war_on = {
+				target = JAP
+				type = annex_everything
 			}
 		}
 		

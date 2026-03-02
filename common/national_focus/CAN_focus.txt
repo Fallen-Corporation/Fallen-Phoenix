@@ -172,7 +172,7 @@ focus_tree = {
 		id = CAN_four_more_years_of_mackenzie
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_the_1930_election
-		x = -6
+		x = -8
 		y = 1
 		prerequisite = { focus = CAN_the_1930_election }
 		
@@ -857,6 +857,7 @@ focus_tree = {
 			custom_effect_tooltip = CAN_newline_tt
 			custom_effect_tooltip = CAN_remove_CAN_tensions_with_quebec
 			add_ideas = CAN_the_final_crusade
+			set_country_flag = CAN_WW2_CanDecleare
 			hidden_effect = {
 				remove_ideas = CAN_tensions_with_quebec
 				remove_ideas = CAN_tensions_with_quebec_2a
@@ -926,7 +927,7 @@ focus_tree = {
 		id = CAN_Stability_and_Order
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_the_1930_election
-		x = 6
+		x = 8
 		y = 1
 		prerequisite = { focus = CAN_the_1930_election }
 		
@@ -977,7 +978,7 @@ focus_tree = {
 		id = CAN_Unemployment_Relief_Act
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Laissez_faire
-		x = 2
+		x = 3
 		y = 1
 		prerequisite = { focus = CAN_Laissez_faire }
 		
@@ -1048,7 +1049,7 @@ focus_tree = {
 		id = CAN_Form_the_CRBC
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Laissez_faire
-		x = 0
+		x = 1
 		y = 1
 		prerequisite = { focus = CAN_Laissez_faire }
 		
@@ -1138,21 +1139,6 @@ focus_tree = {
 				}
 			}
 			add_political_power = 100
-			every_country = {
-				limit = {
-					or = {
-						TAG = NUS
-						TAG = USA
-						TAG = ALF
-						TAG = AWG
-						TAG = USF
-					}
-				}
-				add_opinion_modifier = {
-					target = CAN
-					modifier = hostile_status
-				}
-			}
 		}
 	}
 	focus = {
@@ -1239,13 +1225,13 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = CAN_destroy_the_communists_in_england
+		id = CAN_War_Plan_Meiji
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Reach_Out_to_France
-		x = 0
+		x = -1
 		y = 1
 		prerequisite = { focus = CAN_Reach_Out_to_France }
-		
+		mutually_exclusive = { focus = CAN_War_Plan_Koh-i-Noor}
 		cost = @CAN_focus_cost_pol
 		
 		cancel_if_invalid = yes
@@ -1259,14 +1245,87 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			
+			unlock_decision_category_tooltip = CAN_Join_THe_war
+			set_country_flag = CAN_WW2_CanDecleare
+			if = {
+				limit = {
+					not = {
+						has_tech = amphibious_tank_chassis
+					}
+				}
+				set_technology = {
+					amphibious_tank_chassis = 1
+				}
+			}
+			if = {
+				limit = {
+					not = {
+						has_tech = mtg_landing_craft
+					}
+				}
+				set_technology = {
+					mtg_landing_craft = 1
+				}
+			}
+			if = {
+				limit = {
+					not = {
+						has_tech = marines
+					}
+				}
+				set_technology = {
+					marines = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = CAN_War_Plan_Koh-i-Noor
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Reach_Out_to_France
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_Reach_Out_to_France }
+		mutually_exclusive = { focus = CAN_War_Plan_Meiji}
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+		}
+		
+		completion_reward = {
+			unlock_decision_category_tooltip = CAN_Join_THe_war
+			set_country_flag = CAN_WW2_CanDecleare
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 4
+				category = naval_equipment
+			}
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 4
+				category = naval_doctrine
+			}
+			if = {
+				limit = { has_dlc = "Man the Guns" }
+				load_oob  = "CAN_PlanEngland_mtg"
+				else = {
+					load_oob  = "CAN_PlanEngland"
+				}
+			}
 		}
 	}
 	focus = {
 		id = CAN_increase_tariffs
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Laissez_faire
-		x = -2
+		x = -1
 		y = 1
 		prerequisite = { focus = CAN_Laissez_faire }
 		prerequisite = { focus = CAN_Use_the_Chaos }
@@ -1455,10 +1514,325 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = CAN_nullify_our_debts
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Chaos_in_America
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_Chaos_in_America }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			or = {
+				has_government = conservative_democracy
+				has_country_flag = CAN_event_1a
+			}
+		}
+		
+		completion_reward = {
+			every_country = {
+				limit = {
+					or = {
+						TAG = NUS
+						TAG = USA
+						TAG = ALF
+					}
+				}
+				add_opinion_modifier = {
+					target = CAN
+					modifier = hostile_status
+				}
+				country_event = canada_event.21
+			}
+			every_country = {
+				limit = {
+					or = {
+						TAG = USF
+						TAG = AWG
+					}
+				}
+				country_event = canada_event.22
+				effect_tooltip = {
+					add_timed_idea = {
+						idea = USA_demoralized_enemies
+						days = 180
+					}
+				}
+			}
+			add_stability = 0.15
+			remove_ideas = CAN_american_debt
+		}
+	}
+	focus = {
+		id = CAN_Lower_the_Debts
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Chaos_in_America
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_Chaos_in_America }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			has_government = liberal_democracy
+			has_country_flag = CAN_event_1b
+		}
+		
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = CAN_american_debt
+				add_idea = CAN_american_debt_2
+			}
+			
+		}
+	}
+	focus = {
+		id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade # Chénier
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_nullify_our_debts
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_nullify_our_debts focus = CAN_Lower_the_Debts }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			add_stability = -0.1
+			remove_mission = CAN_Jean_Olivier_Chenier_Brigade_Forming
+			AWG = {
+				country_event = canada_event.23
+			}
+		}
+	}
+	focus = {
+		id = CAN_Integrate_the_Police_Force_of_New_England
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+		x = -1
+		y = 1
+		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade  }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			add_stability = -0.05
+			remove_ideas = CAN_Overstretched_Law_Enforcement
+		}
+	}
+	focus = {
+		id = CAN_Question_of_the_Traitors
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade   }
+		prerequisite = { focus = CAN_Lower_the_Debts }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			country_event = canada_event.24
+		}
+	}
+	focus = {
+		id = CAN_Plan_Benedict
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+		x = 0
+		y = 2
+		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					or = {
+						state = 358
+						state = 357
+						state = 1145
+						state = 1144
+						state = 386
+						state = 473
+						state = 470
+						state = 469
+						state = 467
+					}
+				}
+				THIS = {
+					add_dynamic_modifier = {
+						modifier = CAN_plan_benedict
+						scope = CAN
+					}
+					add_dynamic_modifier = {
+						modifier = CAN_plan_benedict_usa
+						scope = 361.OWNER
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = CAN_Plan_Washington
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+		x = 2
+		y = 2
+		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = CAN_War_Plan_Washington_Mission
+			set_country_flag = CAN_Plan_Washington_Mission_Taken
+		}
+	}
+	focus = {
+		id = CAN_Plan_Guardian
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+		x = -2
+		y = 2
+		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			358 = {
+				add_building_construction = {
+				type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			276 = {
+				add_building_construction = {
+				type = bunker
+					level = 3
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+				}
+			}
+			build_railway = {
+				level = 3
+				build_only_on_allied = yes
+				fallback = yes
+				start_province = 3778
+				target_province = 6732
+			}
+			CAN = {
+				every_unit_leader = { 
+					add_defense = 1
+				}
+			}
+			hidden_effect = {
+				357 = {
+					add_building_construction = {
+					type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+						}
+					}
+				}
+			}
+		}
+	}
+	focus = {
 		id = CAN_Shock_of_29
 		icon = GFX_goal_GEN_education
 		
-		x = 20
+		x = 25
 		y = 0
 		#prerequisite = { focus = CAN_position_within_the_BIN }
 		
