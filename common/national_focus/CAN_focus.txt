@@ -1514,10 +1514,35 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = CAN_Crisis_of_the_Thousands
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Chaos_in_America
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_Chaos_in_America  }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = {  
+
+		}
+		
+		completion_reward = {
+			add_ideas = CAN_Accommodating_the_Refugees
+		}
+	}
+	focus = {
 		id = CAN_nullify_our_debts
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Chaos_in_America
-		x = -1
+		x = 2
 		y = 1
 		prerequisite = { focus = CAN_Chaos_in_America }
 		
@@ -1575,7 +1600,7 @@ focus_tree = {
 		id = CAN_Lower_the_Debts
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Chaos_in_America
-		x = 1
+		x = -2
 		y = 1
 		prerequisite = { focus = CAN_Chaos_in_America }
 		
@@ -1605,7 +1630,7 @@ focus_tree = {
 		id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade # Chénier
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_nullify_our_debts
-		x = 1
+		x = -2
 		y = 1
 		prerequisite = { focus = CAN_nullify_our_debts focus = CAN_Lower_the_Debts }
 		
@@ -1634,7 +1659,7 @@ focus_tree = {
 		id = CAN_Integrate_the_Police_Force_of_New_England
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
-		x = -1
+		x = 3
 		y = 1
 		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade  }
 		
@@ -1657,10 +1682,46 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = CAN_Expand_the_Housing_Scheme
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Integrate_the_Police_Force_of_New_England
+		x = 1
+		y = 1
+		prerequisite = { focus = CAN_Integrate_the_Police_Force_of_New_England  }
+		
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			has_completed_focus = CAN_the_housing_scheme
+		}
+		
+		completion_reward = {
+			every_owned_state = {
+				limit = { 
+					is_controlled_by = ROOT
+					state_population_k > 200
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
 		id = CAN_Question_of_the_Traitors
 		icon = GFX_goal_GEN_education
 		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
-		x = 1
+		x = -1
 		y = 1
 		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade   }
 		prerequisite = { focus = CAN_Lower_the_Debts }
@@ -1689,7 +1750,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade }
-		
+		mutually_exclusive = { focus = CAN_Plan_Washington focus = CAN_Plan_Guardian }
 		cost = @CAN_focus_cost_pol
 		
 		cancel_if_invalid = yes
@@ -1738,7 +1799,7 @@ focus_tree = {
 		x = 2
 		y = 2
 		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade }
-		
+		mutually_exclusive = { focus = CAN_Plan_Benedict focus = CAN_Plan_Guardian }
 		cost = @CAN_focus_cost_pol
 		
 		cancel_if_invalid = yes
@@ -1763,6 +1824,7 @@ focus_tree = {
 		relative_position_id = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
 		x = -2
 		y = 2
+		mutually_exclusive = { focus = CAN_Plan_Benedict focus = CAN_Plan_Washington }
 		prerequisite = { focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade }
 		
 		cost = @CAN_focus_cost_pol
@@ -1813,6 +1875,8 @@ focus_tree = {
 					add_defense = 1
 				}
 			}
+			set_country_flag = CAN_Plan_War_Plan_Guardian
+			custom_effect_tooltip = CAN_Plan_Guardian
 			hidden_effect = {
 				357 = {
 					add_building_construction = {
@@ -1828,6 +1892,199 @@ focus_tree = {
 			}
 		}
 	}
+	focus = {
+		id = CAN_The_Bulwark_Marches
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_Plan_Washington
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_Plan_Washington focus = CAN_Plan_Guardian focus = CAN_Plan_Benedict }
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 100
+		}
+		available = { 
+			or = {
+				has_completed_focus = CAN_nullify_our_debts
+				and = {
+					has_completed_focus = CAN_Question_of_the_Traitors
+					or = {
+						var:CAN_supporting_side = {
+							surrender_progress > 0.6
+						}
+					}
+				}
+				
+			}
+		}
+		
+		completion_reward = {
+			if = {
+				limit = {
+					has_completed_focus = CAN_Question_of_the_Traitors
+					country_exists = NUS
+					country_exists = USA
+				}
+				USA = {
+					country_event = {
+						id = canada_event.27
+						days = 2
+						random_hours = 6
+					}
+				}
+				NUS = {
+					country_event = {
+						id = canada_event.27
+						days = 2
+						random_hours = 6
+					}
+				}
+				country_event = {
+					id = canada_event.28
+					days = 7
+				}
+			}
+			declare_war_on = {
+				target = USF
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = ALF
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = AWG
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = USA
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = NUS
+				type = annex_everything
+			}
+			if = {
+				limit = {
+					has_completed_focus = CAN_nullify_our_debts
+				}
+				country_event = canada_event.25
+			}
+			else = {
+				declare_war_on = {
+					target = GLF
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = JEF
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = CAL
+					type = annex_everything
+				}
+				declare_war_on = {
+					target = TEX
+					type = annex_everything
+				}
+			}
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = CAN_reorganize_america
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_The_Bulwark_Marches
+		x = -2
+		y = 1
+		prerequisite = { focus = CAN_The_Bulwark_Marches }
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 100
+		}
+		available = { 
+			or = {
+				has_completed_focus = CAN_nullify_our_debts
+				or = {
+					has_country_flag = CAN_no_truce
+					and = {
+						has_country_flag = CAN_broke_relations
+						var:CAN_recognized_sized = { exists = no }
+					}
+				}
+			}
+		}
+		
+		completion_reward = {
+			# SOMEONE REMIND ME TO ADD THE PUPPETS
+		}
+	}
+	focus = {
+		id = CAN_America_is_Saved
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_The_Bulwark_Marches
+		x = 2
+		y = 1
+		prerequisite = { focus = CAN_The_Bulwark_Marches }
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 100
+		}
+		available = { 
+			has_completed_focus = CAN_Lower_the_Debts
+		}
+		
+		completion_reward = {
+			declare_war_on = {
+				target = var:CAN_nonrecognized_sized
+				type = annex_everything
+			}
+			add_stability = 0.2
+			swap_ideas = {
+				remove_idea = CAN_american_debt_2
+				add_idea = CAN_american_debt_3
+			}
+		}
+	} 
+	focus = {
+		id = CAN_The_Sun_Rises
+		icon = GFX_goal_GEN_education
+		relative_position_id = CAN_America_is_Saved
+		x = 0
+		y = 1
+		prerequisite = { focus = CAN_America_is_Saved }
+		cost = @CAN_focus_cost_pol
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 100
+		}
+		available = { 
+			
+		}
+		
+		completion_reward = {
+			
+		}
+	} 
 	focus = {
 		id = CAN_Shock_of_29
 		icon = GFX_goal_GEN_education

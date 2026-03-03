@@ -908,6 +908,8 @@ country_event = { # Deciding the horse to bet on
 	# Democrats
 	option = {
 		name = canada_event.24.a
+		set_variable = { CAN_supporting_side = USA }
+		
 		USA = {
 			division_template = {
 				name = "Maple Leaf Eagles"
@@ -940,6 +942,7 @@ country_event = { # Deciding the horse to bet on
 	# Corpocrats
 	option = {
 		name = canada_event.24.b
+		set_variable = { CAN_supporting_side = NUS }
 		NUS = {
 			division_template = {
 				name = "Maple Leaf Eagles"
@@ -964,6 +967,467 @@ country_event = { # Deciding the horse to bet on
 				owner = NUS
 				count = 3
 			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+
+country_event = { # Dealing With Independentist Factins
+	id = canada_event.25
+	title = canada_event.25.t
+	desc = canada_event.25.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# Invite Them To Our Faction
+	option = {
+		name = canada_event.25.a
+		GLF = { country_event = canada_event.26 }
+		JEF = { country_event = canada_event.26 }
+		CAL = { country_event = canada_event.26 }
+		TEX = { country_event = canada_event.26 }
+		ai_chance = {
+			base = 100
+		}
+	}
+	
+	# Subjegaate Them
+	option = {
+		name = canada_event.25.a
+		declare_war_on = {
+			target = GLF
+			type = annex_everything
+		}
+		declare_war_on = {
+			target = JEF
+			type = annex_everything
+		}
+		declare_war_on = {
+			target = CAL
+			type = annex_everything
+		}
+		declare_war_on = {
+			target = TEX
+			type = annex_everything
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Dealing With Independentist Factins
+	id = canada_event.26
+	title = canada_event.26.t
+	desc = canada_event.26.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# We accept this deal
+	option = {
+		name = canada_event.26.a
+		CAN = { add_to_faction = ROOT }
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Canada offers to negotiate a ceasefire
+	id = canada_event.27
+	title = canada_event.27.t
+	desc = canada_event.27.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+
+	# Sure Why Not
+	option = {
+		name = canada_event.27.a
+		set_country_flag = CAN_ceasefire_between_usa
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# Fuck The Canadians
+	option = {
+		name = canada_event.27.a
+		
+		ai_chance = {
+			base = 5
+		}
+	}
+}
+
+country_event = { # Canada offers to negotiate a ceasefire
+	id = canada_event.28
+	title = canada_event.28.t
+	desc = canada_event.28.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	
+	option = {
+		name = canada_event.28.a
+		trigger = {
+			USA = {
+				has_country_flag = CAN_ceasefire_between_usa
+			}
+			NUS = {
+				has_country_flag = CAN_ceasefire_between_usa
+			}
+		}
+		
+		USA = {
+			create_faction = America
+			white_peace = CAN
+			white_peace = NUS
+			give_military_access = CAN
+			add_to_faction = NUS
+		}
+		NUS = {
+			give_military_access = CAN
+			white_peace = CAN
+		}
+		CAN = {
+			give_military_access = NUS
+			give_military_access = USA
+			country_event = {
+				id = canada_event.29
+				days = 9
+				random_hours = 3
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	option = {
+		name = canada_event.28.b
+		trigger = {
+			USA = {
+				has_country_flag = CAN_ceasefire_between_usa
+			}
+			NUS = {
+				not = {
+					has_country_flag = CAN_ceasefire_between_usa
+				}
+			}
+		}
+		CAN = {
+			set_variable = { CAN_recognized_sized = USA }
+			set_variable = { CAN_nonrecognized_sized = NUS }
+		}
+		USA = {
+			give_military_access = CAN
+			white_peace = CAN
+		}
+		CAN = {
+			give_military_access = USA
+			declare_war_on = {
+				target = NUS
+				type = annex_everything
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	option = {
+		name = canada_event.28.c
+		trigger = {
+			NUS = {
+				has_country_flag = CAN_ceasefire_between_usa
+			}
+			USA = {
+				not = {
+					has_country_flag = CAN_ceasefire_between_usa
+				}
+			}
+		}
+		
+		NUS = {
+			give_military_access = CAN
+			white_peace = CAN
+		}
+		CAN = {
+			set_variable = { CAN_recognized_sized = NUS }
+			set_variable = { CAN_nonrecognized_sized = USA }
+		}
+		CAN = {
+			give_military_access = NUS
+			declare_war_on = {
+				target = USA
+				type = annex_everything
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	option = {
+		name = canada_event.28.d
+		trigger = {
+			NUS = {
+				not = {
+					has_country_flag = CAN_ceasefire_between_usa
+				}
+			}
+			USA = {
+				not = {
+					has_country_flag = CAN_ceasefire_between_usa
+				}
+			}
+		}
+		CAN = {
+			declare_war_on = {
+				target = USA
+				type = annex_everything
+			}
+			declare_war_on = {
+				target = NUS
+				type = annex_everything
+			}
+		}
+		CAN = {
+			set_country_flag = CAN_no_truce
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+
+country_event = { # Which America Do We Recognize
+	id = canada_event.29
+	title = canada_event.29.t
+	desc = canada_event.29.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	# We Recognize The USA
+	option = {
+		name = canada_event.29.a
+		set_variable = { CAN_nonrecognized_sized = NUS }
+		set_variable = { CAN_recognized_sized = USA }
+		ai_chance = {
+			base = 10
+		}
+	}
+	# We Recognize The NUS
+	option = {
+		name = canada_event.29.b
+		set_variable = { CAN_nonrecognized_sized = USA }
+		set_variable = { CAN_recognized_sized = NUS }
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Visit from Ottawa
+	id = canada_event.30
+	title = canada_event.30.t
+	desc = canada_event.30.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	# Toast to our Canadian brothers
+	option = {
+		name = canada_event.30.a
+		CAN = {
+			country_event = {
+				id = canada_event.31
+				days = 2
+				random_hours = 6
+			}
+		}
+		effect_tooltip = {
+			add_political_power = 200 
+			add_timed_idea = {
+				idea = USA_aid_from_canada
+				days = 730
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# Demand a referendum in our states! They deserve to decide where they shall live.
+	option = {
+		name = canada_event.30.b
+		CAN = {
+			country_event = {
+				id = canada_event.32
+				days = 2
+				random_hours = 6
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	
+	# Nerve of these Canadians! Send the diplomats away this instant!
+	option = {
+		name = canada_event.30.c
+		CAN = {
+			country_event = {
+				id = canada_event.33
+				days = 2
+				random_hours = 6
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Toast to our Canadian brothers - canada
+	id = canada_event.31
+	title = canada_event.31.t
+	desc = canada_event.31.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	option = {
+		name = canada_event.31.a
+		var:CAN_recognized_sized = {
+			add_political_power = 200 
+			add_timed_idea = {
+				idea = USA_aid_from_canada
+				days = 730
+			}
+		}
+		add_to_faction = var:CAN_recognized_sized
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Demand a referendum in our states! They deserve to decide where they shall live. - canada
+	id = canada_event.32
+	title = canada_event.32.t
+	desc = canada_event.32.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	option = {
+		name = canada_event.32.a #Fine, fine. Let them have their democracy
+		random_list = {
+			10 = {
+				country_event = {
+					id = canada_event.34
+					days = 7
+				}
+			}
+			10 = {
+				country_event = {
+					id = canada_event.35
+					days = 7
+				}
+			}
+		}
+		ai_chance = {
+			base = 10
+		}
+	}
+	option = {
+		name = canada_event.32.b #They are Canadians and they shall remain with Canada!
+		declare_war_on = {
+			target = var:CAN_recognized_sized
+			type = annex_everything
+		}
+		set_country_flag = CAN_broke_relations
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # Nerve of these Canadians! Send the diplomats away this instant! - canada
+	id = canada_event.33
+	title = canada_event.33.t
+	desc = canada_event.33.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	option = {
+		name = canada_event.33.b #They are Canadians and they shall remain with Canada!
+		declare_war_on = {
+			target = var:CAN_recognized_sized
+			type = annex_everything
+		}
+		set_country_flag = CAN_broke_relations
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # They Stayed Canadian
+	id = canada_event.34
+	title = canada_event.34.t
+	desc = canada_event.34.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	option = {
+		name = canada_event.34.b
+		var:CAN_recognized_sized = {
+			add_political_power = 200 
+			add_timed_idea = {
+				idea = USA_aid_from_canada
+				days = 730
+			}
+		}
+		add_to_faction = var:CAN_recognized_sized
+		ai_chance = {
+			base = 10
+		}
+	}
+}
+
+country_event = { # They Switched Sides
+	id = canada_event.35
+	title = canada_event.35.t
+	desc = canada_event.35.d
+	picture = GFX_report_event_ast_navy
+
+	is_triggered_only = yes
+	
+	option = {
+		name = canada_event.35.b
+		var:CAN_recognized_sized = {
+			add_political_power = 200 
+			add_timed_idea = {
+				idea = USA_aid_from_canada
+				days = 730
+			}
+		}
+		add_to_faction = var:CAN_recognized_sized
+		every_owned_state = {
+			limit = {
+				is_core_of = USA
+			}
+			transfer_state_to = var:CAN_recognized_sized 
 		}
 		ai_chance = {
 			base = 10

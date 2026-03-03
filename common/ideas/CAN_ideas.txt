@@ -781,6 +781,18 @@ ideas = {
 				industrial_capacity_factory = 0.1
 			}
 		}
+		CAN_Accommodating_the_Refugees = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.2
+				monthly_population = 0.2
+				conscription_factor = 0.05
+			}
+		}
 		USA_demoralized_enemies = {			
 			allowed = { always = no }
 			allowed_civil_war = { always = yes }
@@ -824,12 +836,38 @@ ideas = {
 			on_add = { clr_country_flag = cannot_change_economy_law }
 			
 			modifier = {
-				consumer_goods_factor = 0.15
+				consumer_goods_factor = 0.25
+			}
+		}
+		CAN_american_debt_3 = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			on_add = { clr_country_flag = cannot_change_economy_law }
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.15
+				production_factory_max_efficiency_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.1
 			}
 		}
 		
-		
-		
+		USA_aid_from_canada = {			
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.35
+				industry_repair_factor = 0.2
+				production_speed_buildings_factor = 0.15
+			}
+		}
 		
 		
 		

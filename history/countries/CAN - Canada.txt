@@ -130,7 +130,9 @@ add_ideas = {
 	CAN_tensions_with_quebec
 	CAN_home_of_the_exiles
 }
-
+set_variable = { CAN_supporting_side = USA }
+set_variable = { CAN_nonrecognized_sized = NUS }
+set_variable = { CAN_recognized_sized = USA }
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
