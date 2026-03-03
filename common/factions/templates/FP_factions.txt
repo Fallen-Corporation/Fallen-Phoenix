@@ -82,3 +82,24 @@ faction_template_european_union = {
 	
 	icon = GFX_faction_stahlpakt
 }
+#JAPAN FACTION
+faction_template_tokyo_accord = {
+	name = JAP_tokyo_accord_faction
+	manifest = JAP_tokyo_accord_manifest
+	
+	goals = {
+		# Short term goals
+		
+		# Medium term goals
+		
+		# Long term goals
+		
+	}
+	
+	default_rules = {
+		joining_rule_same_continent_only
+		generate_wargoal_threat_reduction_20
+	}
+	
+	icon = GFX_faction_TA
+}

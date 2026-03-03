@@ -1,4 +1,4 @@
-﻿capital = 1096
+capital = 1096
 
 
 
@@ -135,6 +135,14 @@ set_popularities = {
 	communism = 20
 	national_communism = 20
 }
+
+
+create_faction_from_template = faction_template_tokyo_accord
+add_to_faction = KOR
+add_to_faction = PRM
+add_to_faction = GXC
+add_to_faction = PRV
+
 
 if = {
 	limit = {

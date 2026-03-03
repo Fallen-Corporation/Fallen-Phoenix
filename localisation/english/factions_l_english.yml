@@ -12,6 +12,9 @@
  GER_european_union_faction: "European Union"
  GER_european_union_manifest: "European Order"
  GER_european_union_manifest_desc: "The European Union is a military-economic alliance of the German Empire and its rump and puppet states. Formed after the defeat of the Entente in the Great War, it has remained the dominant force in Europe for a decade, dictating order and law from Berlin.\n\nWhile many view it as a blessing, many see the European Union as nothing more than a collective organisation of Germany and its puppet, using the pact as nothing more than a leash, throwing a bone to these states to make them feel like they are equal to Germany, while the reality highly differs…"
+ JAP_tokyo_accord_faction: "Tokyo Accord"
+ JAP_tokyo_accord_manifest: "Unite the Workers of Asia"
+ JAP_tokyo_accord_manifest_desc: "Unite the Workers of Asia"
  
  ##MAJOR GOALS##
  FRA_fraternite_faction_short: "Prepare for the Liberation"

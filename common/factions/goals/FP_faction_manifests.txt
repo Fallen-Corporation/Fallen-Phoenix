@@ -100,3 +100,28 @@ GER_european_union_manifest = {
 		}
 	}
 }
+# JAPAN FACTION
+JAP_tokyo_accord_manifest = {
+	name = JAP_tokyo_accord_manifest
+	description = JAP_tokyo_accord_manifest_desc
+	is_manifest = yes
+	ratio_progress = {
+		total_amount = 40
+		completed_amount_collection = collection:world_uncapitulated_democratic_countries_and_dominions
+			
+		scale = {
+			trade_opinion_factor = 0.20
+		}
+		
+		progress_sections = {
+			manifest_fulfilled = {
+				min = @manifest_fulfilled_value
+	
+				modifier = {
+					democratic_drift_from_guarantees = 0.05
+					can_guarantee_other_ideologies = 1
+				}
+			}
+		}
+	}
+}
