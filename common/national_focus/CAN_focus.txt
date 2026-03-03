@@ -837,11 +837,11 @@ focus_tree = {
 			factor = 10
 		}
 		available = {
-			USA = {
-				has_country_flag = had_civil_war
-				OR = {
-					has_civil_war = no
-					is_in_faction_with = ROOT
+			or = {
+				has_completed_focus = CAN_reorganize_america
+				and = {
+					has_completed_focus = CAN_The_Sun_Rises
+					not = {has_country_flag = CAN_broke_relations}
 				}
 			}
 		}
@@ -1209,11 +1209,11 @@ focus_tree = {
 			factor = 10
 		}
 		available = { 
-			USA = {
-				has_country_flag = had_civil_war
-				OR = {
-					has_civil_war = no
-					is_in_faction_with = ROOT
+			or = {
+				has_completed_focus = CAN_reorganize_america
+				and = {
+					has_completed_focus = CAN_The_Sun_Rises
+					not = {has_country_flag = CAN_broke_relations}
 				}
 			}
 		}
@@ -2047,9 +2047,15 @@ focus_tree = {
 		}
 		available = { 
 			has_completed_focus = CAN_Lower_the_Debts
+			var:CAN_recognized_sized = {
+				has_war = no
+			}
 		}
 		
 		completion_reward = {
+			USA = {
+				dismantle_faction = yes
+			}
 			declare_war_on = {
 				target = var:CAN_nonrecognized_sized
 				type = annex_everything
@@ -2082,7 +2088,12 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			
+			var:CAN_recognized_sized = {
+				country_event = {
+					id = canada_event.30
+					days = 12
+				}
+			}
 		}
 	} 
 	focus = {

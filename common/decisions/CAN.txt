@@ -699,8 +699,8 @@ CAN_handling_the_usa = {
 			or = {
 				AWG = {
 					exists = no
-					has_completed_focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
 				}
+				has_completed_focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
 			}
 		}
 		icon = mission_icon
