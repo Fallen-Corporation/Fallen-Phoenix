@@ -2,7 +2,7 @@ state={
 	id=390
 	name="STATE_390"
 	provinces={
-		1875 3750 4880 7771 7862 10569 10595 12620 12667 
+		1875 3750  7771      
 	}
 	history={
 		owner = USA
@@ -16,7 +16,7 @@ state={
 		}
 
 	}
-	manpower=669105
+	manpower=369105
 	buildings_max_level_factor=1.000
 	state_category=rural
 	local_supplies=0.000

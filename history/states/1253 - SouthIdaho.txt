@@ -1,0 +1,22 @@
+
+state={
+	id=1253
+	name="STATE_1253"
+	manpower = 100200
+	
+	state_category = rural
+
+	history={ 
+		owner = USA
+		add_core_of = USA
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		12607 9695 12535 7888 10625
+	}
+
+	local_supplies=0.0 
+}
