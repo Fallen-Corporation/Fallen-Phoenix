@@ -1,0 +1,31 @@
+
+state={
+	id=1250
+	name="STATE_1250"
+	manpower = 300554
+	
+	state_category = city
+	resources={
+		oil=14 # was: 20
+		aluminium=30 # was: 52
+		coal = 5 
+	}
+
+	history={ 
+		owner = USA
+		add_core_of = USA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		victory_points = {
+			4975 1
+		}
+	}
+
+	provinces={
+		4975 3883 8070 3867 12791 12720 10867 12684 2102 10642
+	}
+
+	local_supplies=0.0 
+}

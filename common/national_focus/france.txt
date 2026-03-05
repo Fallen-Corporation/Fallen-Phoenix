@@ -3149,8 +3149,8 @@
 		}
 
 		cost = 5
-			ai_will_do = {
-			factor = 1
+		ai_will_do = {
+			factor = 4
 		}
 
 		cancel_if_invalid = yes

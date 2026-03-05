@@ -1,0 +1,23 @@
+
+state={
+	id=1248
+	name="STATE_1248"
+	manpower = 633944
+	
+	state_category = city
+
+	history={
+		owner = USA
+		add_core_of = USA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		1719 12550 6827 1734 6767 7896 12588
+	}
+
+	local_supplies=0.0 
+}
