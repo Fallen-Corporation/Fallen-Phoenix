@@ -116,6 +116,7 @@ guiTypes = {
 			maxHeight = 16
 			format = left
 			text = "parliament_member_text"
+            pdx_tooltip_delayed = GER_party_desc
 		}
     }
 }
