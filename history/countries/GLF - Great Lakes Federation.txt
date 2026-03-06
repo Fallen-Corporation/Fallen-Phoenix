@@ -1,4 +1,4 @@
-﻿capital = 1213
+﻿capital = 395
 
 set_research_slots = 2
 OOB = "ALB_1936"

@@ -2079,113 +2079,262 @@ focus_tree = {
 				}
 			}
 		}
-		
+		 
 		completion_reward = {
-			transfer_state = 359
-			transfer_state = 1143
-			transfer_state = 360
-			transfer_state = 386
-			transfer_state = 385
-			transfer_state = 1212
-			transfer_state = 1211
-			transfer_state = 387
-			transfer_state = 388
-			transfer_state = 389
-			transfer_state = 391
-			GLF = {
-				transfer_state = 1213
-				transfer_state = 1215
-				transfer_state = 393
-				transfer_state = 261
-				transfer_state = 396
-				transfer_state = 395
-				transfer_state = 394
-				transfer_state = 1248
-			}
+			custom_effect_tooltip = CAN_reorganize_america_tt
+			hidden_effect = {
+				every_state = {
+					limit = {
+						OR = {
+							state = 1212
+							state = 385
+							state = 1211
+							state = 387
+							state = 388
+							state = 389
+							state = 391
+							state = 360
+							state = 359
+							state = 1143
+						}
+					}
+					possible_core = yes
+				}
+				transfer_state = 359
+				transfer_state = 1143
+				transfer_state = 360
+				transfer_state = 386
+				transfer_state = 385
+				transfer_state = 1212
+				transfer_state = 1211
+				transfer_state = 387
+				transfer_state = 388
+				transfer_state = 389
+				transfer_state = 391
+				GLF = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 1213
+								state = 1215
+								state = 393
+								state = 261
+								state = 396
+								state = 395
+								state = 394
+								state = 1248
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 1213
+					transfer_state = 1215
+					transfer_state = 393 
+					transfer_state = 261
+					transfer_state = 396 
+					transfer_state = 395 
+					transfer_state = 394
+					transfer_state = 1248
+				}
 
-			CAL = {
-				transfer_state = 1210
-				transfer_state = 378
-				transfer_state = 1208
-				transfer_state = 1137
-				transfer_state = 1209
-				transfer_state = 1138
-				transfer_state = 1249
-			}
+				CAL = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 1210
+								state = 378
+								state = 1208
+								state = 1137
+								state = 1209
+								state = 1138
+								state = 1249
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 1210
+					transfer_state = 378
+					transfer_state = 1208
+					transfer_state = 1137
+					transfer_state = 1209
+					transfer_state = 1138
+					transfer_state = 1249
+				}
 
-			TEX = {
-				transfer_state = 375
-				transfer_state = 1216
-				transfer_state = 1250
-				transfer_state = 1257
-				transfer_state = 1251
-				if = {limit = { CAN = { controls_state = 1139 } } transfer_state = 1139 }
-				if = {limit = { CAN = { controls_state = 1140 } } transfer_state = 1140 }
-			}
+				TEX = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 375
+								state = 1216
+								state = 1250
+								state = 1257
+								state = 1251
+								state = 1139
+								state = 1140
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 375
+					transfer_state = 1216
+					transfer_state = 1250
+					transfer_state = 1257
+					transfer_state = 1251
+					if = {limit = { CAN = { controls_state = 1139 } } transfer_state = 1139 }
+					if = {limit = { CAN = { controls_state = 1140 } } transfer_state = 1140 }
+				}
 
-			IOW = {
-				transfer_state = 392
-				transfer_state = 1255
-				transfer_state = 1142
-			}
+				IOW = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 392
+								state = 1255
+								state = 1142
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 392
+					transfer_state = 1255
+					transfer_state = 1142
+				}
 
-			SUX = {
-				transfer_state = 1254
-				transfer_state = 1214
-				transfer_state = 390
-				transfer_state = 384
-				transfer_state = 381
-			}
+				SUX = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 1254
+								state = 1214
+								state = 390
+								state = 384
+								state = 381
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 1254
+					transfer_state = 1214
+					transfer_state = 390
+					transfer_state = 384
+					transfer_state = 381
+				}
 
-			GPF = {
-				transfer_state = 382
-				transfer_state = 1256
-				transfer_state = 383
-				transfer_state = 374
-				transfer_state = 373
-				transfer_state = 1258
-			}
+				GPF = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 382
+								state = 1256
+								state = 383
+								state = 374
+								state = 373
+								state = 1258
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 382
+					transfer_state = 1256
+					transfer_state = 383
+					transfer_state = 374
+					transfer_state = 373
+					transfer_state = 1258
+				}
 
-			VIR = {
-				transfer_state = 369
-				transfer_state = 368
-				transfer_state = 363
-				transfer_state = 1259
-				transfer_state = 362
-				transfer_state = 816
-				transfer_state = 361
-			}
+				VIR = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 369
+								state = 368
+								state = 363
+								state = 1259
+								state = 362
+								state = 816
+								state = 361
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 369
+					transfer_state = 368
+					transfer_state = 363
+					transfer_state = 1259
+					transfer_state = 362
+					transfer_state = 816
+					transfer_state = 361
+				}
 
-			AFK = {
-				transfer_state = 372
-				transfer_state = 371
-				transfer_state = 370
-				transfer_state = 367
-				transfer_state = 365
-				transfer_state = 364
-				transfer_state = 366
-			}
+				AFK = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 372
+								state = 371
+								state = 370
+								state = 367
+								state = 365
+								state = 364
+								state = 366
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 372
+					transfer_state = 371
+					transfer_state = 370
+					transfer_state = 367
+					transfer_state = 365
+					transfer_state = 364
+					transfer_state = 366
+				}
 
-			DES = {
-				transfer_state = 1253
-				transfer_state = 379
-				transfer_state = 380
-				transfer_state = 1252
-				transfer_state = 377
-				transfer_state = 376
-				if = {limit = { CAN = { controls_state = 1141 } } transfer_state = 1141 }
-			}
+				DES = {
+					inherit_technology = CAN
+					every_state = {
+						limit = {
+							OR = {
+								state = 1253
+								state = 379
+								state = 380
+								state = 1252
+								state = 377
+								state = 376
+								state = 1141
+							}
+						}
+						possible_core = yes
+					}
+					transfer_state = 1253
+					transfer_state = 379
+					transfer_state = 380
+					transfer_state = 1252
+					transfer_state = 377
+					transfer_state = 376
+					if = {limit = { CAN = { controls_state = 1141 } } transfer_state = 1141 }
+				}
 
-			CAN = {
-				puppet = IOW
-				puppet = SUX
-				puppet = GPF
-				puppet = VIR
-				puppet = AFK
-				puppet = DES
-				puppet = TEX
-				puppet = CAL
-				puppet = GLF
+				CAN = {
+					puppet = IOW
+					puppet = SUX
+					puppet = GPF
+					puppet = VIR
+					puppet = AFK
+					puppet = DES
+					puppet = TEX
+					puppet = CAL
+					puppet = GLF
+				}
 			}
 		}
 	}

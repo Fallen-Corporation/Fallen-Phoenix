@@ -107,7 +107,7 @@
  CAN_event_1b:0 "§YChose to collaborate with the Americans§!"
  CAN_event_1a:0 "§YChose to abandon the Americans§!"
  CAN_event_5c:0 "§YDid not restrict migration before the election§!"
- 
+ CAN_reorganize_america_tt:0 "\n\n\n\n\n£disunited_usa\n\n\n"
  ##FOCUSES##
  CAN_time_of_time: "Time of Time"
  CAN_time_of_time_desc: "The 17th Canadian elections are on the horizon, in six months of time the iron dice of Canada is cast. Two heavy weight champions look at the seat of prime minister: William Lyon Mackenzie King, the liberal prime minister since 1921 and the opposition leader, conservative Richard Bedford Bennett. The fate of Canada and perhaps, even the entirety of the remains of the Entente are decided in a single night."

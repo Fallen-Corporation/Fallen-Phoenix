@@ -24,7 +24,7 @@ state={
 			788 10 
 		}
 		victory_points = {
-			10412 15 
+			10412 25
 		}
 		1939.1.1 = {
 			buildings = {
