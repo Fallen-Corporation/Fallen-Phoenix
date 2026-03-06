@@ -44,9 +44,13 @@
  CAN_Bank_of_Canada_desc:0 "The Bank of Canada has finally been formed and has already begun regulating and safeguarding our economy from possible disasters by intervening when it is necessary. The Canadian citizens can rest easy now, knowing that their savings are in safe hands"
  CAN_Overstretched_Law_Enforcement:0 "Overstretched Law Enforcement"
  CAN_Overstretched_Law_Enforcement_desc:0 "New England alone has a population almost the size of the entirety of Canada. Our government was not prepared for the degree of resistance showcased by the Americans and as a result, police had to be called from all corners of Canada, leading to a severe police man shortage across all of Canada and even with that, New England is still not fully subdued."
-
-
-
+ CAN_Order_and_Stability:0 "Order and Stability"
+ CAN_Order_and_Stability_2:0 "Order and Stability"
+ CAN_Order_and_Stability_98:0 "Order and Stability"
+ CAN_Order_and_Stability_eye:0 "Order and Stability"
+ CAN_Laissez-faire:0 "Laissez-faire"
+ CAN_Laissez-faire_2:0 "Laissez-faire"
+ CAN_Public_Works:0 "Public Works"
 
  ##DECISIONS##
  CAN_economy:0 "The Canadian Economy"
@@ -79,10 +83,16 @@
  CAN_new_england_state_selecting:0 "Select [FROM.GetName] To Integrate"
  CAN_alaska_integrating:0 "Integrate Alaska"
  CAN_washington_integrating:0 "Integrate Washington"
+ CAN_Join_THe_war:0 "Join The Second Great War"
  ##GENERAL##
  CAN_separate_welfare: "Separate Welfare"
  CAN_unified_welfare: "Unified Welfare"
+ CAN_state_of_new_ireland: "Province of New Ireland"
+ CAN_state_of_monicania: "Province of Monicania"
+ CAN_state_of_new_plymouth: "Province of New Plymouth"
+ CAN_state_of_new_york: "Province of New York"
  CAN_canada_stands_with_the_central_government: "Canada Stands with the Central Government"
+ CAN_broke_relations:0 "Broke relations with the USA"
  
  ##FOCUSES##
  CAN_time_of_time: "Time of Time"
@@ -173,6 +183,47 @@
  CAN_Fund_Maple_Syrup_Production_desc:0 "Until recently, the United States was the world’s top maple syrup producer. With their civil war raging, the syrup’s demand has hardly dropped. This has left ample room for us to take the position of the world’s largest maple syrup producer, giving our economy a much needed kick."
  CAN_The_Canadian_golden_age:0 "The Canadian Golden Age"
  CAN_The_Canadian_golden_age_desc:0 "We have overcome all that burdened us; Canada has not only recovered economically, but also surpassed its old self. Our people are proud to be Canadian and are willing to die for our sacred flag."
+ CAN_Stability_and_Order:0 "Stability and Order"
+ CAN_Laissez_faire:0 "Laissez-faire"
+ CAN_Unemployment_Relief_Act:0 "Unemployment Relief Act"
+ CAN_Unemployment_and_Farm_Relief_Act:0 "Unemployment and Farm Relief Act"
+ CAN_Form_the_CRBC:0 "Form the CRBC"
+ CAN_Use_the_Chaos:0 "Use the Chaos"
+ CAN_statehood_for_new_england:0 "Statehood for New England"
+ CAN_Reach_Out_to_France:0 "Reach Out to France"
+ CAN_War_Plan_Meiji:0 "War Plan Meiji"
+ CAN_War_Plan_Koh-i-Noor:0 "War Plan Koh-i-Noor"
+ CAN_increase_tariffs:0 "Increase Tariffs"
+ CAN_subvert_communist_activities:0 "Subvert Communist Activities"
+ CAN_Utilise_Section_98:0 "Utilise Section 98"
+ CAN_Turn_a_Blind_Eye:0 "Turn a Blind Eye"
+ CAN_Crush_Resistance_in_Quebec:0 "Crush Resistance in Quebec"
+
+ CAN_Stability_and_Order_desc:0 "Canada, the nation of the North, nation of the proud. Once a great nation, Canada has fallen low by the economic depression caused by the idiotic Americans. As elected leaders, it is our duty to restore stability and order."
+ CAN_Laissez_faire_desc:0 "The economic disasters that have recently hit us are purely the result of state intervention; The state should never have intervened in private economic matters. Not to fund, not to restrict, but simply to watch and gain from it. By following these principles, our economy can slowly recover."
+ CAN_Unemployment_Relief_Act_desc:0 "The Canadian public is still facing the echoes of the Great Depression, as many people still struggle with finding work or putting food on the table. It is up to the government to fill the role that has been created the Depression. Through public works, Canada and its people will slowly crawl out of the shadows of the crisis."
+ CAN_Unemployment_and_Farm_Relief_Act_desc:0 "Canadians still suffer from the effects of the Great Depression, which still looms over us. Canada must open its national parks to be used for agricultural projects, at least for the time being. Natural parks will not feed the hungry, but now they will!"
+ CAN_Form_the_CRBC_desc:0 "The Canadian Radio Broadcasting Commission is a radio broadcasting network, tasked with informing Canadians of world events and government activities. We will naturally keep it under state supervision to ensure that Canadians never fall to National-Syndicalism or Communism."
+ CAN_Use_the_Chaos_desc:0 "America has erupted into an ugly civil war, which benefits us well. It is time we exact our revenge on the traitors who stabbed the bleeding Canadians in the neck and left them to bleed out. First things first, we will nationalise and seize any American asset in Canada to aid in our recovery."
+ CAN_statehood_for_new_england_desc:0 "Many people debated if and when New England should be fully integrated into Canada. Liberals argued that we should follow an American style programme, where we integrate New England but grant it no statehood, so as to not annoy our American comrades. To that, we ask the Liberals if they remember what the Americans did to us? The year of tariffs, when so many of our people had to cry at night from the terror these vermins caused. We will integrate New England fully and care not what the Americans say."
+ CAN_Reach_Out_to_France_desc:0 "France has regained their place in the globe and has successfully rebuilt their economy and military. There is no doubt that there’ll be a time where all of Europe shatters into a war again and Canada will most likely be involved in it. Like it or not, as much as we try, we will most likely be incapable of conquering Britain alone while also keeping the Americans down. As such, we need to reach out to France to perhaps strike an agreement of collaboration against the Germans and communist British."
+ CAN_War_Plan_Meiji_desc:0 "The communists are split. They are separated; Tokyo and London are far, far from each other and that can easily be exploited. By striking Japan first, we secure our flank and leave Britain with no allies. Without Japan, Britain cannot hope for someone to seize the resources of Asia.Steel, aluminium, rubber, tungsten, without those Britain will fall and soon, the Red tide will shatter against the sacred wall of Canada."
+ CAN_War_Plan_Koh-i-Noor_desc:0 "Our homeland. Beautiful England. You, we swore to you, the day we had to flee that, one day, we will be back. This day has arrived. We are prepared to fight for you, so that your freedom that you so well deserve can be once again given to you. We are here, England, we are coming."
+ CAN_increase_tariffs_desc:0 "To make Canada great, we must not be reliant on foreign goods. Tariffs are a great alternative to increased taxation, as they do not go against our economic policies while also generating noticeable income."
+ CAN_subvert_communist_activities_desc:0 "The communists are the greatest threat on Earth. They have murdered our Britain in cold blood and have replaced it with a husk, parading it around the globe like it's still alive, claiming the cherry blossoms of Japan with it. We must do our best to crush these communist agents, as they wish nothing more than to burn Canada so in its ashes, they can toy with a new “Worker”s Republic”. They have done it in America, but they shall never do it in Canada."
+ CAN_Utilise_Section_98_desc:0 "Section 98 of the Canadian criminal code allows the suspension of innocence until proven guilty, allowing the police to arrest and detain without any need for real evidence. Even with crack downs, the Communist Party of Canada is still a danger. In times such as this, we need to take things further. By using section 98, we can arrest and cripple the leadership of the CPC and deal a sufficient blow to them."
+ CAN_Turn_a_Blind_Eye_desc:0 "There are calls in the government for us to use section 98 to fully rid Canada of the filth that are the communists, but then we are no better than the red dictators in London. We have already done much to prove to the Canadian citizens the terror that communism brings. They need look no further than our southern border to see what is happening in America. We need not be the devils the socialists make us out to be, they will destroy themselves soon or sooner."
+ CAN_Crush_Resistance_in_Quebec_desc:0 "Quebec for far too long has been a source of issue for the central government. These French Canadians believe that they are special or that they deserve privileges. No. They are as Canadian as every one of our citizens and they will be treated as such. No more extra rights, no more tolerance for the dodgers of armed service."
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
  ##EVENTS##
  canada_event.1.t: "Debate Over America"
  canada_event.1.d: "The question of the humiliation that is the debt payments of the United States has reached a boiling point in parliament, as many officials and politicians argue over the course that the government should take. The liberals argue that stabbing the Americans in the back would enrage them while the conservatives point out that America, for a good part of the future, will be crippled by political crises, unable to react to our actions."
@@ -238,6 +289,17 @@
  canada_event.17.d:0 "New England is a region that is as Canadian as mainland Canada itself. Sadly for the New Englanders, they do not see this and view themselves as American and try to resist us. It is our glorious duty to make them see the truth and remember who their true mothernation is.\n\nAlaska, on the other hand, should always have been Canadian. It was a simple mistake that it did not become Canadian and instead, became a part of the USA. Many people in Alaska yearn for representation that the central government up until now denied. It is high time Canada steps in and gives the citizens of Canada what they truly deserve; Representation within Canada.\n\nWashington state has been a borderland between Canada and the USA ever since the founding of our nations. The Americans, vile as always, forced our Canadian fathers to give up the region, for false promises. It is truly time we undo the mistake of the past."
  canada_event.17.a:0 "Take only New England and Alaska."
  canada_event.17.b:0 "Take Everything!"
+ canada_event.18.t:0 "Canada Proposes Mutual-Assisatance"
+ canada_event.18.d:0 "Our Canadian ambassador this morning has requested a meeting with some of our diplomats. The meeting, it turned out, was about mutual protection and assistance. Canada’s offer was that they would give us economical investment as well as intelligence, in return for us granting them port-military access and recognise their claim to all of Britain. If we accepted the deal, Ottawa would allow us to reshape Europe anyway we see fit. This most likely refers to the Germans and their allies, Canada turning a blind eye in return for Britain.\n\nShould we accept the deal? Our defence minister raised concerns over allowing a democratic Britain to be reestablished, as it would be a thorn in our attempt of reshaping Europe, but could we realistically hope to invade Britain without the Canadian remnants of the Royal Navy?"
+ canada_event.18.a:0 "Accept the deal. We deal with this democratic front later."
+ canada_event.18.b:0 "Europe belongs to the rising Phoenix and to the Phoenix alone!"
+ canada_event.19.t:0 "France Has Accepted"
+ canada_event.19.d:0 "Our diplomats have arrived in Ottawa announcing that the french have accepted the deal"
+ canada_event.19.a:0 "Splendid!"
+ canada_event.20.t:0 "France Has Refused"
+ canada_event.20.d:0 "Our diplomats have arrived in Ottawa and have told us that the french have refused the deal"
+ canada_event.20.a:0 "That's sad"
+ 
  ##TOOLTIPS##
  CAN_newline_tt: " \n"
  CAN_on_war: "\nOn §YWar§!:"
@@ -271,7 +333,7 @@
  CAN_Land_Reform_tt:0 "Modify §YThe Economy of Free People§! by \n - Construction Speed: §G+5.00%§!\n - Factory Output: §G+5.00%§!\n - Recruitable Population: §Y+0.40%§!"
  CAN_The_Canadian_golden_age_tt:0 "Modify §YThe Economy of Free People§! by \n - War Support: §G+5.00%§!\n - Max Factories in a State: §G+2§!\n - §YMilitary Factory§! construction speed: §G+15.00%§!"
  CAN_annexing_the_usa_tooltip:0 "\n\n§RNew England alone has a population almost the size of the entirety of Canada. Our government was not prepared for the degree of resistance showcased by the Americans and as a result, police had to be called from all corners of Canada, leading to a severe police man shortage across all of Canada and even with that, New England is still not fully subdued.§!\n"
- 
+ Spawns_6_Destroyers:0 "Spawn §Y6§! destroyers."
  
  
  
@@ -294,6 +356,7 @@
  CAN_old_style_conservative: "Old-Style Conservative"
  CAN_recognise_brazil: "Recognised our Legitimacy"
  CAN_recognise_spain: "Recognised our Legitimacy"
+ CAN_Iron_Heel_Bennett: "Iron Heel Bennett"
  
  ##CHARACTERS##
  CAN_Ernest_Lapointe: "Ernest Lapointe"

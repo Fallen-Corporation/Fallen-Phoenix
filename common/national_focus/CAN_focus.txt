@@ -1312,13 +1312,17 @@ focus_tree = {
 				uses = 4
 				category = naval_doctrine
 			}
-			if = {
-				limit = { has_dlc = "Man the Guns" }
-				load_oob  = "CAN_PlanEngland_mtg"
-				else = {
-					load_oob  = "CAN_PlanEngland"
+			custom_override_tooltip= {
+				tooltip = Spawns_6_Destroyers
+					if = {
+					limit = { has_dlc = "Man the Guns" }
+					load_oob  = "CAN_PlanEngland_mtg"
+					else = {
+						load_oob  = "CAN_PlanEngland"
+					}
 				}
 			}
+			 
 		}
 	}
 	focus = {
@@ -1492,7 +1496,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		prerequisite = { focus = CAN_the_1930_election }
-		
+		  
 		cost = @CAN_focus_cost_pol
 		
 		cancel_if_invalid = yes
@@ -2220,7 +2224,10 @@ focus_tree = {
 			factor = 10
 		}
 		available = { 
-			
+			has_completed_focus = CAN_position_within_the_BIN
+			has_completed_focus = CAN_issue_of_quebec
+			has_completed_focus = CAN_the_american_stranglers
+			has_completed_focus = CAN_question_of_refugees
 		}
 		
 		completion_reward = {
