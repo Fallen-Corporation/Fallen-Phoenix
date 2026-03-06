@@ -4,13 +4,13 @@ scripted_map_modes = {
 			type = state
 			color = {
 				FROM = {
-					set_temp_variable = { alpha = 0.5 }
+					set_temp_variable = { alpha = 1 }
 					
 					if = {
 						limit = { is_core_of = ROOT 
 						is_owned_by = ROOT}
 						set_temp_variable = { green = 1 }
-						set_temp_variable = { alpha = 0.5 }
+						set_temp_variable = { alpha = 1 }
 					}
 					else_if = {
 						limit = { 
@@ -21,7 +21,7 @@ scripted_map_modes = {
 						}
 						set_temp_variable = { red = 1.0 }
 						set_temp_variable = { green = 0.65 }
-						set_temp_variable = { alpha = 0.5 }
+						set_temp_variable = { alpha = 1 }
 					}
 					else_if = {
 						limit = { is_core_of = ROOT 
@@ -42,7 +42,7 @@ scripted_map_modes = {
 						set_temp_variable = { red = 0.35 }
 						set_temp_variable = { green = 0.35 }
 						set_temp_variable = { blue = 0.35 }
-						set_temp_variable = { alpha = 0.25 }
+						set_temp_variable = { alpha = 0.1 }
 					}
 				}
 			}
@@ -52,12 +52,10 @@ scripted_map_modes = {
 			type = country
 			color = {
 				set_temp_variable = { red = 0 }
-						set_temp_variable = { green = 0 }
-						set_temp_variable = { blue = 0 }
-						set_temp_variable = { alpha = 0 }
+				set_temp_variable = { green = 0 }
+				set_temp_variable = { blue = 0 }
+				set_temp_variable = { alpha = 0 }
 			}
-
-			thickness = yes
 		}
 
 		far_text = country

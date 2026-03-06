@@ -1,4 +1,20 @@
 #reload countrycolors
+AFK = {
+	color = rgb { 110 39 39 }
+	color_ui = rgb { 110 39 39 }
+}
+GPF = {
+	color = rgb { 105 154 181 }
+	color_ui = rgb { 105 154 181 }
+}
+IOW = {
+	color = rgb { 171 142 75 }
+	color_ui = rgb { 171 142 75 }
+}
+VIR = {
+	color = rgb { 146 163 109 }
+	color_ui = rgb { 146 163 109 }
+}
 DAM = {
 	color = rgb { 65 125 170 }
 	color_ui = rgb { 65 125 170 }
@@ -136,8 +152,8 @@ CAL = {
 	color_ui = rgb { 200 160 100 }
 }
 TEX = {
-	color = rgb { 89 88 163 }
-	color_ui = rgb { 89 88 163 }
+	color = rgb { 166 78 60 }
+	color_ui = rgb { 166 78 60 }
 }
 KKK = {
 	color = rgb { 110 55 38 }

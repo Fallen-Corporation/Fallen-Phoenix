@@ -2030,7 +2030,14 @@ focus_tree = {
 			transfer_state = 359
 			transfer_state = 1143
 			transfer_state = 360
-
+			transfer_state = 386
+			transfer_state = 385
+			transfer_state = 1212
+			transfer_state = 1211
+			transfer_state = 387
+			transfer_state = 388
+			transfer_state = 389
+			transfer_state = 391
 			GLF = {
 				transfer_state = 1213
 				transfer_state = 1215
@@ -2040,6 +2047,91 @@ focus_tree = {
 				transfer_state = 395
 				transfer_state = 394
 				transfer_state = 1248
+			}
+
+			CAL = {
+				transfer_state = 1210
+				transfer_state = 378
+				transfer_state = 1208
+				transfer_state = 1137
+				transfer_state = 1209
+				transfer_state = 1138
+				transfer_state = 1249
+			}
+
+			TEX = {
+				transfer_state = 375
+				transfer_state = 1216
+				transfer_state = 1250
+				transfer_state = 1257
+				transfer_state = 1251
+				if = {limit = { CAN = { controls_state = 1139 } } transfer_state = 1139 }
+				if = {limit = { CAN = { controls_state = 1140 } } transfer_state = 1140 }
+			}
+
+			IOW = {
+				transfer_state = 392
+				transfer_state = 1255
+				transfer_state = 1142
+			}
+
+			SUX = {
+				transfer_state = 1254
+				transfer_state = 1214
+				transfer_state = 390
+				transfer_state = 384
+				transfer_state = 381
+			}
+
+			GPF = {
+				transfer_state = 382
+				transfer_state = 1256
+				transfer_state = 383
+				transfer_state = 374
+				transfer_state = 373
+				transfer_state = 1258
+			}
+
+			VIR = {
+				transfer_state = 369
+				transfer_state = 368
+				transfer_state = 363
+				transfer_state = 1259
+				transfer_state = 362
+				transfer_state = 816
+				transfer_state = 361
+			}
+
+			AFK = {
+				transfer_state = 372
+				transfer_state = 371
+				transfer_state = 370
+				transfer_state = 367
+				transfer_state = 365
+				transfer_state = 364
+				transfer_state = 366
+			}
+
+			DES = {
+				transfer_state = 1253
+				transfer_state = 379
+				transfer_state = 380
+				transfer_state = 1252
+				transfer_state = 377
+				transfer_state = 376
+				if = {limit = { CAN = { controls_state = 1141 } } transfer_state = 1141 }
+			}
+
+			CAN = {
+				puppet = IOW
+				puppet = SUX
+				puppet = GPF
+				puppet = VIR
+				puppet = AFK
+				puppet = DES
+				puppet = TEX
+				puppet = CAL
+				puppet = GLF
 			}
 		}
 	}

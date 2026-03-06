@@ -103,3 +103,8 @@ BRT = "countries/Brittany.txt"
 US1 = "countries/USA.txt"
 US2 = "countries/USA.txt"
 DPC = "countries/Pacific States.txt"
+
+AFK= "countries/NewAfrika.txt"
+GPF= "countries/GreatPlainsFederation.txt"
+IOW= "countries/Iowa.txt"
+VIR= "countries/Virginia.txt"

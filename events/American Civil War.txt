@@ -276,6 +276,10 @@ country_event = { #West Coast Breaks Away
 			transfer_state = 1209
 			transfer_state = 1138
 			transfer_state = 1212
+			
+			transfer_state = 1249
+			transfer_state = 1253
+			transfer_state = 1254
 		}
 		every_state = { 
 			limit = {
@@ -345,6 +349,9 @@ country_event = { #Commies Revolt
 			transfer_state = 384
 			transfer_state = 390
 			transfer_state = 389
+			
+			transfer_state = 1248
+			transfer_state = 1255
 		}
 		GLF = {
 			transfer_state = 1213
@@ -525,6 +532,12 @@ country_event = {
 			transfer_state = 1140
 			transfer_state = 1141
 			transfer_state = 1216
+			
+			transfer_state = 1250
+			transfer_state = 1251
+			transfer_state = 1252
+			transfer_state = 1256
+			transfer_state = 1257
 		}
 		every_state = { 
 			limit = {

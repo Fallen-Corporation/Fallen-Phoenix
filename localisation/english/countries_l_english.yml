@@ -1,4 +1,20 @@
 ﻿l_english:
+
+ GPF:0 "Great Plains Federation"
+ GPF_DEF:0 "the Great Plains Federation"
+ GPF_AJG:0 "Plain"
+ 
+ AFK:0 "New Afrika"
+ AFK_DEF:0 "New Afrika"
+ AFK_AJG:0 "Africa-American"
+ 
+ IOW:0 "First Iowa Republic"
+ IOW_DEF:0 "the Iowa Republic"
+ IOW_AJG:0 "Iowan"
+ 
+ VIR:0 "First Virginian Republic"
+ VIR_DEF:0 "the Virginian Republic"
+ VIR_AJG:0 "Virginian"
  
  BRT:0 "Brittany"
  BRT_DEF:0 "Brittany"
@@ -126,12 +142,12 @@
  SUX_DEF: "the Great Sioux Nation"
  SUX_ADJ: "Sioux"
 
- CAL: "Californian Republic"
- CAL_DEF: "the Californian Republic"
+ CAL: "Second California Republic"
+ CAL_DEF: "the Second California Republic"
  CAL_ADJ: "Californian"
 
- TEX: "State Of Texas"
- TEX_DEF: "the State Of Texas"
+ TEX: "Second Texas Republic"
+ TEX_DEF: "the Second Texas Republic"
  TEX_ADJ: "Texan"
 
  KKK: "Empire Of The Ku Klux Klan"
