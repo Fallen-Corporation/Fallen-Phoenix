@@ -997,7 +997,7 @@ country_event = { # Dealing With Independentist Factins
 	
 	# Subjegaate Them
 	option = {
-		name = canada_event.25.a
+		name = canada_event.25.b
 		declare_war_on = {
 			target = GLF
 			type = annex_everything
@@ -1057,7 +1057,7 @@ country_event = { # Canada offers to negotiate a ceasefire
 	
 	# Fuck The Canadians
 	option = {
-		name = canada_event.27.a
+		name = canada_event.27.b
 		
 		ai_chance = {
 			base = 5
@@ -1173,7 +1173,7 @@ country_event = { # Canada offers to negotiate a ceasefire
 		}
 	}
 	option = {
-		name = canada_event.28.d
+		name = canada_event.28.e
 		trigger = {
 			NUS = {
 				not = {

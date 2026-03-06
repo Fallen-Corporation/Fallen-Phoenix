@@ -1704,6 +1704,7 @@ focus_tree = {
 		}
 		available = { 
 			has_completed_focus = CAN_the_housing_scheme
+			has_country_flag = CAN_event_5c
 		}
 		
 		completion_reward = {
@@ -1792,6 +1793,24 @@ focus_tree = {
 						modifier = CAN_plan_benedict_usa
 						scope = 361.OWNER
 					}
+					hidden_effect = {
+						add_dynamic_modifier = {
+							modifier = CAN_plan_benedict_usa
+							scope = 371.OWNER
+						}
+						add_dynamic_modifier = {
+							modifier = CAN_plan_benedict_usa
+							scope = 395.OWNER
+						}
+						add_dynamic_modifier = {
+							modifier = CAN_plan_benedict_usa
+							scope = 375.OWNER
+						}
+						add_dynamic_modifier = {
+							modifier = CAN_plan_benedict_usa
+							scope = 378.OWNER
+						}
+					}
 				}
 			}
 		}
@@ -1819,7 +1838,31 @@ focus_tree = {
 		
 		completion_reward = {
 			custom_effect_tooltip = CAN_War_Plan_Washington_Mission
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = CAN_rush_washington
+					days = 90
+				}
+			}
+			custom_effect_tooltip = CAN_War_Plan_Washington_Mission_ifwe_succeed
 			set_country_flag = CAN_Plan_Washington_Mission_Taken
+			effect_tooltip = {
+				361 = {
+					owner = {
+						add_stability = -0.5
+						add_war_support = -0.5
+					}
+				}
+			}
+			custom_effect_tooltip = CAN_War_Plan_Washington_Mission_ifwe_fail
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = CAN_failed_operation
+					days = 180
+				}
+				add_stability = -0.15
+				add_war_support = -0.15
+			}
 		}
 	}
 	focus = {
@@ -1845,28 +1888,7 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			358 = {
-				add_building_construction = {
-				type = bunker
-					level = 3
-					instant_build = yes
-					province = {
-						all_provinces = yes
-						limit_to_border = yes
-					}
-				}
-			}
-			276 = {
-				add_building_construction = {
-				type = bunker
-					level = 3
-					instant_build = yes
-					province = {
-						all_provinces = yes
-						limit_to_border = yes
-					}
-				}
-			}
+			
 			build_railway = {
 				level = 3
 				build_only_on_allied = yes
@@ -1880,9 +1902,37 @@ focus_tree = {
 				}
 			}
 			set_country_flag = CAN_Plan_War_Plan_Guardian
-			custom_effect_tooltip = CAN_Plan_Guardian
+			custom_effect_tooltip = CAN_Plan_Guardian_tt
+			effect_tooltip = {
+				add_timed_idea = {
+					idea = CAN_war_plan_guardian
+					days = 900
+				}
+			}
 			hidden_effect = {
 				357 = {
+					add_building_construction = {
+					type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+						}
+					}
+				}
+				358 = {
+					add_building_construction = {
+					type = bunker
+						level = 3
+						instant_build = yes
+						province = {
+							all_provinces = yes
+							limit_to_border = yes
+						}
+					}
+				}
+				276 = {
 					add_building_construction = {
 					type = bunker
 						level = 3
@@ -2207,10 +2257,10 @@ focus_tree = {
 		}
 	} 
 	focus = {
-		id = CAN_Shock_of_29
+		id = CAN_Shock_of_29 
 		icon = GFX_goal_GEN_education
 		
-		x = 25
+		x = 25 
 		y = 0
 		#prerequisite = { focus = CAN_position_within_the_BIN }
 		
