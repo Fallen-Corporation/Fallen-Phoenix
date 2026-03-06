@@ -2,7 +2,7 @@
 	name = "Infantry Divisions"	# For largest Military District Forces (3 brigade forces)
 	# Note: all forces at reserve levels in 1936
 
-	division_names_group = CAN_GAR_01
+	division_names_group = CAN_INF_01
 
 	regiments = {
 		infantry = { x = 0 y = 0 }
@@ -21,121 +21,115 @@
 	}
 }
 division_template = {
-	name = "Cavalry Militia"  
-	# Note: all forces at reserve levels in 1936
+	name = "Infantry Garrison"
 
-	division_names_group = CAN_CAV_01
+	priority = 0
+	division_names_group = CAN_GAR_01
 
 	regiments = {
-		cavalry = { x = 0 y = 0 }
-		cavalry = { x = 0 y = 1 }
-		cavalry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+	}
+	support = {
+	
 	}
 }
-
 division_template = {
-	name = "Armored-Division"
+	name = "Artillery Brigade"
 
-	division_names_group = CAN_ARM_01
-
+	division_names_group = CAN_INF_01
+	template_counter = 3
 	regiments = {
-		light_armor = { x = 0 y = 0 }
-		light_armor = { x = 0 y = 1 }
-		cavalry = { x = 1 y = 0 }
-		cavalry = { x = 1 y = 1 }
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+	}
+	support = {
+	
 	}
 }
+division_template = {
+	name = "British Exiled Forces"
 
+	division_names_group = CAN_INF_01
+	priority = 1
+	template_counter = 76
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+		artillery_brigade = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+	
+	}
+}
 
 units = {
 	##### Royal Canadian Army #####
-	## 1st Miltary District ##
+	
 	division= {	
-		#name = "1st Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 1
-		}
 		location = 722 # London ONT
-		division_template = "Infantry Divisions"
+		division_template = "Infantry Garrison"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 1
 
 	}
 
-	## 2nd Miltary District ##
 	division= {	
-		#name = "2nd Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 2
-		}
 		location = 3775 # Toronto
-		division_template = "Infantry Divisions"
+		division_template = "Infantry Garrison"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
 	}
 	division= {	
-		#name = "2nd District Cavalry"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 2
-		}
 		location = 3775 # Toronto
-		division_template = "Cavalry Militia" 
+		division_template = "Infantry Garrison" 
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
 	}
 
-	## 3rd Miltary District ##
 	division= {	
-		#name = "3rd Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 3
-		}
 		location = 3605 # Kingston ONT
-		division_template = "Infantry Divisions"
+		division_template = "Infantry Garrison"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
 	}
 
-	## 4th Miltary District ##
 	division= {	
-		#name = "4th Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 4
-		}
 		location = 4345 # Montreal
-		division_template = "Infantry Divisions"
+		division_template = "Infantry Garrison"
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
 	}
 	division= {	
-		#name = "4th District Cavalry"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 4
-		}
 		location = 4345 # Montreal
-		division_template = "Cavalry Militia" 
+		division_template = "Infantry Divisions" 
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
 	}
 
-	## 5th Miltary District ##
 	division= {	
-		#name = "5th Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 5
-		}
 		location = 12149 # Quebec City
 		division_template = "Infantry Divisions"
 		start_experience_factor = 0.2
@@ -143,13 +137,7 @@ units = {
 
 	}
 
-	## 6th Miltary District ##
 	division= {	
-		#name = "6th Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 6
-		}
 		location = 7361  # Halifax
 		division_template = "Infantry Divisions"
 		start_experience_factor = 0.2
@@ -157,13 +145,7 @@ units = {
 
 	}
 
-	## 7th Miltary District ##
 	division= {	
-		#name = "7th Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 7
-		}
 		location = 4285 # St Johns
 		division_template = "Infantry Divisions"
 		start_experience_factor = 0.2
@@ -171,13 +153,7 @@ units = {
 
 	}
 
-	## 10th Miltary District ##
 	division= {	
-		#name = "10th Infantry Divisions"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 10
-		}
 		location = 4872  # Winnepeg
 		division_template = "Infantry Divisions"
 		start_experience_factor = 0.2
@@ -185,39 +161,125 @@ units = {
 
 	}
 	division= {	
-		#name = "10th District Cavalry"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 10
-		}
 		location = 4872  # Winnepeg
-		division_template = "Cavalry Militia" 
+		division_template = "Infantry Divisions" 
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
 	}
 
 	division= {	
-		#name = "12th District Cavalry"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 12
-		}
 		location = 12603  # Regina SASK
-		division_template = "Cavalry Militia" 
+		division_template = "Infantry Divisions" 
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
 	}
 
 	division= {	
-		#name = "13th District Cavalry"
-		division_name = {    # New syntax for compatibility with name lists
-			is_name_ordered = yes
-			name_order = 13
-		}
 		location = 3706  # Calgary ALB
-		division_template = "Cavalry Militia" 
+		division_template = "Artillery Brigade" 
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+	
+	division= {	
+		location = 722 # London ONT
+		division_template = "Infantry Divisions"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 1
+
+	}
+
+	division= {	
+		location = 3775 # Toronto
+		division_template = "Artillery Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+	division= {	
+		location = 3775 # Toronto
+		division_template = "Infantry Divisions" 
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 3605 # Kingston ONT
+		division_template = "Artillery Brigade"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 4345 # Montreal
+		division_template = "Infantry Divisions"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+	division= {	
+		location = 4345 # Montreal
+		division_template = "Infantry Divisions" 
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 1408 # Quebec City
+		division_template = "Infantry Divisions"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 7361  # Halifax
+		division_template = "Infantry Divisions"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 4285 # St Johns
+		division_template = "Infantry Divisions"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 4872  # Winnepeg
+		division_template = "Infantry Divisions"
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+	division= {	
+		location = 1408  # Winnepeg
+		division_template = "Infantry Divisions" 
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 12603  # Regina SASK
+		division_template = "British Exiled Forces" 
+		start_experience_factor = 0.2
+		start_equipment_factor = 1 # = 0.3
+
+	}
+
+	division= {	
+		location = 3706  # Calgary ALB
+		division_template = "British Exiled Forces" 
 		start_experience_factor = 0.2
 		start_equipment_factor = 1 # = 0.3
 
