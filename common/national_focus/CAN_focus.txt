@@ -2119,6 +2119,30 @@ focus_tree = {
 					add_dynamic_modifier = {
 						modifier = Integration
 					}
+					if = {
+						limit = {
+							root = {
+								has_country_flag = CAN_event_6a
+							}
+						}
+						add_resistance = -20
+						add_compliance = -15
+						add_dynamic_modifier = {
+							modifier = CAN_separate_welfare
+						}
+					}
+					if = {
+						limit = {
+							root = {
+								has_country_flag = CAN_event_6b
+							}
+						}
+						add_resistance = 50
+						add_compliance = 5
+						add_dynamic_modifier = {
+							modifier = CAN_unified_welfare
+						}
+					}
 				}
 				CAN = {
 					puppet = IOW
