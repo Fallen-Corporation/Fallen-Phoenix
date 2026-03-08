@@ -216,6 +216,7 @@ country_event = { #Mexico Takes Lands
 			transfer_state = 1139
 			transfer_state = 1140
 			transfer_state = 474
+			transfer_state = 1184
 		}
 		
 		ai_chance = {
@@ -231,6 +232,7 @@ country_event = { #Mexico Takes Lands
 			transfer_state = 484
 			transfer_state = 1141
 			transfer_state = 474
+			transfer_state = 1184
 		}
 		
 		ai_chance = {
@@ -245,6 +247,7 @@ country_event = { #Mexico Takes Lands
 			transfer_state = 483
 			transfer_state = 484
 			transfer_state = 474
+			transfer_state = 1184
 		}
 		
 		ai_chance = {
