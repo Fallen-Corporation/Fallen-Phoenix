@@ -97,7 +97,11 @@ characters={
 	}
 	SUX_Black_Elk={
 		name= "Nicholas Black Elk"
-
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/SUX_Black_Elk.png"
+			}
+		}
 		country_leader={
 			ideology=authoritarian_democracy_subtype
 			traits={  }

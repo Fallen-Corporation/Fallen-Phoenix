@@ -41,7 +41,7 @@ if = {
 	}
 }
 
-
+recruit_character = CAL_Sheridan_Downey
 set_convoys = 10
 set_politics = {
 	ruling_party = conservative_democracy

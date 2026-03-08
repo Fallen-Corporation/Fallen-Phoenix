@@ -3,10 +3,10 @@ state={
 	id=672
 	name="STATE_672"
 	resources={
-		rubber=12.000
-		oil=4.000
-		aluminium=6.000
-		coal = 4
+		rubber = 150 # was: 268
+		oil = 12 # was: 24
+		aluminium = 28 # was: 50
+		coal = 4 # initial distribution
 	}
 
 	history={

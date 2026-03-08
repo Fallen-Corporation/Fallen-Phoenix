@@ -204,4 +204,120 @@ characters = {
 			available = { has_country_flag = CAN_conservative_democracy_victory }
 		}
 	}
+	
+	
+	TEX_Morris_Sheppard = {
+		name = TEX_Morris_Sheppard
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/TEX_Morris_Sheppard.png"
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	DES_Heber_J._Grant = {
+		name = DES_Heber_J._Grant
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/DES_Heber_J._Grant.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	CAL_Sheridan_Downey = {
+		name = CAL_Sheridan_Downey
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/CAL_Sheridan_Downey.png"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	GPF_Council = {
+		name = GPF_Council
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/GPF_Council.png"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+		country_leader = {
+			ideology = liberal_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	AFK_William_Edward_Burghardt_Du_Bois = {
+		name = AFK_William_Edward_Burghardt_Du_Bois
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/AFK_William_Edward_Burghardt_Du_Bois.png"
+			}
+		}
+		country_leader = {
+			ideology = social_democrat_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	AFK_William_Joseph_Simmons = {
+		name = AFK_William_Joseph_Simmons
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/AFK_William_Joseph_Simmons.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	IOW_John_W_Gwynne = {
+		name = IOW_John_W_Gwynne
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/IOW_John_W_Gwynne.png"
+			}
+		}
+		country_leader = {
+			ideology = social_conservative_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
+	VIR_George_Edward_Alexander_Edmond = {
+		name = VIR_George_Edward_Alexander_Edmond
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/CAN/VIR_George_Edward_Alexander_Edmond.png"
+			}
+		}
+		country_leader = {
+			ideology = authoritarian_democracy_subtype
+			expire = "1953.3.1.1"
+			id = -1
+		}
+	}
 }

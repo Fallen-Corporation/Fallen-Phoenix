@@ -40,7 +40,7 @@ if = {
 		gwtank = 1
 	}
 }
-
+recruit_character = IOW_John_W_Gwynne
 
 set_convoys = 10
 set_politics = {

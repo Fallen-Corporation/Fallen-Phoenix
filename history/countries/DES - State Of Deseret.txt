@@ -40,6 +40,7 @@ if = {
 		gwtank = 1
 	}
 }
+recruit_character = DES_Heber_J._Grant
 set_politics = {
 	ruling_party = conservative_democracy
 	last_election = "1936.1.1"

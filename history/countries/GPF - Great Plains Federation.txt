@@ -40,7 +40,7 @@ if = {
 		gwtank = 1
 	}
 }
-
+recruit_character = GPF_Council
 
 set_convoys = 10
 set_politics = {

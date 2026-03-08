@@ -78,7 +78,7 @@ on_actions = {
 				set_country_flag = electionshavehappenedin1930
 				if = {
 					limit = {
-						conservative_democracy > 0.5
+						conservative_democracy > party_popularity@liberal_democracy
 					}
 					set_politics = {
 						ruling_party = conservative_democracy
@@ -89,7 +89,7 @@ on_actions = {
 				}
 				else_if = {
 					limit = {
-						liberal_democracy > 0.5
+						liberal_democracy > party_popularity@conservative_democracy
 					}
 					set_politics = {
 						ruling_party = liberal_democracy
@@ -184,6 +184,34 @@ on_actions = {
 					dismantle_faction = yes
 					every_owned_state = {
 						transfer_state_to = CAN
+					}
+				}
+			}
+			if = {
+				limit = {
+					FROM = { 
+						tag = CAN
+						has_war_with = USA
+						has_war_with = NUS
+					}
+					ROOT = {
+						or = {
+							tag = USA
+							tag = AWG
+							tag = NUS
+							tag = ALF
+							tag = USF
+							tag = WFA
+							tag = SUX
+							tag = JEF
+							tag = GLF
+						}
+					}
+				}
+				CAN = {
+					annex_country = {
+						target = ROOT
+						transfer_troops = no
 					}
 				}
 			}

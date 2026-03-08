@@ -1,3 +1,7 @@
+AFK_kkk = {
+	color = rgb { 153 153 153 }
+	color_ui = rgb { 153 153 153 }
+}
 ITA_anarchy = {
 	color = rgb { 23 38 21 }
 	color_ui = rgb { 23 38 21 }

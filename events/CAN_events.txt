@@ -463,6 +463,10 @@ country_event = {
 	option = {
 		name = canada_event.11.b
 		add_ideas = CAN_Crown
+		custom_effect_tooltip = CAN_every_future_and_current_ally
+		effect_tooltip = {
+			add_ideas = BA_Crown
+		}
 		set_global_flag = CAN_Created_the_crown
 		ai_chance = {
 			base = 10

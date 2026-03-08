@@ -1381,6 +1381,7 @@ focus_tree = {
 				add_idea = CAN_Order_and_Stability_2
 			}
 			add_country_leader_trait = CAN_Iron_Heel_Bennett
+			remove_ideas = CAN_poppies_of_france
 		} 
 	}
 	focus = {
@@ -1962,7 +1963,8 @@ focus_tree = {
 		ai_will_do = {
 			factor = 100
 		}
-		available = { 
+		available = {
+			NEG = { exists = no }
 			or = {
 				has_completed_focus = CAN_nullify_our_debts
 				and = {
@@ -2068,6 +2070,10 @@ focus_tree = {
 			factor = 100
 		}
 		available = { 
+			AWG = { exists = no }
+			USF = { exists = no }
+			ALF = { exists = no }
+			var:CAN_nonrecognized_sized = { exists = no }
 			or = {
 				has_completed_focus = CAN_nullify_our_debts
 				or = {
@@ -2082,7 +2088,19 @@ focus_tree = {
 		 
 		completion_reward = {
 			custom_effect_tooltip = CAN_reorganize_america_tt
+			custom_effect_tooltip = CAN_empty
 			hidden_effect = {
+				transfer_state = 359
+				transfer_state = 1143
+				transfer_state = 360
+				transfer_state = 386
+				transfer_state = 385
+				transfer_state = 1212
+				transfer_state = 1211
+				transfer_state = 387
+				transfer_state = 388
+				transfer_state = 389 
+				transfer_state = 391
 				every_state = {
 					limit = {
 						OR = {
@@ -2098,19 +2116,21 @@ focus_tree = {
 							state = 1143
 						}
 					}
-					possible_core = yes
+					add_dynamic_modifier = {
+						modifier = Integration
+					}
 				}
-				transfer_state = 359
-				transfer_state = 1143
-				transfer_state = 360
-				transfer_state = 386
-				transfer_state = 385
-				transfer_state = 1212
-				transfer_state = 1211
-				transfer_state = 387
-				transfer_state = 388
-				transfer_state = 389
-				transfer_state = 391
+				CAN = {
+					puppet = IOW
+					puppet = SUX
+					puppet = GPF
+					puppet = VIR
+					puppet = AFK
+					puppet = DES
+					puppet = TEX
+					puppet = CAL
+					puppet = GLF
+				}
 				GLF = {
 					inherit_technology = CAN
 					every_state = {
@@ -2136,10 +2156,49 @@ focus_tree = {
 					transfer_state = 395 
 					transfer_state = 394
 					transfer_state = 1248
+					set_politics = {
+						ruling_party = conservative_democracy
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = yes
+					}
+
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 30
+						conservative_democracy = 50
+						liberal_democracy = 10
+						socialism = 5
+						radical_socialist = 5
+						communism = 0
+						national_communism = 0
+					}
+
 				}
 
 				CAL = {
 					inherit_technology = CAN
+					set_politics = {
+						ruling_party = socialism
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = yes
+					}
+
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 0
+						conservative_democracy = 10
+						liberal_democracy = 35
+						socialism = 45
+						radical_socialist = 10
+						communism = 0
+						national_communism = 0
+					}
 					every_state = {
 						limit = {
 							OR = {
@@ -2165,6 +2224,24 @@ focus_tree = {
 
 				TEX = {
 					inherit_technology = CAN
+					set_politics = {
+						ruling_party = conservative_democracy
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = yes
+					}
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 30
+						conservative_democracy = 50
+						liberal_democracy = 10
+						socialism = 5
+						radical_socialist = 5
+						communism = 0
+						national_communism = 0
+					}
 					every_state = {
 						limit = {
 							OR = {
@@ -2189,6 +2266,24 @@ focus_tree = {
 				}
 
 				IOW = {
+					set_politics = {
+						ruling_party = conservative_democracy
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = yes
+					}
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 30
+						conservative_democracy = 50
+						liberal_democracy = 10
+						socialism = 5
+						radical_socialist = 5
+						communism = 0
+						national_communism = 0
+					}
 					inherit_technology = CAN
 					every_state = {
 						limit = {
@@ -2206,6 +2301,25 @@ focus_tree = {
 				}
 
 				SUX = {
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = no
+					}
+
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 100
+						conservative_democracy = 0
+						liberal_democracy = 0
+						socialism = 0
+						radical_socialist = 0
+						communism = 0
+						national_communism = 0
+					}
 					inherit_technology = CAN
 					every_state = {
 						limit = {
@@ -2227,6 +2341,25 @@ focus_tree = {
 				}
 
 				GPF = {
+					set_politics = {
+						ruling_party = liberal_democracy
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = yes
+					}
+
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 1
+						conservative_democracy = 33
+						liberal_democracy = 33
+						socialism = 33
+						radical_socialist = 0
+						communism = 0
+						national_communism = 0
+					}
 					inherit_technology = CAN
 					every_state = {
 						limit = {
@@ -2250,6 +2383,24 @@ focus_tree = {
 				}
 
 				VIR = {
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = yes
+					}
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 50
+						conservative_democracy = 30
+						liberal_democracy = 20
+						socialism = 0
+						radical_socialist = 0
+						communism = 0
+						national_communism = 0
+					}
 					inherit_technology = CAN
 					every_state = {
 						limit = {
@@ -2275,6 +2426,52 @@ focus_tree = {
 				}
 
 				AFK = {
+					if = {
+						limit = {
+							CAN = {
+								has_government = liberal_democracy
+							}
+						}
+						set_politics = {
+							ruling_party = socialism
+							last_election = "1936.1.1"
+							election_frequency = 48
+							elections_allowed = yes
+						}
+						set_popularities = {
+							national_socialism = 0
+							extreme_nationalism = 0
+							despotism = 0
+							authoritarian_democracy = 0
+							conservative_democracy = 10
+							liberal_democracy = 30
+							socialism = 40
+							radical_socialist = 20
+							communism = 0
+							national_communism = 0
+						}
+					}
+					else = {
+						set_cosmetic_tag = AFK_kkk
+						set_politics = {
+							ruling_party = authoritarian_democracy
+							last_election = "1936.1.1"
+							election_frequency = 48
+							elections_allowed = no
+						}
+						set_popularities = {
+							national_socialism = 0
+							extreme_nationalism = 0
+							despotism = 0
+							authoritarian_democracy = 55
+							conservative_democracy = 40
+							liberal_democracy = 5
+							socialism = 0
+							radical_socialist = 0
+							communism = 0
+							national_communism = 0
+						}
+					}
 					inherit_technology = CAN
 					every_state = {
 						limit = {
@@ -2301,6 +2498,24 @@ focus_tree = {
 
 				DES = {
 					inherit_technology = CAN
+					set_politics = {
+						ruling_party = authoritarian_democracy
+						last_election = "1936.1.1"
+						election_frequency = 48
+						elections_allowed = no
+					}
+					set_popularities = {
+						national_socialism = 0
+						extreme_nationalism = 0
+						despotism = 0
+						authoritarian_democracy = 50
+						conservative_democracy = 30
+						liberal_democracy = 10
+						socialism = 5
+						radical_socialist = 5
+						communism = 0
+						national_communism = 0
+					}
 					every_state = {
 						limit = {
 							OR = {
@@ -2324,17 +2539,101 @@ focus_tree = {
 					if = {limit = { CAN = { controls_state = 1141 } } transfer_state = 1141 }
 				}
 
-				CAN = {
-					puppet = IOW
-					puppet = SUX
-					puppet = GPF
-					puppet = VIR
-					puppet = AFK
-					puppet = DES
-					puppet = TEX
-					puppet = CAL
-					puppet = GLF
+				every_country = {
+					limit = {
+						or = {
+							tag = GLF
+							tag = VIR
+							tag = AFK
+							tag = GPF
+							tag = IOW
+							tag = SUX
+							tag = TEX
+							tag = DES
+							tag = CAL
+						}
+					}
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 6000
+						producer = CAN
+					}
+					add_timed_idea = {
+						idea = USA_aid_from_canada_MINORS
+						days = 365
+					}
+					division_template = {
+						name = "Canadian Garrison Groups"
+						priority = 0
+						template_counter = 7
+						division_names_group = USA_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 0 y = 3 }
+						}
+					}
+					division_template = {
+						name = "Professional Core"
+						division_names_group = USA_INF_01
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+							infantry = { x = 2 y = 0 }
+							infantry = { x = 2 y = 1 }
+							infantry = { x = 2 y = 2 }
+						}
+						support = {
+							artillery = { x = 0 y = 0 } 	# Heavy Arty Regiment had 2x 155mm battalions
+							engineer = { x = 0 y = 1 }
+						}
+					}
+					division_template = {
+						name = "Artillery Brigade"
+						division_names_group = USA_INF_01
+						template_counter = 3
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+							infantry = { x = 1 y = 1 }
+							infantry = { x = 1 y = 2 }
+							artillery_brigade = { x = 2 y = 0 }
+							artillery_brigade = { x = 2 y = 1 }
+						}
+						support = {
+							engineer = { x = 0 y = 1 }
+						}
+					}
+					capital_scope  = {
+						create_unit = {
+							division = "name = \"Canadian Garrisons\" division_template = \"Canadian Garrison Groups\" "
+							owner = prev
+							count = 5
+						}
+					}
+					capital_scope  = {
+						create_unit = {
+							division = "name = \"Professional Core\" division_template = \"Professional Core\" "
+							owner = prev
+							count = 8
+						}
+					}
+					capital_scope  = {
+						create_unit = {
+							division = "name = \"Artillery Brigade\" division_template = \"Artillery Brigade\" "
+							owner = prev
+							count = 2
+						}
+					}
 				}
+				
 			}
 		}
 	}

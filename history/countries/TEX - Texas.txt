@@ -41,7 +41,7 @@ if = {
 	}
 }
 
-
+recruit_character = TEX_Morris_Sheppard
 set_convoys = 10
 set_politics = {
 	ruling_party = conservative_democracy

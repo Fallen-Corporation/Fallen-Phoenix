@@ -61,6 +61,11 @@
  CAN_plan_benedict:0 "Plan Benedict"
  CAN_failed_operation:0 "Failed Operation"
  CAN_rush_washington:0 "Rush Washington"
+ USA_aid_from_canada_MINORS:0 "Aid from Canada"
+ USA_aid_from_canada:0 "Aid from Canada"
+ BA_Crown:0 "Crown"
+ CAN_Crown:0 "Crown"
+ CAN_Strengthened_Canadian_Dollar:0 "Strengthened Canadian Dollar"
  ##DECISIONS##
  CAN_economy:0 "The Canadian Economy"
  CAN_economy_desc:0 "The Canadian economy has slowly become better and better, especially due to recent reforms, our industrial sector has been opened to several possibilities and expansions to increase our production and accommodate for our needs."
@@ -107,7 +112,8 @@
  CAN_event_1b:0 "§YChose to collaborate with the Americans§!"
  CAN_event_1a:0 "§YChose to abandon the Americans§!"
  CAN_event_5c:0 "§YDid not restrict migration before the election§!"
- CAN_reorganize_america_tt:0 "\n\n\n\n\n£disunited_usa\n\n\n"
+ CAN_reorganize_america_tt:0 "\n\n\n\n£disunited_usa\n\n\n"
+ CAN_empty:0 "\n\n\n§BThe§! War §Rhas§! been§B won§!."
  ##FOCUSES##
  CAN_time_of_time: "Time of Time"
  CAN_time_of_time_desc: "The 17th Canadian elections are on the horizon, in six months of time the iron dice of Canada is cast. Two heavy weight champions look at the seat of prime minister: William Lyon Mackenzie King, the liberal prime minister since 1921 and the opposition leader, conservative Richard Bedford Bennett. The fate of Canada and perhaps, even the entirety of the remains of the Entente are decided in a single night."
@@ -184,7 +190,7 @@
  CAN_Encourage_Private_Enterprises:0 "Encourage Private Enterprises"
  CAN_Encourage_Private_Enterprises_desc:0 "State intervention within the economy has been necessary up until now to drag Canada out of the economic turmoil that was brought by the Americans. With people now having some resemblance of economic safety, we can slowly remove our touch from the economic sector and allow private companies to flourish."
  CAN_Danish-Canadian_Cooperation:0 "Danish-Canadian Cooperation"
- CAN_Danish-Canadian_Cooperation_desc:0 "Greenland is the largest island on Earth and home of a fast, fast amount of resources. From coal to zinc, aluminium and iron. These resources are crucial to any army, but Denmark has shown little interest in them, especially after they were hit by the hardships of The Great War and the Depression. We could extend a hand to the Danish and offer to purchase Greenland from them and develop it."
+ CAN_Danish-Canadian_Cooperation_desc:0 "Greenland is the largest island on Earth and home of a vast, vast amount of resources. From coal to zinc, aluminium and iron. These resources are crucial to any army, but Denmark has shown little interest in them, especially after they were hit by the hardships of The Great War and the Depression. We could extend a hand to the Danish and offer to purchase Greenland from them and develop it."
  CAN_Economic_Preparations:0 "Economic Preparations"
  CAN_Economic_Preparations_desc:0 "It is beyond a doubt that Canada will find itself at war sooner or later, defensive or otherwise. The Canadian economy is beyond unprepared for a war, but that can be moderately healed by increasing our current economic policies to align more closely to a war economy."
  CAN_Form_the_Bank_of_Canada:0 "Form the Bank of Canada"
@@ -431,7 +437,7 @@
  CAN_War_Plan_Washington_Mission:0 "§YOnce the war starts:§!"
  CAN_War_Plan_Washington_Mission_ifwe_succeed:0 "§YA mission will start that lasts 90 days:§!\n§GIf we succeed:§!"
  CAN_War_Plan_Washington_Mission_ifwe_fail:0 "§RIf we fail:§!"
- 
+ CAN_every_future_and_current_ally: "Every §Yfuture and current ally§!:"
  
  
  

@@ -694,6 +694,9 @@ CAN_handling_the_usa = {
 			AWG = {
 				exists = yes
 			}
+			not = {
+				has_completed_focus = CAN_Shatter_the_Jean_Olivier_Chenier_Brigade
+			}
 		}
 		available = {
 			or = {
@@ -908,6 +911,7 @@ CAN_handling_the_usa = {
 					has_war_with = ROOT
 				}
 			}
+			has_completed_focus = CAN_Plan_Washington
 		}
 		available = {
 			361 = {

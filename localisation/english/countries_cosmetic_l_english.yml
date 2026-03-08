@@ -7,6 +7,11 @@
  HUN_AUS:0 "Kingdom of Hungary"
  AUS_collapse:0 "Archduchy Of Austria"
  
+ 
+ AFK_kkk:0 "Second Confederation"
+ AFK_kkk_DEF:0 "The Second Confederation"
+ AFK_kkk_ADJ:0 "Confederate"
+ 
  EGY_arab_federation:0 "United Arab Socialist Republics"
  EGY_arab_federation_DEF:0 "United Arab Socialist Republics"
  EGY_arab_federation_ADJ:0 "Arab"

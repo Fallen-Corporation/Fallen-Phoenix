@@ -40,7 +40,8 @@ if = {
 		gwtank = 1
 	}
 }
-
+recruit_character = AFK_William_Edward_Burghardt_Du_Bois
+recruit_character = AFK_William_Joseph_Simmons
 
 set_convoys = 10
 set_politics = {
