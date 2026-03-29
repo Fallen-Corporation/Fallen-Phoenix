@@ -3569,4 +3569,34 @@ focus_tree = {
 			add_stability = 0.05
 		}
 	}
+	focus = {
+		id = CAN_artillery_focus
+		icon = GFX_goal_GEN_education
+		
+		x = 1
+		y = 1
+		relative_position_id = CAN_canadian_military
+		prerequisite = { focus = CAN_canadian_military }
+		
+		cost = @CAN_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+			has_completed_focus = CAN_position_within_the_BIN
+			has_completed_focus = CAN_issue_of_quebec
+			has_completed_focus = CAN_the_american_stranglers
+			has_completed_focus = CAN_question_of_refugees
+		}
+		
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
 }
