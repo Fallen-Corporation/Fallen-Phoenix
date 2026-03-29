@@ -3594,8 +3594,163 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			add_political_power = 100
-			add_stability = 0.05
+
+		}
+	}
+	focus = {
+		id = CAN_infantry_focus
+		icon = GFX_goal_GEN_education
+		
+		x = -1
+		y = 1
+		relative_position_id = CAN_canadian_military
+		prerequisite = { focus = CAN_canadian_military }
+		
+		cost = @CAN_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = CAN_develop_better_mobile_infantry
+		icon = GFX_goal_GEN_education
+		
+		x = 0
+		y = 2
+		relative_position_id = CAN_canadian_military
+		prerequisite = { focus = CAN_canadian_military }
+		
+		cost = @CAN_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = CAN_focus_on_tanks
+		icon = GFX_goal_GEN_education
+		
+		x = 1
+		y = 3
+		relative_position_id = CAN_canadian_military
+		prerequisite = { focus = CAN_develop_better_mobile_infantry }
+		
+		cost = @CAN_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = CAN_create_a_special_forced_branch
+		icon = GFX_goal_GEN_education
+		
+		x = -1
+		y = 3
+		relative_position_id = CAN_canadian_military
+		prerequisite = { focus = CAN_develop_better_mobile_infantry }
+		
+		cost = @CAN_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = CAN_air_production
+		icon = GFX_goal_GEN_education
+		
+		x = 3
+		y = 1
+		relative_position_id = CAN_canadian_military
+		prerequisite = { focus = CAN_canadian_military }
+		
+		cost = @CAN_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+
+		}
+	}
+	focus = {
+		id = CAN_
+		icon = GFX_goal_GEN_education
+		
+		x = 3
+		y = 1
+		relative_position_id = CAN_air_production
+		prerequisite = { focus = CAN_air_production }
+		
+		cost = @CAN_focus_cost_army
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		#cancelable = no
+		ai_will_do = {
+			factor = 10
+		}
+		available = { 
+
+		}
+		
+		completion_reward = {
+
 		}
 	}
 }
