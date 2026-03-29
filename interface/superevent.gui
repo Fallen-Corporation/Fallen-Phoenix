@@ -23,6 +23,21 @@ guiTypes = {
 			}
 		}
 		iconType = {
+			name = "SE_canada_invades" 
+			spriteType = "GFX_SE_canada_invades" 
+			position = { x = 38 y = 80 }
+		}
+		iconType = {
+			name = "SE_canada_looses" 
+			spriteType = "GFX_SE_canada_looses" 
+			position = { x = 38 y = 80 }
+		}
+		iconType = {
+			name = "SE_canada_wins" 
+			spriteType = "GFX_SE_canada_wins" 
+			position = { x = 38 y = 80 }
+		}
+		iconType = {
 			name = "SE_ww2_germany_dies" 
 			spriteType = "GFX_SE_ww2_germany_dies" 
 			position = { x = 38 y = 80 }

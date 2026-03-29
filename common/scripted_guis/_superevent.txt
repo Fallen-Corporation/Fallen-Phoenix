@@ -18,13 +18,25 @@ scripted_gui = {
 				has_global_flag = se_arab_federation
 				has_global_flag = SE_ww2_start
 				has_global_flag = SE_german_death
+				has_global_flag = SE_canada_died
+				has_global_flag = SE_canada_won
+				has_global_flag = SE_canada_usa_war
 			}
 		}
 		triggers = {
+			SE_canada_invades_visible = {
+				has_global_flag = SE_canada_usa_war
+			}
+			SE_canada_looses_visible = {
+				has_global_flag = SE_canada_died
+			}
+			SE_canada_wins_visible = {
+				has_global_flag = SE_canada_won
+			}
 			SE_test_visible = {
 				has_country_flag = se_test
 			}
-			SE_ww2_germany_dies = {
+			SE_ww2_germany_dies_visible = { 
 				has_global_flag = SE_german_death
 			}
 			SE_WW2_Start_visible = {
@@ -75,6 +87,9 @@ scripted_gui = {
 				clr_global_flag = se_arab_federation
 				clr_global_flag = SE_ww2_start
 				clr_global_flag = SE_german_death
+				clr_global_flag = SE_canada_died
+				clr_global_flag = SE_canada_won
+				clr_global_flag = SE_canada_usa_war
 			}
 		}		
 	}		

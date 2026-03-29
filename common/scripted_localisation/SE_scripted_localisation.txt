@@ -2,6 +2,26 @@ defined_text = {
 	name = GetSupereventTitle
 	text = { 
 		trigger = {
+			has_global_flag = SE_canada_died
+		}
+		localization_key = SE_canada_died_T
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_canada_won
+		}
+		localization_key = SE_canada_won_T
+		
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_canada_usa_war
+		}
+		localization_key = SE_canada_usa_war_T
+		
+	}
+	text = { 
+		trigger = {
 			has_global_flag = se_arab_federation
 		}
 		localization_key = se_arab_federation_T
@@ -86,6 +106,26 @@ defined_text = {
 	name = GetSupereventQuote
 	text = { 
 		trigger = {
+			has_global_flag = SE_canada_died
+		}
+		localization_key = SE_canada_died_Q
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_canada_won
+		}
+		localization_key = SE_canada_won_Q
+		
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_canada_usa_war
+		}
+		localization_key = SE_canada_usa_war_Q
+		
+	}
+	text = { 
+		trigger = {
 			has_global_flag = se_arab_federation
 		}
 		localization_key = se_arab_federation_Q
@@ -167,6 +207,26 @@ defined_text = {
 }
 defined_text = { 
 	name = GetSupereventOption
+	text = { 
+		trigger = {
+			has_global_flag = SE_canada_died
+		}
+		localization_key = SE_canada_died_A
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_canada_won
+		}
+		localization_key = SE_canada_won_A
+		
+	}
+	text = { 
+		trigger = {
+			has_global_flag = SE_canada_usa_war
+		}
+		localization_key = SE_canada_usa_war_A
+		
+	}
 	text = { 
 		trigger = {
 			has_global_flag = se_arab_federation

@@ -1981,10 +1981,11 @@ focus_tree = {
 		}
 		
 		completion_reward = {
+			set_global_flag =  SE_canada_usa_war
 			if = {
 				limit = {
 					has_completed_focus = CAN_Question_of_the_Traitors
-					country_exists = NUS
+					country_exists = NUS 
 					country_exists = USA
 				}
 				USA = {
@@ -1996,7 +1997,7 @@ focus_tree = {
 				}
 				NUS = {
 					country_event = {
-						id = canada_event.27
+						id = canada_event.27 
 						days = 2
 						random_hours = 6
 					}
@@ -2087,6 +2088,7 @@ focus_tree = {
 		}
 		 
 		completion_reward = {
+			set_global_flag =  SE_canada_won
 			custom_effect_tooltip = CAN_reorganize_america_tt
 			custom_effect_tooltip = CAN_empty
 			hidden_effect = {
@@ -3588,10 +3590,7 @@ focus_tree = {
 			factor = 10
 		}
 		available = { 
-			has_completed_focus = CAN_position_within_the_BIN
-			has_completed_focus = CAN_issue_of_quebec
-			has_completed_focus = CAN_the_american_stranglers
-			has_completed_focus = CAN_question_of_refugees
+
 		}
 		
 		completion_reward = {

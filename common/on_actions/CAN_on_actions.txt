@@ -190,6 +190,33 @@ on_actions = {
 			if = {
 				limit = {
 					FROM = { 
+						or = {
+							tag = USA
+							tag = AWG
+							tag = NUS
+							tag = ALF
+							tag = USF
+							tag = WFA
+							tag = SUX
+							tag = JEF
+							tag = GLF
+						}
+					}
+					ROOT = {
+						tag = CAN
+					}
+				}
+				CAN = {
+					dismantle_faction = yes
+					every_owned_state = {
+						transfer_state_to = FROM
+					}
+				}
+				set_global_flag =  SE_canada_died
+			}
+			if = {
+				limit = {
+					FROM = { 
 						tag = CAN
 						has_war_with = USA
 						has_war_with = NUS

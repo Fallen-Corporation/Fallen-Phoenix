@@ -7,6 +7,21 @@ spriteTypes = {
 		name = "GFX_SE_test"
 		texturefile = "gfx/interface/SE_test.png"
 	}
+	
+	spriteType = {
+		name = "GFX_SE_canada_invades"
+		texturefile = "gfx/interface/SE_canada_invades.png"
+	}
+	spriteType = { 
+		name = "GFX_SE_canada_looses"
+		texturefile = "gfx/interface/SE_canada_looses.png"
+	}
+	spriteType = {
+		name = "GFX_SE_canada_wins"
+		texturefile = "gfx/interface/SE_canada_wins.png"
+	}
+	
+	
 	spriteType = {
 		name = "GFX_SE_ww2_germany_dies"
 		texturefile = "gfx/interface/SE_ww2_germany_dies.png"
