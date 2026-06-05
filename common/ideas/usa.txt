@@ -116,6 +116,7 @@ ideas = {
 
 
 		Economic_Crash = {
+			picture = USA_economic_crash
 			
 			allowed = {
 				always = no

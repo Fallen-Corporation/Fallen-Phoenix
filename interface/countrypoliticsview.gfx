@@ -207,6 +207,10 @@ spriteTypes = {
 		textureFile = "gfx/interface/autonomy/autonomy_banana_republic.png"
 	}
 	spriteType = {
+		name = GFX_autonomy_insular_government_icon
+		textureFile = "gfx/interface/autonomy/autonomy_Insular_Government.dds"
+	}
+	spriteType = {
 		name = GFX_autonomy_military_occupation_icon
 		textureFile = "gfx/interface/autonomy/autonomy_military_occupation.png"
 	}

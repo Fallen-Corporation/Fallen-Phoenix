@@ -115,8 +115,13 @@
  ACW.6.c: "We Shall Fight For The Workers! (Play As The American Workers Congress)"
 
  ### Country Names
- USA_Navy: "United States Navy"
- USA_Navy_DEF: "the United States Navy"
+ USA_Civil_War: "American Federal Republic"
+ USA_Civil_War_DEF: "the American Federal Republic"
+ USA_Civil_War_ADJ: "American"
+
+
+ USA_Navy: "United States Naval Command"
+ USA_Navy_DEF: "the United States Naval Command"
  USA_Navy_ADJ: "American"
 
  US1: "Military Government of Sonora"
@@ -135,6 +140,8 @@
 
  AWI_authoritarian_democracy_party: "USMC"
  AWI_authoritarian_democracy_party_long: "United States Marine Corps"
+ AWI_despotism_party: "PD"
+ AWI_despotism_party_long: "Partido Dominicano"
 
 
  WNA_liberal_democracy_party: "Walt Disney Productions"
