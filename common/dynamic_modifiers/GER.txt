@@ -1,7 +1,9 @@
 GER_red_rising_1 = {
 	enable = { always = yes }
 	remove_trigger = {
-		has_completed_focus = GER_behead_the_snake
+		any_country = {
+			has_completed_focus = GER_behead_the_snake
+		}
 	}
 	icon = GFX_modifiers_generic_construction   
 	state_production_speed_industrial_complex_factor = -0.3
