@@ -1,57 +1,56 @@
 GER_communists = {
 	GER_countdown_to_the_coup = {
-	activation = {
-		has_completed_focus = GER_purge_of_the_communists
-	}
-    available = {
-		has_country_flag = GER_beheaded_the_snake
-		has_country_flag = crackdown_on_the_communists
-	    }
-	cancel_trigger = {
-		hidden_trigger = {
+		activation = {
+			has_completed_focus = GER_purge_of_the_communists
+		}
+		available = {
+			has_country_flag = GER_beheaded_the_snake
+			has_country_flag = crackdown_on_the_communists
+		}
+		cancel_trigger = {
+			hidden_trigger = {
 				has_country_flag = the_freikorps_has_taken_over_germany
+			}
+		}
+		icon = GFX_decision_SWI_consolidate_council_power
+		is_good = no
+		days_mission_timeout = 730
+		complete_effect = {
+			set_country_flag = completed_communist_decisions
+			custom_effect_tooltip = completed_communist_decisions_tt
+			hidden_effect = {
+				unlock_national_focus = GER_vanishment_of_the_vanishing_chief
+			}
+		}
+		timeout_effect = {
+			hidden_effect = {
+				set_politics = {
+					ruling_party = extreme_nationalism
+					elections_allowed = no
+					long_name = GER_socialist_party_of_the_militarist_freikorps
+					name = GER_freikorps
+					set_global_flag = the_freikorps_has_taken_over_germany
+				}
+			}
+			custom_effect_tooltip = the_freikorps_takes_over_tt
 		}
 	}
-    icon = GFX_decision_SWI_consolidate_council_power
-    is_good = yes
-    days_mission_timeout = 730
-    complete_effect = {
-        set_country_flag = completed_communist_decisions
-		custom_effect_tooltip = completed_communist_decisions_tt
-		hidden_effect = {
-			unlock_national_focus = GER_vanishment_of_the_vanishing_chief
-		}
-    }
-    timeout_effect = {
-		hidden_effect = {
-		 set_politics = {
-        ruling_party = extreme_nationalism
-        elections_allowed = no
-        long_name = GER_socialist_party_of_the_militarist_freikorps
-        name = GER_freikorps
-		set_global_flag = the_freikorps_has_taken_over_germany
-}
-		}
-        custom_effect_tooltip = the_freikorps_takes_over_tt
-    }
-}
-
-    GER_onto_the_rhine = {
-        allowed = {
-            tag = GER
+	GER_onto_the_rhine = {
+		allowed = {
+			tag = GER
 			has_manpower > 50000
-        }
-        icon = GFX_decision_SOV_the_workers_dictatorship
-        fire_only_once = yes
-        days_remove = 21
+		}
+		icon = GFX_decision_SOV_the_workers_dictatorship
+		fire_only_once = yes
+		days_remove = 21
 		cost = 75
-        modifier = {
-            radical_socialist_drift = -0.02
+		modifier = {
+			radical_socialist_drift = -0.02
 			communism_drift = -0.02
 			weekly_manpower = -250
-        }
-        remove_effect = {
-            add_popularity = {
+		}
+		remove_effect = {
+			add_popularity = {
 				ideology = radical_socialist
 				popularity = -0.08
 			}
@@ -61,49 +60,48 @@ GER_communists = {
 			}
 			add_stability = 0.05
 			set_country_flag = GER_onto_rhine
-            custom_effect_tooltip = onto_berlin_1_tt
-            add_to_variable = {
-            var = communist_cells_smoked_out
-            value = 1
-    }
-            hidden_effect = {
-            every_state = {
-                limit = {
-                    state = 51
-                    has_dynamic_modifier = GER_red_rising_1
-                }
-                remove_dynamic_modifier = {
-                    modifier = GER_red_rising_1
-                }
-            }
-            }
-        }
-		hidden_trigger = {
-		cancel_trigger = {
-            GER = {
-                communism > 0.99
-				radical_socialist > 0.99
-            }
-        }
+			custom_effect_tooltip = onto_berlin_1_tt
+			add_to_variable = {
+				var = communist_cells_smoked_out
+				value = 1
+			}
+			hidden_effect = {
+				every_state = {
+					limit = {
+						state = 51
+						has_dynamic_modifier = GER_red_rising_1
+					}
+					remove_dynamic_modifier = {
+						modifier = GER_red_rising_1
+					}
+				}
+			}
 		}
-    }
-
-    GER_onto_berlin = {
-        allowed = {
-            tag = GER
+		hidden_trigger = {
+			cancel_trigger = {
+				GER = {
+					communism > 0.99
+					radical_socialist > 0.99
+				}
+			}
+		}
+	}
+	GER_onto_berlin = {
+		allowed = {
+			tag = GER
 			has_manpower > 75000
-        }
-        icon = GFX_decision_SOV_the_workers_dictatorship
-        days_re_enable = 42
-        days_remove = 30
+		}
+		icon = GFX_decision_SOV_the_workers_dictatorship
+		days_re_enable = 42
+		days_remove = 30
 		cost = 150
-        modifier = {
-            radical_socialist_drift = -0.03
+		modifier = {
+			radical_socialist_drift = -0.03
 			communism_drift = -0.03
 			weekly_manpower = -500
-        }
-        remove_effect = {
-            add_popularity = {
+		}
+		remove_effect = {
+			add_popularity = {
 				ideology = radical_socialist
 				popularity = -0.1
 			}
@@ -113,50 +111,48 @@ GER_communists = {
 			}
 			add_stability = 0.1
 			set_country_flag = GER_onto_berlin
-            custom_effect_tooltip = onto_berlin_1_tt
-            add_to_variable = {
-            var = communist_cells_smoked_out
-            value = 1
-    }
-            hidden_effect = {
-            every_state = {
-                limit = {
-                    state = 64
-                    has_dynamic_modifier = GER_red_rising_1
-                }
-                remove_dynamic_modifier = {
-                    modifier = GER_red_rising_1
-                }
-            }
-            }
-        }
-
-		hidden_trigger = {
-		cancel_trigger = {
-            GER = {
-                communism > 0.99
-				radical_socialist > 0.99
-            }
-        }
+			custom_effect_tooltip = onto_berlin_1_tt
+			add_to_variable = {
+				var = communist_cells_smoked_out
+				value = 1
+			}
+			hidden_effect = {
+				every_state = {
+					limit = {
+						state = 64
+						has_dynamic_modifier = GER_red_rising_1
+					}
+					remove_dynamic_modifier = {
+						modifier = GER_red_rising_1
+					}
+				}
+			}
 		}
-    }
-
-    GER_onto_munich = {
-        allowed = {
-            tag = GER
+		hidden_trigger = {
+			cancel_trigger = {
+				GER = {
+					communism > 0.99
+					radical_socialist > 0.99
+				}
+			}
+		}
+	}
+	GER_onto_munich = {
+		allowed = {
+			tag = GER
 			has_manpower > 25000
-        }
-        icon = GFX_decision_SOV_the_workers_dictatorship
-        fire_only_once = yes
-        days_remove = 14
+		}
+		icon = GFX_decision_SOV_the_workers_dictatorship
+		fire_only_once = yes
+		days_remove = 14
 		cost = 50
-        modifier = {
-            radical_socialist_drift = -0.01
+		modifier = {
+			radical_socialist_drift = -0.01
 			communism_drift = -0.01
 			weekly_manpower = -150
-        }
-        remove_effect = {
-            add_popularity = {
+		}
+		remove_effect = {
+			add_popularity = {
 				ideology = radical_socialist
 				popularity = -0.05
 			}
@@ -166,48 +162,48 @@ GER_communists = {
 			}
 			add_stability = 0.04
 			set_country_flag = GER_onto_munich
-            custom_effect_tooltip = onto_berlin_1_tt
-            add_to_variable = {
-            var = communist_cells_smoked_out
-            value = 1
-    }
-            hidden_effect = {
-            every_state = {
-                limit = {
-                    state = 52
-                    has_dynamic_modifier = GER_red_rising_1
-                }
-                remove_dynamic_modifier = {
-                    modifier = GER_red_rising_1
-                }
-            }
-            }
-        }
-		hidden_trigger = {
-		cancel_trigger = {
-            GER = {
-                communism > 0.99
-				radical_socialist > 0.99
-            }
-        }
+			custom_effect_tooltip = onto_berlin_1_tt
+			add_to_variable = {
+				var = communist_cells_smoked_out
+				value = 1
+			}
+			hidden_effect = {
+				every_state = {
+					limit = {
+						state = 52
+						has_dynamic_modifier = GER_red_rising_1
+					}
+					remove_dynamic_modifier = {
+						modifier = GER_red_rising_1
+					}
+				}
+			}
 		}
-    }
-    GER_onto_hamburg = {
-        allowed = {
-            tag = GER
+		hidden_trigger = {
+			cancel_trigger = {
+				GER = {
+					communism > 0.99
+					radical_socialist > 0.99
+				}
+			}
+		}
+	}
+	GER_onto_hamburg = {
+		allowed = {
+			tag = GER
 			has_manpower > 250000
-        }
-        icon = GFX_decision_SOV_the_workers_dictatorship
-        fire_only_once = yes
-        days_remove = 14
+		}
+		icon = GFX_decision_SOV_the_workers_dictatorship
+		fire_only_once = yes
+		days_remove = 14
 		cost = 50
-        modifier = {
-            radical_socialist_drift = -0.01
+		modifier = {
+			radical_socialist_drift = -0.01
 			communism_drift = -0.01
 			weekly_manpower = -150
-        }
-        remove_effect = {
-            add_popularity = {
+		}
+		remove_effect = {
+			add_popularity = {
 				ideology = radical_socialist
 				popularity = -0.04
 			}
@@ -217,49 +213,48 @@ GER_communists = {
 			}
 			add_stability = 0.04
 			set_country_flag = GER_onto_hamburg
-            custom_effect_tooltip = onto_berlin_1_tt
-            add_to_variable = {
-            var = communist_cells_smoked_out
-            value = 1
-    }
-            hidden_effect = {
-            every_state = {
-                limit = {
-                    state = 807
-                    has_dynamic_modifier = GER_red_rising_1
-                }
-                remove_dynamic_modifier = {
-                    modifier = GER_red_rising_1
-                }
-            }
-            }
-        }
-		hidden_trigger = {
-		cancel_trigger = {
-            GER = {
-                communism > 0.99
-				radical_socialist > 0.99
-            }
-        }
+			custom_effect_tooltip = onto_berlin_1_tt
+			add_to_variable = {
+				var = communist_cells_smoked_out
+				value = 1
+			}
+			hidden_effect = {
+				every_state = {
+					limit = {
+						state = 807
+						has_dynamic_modifier = GER_red_rising_1
+					}
+					remove_dynamic_modifier = {
+						modifier = GER_red_rising_1
+					}
+				}
+			}
 		}
-    }
-    GER_onto_kiel = {
-        allowed = {
-            tag = GER
+		hidden_trigger = {
+			cancel_trigger = {
+				GER = {
+					communism > 0.99
+					radical_socialist > 0.99
+				}
+			}
+		}
+	}
+	GER_onto_kiel = {
+		allowed = {
+			tag = GER
 			has_manpower > 25000
-            
-        }
-        icon = GFX_decision_SOV_the_workers_dictatorship
-        fire_only_once = yes
-        days_remove = 14
+		}
+		icon = GFX_decision_SOV_the_workers_dictatorship
+		fire_only_once = yes
+		days_remove = 14
 		cost = 50
-        modifier = {
-            radical_socialist_drift = -0.01
+		modifier = {
+			radical_socialist_drift = -0.01
 			communism_drift = -0.01
 			weekly_manpower = -150
-        }
-        remove_effect = {
-            add_popularity = {
+		}
+		remove_effect = {
+			add_popularity = {
 				ideology = radical_socialist
 				popularity = -0.04
 			}
@@ -269,53 +264,52 @@ GER_communists = {
 			}
 			add_stability = 0.04
 			set_country_flag = GER_onto_kiel
-            custom_effect_tooltip = onto_berlin_1_tt
-            add_to_variable = {
-            var = communist_cells_smoked_out
-            value = 1
-    }
-            add_to_variable = {
-
-            }
-            hidden_effect = {
-            every_state = {
-                limit = {
-                    state = 58
-                    has_dynamic_modifier = GER_red_rising_1
-                }
-                remove_dynamic_modifier = {
-                    modifier = GER_red_rising_1
-                }
-            }
-            }
-        }
-		hidden_trigger = {
-		cancel_trigger = {
-            GER = {
-                communism > 0.99
-				radical_socialist > 0.99
-            }
-        }
+			custom_effect_tooltip = onto_berlin_1_tt
+			add_to_variable = {
+				var = communist_cells_smoked_out
+				value = 1
+			}
+			hidden_effect = {
+				every_state = {
+					limit = {
+						state = 58
+						has_dynamic_modifier = GER_red_rising_1
+					}
+					remove_dynamic_modifier = {
+						modifier = GER_red_rising_1
+					}
+				}
+			}
 		}
-    }
-    GER_crackdown_on_communists = {
-        visible = {
-            has_completed_focus = GER_sweep_the_civilian_sector
-			check_variable = { communist_cells_smoked_out > 3 }
-        }
-        icon = GFX_decision_POL_looming_peasants_strike
-        fire_only_once = yes
-        days_remove = 70
+		hidden_trigger = {
+			cancel_trigger = {
+				GER = {
+					communism > 0.99
+					radical_socialist > 0.99
+				}
+			}
+		}
+	}
+	GER_crackdown_on_communists = {
+		visible = {
+			has_completed_focus = GER_sweep_the_civilian_sector
+			check_variable = {
+				communist_cells_smoked_out > 3
+			}
+		}
+		icon = GFX_decision_POL_looming_peasants_strike
+		fire_only_once = yes
+		days_remove = 70
 		cost = 150
-        modifier = {
-            political_power_factor = -0.04
+		modifier = {
+			political_power_factor = -0.04
 			weekly_manpower = -1250
 			stability_weekly = 0.02
 			radical_socialist_drift = -0.08
 			communism_drift = -0.08
-        }
-        remove_effect = {
-            add_popularity = {
+		}
+		remove_effect = {
+			add_popularity = {
 				ideology = radical_socialist
 				popularity = -0.1
 			}
@@ -325,47 +319,46 @@ GER_communists = {
 			}
 			add_stability = 0.1
 			set_country_flag = crackdown_on_the_communists
-            hidden_effect = {
-                remove_decision = GER_onto_kiel
-                remove_decision = GER_onto_berlin
-                remove_decision = GER_onto_hamburg
-                remove_decision = GER_onto_munich
-                remove_decision = GER_onto_rhine
-                every_state = {
-                limit = {
-                    original_tag = ROOT
-                    has_dynamic_modifier = GER_red_rising_1
-                }
-                remove_dynamic_modifier = {
-                    modifier = GER_red_rising_1
-                }
-            }
-            }
-        }
-		hidden_trigger = {
-		cancel_trigger = {
-            GER = {
-                communism > 0.99
-				radical_socialist > 0.99
-            }
-        }
+			hidden_effect = {
+				remove_decision = GER_onto_kiel
+				remove_decision = GER_onto_berlin
+				remove_decision = GER_onto_hamburg
+				remove_decision = GER_onto_munich
+				remove_decision = GER_onto_rhine
+				every_state = {
+					limit = {
+						original_tag = ROOT
+						has_dynamic_modifier = GER_red_rising_1
+					}
+					remove_dynamic_modifier = {
+						modifier = GER_red_rising_1
+					}
+				}
+			}
 		}
-    }
-
-    GER_behead_the_snake = {
-        visible = {
-            has_completed_focus = GER_behead_the_snake
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 70
-        days_remove = 42
+		hidden_trigger = {
+			cancel_trigger = {
+				GER = {
+					communism > 0.99
+					radical_socialist > 0.99
+				}
+			}
+		}
+	}
+	GER_behead_the_snake = {
+		visible = {
+			has_completed_focus = GER_behead_the_snake
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 70
+		days_remove = 42
 		cost = 125
-        modifier = {
-            radical_socialist_drift = -0.1
+		modifier = {
+			radical_socialist_drift = -0.1
 			communism_drift = -0.1
-        }
-        remove_effect = {
-            add_popularity = {
+		}
+		remove_effect = {
+			add_popularity = {
 				ideology = radical_socialist
 				popularity = -0.99
 			}
@@ -374,487 +367,517 @@ GER_communists = {
 				popularity = -0.99
 			}
 			set_country_flag = GER_beheaded_the_snake
-        }
-		hidden_trigger = {
-		cancel_trigger = {
-            GER = {
-                communism > 0.99
-				radical_socialist > 0.99
-            }
-        }
 		}
-    }
+		hidden_trigger = {
+			cancel_trigger = {
+				GER = {
+					communism > 0.99
+					radical_socialist > 0.99
+				}
+			}
+		}
+	}
 }
 parliament_gui_decision_category = {
-    GER_countdown_to_the_1932_federal_budget = {
-    activation = {
-        always = yes
-    }
-    available = {
-        always = no
-    }
-    cancel_trigger = {
-        always = no
-    }
-    icon = GFX_decision_CHL_mapuche_liberate_hawaii
-    is_good = yes
-    days_mission_timeout = 913
-    selectable_mission = no
-    complete_effect = {
-        country_event = GER.3
-    }
-    timeout_effect = {
-        country_event = GER.2
-    }
+	GER_countdown_to_the_1932_federal_budget = {
+		activation = {
+			always = yes
+		}
+		available = {
+			always = no
+		}
+		cancel_trigger = {
+			always = no
+		}
+		icon = GFX_decision_CHL_mapuche_liberate_hawaii
+		is_good = yes
+		days_mission_timeout = 913
+		selectable_mission = no
+		complete_effect = {
+			country_event = GER.3
+		}
+		timeout_effect = {
+			country_event = GER.2
+		}
+	}
 }
-}
-
 GER_resolve_the_dispute = {
 	GER_a_meeting_in_nuremberg = {
-        allowed = {
-            tag = GER
-        }
-        visible = {
-            tag = GER
-        }
-        available = {
-            always = no
-        }
-        icon = GFX_decision_CHL_grant_full_rights_to_the_mapuche
-        priority = 10
-        fire_only_once = yes
-        cost = 75
-        fixed_random_seed = no
-        complete_effect = {
-            country_event = GER.4
+		allowed = {
+			tag = GER
+		}
+		visible = {
+			tag = GER
+		}
+		available = {
+			always = no
+		}
+		icon = GFX_decision_CHL_grant_full_rights_to_the_mapuche
+		priority = 10
+		fire_only_once = yes
+		cost = 75
+		fixed_random_seed = no
+		complete_effect = {
+			country_event = GER.4
 			hidden_effect = {
 				set_country_flag = a_meeting_in_nuremberg
 			}
-        }
-    }
-}
-
-GER_order_112_cat = {
-    GER_preparation_for_order_112 = {
-	activation = {
-		has_completed_focus = GER_order_112
-	}
-    available = {
-        always = yes
-	}
-	cancel_trigger = {
-		hidden_trigger = {
-				has_country_flag = the_freikorps_has_taken_over_germany
 		}
 	}
-    icon = GFX_decision_SWI_consolidate_council_power
-    is_good = yes
-    days_mission_timeout = 140
-    complete_effect = {
-        if = {
-
-        }
-    }
-    timeout_effect = {
-		if = {
-        limit = {
-            check_variable = { war_plan_west_points > 5 }
-        }
-        country_event = GER.7
-        else_if = {
-            limit = {
-                check_variable = { war_plan_east_points > 5 }
-            }
-            country_event = GER.10
-        }
-        else = {
-            country_event = GER.8
-        }
-        }
-    }
 }
-
-    GER_fund_worker_unions_in_the_rhine = {
-        visible = {
-            always = yes
-        }
-        available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
-            }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 25
-        days_remove = 35
-        cost = 75
-        modifier = {
-            production_speed_buildings_factor = 0.12
-        }
-        remove_effect = {
-
-        add_to_variable = {
-        var = war_plan_west_points
-        value = 1
-        tooltip = war_plan_west_points1_tt
-}
-    }
-    }
-
-    GER_stamp_out_corruption_in_army_group_a = {
-        visible = {
-            always = yes
-        }
-        available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
-            }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 25
-        days_remove = 35
-		custom_cost_trigger = { 
-            command_power > 24
-        } 
-        custom_cost_text = 25_cp
-        modifier = {
-            max_training = 0.15
-            stability_factor = 0.06
-        }
-        remove_effect = {
-        add_to_variable = {
-        var = war_plan_west_points
-        value = 1
-        tooltip = war_plan_west_points1_tt
-}
-    }
-    }
-
-    GER_sabotage_of_army_group_b = {
-        visible = {
-            always = yes
-        }
-        available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
-            }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 25
-        days_remove = 35
-		custom_cost_trigger = { 
-            has_army_experience > 50
-        } 
-        custom_cost_text = 50_army_xp
-        modifier = {
-            war_support_factor = -0.1
-        }
-        remove_effect = {
-        add_to_variable = {
-        var = war_plan_west_points
-        value = 1
-        tooltip = war_plan_west_points1_tt
-}
-        subtract_from_variable = {
-        var = war_plan_west_points
-        value = 1
-        tooltip = war_plan_east_pointsnegative1_tt
-}
-    }
-    }
-
-    GER_expansion_of_army_group_b = {
-        visible = {
-            always = yes
-        }
-        available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
-            }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 25
-        days_remove = 35
-		custom_cost_trigger = { 
-            command_power > 24
-        } 
-        custom_cost_text = 25_cp
-        modifier = {
-            experience_gain_army_factor = 0.1
-        }
-        remove_effect = {
-        add_to_variable = {
-        var = war_plan_east_points
-        value = 1
-        tooltip = war_plan_east_points1_tt
-}
-    }
-    }
-
-    GER_uproot_the_leningrad_railway_network = {
-        visible = {
-            always = yes
-        }
-        available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
-            }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 25
-        days_remove = 35
+GER_order_112_cat = {
+	GER_preparation_for_order_112 = {
+		activation = {
+			has_completed_focus = GER_order_112
+		}
+		available = {
+			always = yes
+		}
+		cancel_trigger = {
+			hidden_trigger = {
+				has_country_flag = the_freikorps_has_taken_over_germany
+			}
+		}
+		icon = GFX_decision_SWI_consolidate_council_power
+		is_good = yes
+		days_mission_timeout = 140
+		complete_effect = {
+		}
+		timeout_effect = {
+			if = {
+				limit = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+				}
+				country_event = GER.7
+				else_if = {
+					limit = {
+						check_variable = {
+							war_plan_east_points > 5
+						}
+					}
+					country_event = GER.10
+				}
+				else = {
+					country_event = GER.8
+				}
+			}
+		}
+	}
+	GER_fund_worker_unions_in_the_rhine = {
+		visible = {
+			always = yes
+		}
+		available = {
+			hidden_trigger = {
+				OR = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+					check_variable = {
+						war_plan_east_points > 5
+					}
+				}
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 25
+		days_remove = 35
 		cost = 75
-        modifier = {
-            supply_node_range = 0.15
-        }
-        remove_effect = {
-        add_to_variable = {
-        var = war_plan_east_points
-        value = 1
-        tooltip = war_plan_east_points1_tt
-}
-    }
-    }
-
-    GER_destroy_army_group_a_in_the_reichstag = {
-        visible = {
-            always = yes
-        }
-        available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
-            }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 25
-        days_remove = 35
+		modifier = {
+			production_speed_buildings_factor = 0.12
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = war_plan_west_points
+				value = 1
+				tooltip = war_plan_west_points1_tt
+			}
+		}
+	}
+	GER_stamp_out_corruption_in_army_group_a = {
+		visible = {
+			always = yes
+		}
+		available = {
+			hidden_trigger = {
+				OR = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+					check_variable = {
+						war_plan_east_points > 5
+					}
+				}
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 25
+		days_remove = 35
+		custom_cost_trigger = {
+			command_power > 24
+		}
+		custom_cost_text = 25_cp
+		modifier = {
+			max_training = 0.15
+			stability_factor = 0.06
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = war_plan_west_points
+				value = 1
+				tooltip = war_plan_west_points1_tt
+			}
+		}
+	}
+	GER_sabotage_of_army_group_b = {
+		visible = {
+			always = yes
+		}
+		available = {
+			hidden_trigger = {
+				OR = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+					check_variable = {
+						war_plan_east_points > 5
+					}
+				}
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 25
+		days_remove = 35
+		custom_cost_trigger = {
+			has_army_experience > 50
+		}
+		custom_cost_text = 50_army_xp
+		modifier = {
+			war_support_factor = -0.1
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = war_plan_west_points
+				value = 1
+				tooltip = war_plan_west_points1_tt
+			}
+			subtract_from_variable = {
+				var = war_plan_west_points
+				value = 1
+				tooltip = war_plan_east_pointsnegative1_tt
+			}
+		}
+	}
+	GER_expansion_of_army_group_b = {
+		visible = {
+			always = yes
+		}
+		available = {
+			hidden_trigger = {
+				OR = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+					check_variable = {
+						war_plan_east_points > 5
+					}
+				}
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 25
+		days_remove = 35
+		custom_cost_trigger = {
+			command_power > 24
+		}
+		custom_cost_text = 25_cp
+		modifier = {
+			experience_gain_army_factor = 0.1
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = war_plan_east_points
+				value = 1
+				tooltip = war_plan_east_points1_tt
+			}
+		}
+	}
+	GER_uproot_the_leningrad_railway_network = {
+		visible = {
+			always = yes
+		}
+		available = {
+			hidden_trigger = {
+				OR = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+					check_variable = {
+						war_plan_east_points > 5
+					}
+				}
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 25
+		days_remove = 35
 		cost = 75
-        modifier = {
-            stability_factor = -0.08
-            war_support_factor = 0.1
-        }
-        remove_effect = {
-        add_to_variable = {
-        var = war_plan_east_points
-        value = 1
-        tooltip = war_plan_east_points1_tt
-}
-        subtract_from_variable = {
-        var = war_plan_west_points
-        value = 1
-        tooltip = war_plan_west_pointsnegative1_tt
-}
-    }
-    }
-
-    GER_the_kaisers_peace_meeting = {
-        visible = {
-            always = yes
-        }
-        available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
-            }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 25
-        days_remove = 42
+		modifier = {
+			supply_node_range = 0.15
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = war_plan_east_points
+				value = 1
+				tooltip = war_plan_east_points1_tt
+			}
+		}
+	}
+	GER_destroy_army_group_a_in_the_reichstag = {
+		visible = {
+			always = yes
+		}
+		available = {
+			hidden_trigger = {
+				OR = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+					check_variable = {
+						war_plan_east_points > 5
+					}
+				}
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 25
+		days_remove = 35
+		cost = 75
+		modifier = {
+			stability_factor = -0.08
+			war_support_factor = 0.1
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = war_plan_east_points
+				value = 1
+				tooltip = war_plan_east_points1_tt
+			}
+			subtract_from_variable = {
+				var = war_plan_west_points
+				value = 1
+				tooltip = war_plan_west_pointsnegative1_tt
+			}
+		}
+	}
+	GER_the_kaisers_peace_meeting = {
+		visible = {
+			always = yes
+		}
+		available = {
+			hidden_trigger = {
+				OR = {
+					check_variable = {
+						war_plan_west_points > 5
+					}
+					check_variable = {
+						war_plan_east_points > 5
+					}
+				}
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 25
+		days_remove = 42
 		cost = 50
-        modifier = {
-            stability_factor = 0.1
-        }
-        remove_effect = {
-        add_to_variable = {
-        var = war_plan_east_points
-        value = 1
-        tooltip = war_plan_east_points1_tt
-    }
-        add_to_variable = {
-        var = war_plan_west_points
-        value = 1
-        tooltip = war_plan_west_points1_tt
-    }
-    }
-    }
+		modifier = {
+			stability_factor = 0.1
+		}
+		remove_effect = {
+			add_to_variable = {
+				var = war_plan_east_points
+				value = 1
+				tooltip = war_plan_east_points1_tt
+			}
+			add_to_variable = {
+				var = war_plan_west_points
+				value = 1
+				tooltip = war_plan_west_points1_tt
+			}
+		}
+	}
 }
-
-
-
 GER_south_african_civil_war_cat = {
-    GER_send_guns_to_south_africa = {
-        visible = {
-            always = yes
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 35
-        days_remove = 42
-		custom_cost_trigger = { 
-        has_equipment = {
-        infantry_equipment_1 > 1999
-        }
-        } 
-        custom_cost_text = 2000_guns
-        modifier = {
-            consumer_goods_factor = 0.05
-        }
-        remove_effect = {
-            send_equipment = {
-            equipment = infantry_equipment
-            amount = 2000
-            target = SAF
-        }
-        add_to_variable = {
-        var = south_african_influence
-        value = 2
-        tooltip = south_african_influence2_tt
-}
-    }
-    }
-
-    GER_send_artillery_to_south_africa = {
-        visible = {
-            always = yes
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 40
-        days_remove = 49
-		custom_cost_trigger = { 
-        has_equipment = {
-        artillery_equipment_1 > 1999
-        }
-        } 
-        custom_cost_text = 150_artillery
-        modifier = {
-            consumer_goods_factor = 0.08
-        }
-        remove_effect = {
-            send_equipment = {
-            equipment = artillery_equipment_1
-            amount = 150
-            target = SAF
-        }
-        add_to_variable = {
-        var = south_african_influence
-        value = 3
-        tooltip = south_african_influence3_tt
-}
-    }
-    }
-
-    GER_send_motorized_equipment_to_south_africa = {
-        visible = {
-            always = yes
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 45
-        days_remove = 56
-		custom_cost_trigger = { 
-        has_equipment = {
-        motorized_equipment > 200
-        }
-        } 
-        custom_cost_text = 200_motorized
-        modifier = {
-            consumer_goods_factor = 0.1
-        }
-        remove_effect = {
-            send_equipment = {
-            equipment = motorized_equipment
-            amount = 200
-            target = SAF
-        }
-        add_to_variable = {
-        var = south_african_influence
-        value = 5
-        tooltip = south_african_influence5_tt
-}
-    }
-    }
-
-    GER_send_tanks_to_south_africa = {
-        visible = {
-            always = yes
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 52
-        days_remove = 63
-		custom_cost_trigger = { 
-        # has_equipment = {
-        # #light_tank_equipment > 125
-        # }
-        } 
-        custom_cost_text = 125_tanks
-        modifier = {
-            consumer_goods_factor = 0.1
-        }
-        remove_effect = {
-            send_equipment = {
-            equipment = light_tank_equipment_1
-            amount = 125
-            target = SAF
-        }
-        add_to_variable = {
-        var = south_african_influence
-        value = 5
-        tooltip = south_african_influence5_tt
-}
-    }
-    }
-
-    GER_fund_the_south_african_banks = {
-        visible = {
-            always = yes
-        }
-        available = {
-            check_variable = { var_name < 100 }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        days_re_enable = 70
-        days_remove = 70
+	GER_send_guns_to_south_africa = {
+		visible = {
+			always = yes
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 35
+		days_remove = 42
+		custom_cost_trigger = {
+			has_equipment = {
+				infantry_equipment_1 > 1999
+			}
+		}
+		custom_cost_text = 2000_guns
+		modifier = {
+			consumer_goods_factor = 0.05
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = infantry_equipment
+				amount = 2000
+				target = SAF
+			}
+			add_to_variable = {
+				var = south_african_influence
+				value = 2
+				tooltip = south_african_influence2_tt
+			}
+		}
+	}
+	GER_send_artillery_to_south_africa = {
+		visible = {
+			always = yes
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 40
+		days_remove = 49
+		custom_cost_trigger = {
+			has_equipment = {
+				artillery_equipment_1 > 1999
+			}
+		}
+		custom_cost_text = 150_artillery
+		modifier = {
+			consumer_goods_factor = 0.08
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = artillery_equipment_1
+				amount = 150
+				target = SAF
+			}
+			add_to_variable = {
+				var = south_african_influence
+				value = 3
+				tooltip = south_african_influence3_tt
+			}
+		}
+	}
+	GER_send_motorized_equipment_to_south_africa = {
+		visible = {
+			always = yes
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 45
+		days_remove = 56
+		custom_cost_trigger = {
+			has_equipment = {
+				motorized_equipment > 200
+			}
+		}
+		custom_cost_text = 200_motorized
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = motorized_equipment
+				amount = 200
+				target = SAF
+			}
+			add_to_variable = {
+				var = south_african_influence
+				value = 5
+				tooltip = south_african_influence5_tt
+			}
+		}
+	}
+	GER_send_tanks_to_south_africa = {
+		visible = {
+			always = yes
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 52
+		days_remove = 63
+		custom_cost_trigger = {
+			# has_equipment = {
+			# #light_tank_equipment > 125
+			# }
+		}
+		custom_cost_text = 125_tanks
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+		remove_effect = {
+			send_equipment = {
+				equipment = light_tank_equipment_1
+				amount = 125
+				target = SAF
+			}
+			add_to_variable = {
+				var = south_african_influence
+				value = 5
+				tooltip = south_african_influence5_tt
+			}
+		}
+	}
+	GER_fund_the_south_african_banks = {
+		visible = {
+			always = yes
+		}
+		available = {
+			check_variable = {
+				var_name < 100
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		days_re_enable = 70
+		days_remove = 70
 		cost = 90
-        modifier = {
-            consumer_goods_factor = 0.2
-        }
-        remove_effect = {
-        hidden_effect = {
-            send_equipment_fraction = {
-            value = 0.05
-            target = SAF
-}
-        }
-        add_to_variable = {
-        var = south_african_influence
-        value = 15
-        tooltip = south_african_influence15_tt
-}
-    }
-    }
-
-    GER_steal_the_south_african_gold = {
-        visible = {
-            check_variable = { south_african_influence > 50 }
-        }
-        icon = GFX_decision_SWI_expand_covert_operations
-        fire_only_once = yes
+		modifier = {
+			consumer_goods_factor = 0.2
+		}
+		remove_effect = {
+			hidden_effect = {
+				send_equipment_fraction = {
+					value = 0.05
+					target = SAF
+				}
+			}
+			add_to_variable = {
+				var = south_african_influence
+				value = 15
+				tooltip = south_african_influence15_tt
+			}
+		}
+	}
+	GER_steal_the_south_african_gold = {
+		visible = {
+			check_variable = {
+				south_african_influence > 50
+			}
+		}
+		icon = GFX_decision_SWI_expand_covert_operations
+		fire_only_once = yes
 		cost = 90
-        modifier = {
-            consumer_goods_factor = -0.25
-        }
-        remove_effect = {
-        add_offsite_building = { type = industrial_complex level = 2 }
-        country_event = GER.9
-        add_to_variable = {
-        var = south_african_influence
-        value = -8
-        tooltip = south_african_influencenegative8_tt
+		modifier = {
+			consumer_goods_factor = -0.25
+		}
+		remove_effect = {
+			add_offsite_building = {
+				type = industrial_complex level = 2
+			}
+			country_event = GER.9
+			add_to_variable = {
+				var = south_african_influence
+				value = -8
+				tooltip = south_african_influencenegative8_tt
+			}
+		}
+	}
 }
-    }
-    }
-}
-
