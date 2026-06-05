@@ -1,0 +1,33 @@
+﻿l_english:
+# had no idea where the ideology file was so i put it here
+national_communism_drift: "§tNational Communism Drift§!"
+national_communism_noun: "§tNational Communism"
+
+communism_drift: "§RCommunism Drift§!"
+communism_noun: "§RCommunism§!"
+
+radical_socialist_drift: "§9Radical Socialism Drift§!"
+radical_socialist_noun: "§9Radical Socialism§!"
+
+socialism_drift: "§rSocialism Drift§!"
+socialism_noun: "§rSocialism§!"
+
+liberal_democracy_drift: "§4Liberal Democracy Drift§!"
+liberal_democracy_noun: "§4Liberal Democracy§!"
+
+conservative_democracy_drift: "§3Conservative Democracy Drift§!"
+conservative_democracy_noun: "§2Conservative Democracy§!"
+
+authoritarian_democracy_drift: "§2Authoritarian Democracy Drift§!"
+authoritarian_democracy_noun: "§3Authoritarian Democracy Drift§!"
+
+despotism_drift: "§gRight Syndicalism Drift§!"
+despotism_noun: "§gRight Syndicalism§!"
+
+extreme_nationalism_drift: "§XNational Syndicalism Drift§!"
+extreme_nationalism_noun: "§XNational Syndicalism§!"
+
+national_socialism_drift: "§bNational Socialism Drift§!"
+national_socialism_noun: "§bNational Socialism Drift§!"
+
+POLITICS_IDEOLOGY_POPULARITY_CHANGE:0 "£GFX_change_government Change in popularity of $IDEOLOGY$: $VALUE|+2%$"

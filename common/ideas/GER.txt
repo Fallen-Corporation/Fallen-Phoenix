@@ -133,5 +133,21 @@ ideas = {
 				political_power_factor = -0.1
 			}
 		}
+		GER_testdebug = {
+			picture = PLACEHOLDER_idea_icon
+
+			modifier = {
+				national_communism_drift = 0.01
+				communism_drift = 0.01
+				radical_socialist_drift = 0.01
+				socialism_drift = 0.01
+				liberal_democracy_drift = 0.01
+				conservative_democracy_drift = 0.01
+				authoritarian_democracy_drift = 0.01
+				despotism_drift = 0.01
+				extreme_nationalism_drift = 0.01
+				national_socialism_drift = 0.01
+			}
+		}
 	}
 }

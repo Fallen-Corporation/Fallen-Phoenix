@@ -838,6 +838,19 @@ focus = {
             }
             custom_effect_tooltip = gustav_noske_tt
             custom_effect_tooltip = communist_decisions_tt
+            custom_effect_tooltip = generic_empty_line
+            add_popularity = {
+                ideology = communism
+                popularity = -0.1
+            }
+            add_popularity = {
+                ideology = radical_socialist
+                popularity = -0.05
+            }
+            add_popularity = {
+                ideology = socialism
+                popularity = -0.05
+            }
             set_variable = { communist_cells_smoked_out = 0 }
         }
 }
@@ -913,6 +926,7 @@ focus = {
         prerequisite = { focus = GER_assemble_the_16th_reichstag_session }
 
         completion_reward = {
+            add_ideas = GER_testdebug
             add_political_power = 75
             add_stability = 0.12
         }
