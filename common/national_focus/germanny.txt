@@ -838,7 +838,7 @@ focus = {
             }
             custom_effect_tooltip = gustav_noske_tt
             custom_effect_tooltip = communist_decisions_tt
-            custom_effect_tooltip = generic_empty_line
+            custom_effect_tooltip = GER_generic_empty_line
             add_popularity = {
                 ideology = communism
                 popularity = -0.1

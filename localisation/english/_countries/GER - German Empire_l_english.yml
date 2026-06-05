@@ -1,6 +1,6 @@
 ﻿l_english:
  generic_empty_line: " " # This is to make effects in state scope (i.e. capital_scope) format better.
-
+ GER_generic_empty_line: " \n"
  ## PARTIES ##
  GER_national_socialism_party: "CSP"
  GER_national_socialism_party_long: "Christlich-soziale Partei"
