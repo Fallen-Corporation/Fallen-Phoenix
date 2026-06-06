@@ -23,6 +23,9 @@ focus = {
         cost = 10
 
         completion_reward = {
+                add_ideas = the_isolated_superpower
+                add_stability = 0.05
+                add_political_power = 75
         }
 }
 
@@ -36,6 +39,7 @@ focus = {
         prerequisite = { focus = GER_weltpolitik }
 
         completion_reward = {
+
         }
 }
 
@@ -1018,6 +1022,10 @@ focus = {
         cost = 10
         prerequisite = { focus = GER_our_old_friends }
         prerequisite = { focus = GER_for_the_people_with_the_people }
+
+        available = {
+                has_completed_focus = GER_join_the_coalition
+        }
 
         completion_reward = {
             add_political_power = 75

@@ -799,6 +799,7 @@ bitmapfonts = {
 		t = { 255 76 77 }	# Gradient Step 10 - red 		{ 229 0 0 }
 		X = { 31 31 31 }	# Gradient Step 11 - Dark Gray 		{ 31 31 31 }
 		r = { 247 107 96 } # Lightish Red
+		l = { 56 56 54 } # Semi-Dark Gray
 	}
 
 

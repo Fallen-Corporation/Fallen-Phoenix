@@ -24,10 +24,10 @@ authoritarian_democracy_noun: "§3Authoritarian Democracy Drift§!"
 despotism_drift: "§gRight Syndicalism Drift§!"
 despotism_noun: "§gRight Syndicalism§!"
 
-extreme_nationalism_drift: "§XNational Syndicalism Drift§!"
-extreme_nationalism_noun: "§XNational Syndicalism§!"
+extreme_nationalism_drift: "§lNational Syndicalism Drift§!"
+extreme_nationalism_noun: "§lNational Syndicalism§!"
 
-national_socialism_drift: "§bNational Socialism Drift§!"
-national_socialism_noun: "§bNational Socialism Drift§!"
+national_socialism_drift: "§XNational Socialism Drift§!"
+national_socialism_noun: "§XNational Socialism Drift§!"
 
 POLITICS_IDEOLOGY_POPULARITY_CHANGE:0 "£GFX_change_government Change in popularity of $IDEOLOGY$: $VALUE|+2%$"

@@ -245,10 +245,10 @@ add_ideas = {
 	GER_conflict_in_the_reichstag
 	
 	# Eco, mob, trade
-	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord
+	partial_economic_mobilisation
 	volunteer_only
 	export_focus
-        the_isolated_superpower
+    
 }
 
 recruit_character = GER_otto_wels
