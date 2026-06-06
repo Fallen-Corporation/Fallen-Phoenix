@@ -1,5 +1,7 @@
 characters = {
-	GER_otto_wels = {
+
+	# we're going to be listing the party leaders first
+	GER_otto_wels = { # SPD LEADER
 		name = GER_otto_wels
 		portraits = {
 			civilian = {
@@ -12,7 +14,8 @@ characters = {
 			traits = { GER_reichskanzler }
 		}
 	}
-	GER_Erich_Ludendorff = {
+
+	GER_Erich_Ludendorff = { # PATERNALISM LEADER
 		name = GER_Erich_Ludendorff
 		portraits = {
 			civilian = {
@@ -25,7 +28,8 @@ characters = {
 			traits = { }
 		}
 	}
-	GER_hans_luther = {
+
+	GER_hans_luther = { # LIBERALISM LEADER
 		name = GER_hans_luther
 		portraits = {
 			civilian = {
@@ -35,9 +39,123 @@ characters = {
 		country_leader = {
 			ideology = liberal_subtype
 			expire = "1962.5.11.1"
-			traits = { }
+			traits = { GER_reichskanzler }
 		}
 	}
+
+	GER_franz_von_papen = { # RIGHT SYNDICALISM LEADER
+		name = GER_franz_von_papen
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_opponent_of_the_reichstag }
+			idea_token = GER_franz_von_papen
+			can_be_fired = yes
+		}
+		country_leader = {
+			ideology = despotism_subtype
+            traits = { GER_reichskanzler }
+		}
+	}
+
+	GER_heinrich_bruning = { ## CONSERVATIVE LEADER
+		name = GER_heinrich_bruning
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		country_leader = {
+			ideology = austerity_conservative_subtype
+			traits = { GER_reichskanzler }
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_forerunner_of_austerity }
+			idea_token = GER_heinrich_bruning
+			can_be_fired = yes
+		}
+	}
+
+	GER_franz_ritter_von_epp = { ## NATIONAL SYNDICALISM LEADER
+		name = GER_heinrich_bruning
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		country_leader = {
+			ideology = extreme_nationalism_subtype
+			traits = { GER_reichskanzler }
+		}
+	}
+
+	GER_ludwig_kaas = { ## NATIONAL SYNDICALISM LEADER
+		name = GER_ludwig_kaas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		country_leader = {
+			ideology = national_socialism_subtype
+			traits = { GER_reichskanzler }
+		}
+	}
+
+	GER_heinrich_brandler = { ## COMMUNIST OPPOSITION LEADER
+		name = GER_heinrich_brandler
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		country_leader = {
+			ideology = national_communism_subtype
+			traits = { GER_reichskanzler }
+		}
+	}
+
+	GER_karl_liebknecht = { ## COMMUNIST OPPOSITION LEADER
+		name = GER_karl_liebknecht
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		country_leader = {
+			ideology = communism_subtype
+			traits = { GER_reichskanzler }
+		}
+	}
+
+	GER_max_seydewitz = { ## SAPD LEADER
+		name = GER_max_seydewitz
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		country_leader = {
+			ideology = radical_socialist_subtype
+			traits = { GER_reichskanzler }
+		}
+	}
+
+	
+
+    
 
 	# Advisors
 	GER_wilhelm_ii = {
@@ -494,21 +612,6 @@ characters = {
 			traits = { GER_royal_prussian_army_trait }
 		}
 	}
-	GER_franz_von_papen = {
-		name = GER_franz_von_papen
-		portraits = {
-			civilian = {
-				large = GFX_portrait_GER_johannes_blaskowitz
-				small = GFX_idea_GER_johannes_blaskowitz
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			traits = { GER_opponent_of_the_reichstag }
-			idea_token = GER_franz_von_papen
-			can_be_fired = yes
-		}
-	}
 
 	GER_alfred_hugenberg = {
 		name = GER_alfred_hugenberg
@@ -522,21 +625,6 @@ characters = {
 			slot = political_advisor
 			traits = { GER_minister_of_economy }
 			idea_token = GER_alfred_hugenberg
-			can_be_fired = yes
-		}
-	}
-	GER_heinrich_bruning = {
-		name = GER_heinrich_bruning
-		portraits = {
-			civilian = {
-				large = GFX_portrait_GER_johannes_blaskowitz
-				small = GFX_idea_GER_johannes_blaskowitz
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			traits = { GER_forerunner_of_austerity }
-			idea_token = GER_heinrich_bruning
 			can_be_fired = yes
 		}
 	}
@@ -644,11 +732,6 @@ characters = {
 			slot = army_chief
 			traits = { GER_minister_of_defense }
 			idea_token = GER_kurt_von_schleicher
-			available = {
-				if = {
-					has_country_flag = power_to_wilheim
-				}
-			}
 			cost = 150
 		}
 	}
@@ -728,5 +811,4 @@ characters = {
 			cost = 150
 		}
 	}
-
 }
