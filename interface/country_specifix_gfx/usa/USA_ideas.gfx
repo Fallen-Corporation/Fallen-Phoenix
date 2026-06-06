@@ -21,8 +21,8 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_idea_economic_crash"
-		texturefile = "gfx/interface/ideas/USA/Economic_Crash.png"
+		name = "GFX_idea_USA_economic_crash"
+		texturefile = "gfx/interface/ideas/USA/Black_Tuesday.png"
 	}
 
 	## Events ##

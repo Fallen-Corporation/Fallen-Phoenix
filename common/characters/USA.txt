@@ -14,7 +14,7 @@ characters={
 		}
 	}
 	USA_Huey_Long={
-		name="Huey Long"
+		name="Huey P. Long"
 		portraits={
 			civilian={
 				large="gfx/leaders/USA/USA_Huey_Long.png"

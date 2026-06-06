@@ -14,6 +14,10 @@
  NUS_extreme_nationalism_DEF: "the Fordist Company Of America"
  NUS_extreme_nationalism_ADJ: "Fordist"
 
+ NUS_Rival_Gov: "American Corporate Government"
+ NUS_Rival_Gov_DEF: "the American Corporate Government"
+ NUS_Rival_Gov_ADJ: "American"
+
  ### Political Parties 
  NUS_conservative_democracy_party: "Mellon Financial Corporation"
  NUS_conservative_democracy_party_long: "Mellon Financial Corporation"

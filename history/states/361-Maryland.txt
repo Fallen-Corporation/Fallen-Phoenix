@@ -2,17 +2,17 @@
 state={
 	id=361
 	name="STATE_361"
-	manpower = 2118394
+	manpower = 1631526
 	
 	state_category = city
 
 	history={
 		owner = USA
 		victory_points = {
-			3957 40 
+			3957 15 
 		}
 		victory_points = {
-			6984 5 
+			6984 2
 		}
 		buildings = {
 			infrastructure = 4 #was: 7
