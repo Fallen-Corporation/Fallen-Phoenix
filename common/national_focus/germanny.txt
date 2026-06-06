@@ -23,9 +23,13 @@ focus = {
         cost = 10
 
         completion_reward = {
-                add_ideas = the_isolated_superpower
-                add_stability = 0.05
-                add_political_power = 75
+                country_event = {
+                        id = GER.1
+                        days = 1
+                }
+                hidden_effect = {
+                        add_ideas = the_isolated_superpower
+                }
         }
 }
 
@@ -1210,9 +1214,11 @@ focus = {
         prerequisite = { focus = GER_behead_the_snake }
         prerequisite = { focus = GER_rehabiliate_the_moderates }
 
-        custom_trigger_tooltip = {
-            tooltip = vanishment_of_the_vanishing_chief_tt
-            always = no
+        available = {
+                custom_trigger_tooltip = {
+                        tooltip = vanishment_of_the_vanishing_chief_tt
+                        always = no
+                }
         }
 
         completion_reward = {
@@ -1220,6 +1226,272 @@ focus = {
             add_stability = 0.12
         }
 }
+
+focus = {
+        id = GER_the_imperial_german_army
+        icon = GFX_
+        x = -25
+        y = 0
+        cost = 10
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_an_age_of_flight
+        relative_position_id = GER_the_imperial_german_army
+        icon = GFX_
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus =  GER_the_imperial_german_army }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_air_war
+        relative_position_id = GER_an_age_of_flight
+        icon = GFX_
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_an_age_of_flight }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_officer_issue
+        relative_position_id = GER_the_air_war
+        icon = GFX_
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_air_war }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_ace_issue
+        relative_position_id = GER_the_air_war
+        icon = GFX_
+        x = -2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_air_war }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_eyes_see
+        relative_position_id = GER_the_air_war
+        icon = GFX_
+        x = -3
+        y = 2
+        cost = 10
+        prerequisite = { focus = GER_the_air_war }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_hands_do
+        relative_position_id = GER_the_air_war
+        icon = GFX_
+        x = 3
+        y = 2
+        cost = 10
+        prerequisite = { focus = GER_the_air_war }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_a_reformed_airforce
+        relative_position_id = GER_the_air_war
+        icon = GFX_
+        x = 0
+        y = 3
+        cost = 10
+        prerequisite = { focus = GER_the_air_war }
+        prerequisite = { focus = GER_the_ace_issue focus = GER_the_officer_issue}
+        prerequisite = {focus = GER_the_eyes_see focus = GER_the_hands_do }
+
+        completion_reward = {
+        }
+}
+
+
+focus = {
+        id = GER_the_modern_blitzkreig
+        relative_position_id = GER_the_imperial_german_army
+        icon = GFX_
+        x = 5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus =  GER_the_imperial_german_army }
+        mutually_exclusive = { focus = GER_traditions_of_the_old }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_initiate_the_national_service_program
+        relative_position_id = GER_the_modern_blitzkreig
+        icon = GFX_
+        x = 1.5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_modern_blitzkreig }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_the_era_of_the_tank
+        relative_position_id = GER_the_modern_blitzkreig
+        icon = GFX_
+        x = -1.5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_modern_blitzkreig }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_a_war_of_movement
+        relative_position_id = GER_the_era_of_the_tank
+        icon = GFX_
+        x = 1.5
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_the_era_of_the_tank }
+        prerequisite = { focus = GER_initiate_the_national_service_program }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_perfection_of_the_combined_arms_principle
+        relative_position_id = GER_a_war_of_movement
+        icon = GFX_
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_a_war_of_movement }
+
+        completion_reward = {
+        }
+}
+focus = {
+        id = GER_traditions_of_the_old
+        relative_position_id = GER_the_imperial_german_army
+        icon = GFX_
+        x = 8
+        y = 1.5
+        cost = 10
+        prerequisite = { focus =  GER_the_imperial_german_army }
+        mutually_exclusive = { focus = GER_the_modern_blitzkreig }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_emphasis_on_the_attack
+        relative_position_id = GER_traditions_of_the_old
+        icon = GFX_
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus =  GER_traditions_of_the_old }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_a_war_of_discipline
+        relative_position_id = GER_emphasis_on_the_attack
+        icon = GFX_
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus =  GER_emphasis_on_the_attack }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_divert_civilian_production_to_arms_factories
+        relative_position_id = GER_traditions_of_the_old
+        icon = GFX_
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus =  GER_traditions_of_the_old }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_restart_the_military_industrial_complex
+        relative_position_id = GER_divert_civilian_production_to_arms_factories
+        icon = GFX_
+        x = 0
+        y = 1.5
+        cost = 10
+        prerequisite = { focus =  GER_divert_civilian_production_to_arms_factories }
+
+        completion_reward = {
+        }
+}
+
+
+focus = {
+        id = GER_an_army_with_a_state
+        relative_position_id = GER_restart_the_military_industrial_complex
+        icon = GFX_
+        x = -1
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_restart_the_military_industrial_complex focus = GER_a_war_of_discipline }
+
+        completion_reward = {
+        }
+}
+
+focus = {
+        id = GER_a_reformed_army
+        relative_position_id = GER_perfection_of_the_combined_arms_principle
+        icon = GFX_
+        x = 2
+        y = 1.5
+        cost = 10
+        prerequisite = { focus = GER_perfection_of_the_combined_arms_principle focus = GER_an_army_with_a_state }
+
+        completion_reward = {
+        }
+}
+
+
 
 
 

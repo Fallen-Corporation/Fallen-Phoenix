@@ -3,7 +3,21 @@ on_actions = {
 		effect = {
 			GER = {
                 parliament_gui_initial = yes
-				country_event = { id = GER.1 days = 16 random_days = 12 } # 
+			}
+		}
+	}
+	on_daily_GER = {
+		effect = {
+			if = {
+				limit = {
+					all_character = {
+						OR = {
+							has_trait = GER_the_great_reformer_thomas
+							has_trait = GER_the_great_reformer_seeckt
+						}
+					}
+				}
+				add_to_variable = { GER_reform_progress = 0.1 }
 			}
 		}
 	}

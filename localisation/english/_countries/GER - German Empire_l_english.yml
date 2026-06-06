@@ -1,6 +1,6 @@
 ﻿l_english:
  generic_empty_line: " " # This is to make effects in state scope (i.e. capital_scope) format better.
- GER_generic_empty_line: " \n"
+ GER_empty_line_tt: " \n"
  ## PARTIES ##
  GER_national_socialism_party: "CSP"
  GER_national_socialism_party_long: "Christlich-soziale Partei"
@@ -192,8 +192,47 @@ GER_the_logistics_war_desc:0 ""
 GER_completion_of_war_plan_east:0 "Completion of War Plan East"
 GER_completion_of_war_plan_east_desc:0 ""
 GER_expand_the_social_security_act:0 "Expand The Social Security Act"
-GER_expand_the_social_security_act_desc:9 ""
-
+GER_expand_the_social_security_act_desc:0 ""
+GER_the_imperial_german_army:0 "The Imperial German Army"
+GER_the_imperial_german_army_desc:0 ""
+GER_an_age_of_flight:0 "An Age of Flight"
+GER_an_age_of_flight_desc:0 ""
+GER_the_air_war:0 "The Air War"
+GER_the_air_war_desc:0 ""
+GER_the_ace_issue:0 "The Ace Issue"
+GER_the_ace_issue_desc:0 ""
+GER_the_officer_issue:0 "The Officer Issue"
+GER_the_officer_issue_desc:0 ""
+GER_the_eyes_see:0 "The Eyes See"
+GER_the_eyes_see_desc:0 ""
+GER_the_hands_do:0 "The Hands Do"
+GER_the_hands_do_desc:0 ""
+GER_a_reformed_airforce:0 "A Reformed Airforce"
+GER_a_reformed_airforce_desc:0 ""
+GER_the_modern_blitzkreig:0 "The Modern Blitzkreig"
+GER_the_modern_blitzkreig_desc:0 ""
+GER_traditions_of_the_old:0 "Traditions of The Old"
+GER_traditions_of_the_old_desc:0 ""
+GER_the_era_of_the_tank:0 "The Era of The Tank"
+GER_the_era_of_the_tank_desc:0 ""
+GER_initiate_the_national_service_program:0 "Initiate the National Service Program"
+GER_initiate_the_national_service_program_desc:0 ""
+GER_a_war_of_movement:0 "A War of Movement"
+GER_a_war_of_movement_desc:0 ""
+GER_perfection_of_the_combined_arms_principle:0 "Perfection of Combined Arms"
+GER_perfection_of_the_combined_arms_principle_desc:0 ""
+GER_emphasis_on_the_attack:0 "Emphasis on the Attack"
+GER_emphasis_on_the_attack_desc:0 ""
+GER_a_war_of_discipline:0 "A War of Discipline"
+GER_a_war_of_discipline_desc:0 ""
+GER_divert_civilian_production_to_arms_factories:0 "Divert Production To Arms Factories"
+GER_divert_civilian_production_to_arms_factories_desc:0 ""
+GER_restart_the_military_industrial_complex:0 "Restart the Military Complex"
+GER_restart_the_military_industrial_complex_desc:0 ""
+GER_an_army_with_a_state:0 "An Army With A State"
+GER_an_army_with_a_state_desc:0 ""
+GER_a_reformed_army:0 "A Reformed Army"
+GER_a_reformed_army_desc:0 ""
 
 
  ## CHARACTERS ##
@@ -220,6 +259,8 @@ GER_expand_the_social_security_act_desc:9 ""
     GER_hermann_dietrich: "Hermann Dietrich"
     GER_philipp_scheidemann: "Philip Scheidemann"
     GER_oskar_gustav_hergt: "Oskar Gustav Hergt"
+    GER_georg_thomas: "Georg Thomas"
+    GER_johannes_hfl_von_seeckt: "Johannes H.F.L Von Seeckt"
 
     # Army Chiefs
     GER_kurt_von_schleicher: "Kurt Von Schleicher"
@@ -362,6 +403,8 @@ GER_expand_the_social_security_act_desc:9 ""
  GER_minister_of_finance: "Reichsfinanzminister"
  GER_minister_for_the_colonies: "Kolonialminister"
  GER_deputy_to_the_imperial_chancellor: "Stellvertreter Des Reichskanzler"
+ GER_the_great_reformer_seeckt: "The Great Reformer"
+ 
 
  ## UNIT TRAITS ##
  GER_national_german_army_trait: "National German Army"
@@ -451,7 +494,7 @@ GER_expand_the_social_security_act_desc:9 ""
   
 ## EVENTS ##
  GER.1.t: "Pax Germanica"
- GER.1.desc: "It has been 14 years since the Great War ended, we stand at a crossroad in history, not even the Romans of the old can match us, we are truly in a Pax Germanica, one that will be ruled by only one Kaiser and one Empire. \n\n In the Americas, our once long feared enemy is in chaos, they are in an economic crash, their army in shambles and they could only wish to compete against us, not only that, but even their common citizen cannot drink! A tragedy indeed. \n\nTo the west, into France and Britain, they are in shambles, the once mighty British Empire has fallen into the depths of communism and populism, while the French still reel from the loss in the Great War, they can no longer stand up to us, alone or together. \n\nIn the East, to Siberia, the Russians are no better, even though they may have posed the greatest threat in the Great War, they are no longer themselves, corruption is rampant, surrounded by enemies and an increasingly overconfident military, they pose no threat. \n\nOur enemies are many, our equals are none."
+ GER.1.desc: "It is 14 years after the great war that a new empire was born from the ashes of the old world. Not even the Roman of the old could hope to match our might and power. A new dawn is upon us. \n\nTo our east, lay the Russians, shattered and broken from years of fighting and years of suffering, with corruption rampant and a worsening political situation, they are pacified. To our west, lay the old great empires that once used to rule the world, the empire's of France and Britian, now reduced to infighting and civil war. To our south, the italians are backwards and lagging behind in modernization, the Austrians.. Well the Austrians are no better! Their once mighty empire has now collapsed into civil war and a multitude of states. \n\nWe stand at a forefront of history, where we decide who lives, where we decide what power means, where we decide how people live. It is truly.. A Pax Germanica!"
  GER.1.a: "FOR KAISER! FOR EMPIRE!"
  GER.2.t: "Passing The 1932 Federal Budget"
  GER.2.desc: "w" #Todo: Event LOC
@@ -476,11 +519,15 @@ GER_expand_the_social_security_act_desc:9 ""
  GER.8.desc: ""AND WHAT IS THIS? WHAT DO YOU PEOPLE THINK OF ME!" \n\nKaiser Wilheim slumps into his chair, losing control of the Reichstag was bad enough, but now this? Rejection of an Imperial Decree? And by the Military no less, it is too much for the kaiser to handle. \n\n"I WILL NOT TOLERATE THIS! YOU, GENERAL BECK, GET THE IMPERIAL GUARD, NOW!" \n\nAs The Kaiser ponders what to do, he knows his reign is limited, both the Military and the Reichstag have forged their independence, a crisis is gathering upon the German Empire, one even greater then the first weltkreig."
  GER.8.a: "The Kaiser's Fury"
  GER.9.t: "Making away with The South African Gold"
- GER.9.desc: "Today shall be the heist of the century, the South African Central Government won't know what will hit them, for months we have been planning an elaborate operation to steal the gold of the South African Banks, " #TODO: Event LOC
+ GER.9.desc: "" #TODO: Event LOC
  GER.9.a: "Wohoo!"
  GER.10.t: "War Plan East"
  GER.10.desc: "" #TODO: Event LOC
  GER.10.a: "Another Lightning War in The East!"
+ GER.11.t: "The Austrian Question"
+ GER.11.desc: "" #TODO: Event LOC
+ GER.11.a: ""
+ 
 
  ## MISC ##
  GER_central_powers: "Stahlpakt"

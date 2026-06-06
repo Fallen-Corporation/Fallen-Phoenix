@@ -748,9 +748,6 @@ characters = {
 			slot = political_advisor
 			traits = { GER_minister_of_the_interior }
 			idea_token = GER_erich_koch_weser
-			available = {
-				has_manpower > 50000
-			}
 			cost = 150
 		}
 	}
@@ -767,9 +764,6 @@ characters = {
 			slot = political_advisor
 			traits = { GER_minister_of_finance }
 			idea_token = GER_hermann_dietrich
-			available = {
-				has_manpower > 50000
-			}
 			cost = 150
 		}
 	}
@@ -786,9 +780,6 @@ characters = {
 			slot = political_advisor
 			traits = { GER_minister_for_the_colonies }
 			idea_token = GER_philipp_scheidemann
-			available = {
-				has_manpower > 50000
-			}
 			cost = 150
 		}
 	}
@@ -805,8 +796,45 @@ characters = {
 			slot = political_advisor
 			traits = { GER_deputy_to_the_imperial_chancellor }
 			idea_token = GER_oskar_gustav_hergt
-			available = {
-				has_manpower > 50000
+			cost = 150
+		}
+	}
+
+	GER_johannes_hfl_von_seeckt = {
+		name = GER_johannes_hfl_von_seeckt
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_the_great_reformer_seeckt }
+			idea_token = GER_johannes_hfl_von_seeckt
+			can_be_fired = no
+			allowed = {
+				always = no
+			}
+			cost = 150
+		}
+	}
+
+	GER_georg_thomas = {
+		name = GER_georg_thomas
+		portraits = {
+			civilian = {
+				large = GFX_portrait_GER_johannes_blaskowitz
+				small = GFX_idea_GER_johannes_blaskowitz
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			traits = { GER_the_great_reformer_thomas }
+			idea_token = GER_georg_thomas
+			can_be_fired = no
+			allowed = {
+				always = no
 			}
 			cost = 150
 		}

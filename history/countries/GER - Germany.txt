@@ -2,6 +2,7 @@ capital = 64
 
 set_variable = { parliament_seats = 511 }
 set_variable = { global.south_african_influence = 0 }
+set_variable = { GER_reform_progress = 1 }
 
 
 if = {
@@ -299,6 +300,8 @@ recruit_character = GER_theodor_heuss
 recruit_character = GER_erich_koch_weser
 recruit_character = GER_hermann_dietrich
 recruit_character = GER_philipp_scheidemann
+recruit_character = GER_georg_thomas
+recruit_character = GER_johannes_hfl_von_seeckt
 
 activate_advisor = GER_wilhelm_ii
 activate_advisor = GER_oskar_gustav_hergt

@@ -109,6 +109,19 @@ leader_traits = {
 		drift_defence_factor = 0.08
 		consumer_goods_factor = 0.05
 	}
+	GER_the_great_reformer_seeckt = {
+		random = no
+        experience_gain_army = 0.2
+		max_planning_factor = 0.15
+		planning_speed = 0.15
+		stability_weekly = 0.1
+	}
+	GER_the_great_reformer_thomas = {
+		random = no
+		production_speed_buildings_factor = 0.15
+		production_factory_start_efficiency_factor = 0.1
+		ai_focus_war_production_factor = 0.25
+	}
 
 	# Military Advisors
 	GER_asian_strategist = {
