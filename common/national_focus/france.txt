@@ -7282,6 +7282,7 @@
 	focus = {
 		id = FRA_south_america_exploration
 		icon = GFX_
+		cost = 2
 		x = -4
 		y = 1
 		prerequisite = { focus = FRA_the_far_west }
