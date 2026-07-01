@@ -7279,4 +7279,35 @@
 			}
 		}
 	}
+	focus = {
+		id = FRA_south_america_exploration
+		icon = GFX_
+		x = -4
+		y = 1
+		prerequisite = { focus = FRA_the_far_west }
+		relative_position_id = FRA_the_far_west
+		allow_branch = { 
+			
+		}
+
+		cost = 5
+			ai_will_do = {
+			factor = 1
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_list = {
+				67 = {
+					country_event = { id = FP_france_foreign_policy.10 days = 5 }
+				}
+				33 = {
+					country_event = { id = FP_france_foreign_policy.11 days = 15 }
+				}
+			}
+		}
+	}
 }
