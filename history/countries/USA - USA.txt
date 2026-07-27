@@ -1,4 +1,4 @@
-﻿capital = 1260
+﻿capital = 361
 
 oob = "USA_1936"
 
@@ -194,7 +194,7 @@ add_to_faction = WAC
 # DIPLOMACY
 set_autonomy = {
 	target = PHI
-	autonomous_state = autonomy_insular_government
+	autonomous_state = autonomy_dominion
 }
 set_autonomy = {
 	target = US1

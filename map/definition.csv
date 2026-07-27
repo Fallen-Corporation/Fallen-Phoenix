@@ -10840,7 +10840,7 @@
 10839;135;123;29;land;false;mountain;6
 10840;135;123;84;land;false;mountain;7
 10841;135;123;134;land;false;mountain;6
-10842;135;126;49;land;false;mountain;3
+10842;135;126;49;land;false;mountain;3 
 10843;135;126;199;land;false;hills;6
 10844;135;129;14;land;false;desert;5
 10845;135;129;164;land;false;hills;5
@@ -13565,7 +13565,7 @@
 13564;120;159;2;land;true;mountain;1
 13565;111;64;122;land;false;plains;3
 13566;221;40;215;land;false;plains;1
-13567;132;33;136;land;false;mountain;3
+13567;132;33;136;land;false;mountain;3 
 13568;137;25;22;land;true;plains;1
 13569;48;130;52;land;true;hills;1
 13570;131;183;167;land;false;hills;1
@@ -13630,7 +13630,7 @@
 13629;78;255;68;land;true;plains;1
 13630;213;58;116;land;true;jungle;3
 13631;8;104;173;land;false;mountain;3
-13632;101;198;109;land;false;jungle;3
+13632;101;198;109;land;false;jungle;3 
 13633;206;76;91;land;false;plains;1
 13634;26;100;127;land;true;mountain;1
 13635;40;128;196;land;false;plains;5
@@ -14073,6 +14073,3 @@
 14072;14;102;82;land;false;hills;1
 14073;80;117;94;land;false;plains;1
 14074;121;188;28;land;false;forest;1
-14075;4;3;6;land;false;urban;2
-14076;76;49;49;land;true;hills;1
-14077;78;116;207;land;false;hills;1

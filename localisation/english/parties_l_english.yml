@@ -66,36 +66,3 @@
  national_communism_drift:0 "Daily National Communist Support"
  national_communism_acceptance:0 "Acceptance of National Communist Diplomacy:"
  national_communism_banned:0 "National Communism Banned"
-
-
- national_communism_drift: "§tNational Communism Drift§!"
- national_communism_noun: "§tNational Communism§!"
-
- communism_drift: "§RVanguardism Drift§!"
- communism_noun: "§RVanguardism§!"
-
- radical_socialist_drift: "§9Marxism Drift§!"
- radical_socialist_noun: "§9Marxism§!"
-
- socialism_drift: "§rProgressivism Drift§!"
- socialism_noun: "§rProgressivism§!"
-
- liberal_democracy_drift: "§4Liberalism Drift§!"
- liberal_democracy_noun: "§4Liberalism§!"
-
- conservative_democracy_drift: "§3ConservatismDrift§!"
- conservative_democracy_noun: "§2Conservatism§!"
-
- authoritarian_democracy_drift: "§2Paternalism Drift§!"
- authoritarian_democracy_noun: "§3Paternalism§!"
-
- despotism_drift: "§gRight Syndicalism Drift§!"
- despotism_noun: "§gRight Syndicalism§!"
-
- extreme_nationalism_drift: "§lNational Syndicalism Drift§!"
- extreme_nationalism_noun: "§lNational Syndicalism§!"
-
- national_socialism_drift: "§XTheocratic Syndicalism Drift§!"
- national_socialism_noun: "§XTheocratic Syndicalism§!"
-
- POLITICS_IDEOLOGY_POPULARITY_CHANGE:0 "£GFX_change_government Change in popularity of $IDEOLOGY$: $VALUE|+2%$"

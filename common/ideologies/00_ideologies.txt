@@ -176,8 +176,6 @@ ideologies = {
 
 	conservative_democracy = { 
 		types = {
-			conservative_democracy_subtype = {}
-			austerity_conservative_subtype = {}
 			social_conservative_subtype = {}
 		}
 		dynamic_faction_names = {

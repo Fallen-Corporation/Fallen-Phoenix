@@ -73,8 +73,6 @@ country_event = { #corpos coup
 			leave_faction = yes
 		}
 		NUS = {
-			set_cosmetic_tag = NUS_Rival_Gov
-
 			transfer_state = 361
 			transfer_state = 369
 			transfer_state = 368
@@ -87,6 +85,7 @@ country_event = { #corpos coup
 			transfer_state = 1143
 			transfer_state = 378
 			transfer_state = 377
+			transfer_state = 379
 			transfer_state = 484
 			transfer_state = 1137
 			transfer_state = 1138
@@ -97,11 +96,6 @@ country_event = { #corpos coup
 			transfer_state = 1141
 			transfer_state = 385
 			transfer_state = 1212
-			transfer_state = 1249
-			transfer_state = 1260
-		}
-		1260 = {
-			set_demilitarized_zone = yes
 		}
 		every_state = { 
 			limit = {
@@ -143,9 +137,6 @@ country_event = { #New England Leaves
 		hidden_effect = {
 			USA = {
 				end_puppet = US2
-			}
-			USA = {
-				end_puppet = PHI
 			}
 			US2 = {
 				set_cosmetic_tag = USA_Navy
@@ -516,11 +507,7 @@ country_event = {
 	
 	immediate = {
 		hidden_effect = {
-			NUS = {
-				drop_cosmetic_tag = yes
-			}
 			USA = {
-				set_cosmetic_tag = USA_Civil_War
 				set_capital = {
 					state = 371
 					remember_old_capital = no
@@ -560,6 +547,21 @@ country_event = {
 				is_core_of = USA
 			}
 			add_core_of = USF
+		}
+		WNA = {
+			transfer_state = 1209
+			transfer_state = 1208
+			transfer_state = 1138
+			keep_current_politics = yes
+		}
+		NUS = {
+			puppet = WNA
+		}
+		every_state = { 
+			limit = {
+				is_core_of = USA
+			}
+			add_core_of = WNA
 		}
 		delete_unit = {}
 		destroy_ships = {
@@ -872,6 +874,53 @@ country_event = {
 					}
 				}
 			}
+		WNA = {
+			add_ideas = {
+				USA_Battle_For_America
+			}
+			division_template = {
+				name = "Militias"
+				is_locked = yes
+				division_names_group = USA_INF_01
+				priority = 0
+				template_counter = 0
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+					}
+				}
+				1137 = {
+					create_unit = {
+						division = "name = \"Militias\" division_template = \"Militias\" "
+						owner = WNA
+						count = 36
+					}
+				}
+				set_variable = {
+					var = owned_controlled_statesS
+					value = WNA.owned_controlled_states
+				}
+				multiply_variable = {
+					var = owned_controlled_statesS
+					value = 3
+				}
+				every_owned_state = {
+					set_variable = {
+						var = state_pop_divisions
+						value = THIS.state_population_k
+					}
+					multiply_variable = {
+						var = state_pop_divisions
+						value = 25
+					}
+					divide_variable = {
+						var = state_pop_divisions
+						value = WNA.max_manpower_k
+					}
+				}
+			}
 			WFA = {
 				add_ideas = {
 					USA_Battle_For_America
@@ -898,7 +947,7 @@ country_event = {
 					}
 					set_variable = {
 						var = owned_controlled_statesS
-						value = WFA.owned_controlled_states
+						value = WNA.owned_controlled_states
 					}
 					multiply_variable = {
 						var = owned_controlled_statesS

@@ -2,7 +2,6 @@ capital = 64
 
 set_variable = { parliament_seats = 511 }
 set_variable = { global.south_african_influence = 0 }
-set_variable = { GER_reform_progress = 1 }
 
 
 if = {
@@ -246,22 +245,15 @@ add_ideas = {
 	GER_conflict_in_the_reichstag
 	
 	# Eco, mob, trade
-	partial_economic_mobilisation
+	german_workers_economy # I swear I had this to workers economy before, but apparently not? - STupidLord
 	volunteer_only
 	export_focus
-    
+        the_isolated_superpower
 }
 
 recruit_character = GER_otto_wels
 recruit_character = GER_Erich_Ludendorff
 recruit_character = GER_hans_luther
-recruit_character = GER_franz_von_papen
-recruit_character = GER_heinrich_bruning
-recruit_character = GER_ludwig_kaas
-recruit_character = GER_franz_ritter_von_epp
-recruit_character = GER_heinrich_brandler
-recruit_character = GER_karl_liebknecht
-recruit_character = GER_max_seydewitz
 
 recruit_character = GER_wilhelm_ii
 recruit_character = GER_oskar_gustav_hergt
@@ -290,7 +282,9 @@ recruit_character = GER_walter_heitz
 recruit_character = GER_walther_von_brauchitsch
 recruit_character = GER_kurt_von_hammerstein_equord
 recruit_character = GER_johannes_blaskowitz
+recruit_character = GER_franz_von_papen
 recruit_character = GER_alfred_hugenberg
+recruit_character = GER_heinrich_bruning
 recruit_character = GER_carl_friedrich_goerdeler
 recruit_character = GER_hermann_muller
 recruit_character = GER_gustav_noske
@@ -300,8 +294,6 @@ recruit_character = GER_theodor_heuss
 recruit_character = GER_erich_koch_weser
 recruit_character = GER_hermann_dietrich
 recruit_character = GER_philipp_scheidemann
-recruit_character = GER_georg_thomas
-recruit_character = GER_johannes_hfl_von_seeckt
 
 activate_advisor = GER_wilhelm_ii
 activate_advisor = GER_oskar_gustav_hergt

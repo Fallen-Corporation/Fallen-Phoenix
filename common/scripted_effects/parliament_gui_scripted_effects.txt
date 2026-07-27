@@ -1,4 +1,5 @@
 parliament_gui_initial = {
+
 	set_variable = {
 		var = KPD #Kommunistische Partei Deutschlands
 		value = 14
@@ -40,12 +41,8 @@ parliament_gui_initial = {
 		value = 18
 	}
 	set_variable = {
-		var = CSPrfr #Deutschkonservative
-		value = 11
-	}
-	set_variable = {
-		var = GER_total_government_support_var
-		value = SPD
+		var = CSP #Deutschkonservative
+		value = 7
 	}
 
 	# parliament_seat_array stores the list of seat numbers for each party
@@ -61,7 +58,7 @@ parliament_gui_initial = {
 
 	add_to_array = { parliament_seat_array = DRP } # DRP = note from qwes, finalized
 	add_to_array = { parliament_seat_array = DVP } # DVP = note from qwes, finalized
-	add_to_array = { parliament_seat_array = CSPrfr } # CSP = note from qwes, finalized
+	add_to_array = { parliament_seat_array = CSP } # CSP = note from qwes, finalized
 
 	# parliament_member_array stores the list of parties
 	# This basically assigns an id for each party, so Party A = 1, Party B = 2, etc. (must start from 1 and is in order)
@@ -131,7 +128,7 @@ GER_recalculate_faction_seats = {
 	}
 	add_to_variable = {
 		var = GER_right_faction
-		value = CSPrfr
+		value = CSP
 	}
 }
 

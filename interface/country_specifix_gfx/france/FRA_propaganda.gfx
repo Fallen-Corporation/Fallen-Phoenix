@@ -1,41 +1,41 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_PROP_FRA_anewera"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_anewera.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_anewera.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_PROP_FRA_epcalls"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_epcalls.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_epcalls.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_PROP_FRA_mechanized_production"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_mechanized_production.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_mechanized_production.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_PROP_FRA_a_greater_effort"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_a_greater_effort.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_a_greater_effort.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_PROP_FRA_usethecolonies"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_usethecolonies.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_usethecolonies.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_PROP_FRA_breaktheunions"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_breaktheunions.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_breaktheunions.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_PROP_FRA_no_propaganda_active"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_no_propaganda_active.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_no_propaganda_active.png"
 		legacy_lazy_load = no
 	}
 	spriteType = {
 		name = "GFX_FRA_board"
-		texturefile = "gfx/interface/FRA_propaganda/FRA_board.png"
+		texturefile = "gfx/interface/FRA_propaganda\FRA_board.png"
 	}
 }
