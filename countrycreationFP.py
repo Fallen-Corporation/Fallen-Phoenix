@@ -19,8 +19,8 @@ create_mult_flag_ind = ''
 
 #ideology set up
 ideologies = ['nc','c','rs','ds', 'dl', 'dc', 'da', 'd', 'f', 'ns']
-ideologies_full = ['national_communism', 'communism', 'radical_socialist', 'socialism', 'liberal_democracy', 'conservative_democracy', 'authoritarian_democracy', 'despotism', 'fascism', 'national_socialism']
-ideologies_sub = ['national_communism_subtype', 'communism_subtype', 'radical_socialist_subtype', 'social_democrat_subtype', 'liberal_subtype', 'social_conservative_subtype', 'authoritarian_democracy_subtype', 'despotism_subtype', 'fascism_subtype', 'national_socialism_subtype']
+ideologies_full = ['national_communism', 'communism', 'radical_socialist', 'socialism', 'liberal_democracy', 'conservative_democracy', 'authoritarian_democracy', 'despotism', 'extreme_nationalism', 'national_socialism']
+ideologies_sub = ['national_communism_subtype', 'communism_subtype', 'radical_socialist_subtype', 'social_democrat_subtype', 'liberal_subtype', 'social_conservative_subtype', 'authoritarian_democracy_subtype', 'despotism_subtype', 'extreme_nationalism_subtype', 'national_socialism_subtype']
 
 #option to create folders, keeps going until you actually answer y or n
 while not (create_folders_ind =='y' or create_folders_ind == 'n'):
@@ -102,7 +102,7 @@ history_file.write(
     '#recruit_character = \n\n'
     'set_politics = {\n'
     '\truling_party = '+ideologies_full[ideology_num]+'\n'
-    '\tlast_election = "1936.1.1"\n'
+    '\tlast_election = "1930.1.1"\n'
     '\telection_frequency = 48\n'
     '\telections_allowed = yes\n'
     '}\n\n'
