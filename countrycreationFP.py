@@ -68,7 +68,31 @@ character_file.close()
 #the indexing ensures the ideology you chose has 70% and the others 10%
 #will be incompatible with more than 4 ideologies
 history_file = open(path_array[3]+'/'+tag_input+' - '+name_input+'.txt', "w")
-history_file.write('capital = 1\n\noob = "'+tag_input+'_1930"\n\nset_research_slots = 3\n\n#set_technology = {\n#}\n\n#recruit_character = \n\nset_politics = {\n\truling_party = '+ideologies_full[ideology_num]+'\n\tlast_election = "1936.1.1"\n\telection_frequency = 48\n\telections_allowed = yes\n}\n\nset_popularities = {\n\t'+ideologies_full[ideology_num]+' = 70\n\t'+ideologies_full[(ideology_num+1)%4]+' = 10\n\t'+ideologies_full[(ideology_num+2)%4]+' = 10\n\t'+ideologies_full[(ideology_num+3)%4]+' = 10\n}')
+history_file.write(
+    'capital = 1\n\noob = "'+tag_input+'_1930"\n\n'
+    'set_research_slots = 3\n\n'
+    '#set_technology = {\n#}\n\n'
+    '#recruit_character = \n\n'
+    'set_politics = {\n'
+    '\\truling_party = '+ideologies_full[ideology_num]+'\n'
+    '\\tlast_election = "1936.1.1"\n'
+    '\\telection_frequency = 48\n'
+    '\\telections_allowed = yes\n'
+    '}\n\n'
+    'set_popularities = {\n'
+)
+
+# Give the selected ruling ideology 70% support. Distribute the remaining
+# 30% across all nine other ideologies (4% for three, 3% for six).
+popularities = {ideology: 3 for ideology in ideologies_full}
+popularities[ideologies_full[ideology_num]] = 70
+other_ideologies = [ideology for ideology in ideologies_full if ideology != ideologies_full[ideology_num]]
+for ideology in other_ideologies[:3]:
+    popularities[ideology] += 1
+
+for ideology, popularity in popularities.items():
+    history_file.write('\\t'+ideology+' = '+str(popularity)+'\\n')
+history_file.write('}')
 history_file.close()
 
 #creates an essentially empty oob
