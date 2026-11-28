@@ -16,7 +16,7 @@
 
 	focus = {
 		id = USA_Hoover_Presidency
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = 10
 		y = 0
 		
@@ -47,7 +47,7 @@
 	}
 	focus = {
 		id = USA_Deal_With_Coporatoctacy
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = -3
 		y = 1
 		
@@ -76,7 +76,7 @@
 	}
 	focus = {
 		id = USA_Fight_Against_Radicals
-		icon = GFX_
+		icon = GFX_goal_generic_propaganda
 		x = 3
 		y = 1
 		
@@ -105,7 +105,7 @@
 	}
 	focus = {
 		id = USA_A_Stagnant_Economy
-		icon = GFX_
+		icon = GFX_goal_generic_construct_civ_factory
 		x = 0
 		y = 1
 		
@@ -137,7 +137,7 @@
 
 	focus = {
 		id = USA_Fix_Army
-		icon = GFX_
+		icon = GFX_goal_generic_army_doctrines
 		x = 25
 		y = 0
 		
@@ -170,7 +170,7 @@
 	### Army
 	focus = {
 		id = USA_Reform_Army
-		icon = GFX_
+		icon = GFX_goal_generic_army_doctrines
 		x = 6
 		y = 1
 		
@@ -199,7 +199,7 @@
 	}
 	focus = {
 		id = USA_Focus_Attack
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = 1
 		y = 1
 		
@@ -232,7 +232,7 @@
 	}
 	focus = {
 		id = USA_Focus_Defence
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = -1
 		y = 1
 		
@@ -269,7 +269,7 @@
 	### Air
 	focus = {
 		id = USA_Reform_Airforce
-		icon = GFX_
+		icon = GFX_goal_generic_build_airforce
 		x = 0
 		y = 1
 		
@@ -319,7 +319,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_The_Fall_Of_America
-		icon = GFX_
+		icon = GFX_focus_generic_diplomatic_treaty
 		x = 10
 		y = 0
 		
@@ -350,7 +350,7 @@ focus_tree = {
 	}
 	focus = {
 		id = USA_Calm_The_Populus
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		
@@ -379,7 +379,7 @@ focus_tree = {
 	}
 	focus = {
 		id = USA_Fate_Of_State
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		
@@ -429,7 +429,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_Hail_To_The_Cheif
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = 10
 		y = 0
 		
@@ -460,7 +460,7 @@ focus_tree = {
 	}
 	focus = {
 		id = USA_Establish_National_Liberation_Front
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		
@@ -490,7 +490,7 @@ focus_tree = {
 	}
 	focus = {
 		id = USA_Reintegrate_The_San_Fransisco
-		icon = GFX_
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 1
 		
@@ -527,7 +527,7 @@ focus_tree = {
 	}
 	focus = {
 		id = USA_Better_Dead_Than_Red
-		icon = GFX_
+		icon = GFX_goal_generic_support_communism
 		x = -3
 		y = 1
 		
