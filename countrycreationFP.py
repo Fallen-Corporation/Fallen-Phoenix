@@ -52,7 +52,7 @@ if os.path.isdir(path_array[0]):
         if not filename.lower().endswith(".txt"):
             continue
         with open(os.path.join(path_array[0], filename), "r", encoding="utf-8-sig") as tag_source:
-            for match in re.finditer(r"^\\s*([A-Z0-9]{3})\\s*=", tag_source.read(), re.MULTILINE):
+            for match in re.finditer(r"^\s*([A-Z0-9]{3})\s*=", tag_source.read(), re.MULTILINE):
                 existing_tags.add(match.group(1))
 
 # Choose an unused three-character tag: first character must be a letter.
@@ -93,8 +93,7 @@ character_file.write('characters={\n}')
 character_file.close()
 
 #creates a basic history/countries file with capital = 1, 3 research slots, no research and of the ideology chosen
-#the indexing ensures the ideology you chose has 70% and the others 10%
-#will be incompatible with more than 4 ideologies
+#The selected ideology receives 70%; the remaining 30% is shared across all nine others.
 history_file = open(path_array[3]+'/'+tag_input+' - '+name_input+'.txt', "w")
 history_file.write(
     'capital = 1\n\noob = "'+tag_input+'_1930"\n\n'
