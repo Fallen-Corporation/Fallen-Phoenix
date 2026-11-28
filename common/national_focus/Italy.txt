@@ -20,8 +20,7 @@ focus_tree = {
 		x = 12
 		y = 0
 		
-		prerequisite = { focus = }
-		relative_position_id = 
+
 
 		cost = 0.45
 			ai_will_do = {
