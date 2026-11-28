@@ -16,7 +16,7 @@ focus_tree = {
 
 	focus = {
 		id = ITA_state_in_crisis
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 12
 		y = 0
 		
@@ -38,7 +38,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_red_beast
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -1
 		y = 1
 		
@@ -68,7 +68,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_shield_of_the_blackshirts
-		icon = x
+		icon = GFX_goal_generic_propaganda
 		x = 1
 		y = 1
 		
@@ -98,7 +98,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_toe_the_tight_rope
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 2
 		
@@ -129,7 +129,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_cave_to_the_fascists
-		icon = x
+		icon = GFX_goal_generic_propaganda
 		x = 8
 		y = 2
 		
@@ -160,7 +160,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_plan_general_strike
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -8
 		y = 2
 		
@@ -191,7 +191,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_minor_concessions_to_workers
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = 0
 		y = 3
 		
@@ -218,7 +218,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_reduce_blackshirt_reliance
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -2
 		y = 3
 		
@@ -245,7 +245,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_center_must_hold
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 2
 		y = 4
 		
@@ -272,7 +272,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_increase_police_funding
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -1
 		y = 4
 		
@@ -300,7 +300,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_tax_increase
-		icon = x
+		icon = GFX_goal_generic_construct_civ_factory
 		x = -3
 		y = 4
 		
@@ -328,7 +328,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_working_with_partito_liberale
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 1
 		y = 5
 		
@@ -356,7 +356,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_ally_monarchists
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 3
 		y = 5
 		
@@ -384,7 +384,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_talk_with_the_king
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 3
 		y = 6
 		
@@ -412,7 +412,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_crackdown_on_curruption
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -1
 		y = 5
 		
@@ -440,7 +440,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_clash_with_fascists
-		icon = x
+		icon = GFX_goal_generic_propaganda
 		x = -3
 		y = 5
 		
@@ -468,7 +468,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_just_in_time
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -2
 		y = 6
 		
@@ -497,7 +497,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_much_needed_reform
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 0
 		y = 6
 		
@@ -526,7 +526,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_stable_election
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -1
 		y = 7
 		
@@ -555,7 +555,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_rely_on_blackshirts
-		icon = x
+		icon = GFX_goal_generic_propaganda
 		x = 8
 		y = 3
 		
@@ -574,7 +574,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_promote_italian_myth
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 6
 		y = 3
 		
@@ -593,7 +593,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_kill_woke_marxists
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 10
 		y = 3
 		
@@ -612,7 +612,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_decrease_police_funding
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 5
 		y = 4
 		
@@ -631,7 +631,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_deals_with_king
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 7
 		y = 4
 		
@@ -650,7 +650,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_promise_glory
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 6
 		y = 5
 		
@@ -670,7 +670,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_any_means_necessary
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 9
 		y = 4
 		
@@ -689,7 +689,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_remember_rome
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 11
 		y = 4
 		
@@ -708,7 +708,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_demonise_red_hounds
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = 9
 		y = 5
 		
@@ -727,7 +727,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_what_was_lost
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 11
 		y = 5
 		
@@ -746,7 +746,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_embolden_blackshirts
-		icon = x
+		icon = GFX_goal_generic_propaganda
 		x = 7
 		y = 6
 		
@@ -766,7 +766,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_hiding_our_ambitions
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 10
 		y = 6
 		
@@ -787,7 +787,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_protect_elections
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = 9
 		y = 7
 		
@@ -808,7 +808,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_reach_of_the_communists
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -9
 		y = 3
 		
@@ -832,7 +832,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_influence_of_trade_unions
-		icon = x
+		icon = GFX_goal_generic_construct_civ_factory
 		x = -7
 		y = 3
 		
@@ -856,7 +856,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_launch_the_strike
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -8
 		y = 4
 		
@@ -881,7 +881,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_are_you_doing_all_you_can
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -10
 		y = 4
 		
@@ -905,7 +905,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_red_guard_underground
-		icon = x
+		icon = GFX_goal_generic_army_doctrines
 		x = -12
 		y = 5
 		
@@ -929,7 +929,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_assasinate_monarchists
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -10
 		y = 5
 		
@@ -953,7 +953,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_communist_rhetoric
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -10
 		y = 6
 		
@@ -979,7 +979,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_bargain_with_elites
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -8
 		y = 5
 		
@@ -1005,7 +1005,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_sway_local_politicans
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -6
 		y = 4
 		
@@ -1029,7 +1029,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_empower_left_ppi
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -6
 		y = 5
 		
@@ -1053,7 +1053,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_grand_left_alliance
-		icon = x
+		icon = GFX_goal_generic_support_communism
 		x = -8
 		y = 6
 		
@@ -1077,7 +1077,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_fight_for_a_fair_italia
-		icon = x
+		icon = GFX_goal_generic_build_airforce
 		x = -6
 		y = 6
 		
@@ -1102,7 +1102,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ITA_prepare_for_elections
-		icon = x
+		icon = GFX_goal_generic_national_unity
 		x = -8
 		y = 7
 		
