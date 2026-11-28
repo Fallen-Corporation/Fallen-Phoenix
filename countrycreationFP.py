@@ -74,10 +74,10 @@ history_file.write(
     '#set_technology = {\n#}\n\n'
     '#recruit_character = \n\n'
     'set_politics = {\n'
-    '\\truling_party = '+ideologies_full[ideology_num]+'\n'
-    '\\tlast_election = "1936.1.1"\n'
-    '\\telection_frequency = 48\n'
-    '\\telections_allowed = yes\n'
+    '\truling_party = '+ideologies_full[ideology_num]+'\n'
+    '\tlast_election = "1936.1.1"\n'
+    '\telection_frequency = 48\n'
+    '\telections_allowed = yes\n'
     '}\n\n'
     'set_popularities = {\n'
 )
@@ -91,7 +91,7 @@ for ideology in other_ideologies[:3]:
     popularities[ideology] += 1
 
 for ideology, popularity in popularities.items():
-    history_file.write('\\t'+ideology+' = '+str(popularity)+'\\n')
+    history_file.write('\t'+ideology+' = '+str(popularity)+'\n')
 history_file.write('}')
 history_file.close()
 
