@@ -181,7 +181,6 @@ focus = {
         cost = 10
         prerequisite = { focus = GER_on_a_fine_monday_morning }
         prerequisite = { focus = GER_introduce_the_gesetzestext }
-        prerequisite = { focus = GER_finalize_the_treaty_of_yaounde }
 
         completion_reward = {
         }
