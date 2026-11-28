@@ -1,5 +1,6 @@
 import pathlib
 import os
+import re
 #import sys
 #import codecs
 import tkinter
@@ -26,16 +27,44 @@ while not (create_folders_ind =='y' or create_folders_ind == 'n'):
     create_folders_ind = input("Create folders (y/n)? ").lower()
 
 #various paths to folders needed
-path_array = ["common/country_tags","common/countries","common/characters","history/countries","history/units","localisation/english","gfx/flags/medium","gfx/flags/small","history/states"]
+path_array = [str(base_path / folder) for folder in [
+    "common/country_tags",
+    "common/countries",
+    "common/characters",
+    "history/countries",
+    "history/units",
+    "localisation/english",
+    "gfx/flags/medium",
+    "gfx/flags/small",
+    "history/states",
+]]
 
 #creates all the folders if they don't exist
 if create_folders_ind == 'y':
     for folder in path_array:
         os.makedirs(folder,exist_ok=True)
 
-#choose a tag, keeps going until you input a three character tag where the first is a letter
-while not len(tag_input)==3 or not tag_input[0:1].isalpha():
-    tag_input = str(input("Choose a tag: ")).upper()
+# Read existing tags from every country-tag file so the generator cannot
+# silently create a duplicate tag in a different include file.
+existing_tags = set()
+if os.path.isdir(path_array[0]):
+    for filename in os.listdir(path_array[0]):
+        if not filename.lower().endswith(".txt"):
+            continue
+        with open(os.path.join(path_array[0], filename), "r", encoding="utf-8-sig") as tag_source:
+            for match in re.finditer(r"^\\s*([A-Z0-9]{3})\\s*=", tag_source.read(), re.MULTILINE):
+                existing_tags.add(match.group(1))
+
+# Choose an unused three-character tag: first character must be a letter.
+while True:
+    tag_input = input("Choose a tag: ").strip().upper()
+    if not re.fullmatch(r"[A-Z][A-Z0-9]{2}", tag_input):
+        print("Tags must contain three letters/numbers and begin with a letter.")
+        continue
+    if tag_input in existing_tags:
+        print("That country tag already exists. Choose another.")
+        continue
+    break
 
 #choose a country name, keeps going until you actually enter something
 while not len(name_input)>0:
@@ -50,7 +79,6 @@ ideology_num = ideologies.index(ideology_input)
 
 #opens 02_countries.txt (or creates if it no exist), then adds the country on a new line
 tag_file = open(path_array[0]+'/02_countries.txt', "a")
-tag_file.seek(0,0)
 tag_file.write(tag_input+' = "countries/'+name_input+'.txt"\n')
 tag_file.close()
 
@@ -96,7 +124,7 @@ history_file.write('}')
 history_file.close()
 
 #creates an essentially empty oob
-oob_file = open(path_array[4]+'/'+tag_input+'_1936.txt', "w")
+oob_file = open(path_array[4]+'/'+tag_input+'_1930.txt', "w")
 oob_file.write('division_template={\n}\nunits = {\n}')
 oob_file.close()
 
