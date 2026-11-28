@@ -365,6 +365,12 @@ focus = {
 	}
 
         completion_reward = {
+            1076 = {
+                add_claim_by = GER
+            }
+            1077 = {
+                add_claim_by = GER
+            }
         }
 }
 
