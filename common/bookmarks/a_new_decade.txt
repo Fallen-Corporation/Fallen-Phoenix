@@ -20,8 +20,6 @@ bookmarks = {
 			}
 			focuses = {
 				FRA_final_battle
-				FRA_final_battle
-				FRA_final_battle
 			}
 		}
 		"---"={
