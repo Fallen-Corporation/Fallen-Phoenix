@@ -458,12 +458,12 @@ GER_order_112_cat = {
     timeout_effect = {
 		if = {
         limit = {
-            check_variable = { war_plan_west_points > 5 }
+            check_variable = { war_plan_west_points > 4 }
         }
         country_event = GER.7
         else_if = {
             limit = {
-                check_variable = { war_plan_east_points > 5 }
+                check_variable = { war_plan_east_points > 4 }
             }
             country_event = GER.10
         }
