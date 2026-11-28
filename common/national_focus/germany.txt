@@ -162,7 +162,17 @@ focus = {
         cost = 10
         prerequisite = { focus = GER_the_austrian_issue }
 
+        available = {
+            country_exists = AUS
+        }
+
         completion_reward = {
+            # The Austrian government accepts the union through a negotiated treaty.
+            set_country_flag = GER_austrian_union
+            annex_country = {
+                target = AUS
+                transfer_troops = yes
+            }
         }
 }
 
