@@ -16,7 +16,7 @@
 
 	focus = {
 		id = USF_American_Struggle
-		icon = GFX_
+		icon = GFX_focus_generic_diplomatic_treaty
 		x = 10
 		y = 0
 		
@@ -47,7 +47,7 @@
 	}
 	focus = {
 		id = USF_Discourage_Ani_Americanism
-		icon = GFX_
+		icon = GFX_focus_generic_diplomatic_treaty
 		x = 0
 		y = 1
 		
@@ -107,7 +107,7 @@
 	}
 	focus = {
 		id = USF_Everything_For_The_army
-		icon = GFX_
+		icon = GFX_goal_generic_army_doctrines
 		x = 5
 		y = 1
 		

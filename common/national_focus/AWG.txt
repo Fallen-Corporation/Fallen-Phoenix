@@ -16,7 +16,7 @@
 
 	focus = {
 		id = AWG_Nation_For_Workers
-		icon = GFX_
+		icon = GFX_goal_generic_support_communism
 		x = 10
 		y = 0
 		

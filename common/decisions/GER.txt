@@ -458,12 +458,12 @@ GER_order_112_cat = {
     timeout_effect = {
 		if = {
         limit = {
-            check_variable = { war_plan_west_points > 5 }
+            check_variable = { war_plan_west_points > 4 }
         }
         country_event = GER.7
         else_if = {
             limit = {
-                check_variable = { war_plan_east_points > 5 }
+                check_variable = { war_plan_east_points > 4 }
             }
             country_event = GER.10
         }
@@ -479,9 +479,11 @@ GER_order_112_cat = {
             always = yes
         }
         available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
+            NOT = {
+                OR = {
+                    check_variable = { war_plan_west_points > 4 }
+                    check_variable = { war_plan_east_points > 4 }
+                }
             }
         }
         icon = GFX_decision_SWI_expand_covert_operations
@@ -506,9 +508,11 @@ GER_order_112_cat = {
             always = yes
         }
         available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
+            NOT = {
+                OR = {
+                    check_variable = { war_plan_west_points > 4 }
+                    check_variable = { war_plan_east_points > 4 }
+                }
             }
         }
         icon = GFX_decision_SWI_expand_covert_operations
@@ -536,9 +540,11 @@ GER_order_112_cat = {
             always = yes
         }
         available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
+            NOT = {
+                OR = {
+                    check_variable = { war_plan_west_points > 4 }
+                    check_variable = { war_plan_east_points > 4 }
+                }
             }
         }
         icon = GFX_decision_SWI_expand_covert_operations
@@ -558,7 +564,7 @@ GER_order_112_cat = {
         tooltip = war_plan_west_points1_tt
 }
         subtract_from_variable = {
-        var = war_plan_west_points
+        var = war_plan_east_points
         value = 1
         tooltip = war_plan_east_pointsnegative1_tt
 }
@@ -570,9 +576,11 @@ GER_order_112_cat = {
             always = yes
         }
         available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
+            NOT = {
+                OR = {
+                    check_variable = { war_plan_west_points > 4 }
+                    check_variable = { war_plan_east_points > 4 }
+                }
             }
         }
         icon = GFX_decision_SWI_expand_covert_operations
@@ -599,9 +607,11 @@ GER_order_112_cat = {
             always = yes
         }
         available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
+            NOT = {
+                OR = {
+                    check_variable = { war_plan_west_points > 4 }
+                    check_variable = { war_plan_east_points > 4 }
+                }
             }
         }
         icon = GFX_decision_SWI_expand_covert_operations
@@ -625,9 +635,11 @@ GER_order_112_cat = {
             always = yes
         }
         available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
+            NOT = {
+                OR = {
+                    check_variable = { war_plan_west_points > 4 }
+                    check_variable = { war_plan_east_points > 4 }
+                }
             }
         }
         icon = GFX_decision_SWI_expand_covert_operations
@@ -657,9 +669,11 @@ GER_order_112_cat = {
             always = yes
         }
         available = {
-            OR = {
-                check_variable = { war_plan_west_points > 5 }
-                check_variable = { war_plan_east_points > 5 }
+            NOT = {
+                OR = {
+                    check_variable = { war_plan_west_points > 4 }
+                    check_variable = { war_plan_east_points > 4 }
+                }
             }
         }
         icon = GFX_decision_SWI_expand_covert_operations
@@ -858,3 +872,65 @@ GER_south_african_civil_war_cat = {
     }
 }
 
+
+GER_integrate_french_territories = {
+    GER_integrate_nancy = {
+        icon = GFX_decision_generic_political_reform
+        priority = 10
+        visible = {
+            has_completed_focus = GER_integration_of_alsace_lorraine
+            1076 = {
+                is_owned_by = GER
+                is_claimed_by = GER
+                NOT = { is_core_of = GER }
+            }
+        }
+        available = {
+            1076 = {
+                is_owned_by = GER
+                is_controlled_by = GER
+                compliance > 80
+                resistance < 20
+                NOT = { is_core_of = GER }
+            }
+        }
+        cost = 25
+        fire_only_once = yes
+        complete_effect = {
+            1076 = {
+                add_core_of = GER
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    GER_integrate_sedan = {
+        icon = GFX_decision_generic_political_reform
+        priority = 10
+        visible = {
+            has_completed_focus = GER_integration_of_alsace_lorraine
+            1077 = {
+                is_owned_by = GER
+                is_claimed_by = GER
+                NOT = { is_core_of = GER }
+            }
+        }
+        available = {
+            1077 = {
+                is_owned_by = GER
+                is_controlled_by = GER
+                compliance > 80
+                resistance < 20
+                NOT = { is_core_of = GER }
+            }
+        }
+        cost = 25
+        fire_only_once = yes
+        complete_effect = {
+            1077 = {
+                add_core_of = GER
+            }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}
