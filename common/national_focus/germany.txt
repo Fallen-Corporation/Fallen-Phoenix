@@ -173,6 +173,7 @@ focus = {
                 target = AUS
                 transfer_troops = yes
             }
+            GER_add_austrian_reichstag_seats = yes
         }
 }
 
