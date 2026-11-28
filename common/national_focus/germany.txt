@@ -17,7 +17,7 @@ focus_tree = {
 
 focus = {
         id = GER_weltpolitik
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         x = 0
         y = 0
         cost = 10
@@ -28,7 +28,7 @@ focus = {
 
 focus = {
         id = GER_passing_the_federal_budget_of_1932
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_weltpolitik
         x = -5
         y = 1.5
@@ -41,7 +41,7 @@ focus = {
 
 focus = {
         id = GER_restart_the_prussian_academy_of_sciences
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_passing_the_federal_budget_of_1932
         x = -2
         y = 1.5
@@ -54,7 +54,7 @@ focus = {
 
 focus = {
         id = GER_propose_the_free_road_bill
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_passing_the_federal_budget_of_1932
         x = 2
         y = 1.5
@@ -67,7 +67,7 @@ focus = {
 
 focus = {
         id = GER_rewrite_the_tax_code
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_propose_the_free_road_bill
         x = -2
         y = 1.5
@@ -80,7 +80,7 @@ focus = {
 
 focus = {
         id = GER_the_religious_crisis
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_restart_the_prussian_academy_of_sciences
         x = -2
         y = 1.5
@@ -93,7 +93,7 @@ focus = {
 
 focus = {
         id = GER_expand_the_social_security_act
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_propose_the_free_road_bill
         x = 2
         y = 1.5
@@ -106,7 +106,7 @@ focus = {
 
 focus = {
         id = GER_introduce_the_gesetzestext
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_rewrite_the_tax_code
         x = 0
         y = 1.5
@@ -121,7 +121,7 @@ focus = {
 
 focus = {
         id = GER_the_austrian_issue
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_weltpolitik
         x = 5
         y = 1.5
@@ -134,7 +134,7 @@ focus = {
 
 focus = {
         id = GER_negotiate_with_the_twin_governments
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_austrian_issue
         x = -1.5
         y = 1.5
@@ -147,7 +147,7 @@ focus = {
 
 focus = {
         id = GER_pressure_czechia
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_austrian_issue
         x = 1.5
         y = 1.5
@@ -160,7 +160,7 @@ focus = {
 
 focus = {
         id = GER_on_a_fine_monday_morning
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_pressure_czechia
         x = -1.5
         y = 1.5
@@ -174,7 +174,7 @@ focus = {
 
 focus = {
         id = GER_the_coming_storm
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_on_a_fine_monday_morning
         x = 0
         y = 3
@@ -189,7 +189,7 @@ focus = {
 
 focus = {
         id = GER_order_112
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_coming_storm
         x = 22
         y = 2
@@ -205,7 +205,7 @@ focus = {
 
 focus = {
         id = GER_war_plan_west
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_order_112
         x = -2
         y = 1.5
@@ -226,7 +226,7 @@ focus = {
 
 focus = {
         id = GER_finalization_of_the_monopolies
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_war_plan_west
         x = 0
         y = 1.5
@@ -243,7 +243,7 @@ focus = {
 
 focus = {
         id = GER_startup_the_ig_farben_buna_rubber_plants
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_finalization_of_the_monopolies
         x = -2
         y = 1.5
@@ -260,7 +260,7 @@ focus = {
 
 focus = {
         id = GER_breakup_of_the_auto_union
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_finalization_of_the_monopolies
         x = 0
         y = 1.5
@@ -277,7 +277,7 @@ focus = {
 
 focus = {
         id = GER_the_resource_war
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_breakup_of_the_auto_union
         x = -1
         y = 1.5
@@ -294,7 +294,7 @@ focus = {
 
 focus = {
         id = GER_completion_of_war_plan_west
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_the_german_maginot
         x = 0
         y = 1.5
@@ -307,7 +307,7 @@ focus = {
 
 focus = {
         id = GER_introduce_the_hindenburg_line
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_west
         x = -4
         y = 1.5
@@ -325,7 +325,7 @@ focus = {
 
 focus = {
         id = GER_integration_of_alsace_lorraine
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_introduce_the_hindenburg_line
         x = 0
         y = 1.5
@@ -343,7 +343,7 @@ focus = {
 
 focus = {
         id = GER_the_german_maginot
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_integration_of_alsace_lorraine
         x = 0
         y = 1.5
@@ -361,7 +361,7 @@ focus = {
 
 focus = {
         id = GER_mandatory_conscription
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_west
         x = -8
         y = 1.5
@@ -378,7 +378,7 @@ focus = {
 
 focus = {
         id = GER_formation_of_the_72nd_division
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_mandatory_conscription
         x = 0
         y = 1.5
@@ -395,7 +395,7 @@ focus = {
 
 focus = {
         id = GER_introduction_of_the_civil_milita
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_mandatory_conscription
         x = 2
         y = 1.5
@@ -412,7 +412,7 @@ focus = {
 
 focus = {
         id = GER_the_call_for_the_people
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_formation_of_the_72nd_division
         x = 1
         y = 1.5
@@ -429,7 +429,7 @@ focus = {
 
 focus = {
         id = GER_war_plan_east
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_order_112
         x = 2
         y = 1.5
@@ -449,7 +449,7 @@ focus = {
 
 focus = {
         id = GER_fortifications_on_the_dnieper
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_east
         x = 0
         y = 1.5
@@ -462,7 +462,7 @@ focus = {
 
 focus = {
         id = GER_negotiate_with_vasyl
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_fortifications_on_the_dnieper
         x = 2
         y = 1.5
@@ -475,7 +475,7 @@ focus = {
 
 focus = {
         id = GER_forceful_conscription_in_ukraine
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_fortifications_on_the_dnieper
         x = 0
         y = 1.5
@@ -488,7 +488,7 @@ focus = {
 
 focus = {
         id = GER_tear_the_treaty_of_minsk
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_negotiate_with_vasyl
         x = -1
         y = 1.5
@@ -501,7 +501,7 @@ focus = {
 
 focus = {
         id = GER_raise_the_vilnius_militia
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_east
         x = 4
         y = 1.5
@@ -514,7 +514,7 @@ focus = {
 
 focus = {
         id = GER_project_ostwall
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_raise_the_vilnius_militia
         x = 0
         y = 1.5
@@ -528,7 +528,7 @@ focus = {
 
 focus = {
         id = GER_bulwark_of_the_east
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_project_ostwall
         x = 0
         y = 1.5
@@ -541,7 +541,7 @@ focus = {
 
 focus = {
         id = GER_deal_with_the_railway_companies
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_war_plan_east
         x = 8
         y = 1.5
@@ -554,7 +554,7 @@ focus = {
 
 focus = {
         id = GER_cooperation_with_the_deutsche_reichsbahn
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_deal_with_the_railway_companies
         x = 0
         y = 1.5
@@ -567,7 +567,7 @@ focus = {
 
 focus = {
         id = GER_supply_nodes_in_warsaw
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_deal_with_the_railway_companies
         x = -2
         y = 1.5
@@ -580,7 +580,7 @@ focus = {
 
 focus = {
         id = GER_the_logistics_war
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_supply_nodes_in_warsaw
         x = 1
         y = 1.5
@@ -593,7 +593,7 @@ focus = {
 
 focus = {
         id = GER_completion_of_war_plan_east
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_bulwark_of_the_east
         x = 0
         y = 1.5
@@ -607,7 +607,7 @@ focus = {
 
 focus = {
         id = GER_the_stahlpakt
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_coming_storm
         x = -22
         y = 2
@@ -620,7 +620,7 @@ focus = {
 
 focus = {
         id = GER_looking_inwards
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_stahlpakt
         x = -2
         y = 1.5
@@ -633,7 +633,7 @@ focus = {
 
 focus = {
         id = GER_expansion_of_the_civil_rights_act
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_looking_inwards
         x = -2
         y = 1.5
@@ -646,7 +646,7 @@ focus = {
 
 focus = {
         id = GER_the_matter_of_brotfrieden
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_looking_inwards
         x = 0
         y = 1.5
@@ -659,7 +659,7 @@ focus = {
 
 focus = {
         id = GER_equality_above_all
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_matter_of_brotfrieden
         x = -1
         y = 1.5
@@ -673,7 +673,7 @@ focus = {
 
 focus = {
         id = GER_the_amsterdam_berlin_railway
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_equality_above_all
         x = 2
         y = 1.5
@@ -686,7 +686,7 @@ focus = {
 
 focus = {
         id = GER_the_call_for_action
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_equality_above_all
         x = -2
         y = 1.5
@@ -700,7 +700,7 @@ focus = {
 
 focus = {
         id = GER_looking_outwards
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_stahlpakt
         x = 2
         y = 1.5
@@ -713,7 +713,7 @@ focus = {
 
 focus = {
         id = GER_intervention_in_america
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_looking_outwards
         x = 0
         y = 1.5
@@ -726,7 +726,7 @@ focus = {
 
 focus = {
         id = GER_recontinuation_of_the_naval_arms_race
-        icon = GFX_
+        icon = GFX_goal_generic_build_navy
         relative_position_id = GER_looking_outwards
         x = 2
         y = 1.5
@@ -739,7 +739,7 @@ focus = {
 
 focus = {
         id = GER_intervention_in_spain
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_looking_outwards
         x = 4
         y = 1.5
@@ -752,7 +752,7 @@ focus = {
 
 focus = {
         id = GER_the_spanish_cause
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_intervention_in_spain
         x = -1
         y = 1.5
@@ -766,7 +766,7 @@ focus = {
 
 focus = {
         id = GER_the_american_cause
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_intervention_in_america
         x = 1
         y = 1.5
@@ -781,7 +781,7 @@ focus = {
 
 focus = {
         id = GER_the_stahlpakt_protected
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_american_cause
         x = 1
         y = 1.5
@@ -795,7 +795,7 @@ focus = {
 
 focus = {
         id = GER_unity_amongst_death
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_amsterdam_berlin_railway
         x = 2
         y = 1.5
@@ -811,7 +811,7 @@ focus = {
 
 focus = {
         id = GER_assemble_the_16th_reichstag_session
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_coming_storm
         x = 0
         y = 2
@@ -825,7 +825,7 @@ focus = {
 
 focus = {
         id = GER_purge_of_the_communists
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_assemble_the_16th_reichstag_session
         x = -8
         y = 1.5
@@ -844,7 +844,7 @@ focus = {
 
 focus = {
         id = GER_sweep_the_civilian_sector
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_purge_of_the_communists
         x = 2
         y = 1.5
@@ -859,7 +859,7 @@ focus = {
 
 focus = {
         id = GER_ensure_military_loyalty
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_purge_of_the_communists
         x = -2
         y = 1.5
@@ -874,7 +874,7 @@ focus = {
 
 focus = {
         id = GER_rehabiliate_the_moderates
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_ensure_military_loyalty
         x = -2
         y = 1.5
@@ -889,7 +889,7 @@ focus = {
 
 focus = {
         id = GER_behead_the_snake
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_ensure_military_loyalty
         x = 2
         y = 1.5
@@ -905,7 +905,7 @@ focus = {
 
 focus = {
         id = GER_the_kaiser_speaks
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_assemble_the_16th_reichstag_session
         x = 0
         y = 1.5
@@ -920,7 +920,7 @@ focus = {
 
 focus = {
         id = GER_court_the_spd
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_the_kaiser_speaks
         x = -2
         y = 1.5
@@ -935,7 +935,7 @@ focus = {
 
 focus = {
         id = GER_form_a_coalition
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_kaiser_speaks
         x = 2
         y = 1.5
@@ -950,7 +950,7 @@ focus = {
 
 focus = {
         id = GER_rally_the_landowners
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_kaiser_speaks
         x = 4
         y = 1.5
@@ -965,7 +965,7 @@ focus = {
 
 focus = {
         id = GER_our_old_friends
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_form_a_coalition
         x = 0
         y = 1.5
@@ -981,7 +981,7 @@ focus = {
 
 focus = {
         id = GER_for_the_people_with_the_people
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_court_the_spd
         x = 0
         y = 1.5
@@ -997,7 +997,7 @@ focus = {
 
 focus = {
         id = GER_form_a_united_front
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_our_old_friends
         x = -2
         y = 1.5
@@ -1013,7 +1013,7 @@ focus = {
 
 focus = {
         id = GER_urge_cooperation
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_kaiser_speaks
         x = -4
         y = 1.5
@@ -1028,7 +1028,7 @@ focus = {
 
 focus = {
         id = GER_deal_with_the_state_unions
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_urge_cooperation
         x = -1
         y = 1.5
@@ -1043,7 +1043,7 @@ focus = {
 
 focus = {
         id = GER_solve_the_impending_crisis
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_assemble_the_16th_reichstag_session
         x = 8
         y = 1.5
@@ -1058,7 +1058,7 @@ focus = {
 
 focus = {
         id = GER_a_meeting_in_nuremberg
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_solve_the_impending_crisis
         x = -2
         y = 1.5
@@ -1073,7 +1073,7 @@ focus = {
 
 focus = {
         id = GER_plant_the_seeds_of_unity
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_solve_the_impending_crisis
         x = 0
         y = 1.5
@@ -1088,7 +1088,7 @@ focus = {
 
 focus = {
         id = GER_join_the_coalition
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_plant_the_seeds_of_unity
         x = 0
         y = 1.5
@@ -1103,7 +1103,7 @@ focus = {
 
 focus = {
         id = GER_a_rally_in_berlin
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_plant_the_seeds_of_unity
         x = 2
         y = 1.5
@@ -1118,7 +1118,7 @@ focus = {
 
 focus = {
         id = GER_pass_the_reichstag_law
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_join_the_coalition
         x = -2
         y = 1.5
@@ -1133,7 +1133,7 @@ focus = {
 
 focus = {
         id = GER_mend_relations_with_the_spd
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_join_the_coalition
         x = 0
         y = 1.5
@@ -1148,7 +1148,7 @@ focus = {
 
 focus = {
         id = GER_sparks_of_unity
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_join_the_coalition
         x = 2
         y = 1.5
@@ -1163,7 +1163,7 @@ focus = {
 
 focus = {
         id = GER_national_unity_achieved
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_mend_relations_with_the_spd
         x = 0
         y = 1.5
@@ -1180,7 +1180,7 @@ focus = {
 
 focus = {
         id = GER_vanishment_of_the_vanishing_chief
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_rehabiliate_the_moderates
         x = 2
         y = 1.5
