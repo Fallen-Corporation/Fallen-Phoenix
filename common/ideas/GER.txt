@@ -142,6 +142,7 @@ ideas = {
         }
 
         GER_czech_partnership = {
+            allowed = { original_tag = GER }
             picture = german_customs_union
             modifier = {
                 faction_trade_opinion_factor = 0.05
@@ -150,6 +151,7 @@ ideas = {
             }
         }
         CZE_german_partnership = {
+            allowed = { original_tag = CZE }
             picture = german_customs_union
             modifier = {
                 industrial_capacity_factory = 0.05
