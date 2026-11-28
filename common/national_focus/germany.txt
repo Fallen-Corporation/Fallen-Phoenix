@@ -176,6 +176,14 @@ focus = {
         prerequisite = { focus = GER_the_austrian_issue }
 
         completion_reward = {
+            set_country_flag = GER_czech_alignment_path
+            add_ideas = GER_czech_partnership
+            if = {
+                limit = { country_exists = CZE }
+                CZE = {
+                    add_ideas = CZE_german_partnership
+                }
+            }
         }
 }
 
