@@ -458,7 +458,6 @@ focus = {
                 create_unit = {
                     division = "name = \"72. Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.25 start_equipment_factor = 0.75"
                     owner = PREV
-                    count = 1
                 }
             }
         }
