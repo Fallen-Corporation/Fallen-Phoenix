@@ -140,5 +140,22 @@ ideas = {
                 recruitable_population_factor = 0.02
             }
         }
+
+        GER_czech_partnership = {
+            picture = german_customs_union
+            modifier = {
+                faction_trade_opinion_factor = 0.05
+                political_power_factor = 0.02
+                research_speed_factor = 0.02
+            }
+        }
+        CZE_german_partnership = {
+            picture = german_customs_union
+            modifier = {
+                industrial_capacity_factory = 0.05
+                production_speed_buildings_factor = 0.05
+                political_power_factor = 0.02
+            }
+        }
 	}
 }
