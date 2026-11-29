@@ -771,6 +771,7 @@ focus = {
 
         completion_reward = {
             set_country_flag = GER_stahlpakt_programme_launched
+            add_ideas = GER_stahlpakt
             add_political_power = 50
         }
 }
