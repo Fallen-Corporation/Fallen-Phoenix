@@ -325,6 +325,13 @@ GER_expand_the_social_security_act_desc:9 ""
  GER_conflict_in_the_reichstag_5: "National Divide"
  GER_conflict_in_the_reichstag_6: "National Unity"
 
+ GER_order_112_failure: "Order 112 Discredited"
+ GER_order_112_failure_desc: "The failure to agree on a coherent operational plan has damaged confidence in the government and exposed deep divisions within the armed forces. Political authority is weakened, while the army's ability to organise and execute operations suffers."
+
+ GER.8.t: "The Failure of Order 112"
+ GER.8.desc: "The 140-day preparation period has expired without either the western or eastern command securing the support required for its plan. The Kaiser and the government are left facing a humiliating deadlock. Political confidence has been shaken, and the divisions within the high command have become impossible to conceal."
+ GER.8.a: "A costly failure for the Reich"
+
  ## EVENTS ##
  germany_death.1.title: "Death of $GER_otto_wels$"
  germany_death.1.desc: "" # TODO: Event loc
