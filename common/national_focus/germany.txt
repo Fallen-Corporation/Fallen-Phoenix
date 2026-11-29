@@ -560,6 +560,7 @@ focus = {
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_fortifications_on_the_dnieper }
+        mutually_exclusive = { focus = GER_forceful_conscription_in_ukraine }
 
         completion_reward = {
         }
@@ -573,6 +574,7 @@ focus = {
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_fortifications_on_the_dnieper }
+        mutually_exclusive = { focus = GER_negotiate_with_vasyl }
 
         completion_reward = {
         }
@@ -581,11 +583,11 @@ focus = {
 focus = {
         id = GER_tear_the_treaty_of_minsk
         icon = GFX_focus_generic_diplomatic_treaty
-        relative_position_id = GER_negotiate_with_vasyl
+        relative_position_id = GER_forceful_conscription_in_ukraine
         x = -1
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_negotiate_with_vasyl focus = GER_forceful_conscription_in_ukraine }
+        prerequisite = { focus = GER_forceful_conscription_in_ukraine }
 
         completion_reward = {
         }
@@ -690,7 +692,13 @@ focus = {
         x = 0
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_bulwark_of_the_east focus = GER_tear_the_treaty_of_minsk focus = GER_the_logistics_war }
+        prerequisite = { focus = GER_bulwark_of_the_east focus = GER_the_logistics_war }
+        available = {
+            OR = {
+                has_completed_focus = GER_negotiate_with_vasyl
+                has_completed_focus = GER_tear_the_treaty_of_minsk
+            }
+        }
 
         completion_reward = {
         }
