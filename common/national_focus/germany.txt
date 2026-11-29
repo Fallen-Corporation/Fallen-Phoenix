@@ -296,7 +296,7 @@ focus = {
 	}
 
         completion_reward = {
-            add_ideas = GER_german_army
+            add_tech_bonus = { bonus = 0.5 uses = 1 category = industry }
             add_political_power = 25
         }
 }
