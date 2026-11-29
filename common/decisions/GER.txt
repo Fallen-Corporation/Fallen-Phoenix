@@ -415,10 +415,12 @@ GER_resolve_the_dispute = {
             tag = GER
         }
         visible = {
-            tag = GER
+            has_completed_focus = GER_a_meeting_in_nuremberg
+            NOT = { has_country_flag = GER_nuremberg_meeting_concluded }
         }
         available = {
-            always = no
+            has_completed_focus = GER_a_meeting_in_nuremberg
+            NOT = { has_country_flag = GER_nuremberg_meeting_concluded }
         }
         icon = GFX_decision_CHL_grant_full_rights_to_the_mapuche
         priority = 10
