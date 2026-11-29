@@ -141,6 +141,16 @@ ideas = {
             }
         }
 
+        GER_order_112_failure = {
+            picture = GER_german_army
+            modifier = {
+                political_power_factor = -0.05
+                army_org_factor = -0.05
+                army_attack_factor = -0.05
+                army_defence_factor = -0.05
+            }
+        }
+
         GER_czech_partnership = {
             allowed = { original_tag = GER }
             picture = german_customs_union
