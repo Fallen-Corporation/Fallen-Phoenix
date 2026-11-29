@@ -1,5 +1,6 @@
 import pathlib
 import os
+import re
 #import sys
 #import codecs
 import tkinter
@@ -18,24 +19,52 @@ create_mult_flag_ind = ''
 
 #ideology set up
 ideologies = ['nc','c','rs','ds', 'dl', 'dc', 'da', 'd', 'f', 'ns']
-ideologies_full = ['national_communism', 'communism', 'radical_socialist', 'socialism', 'liberal_democracy', 'conservative_democracy', 'authoritarian_democracy', 'despotism', 'fascism', 'national_socialism']
-ideologies_sub = ['national_communism_subtype', 'communism_subtype', 'radical_socialist_subtype', 'social_democrat_subtype', 'liberal_subtype', 'social_conservative_subtype', 'authoritarian_democracy_subtype', 'despotism_subtype', 'fascism_subtype', 'national_socialism_subtype']
+ideologies_full = ['national_communism', 'communism', 'radical_socialist', 'socialism', 'liberal_democracy', 'conservative_democracy', 'authoritarian_democracy', 'despotism', 'extreme_nationalism', 'national_socialism']
+ideologies_sub = ['national_communism_subtype', 'communism_subtype', 'radical_socialist_subtype', 'social_democrat_subtype', 'liberal_subtype', 'social_conservative_subtype', 'authoritarian_democracy_subtype', 'despotism_subtype', 'extreme_nationalism_subtype', 'national_socialism_subtype']
 
 #option to create folders, keeps going until you actually answer y or n
 while not (create_folders_ind =='y' or create_folders_ind == 'n'):
     create_folders_ind = input("Create folders (y/n)? ").lower()
 
 #various paths to folders needed
-path_array = ["common/country_tags","common/countries","common/characters","history/countries","history/units","localisation/english","gfx/flags/medium","gfx/flags/small","history/states"]
+path_array = [str(base_path / folder) for folder in [
+    "common/country_tags",
+    "common/countries",
+    "common/characters",
+    "history/countries",
+    "history/units",
+    "localisation/english",
+    "gfx/flags/medium",
+    "gfx/flags/small",
+    "history/states",
+]]
 
 #creates all the folders if they don't exist
 if create_folders_ind == 'y':
     for folder in path_array:
         os.makedirs(folder,exist_ok=True)
 
-#choose a tag, keeps going until you input a three character tag where the first is a letter
-while not len(tag_input)==3 or not tag_input[0:1].isalpha():
-    tag_input = str(input("Choose a tag: ")).upper()
+# Read existing tags from every country-tag file so the generator cannot
+# silently create a duplicate tag in a different include file.
+existing_tags = set()
+if os.path.isdir(path_array[0]):
+    for filename in os.listdir(path_array[0]):
+        if not filename.lower().endswith(".txt"):
+            continue
+        with open(os.path.join(path_array[0], filename), "r", encoding="utf-8-sig") as tag_source:
+            for match in re.finditer(r"^\s*([A-Z0-9]{3})\s*=", tag_source.read(), re.MULTILINE):
+                existing_tags.add(match.group(1))
+
+# Choose an unused three-character tag: first character must be a letter.
+while True:
+    tag_input = input("Choose a tag: ").strip().upper()
+    if not re.fullmatch(r"[A-Z][A-Z0-9]{2}", tag_input):
+        print("Tags must contain three letters/numbers and begin with a letter.")
+        continue
+    if tag_input in existing_tags:
+        print("That country tag already exists. Choose another.")
+        continue
+    break
 
 #choose a country name, keeps going until you actually enter something
 while not len(name_input)>0:
@@ -50,7 +79,6 @@ ideology_num = ideologies.index(ideology_input)
 
 #opens 02_countries.txt (or creates if it no exist), then adds the country on a new line
 tag_file = open(path_array[0]+'/02_countries.txt', "a")
-tag_file.seek(0,0)
 tag_file.write(tag_input+' = "countries/'+name_input+'.txt"\n')
 tag_file.close()
 
@@ -65,14 +93,37 @@ character_file.write('characters={\n}')
 character_file.close()
 
 #creates a basic history/countries file with capital = 1, 3 research slots, no research and of the ideology chosen
-#the indexing ensures the ideology you chose has 70% and the others 10%
-#will be incompatible with more than 4 ideologies
+#The selected ideology receives 70%; the remaining 30% is shared across all nine others.
 history_file = open(path_array[3]+'/'+tag_input+' - '+name_input+'.txt', "w")
-history_file.write('capital = 1\n\noob = "'+tag_input+'_1930"\n\nset_research_slots = 3\n\n#set_technology = {\n#}\n\n#recruit_character = \n\nset_politics = {\n\truling_party = '+ideologies_full[ideology_num]+'\n\tlast_election = "1936.1.1"\n\telection_frequency = 48\n\telections_allowed = yes\n}\n\nset_popularities = {\n\t'+ideologies_full[ideology_num]+' = 70\n\t'+ideologies_full[(ideology_num+1)%4]+' = 10\n\t'+ideologies_full[(ideology_num+2)%4]+' = 10\n\t'+ideologies_full[(ideology_num+3)%4]+' = 10\n}')
+history_file.write(
+    'capital = 1\n\noob = "'+tag_input+'_1930"\n\n'
+    'set_research_slots = 3\n\n'
+    '#set_technology = {\n#}\n\n'
+    '#recruit_character = \n\n'
+    'set_politics = {\n'
+    '\truling_party = '+ideologies_full[ideology_num]+'\n'
+    '\tlast_election = "1930.1.1"\n'
+    '\telection_frequency = 48\n'
+    '\telections_allowed = yes\n'
+    '}\n\n'
+    'set_popularities = {\n'
+)
+
+# Give the selected ruling ideology 70% support. Distribute the remaining
+# 30% across all nine other ideologies (4% for three, 3% for six).
+popularities = {ideology: 3 for ideology in ideologies_full}
+popularities[ideologies_full[ideology_num]] = 70
+other_ideologies = [ideology for ideology in ideologies_full if ideology != ideologies_full[ideology_num]]
+for ideology in other_ideologies[:3]:
+    popularities[ideology] += 1
+
+for ideology, popularity in popularities.items():
+    history_file.write('\t'+ideology+' = '+str(popularity)+'\n')
+history_file.write('}')
 history_file.close()
 
 #creates an essentially empty oob
-oob_file = open(path_array[4]+'/'+tag_input+'_1936.txt', "w")
+oob_file = open(path_array[4]+'/'+tag_input+'_1930.txt', "w")
 oob_file.write('division_template={\n}\nunits = {\n}')
 oob_file.close()
 

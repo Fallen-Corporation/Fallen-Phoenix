@@ -34,15 +34,17 @@ country_event = {
 
     option = {
         name = GER.2.a
-        ai_chance = {
-            base = 200
-        }
+        ai_chance = { base = 200 }
+        add_popularity = { ideology = socialism popularity = 0.05 }
+        add_stability = 0.04
+        add_political_power = 50
 	}
     option = {
         name = GER.2.b
-        ai_chance = {
-            base = 0
-        }
+        ai_chance = { base = 0 }
+        add_popularity = { ideology = authoritarian_democracy popularity = 0.05 }
+        add_war_support = 0.03
+        add_political_power = 50
 	}
 }
 
@@ -60,9 +62,10 @@ country_event = {
 
     option = {
         name = GER.3.a
-        ai_chance = {
-            base = 200
-        }
+        ai_chance = { base = 200 }
+        add_ideas = GER_conflict_in_the_reichstag
+        add_stability = -0.10
+        add_political_power = -50
 	}
 }
 
@@ -81,9 +84,16 @@ country_event = {
 
     option = {
         name = GER.4.a
-        ai_chance = {
-            base = 200
-        }
+        ai_chance = { base = 200 }
+        remove_ideas = GER_conflict_in_the_reichstag
+        remove_ideas = GER_conflict_in_the_reichstag_2
+        remove_ideas = GER_conflict_in_the_reichstag_3
+        remove_ideas = GER_conflict_in_the_reichstag_4
+        remove_ideas = GER_conflict_in_the_reichstag_5
+        remove_ideas = GER_conflict_in_the_reichstag_6
+        add_stability = 0.10
+        add_political_power = 75
+        set_country_flag = GER_nuremberg_meeting_concluded
 	}
 }
 
@@ -144,6 +154,7 @@ country_event = {
         ai_chance = {
             base = 200
         }
+        set_country_flag = GER_order_112_west_selected
         complete_national_focus = GER_war_plan_west
 	}
 }
@@ -164,6 +175,13 @@ country_event = {
         name = GER.8.a
         ai_chance = {
             base = 200
+        }
+        set_country_flag = GER_order_112_failed
+        add_stability = -0.08
+        add_war_support = -0.05
+        add_timed_idea = {
+            idea = GER_order_112_failure
+            days = 180
         }
 	}
 }
@@ -205,6 +223,7 @@ country_event = {
         ai_chance = {
             base = 200
         }
+        set_country_flag = GER_order_112_east_selected
         complete_national_focus = GER_war_plan_east
 	}
 }

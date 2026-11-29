@@ -17,18 +17,20 @@ focus_tree = {
 
 focus = {
         id = GER_weltpolitik
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         x = 0
         y = 0
         cost = 10
 
         completion_reward = {
+            set_country_flag = GER_weltpolitik_confirmed
+            add_political_power = 50
         }
 }
 
 focus = {
         id = GER_passing_the_federal_budget_of_1932
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_weltpolitik
         x = -5
         y = 1.5
@@ -36,12 +38,14 @@ focus = {
         prerequisite = { focus = GER_weltpolitik }
 
         completion_reward = {
+            add_stability = 0.05
+            add_political_power = 50
         }
 }
 
 focus = {
         id = GER_restart_the_prussian_academy_of_sciences
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_passing_the_federal_budget_of_1932
         x = -2
         y = 1.5
@@ -49,12 +53,17 @@ focus = {
         prerequisite = { focus = GER_passing_the_federal_budget_of_1932 }
 
         completion_reward = {
+            add_tech_bonus = {
+                bonus = 0.5
+                uses = 1
+                category = electronics
+            }
         }
 }
 
 focus = {
         id = GER_propose_the_free_road_bill
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_passing_the_federal_budget_of_1932
         x = 2
         y = 1.5
@@ -62,12 +71,28 @@ focus = {
         prerequisite = { focus = GER_passing_the_federal_budget_of_1932 }
 
         completion_reward = {
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
         }
 }
 
 focus = {
         id = GER_rewrite_the_tax_code
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_propose_the_free_road_bill
         x = -2
         y = 1.5
@@ -75,12 +100,14 @@ focus = {
         prerequisite = { focus = GER_restart_the_prussian_academy_of_sciences focus = GER_propose_the_free_road_bill }
 
         completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_the_religious_crisis
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_restart_the_prussian_academy_of_sciences
         x = -2
         y = 1.5
@@ -88,12 +115,13 @@ focus = {
         prerequisite = { focus = GER_restart_the_prussian_academy_of_sciences }
 
         completion_reward = {
+            add_stability = 0.04
         }
 }
 
 focus = {
         id = GER_expand_the_social_security_act
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_propose_the_free_road_bill
         x = 2
         y = 1.5
@@ -101,12 +129,14 @@ focus = {
         prerequisite = { focus = GER_propose_the_free_road_bill }
 
         completion_reward = {
+            add_stability = 0.04
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_introduce_the_gesetzestext
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_rewrite_the_tax_code
         x = 0
         y = 1.5
@@ -116,12 +146,14 @@ focus = {
         prerequisite = { focus = GER_expand_the_social_security_act }
 
         completion_reward = {
+            add_political_power = 50
+            set_country_flag = GER_gesetzestext_introduced
         }
 }
 
 focus = {
         id = GER_the_austrian_issue
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_weltpolitik
         x = 5
         y = 1.5
@@ -129,25 +161,38 @@ focus = {
         prerequisite = { focus = GER_weltpolitik }
 
         completion_reward = {
+            set_country_flag = GER_austrian_issue_opened
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_negotiate_with_the_twin_governments
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_austrian_issue
         x = -1.5
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_the_austrian_issue }
 
+        available = {
+            country_exists = AUS
+        }
+
         completion_reward = {
+            # The Austrian government accepts the union through a negotiated treaty.
+            set_country_flag = GER_austrian_union
+            annex_country = {
+                target = AUS
+                transfer_troops = yes
+            }
+            GER_add_austrian_reichstag_seats = yes
         }
 }
 
 focus = {
         id = GER_pressure_czechia
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_austrian_issue
         x = 1.5
         y = 1.5
@@ -155,12 +200,20 @@ focus = {
         prerequisite = { focus = GER_the_austrian_issue }
 
         completion_reward = {
+            set_country_flag = GER_czech_alignment_path
+            add_ideas = GER_czech_partnership
+            if = {
+                limit = { country_exists = CZE }
+                CZE = {
+                    add_ideas = CZE_german_partnership
+                }
+            }
         }
 }
 
 focus = {
         id = GER_on_a_fine_monday_morning
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_pressure_czechia
         x = -1.5
         y = 1.5
@@ -169,27 +222,30 @@ focus = {
         prerequisite = { focus = GER_negotiate_with_the_twin_governments }
 
         completion_reward = {
+            add_stability = 0.02
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_the_coming_storm
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_on_a_fine_monday_morning
         x = 0
         y = 3
         cost = 10
         prerequisite = { focus = GER_on_a_fine_monday_morning }
         prerequisite = { focus = GER_introduce_the_gesetzestext }
-        prerequisite = { focus = GER_finalize_the_treaty_of_yaounde }
 
         completion_reward = {
+            add_war_support = 0.03
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_order_112
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_coming_storm
         x = 22
         y = 2
@@ -205,7 +261,7 @@ focus = {
 
 focus = {
         id = GER_war_plan_west
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_order_112
         x = -2
         y = 1.5
@@ -215,18 +271,20 @@ focus = {
 
         available = {
                 OR = {
-			NOT = { has_completed_focus = GER_war_plan_east }
-			has_completed_focus = GER_completion_of_war_plan_east
-		}
+                    has_country_flag = GER_order_112_west_selected
+                    has_completed_focus = GER_completion_of_war_plan_east
+                }
         }
 
         completion_reward = {
+            set_country_flag = GER_war_plan_west_preparations
+            add_army_experience = 10
         }
 }
 
 focus = {
         id = GER_finalization_of_the_monopolies
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_war_plan_west
         x = 0
         y = 1.5
@@ -238,12 +296,14 @@ focus = {
 	}
 
         completion_reward = {
+            add_tech_bonus = { bonus = 0.5 uses = 1 category = industry }
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_startup_the_ig_farben_buna_rubber_plants
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_finalization_of_the_monopolies
         x = -2
         y = 1.5
@@ -255,12 +315,19 @@ focus = {
 	}
 
         completion_reward = {
+            60 = {
+                add_building_construction = {
+                    type = synthetic_refinery
+                    level = 1
+                    instant_build = yes
+                }
+            }
         }
 }
 
 focus = {
         id = GER_breakup_of_the_auto_union
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_finalization_of_the_monopolies
         x = 0
         y = 1.5
@@ -272,12 +339,16 @@ focus = {
 	}
 
         completion_reward = {
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+            }
         }
 }
 
 focus = {
         id = GER_the_resource_war
-        icon = GFX_
+        icon = GFX_goal_generic_construct_civ_factory
         relative_position_id = GER_breakup_of_the_auto_union
         x = -1
         y = 1.5
@@ -289,12 +360,13 @@ focus = {
 	}
 
         completion_reward = {
+            add_tech_bonus = { bonus = 0.5 uses = 1 category = industry }
         }
 }
 
 focus = {
         id = GER_completion_of_war_plan_west
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_the_german_maginot
         x = 0
         y = 1.5
@@ -302,12 +374,14 @@ focus = {
         prerequisite = { focus = GER_the_german_maginot focus = GER_the_call_for_the_people focus = GER_the_resource_war }
 
         completion_reward = {
+            add_war_support = 0.05
+            add_manpower = 25000
         }
 }
 
 focus = {
         id = GER_introduce_the_hindenburg_line
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_west
         x = -4
         y = 1.5
@@ -320,12 +394,26 @@ focus = {
 
 
         completion_reward = {
+            42 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            51 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                }
+            }
         }
 }
 
 focus = {
         id = GER_integration_of_alsace_lorraine
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_introduce_the_hindenburg_line
         x = 0
         y = 1.5
@@ -338,12 +426,18 @@ focus = {
 	}
 
         completion_reward = {
+            1076 = {
+                add_claim_by = GER
+            }
+            1077 = {
+                add_claim_by = GER
+            }
         }
 }
 
 focus = {
         id = GER_the_german_maginot
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_integration_of_alsace_lorraine
         x = 0
         y = 1.5
@@ -356,12 +450,26 @@ focus = {
 
 
         completion_reward = {
+            28 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                }
+            }
+            50 = {
+                add_building_construction = {
+                    type = bunker
+                    level = 2
+                    instant_build = yes
+                }
+            }
         }
 }
 
 focus = {
         id = GER_mandatory_conscription
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_west
         x = -8
         y = 1.5
@@ -373,12 +481,13 @@ focus = {
 	}
 
         completion_reward = {
+            increase_conscription_law = yes
         }
 }
 
 focus = {
         id = GER_formation_of_the_72nd_division
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_mandatory_conscription
         x = 0
         y = 1.5
@@ -390,12 +499,18 @@ focus = {
 	}
 
         completion_reward = {
+            capital_scope = {
+                create_unit = {
+                    division = "name = \"72. Infanterie-Division\" division_template = \"Infanterie-Division\" start_experience_factor = 0.25 start_equipment_factor = 0.75"
+                    owner = PREV
+                }
+            }
         }
 }
 
 focus = {
         id = GER_introduction_of_the_civil_milita
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_mandatory_conscription
         x = 2
         y = 1.5
@@ -407,12 +522,13 @@ focus = {
 	}
 
         completion_reward = {
+            add_ideas = GER_civil_militia
         }
 }
 
 focus = {
         id = GER_the_call_for_the_people
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_formation_of_the_72nd_division
         x = 1
         y = 1.5
@@ -424,12 +540,14 @@ focus = {
 	}
 
         completion_reward = {
+            add_manpower = 50000
+            add_war_support = 0.05
         }
 }
 
 focus = {
         id = GER_war_plan_east
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_order_112
         x = 2
         y = 1.5
@@ -438,18 +556,20 @@ focus = {
 
         available = {
                 OR = {
-			NOT = { has_completed_focus = GER_war_plan_west }
-			has_completed_focus = GER_completion_of_war_plan_west
-		}
+                    has_country_flag = GER_order_112_east_selected
+                    has_completed_focus = GER_completion_of_war_plan_west
+                }
         }
 
         completion_reward = {
+            set_country_flag = GER_war_plan_east_preparations
+            add_army_experience = 10
         }
 }
 
 focus = {
         id = GER_fortifications_on_the_dnieper
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_east
         x = 0
         y = 1.5
@@ -457,51 +577,62 @@ focus = {
         prerequisite = { focus = GER_war_plan_east }
 
         completion_reward = {
+            add_army_experience = 5
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_negotiate_with_vasyl
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_fortifications_on_the_dnieper
         x = 2
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_fortifications_on_the_dnieper }
+        mutually_exclusive = { focus = GER_forceful_conscription_in_ukraine }
 
         completion_reward = {
+            set_country_flag = GER_vasyl_negotiations_opened
+            add_stability = 0.03
         }
 }
 
 focus = {
         id = GER_forceful_conscription_in_ukraine
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_fortifications_on_the_dnieper
         x = 0
         y = 1.5
         cost = 10
         prerequisite = { focus = GER_fortifications_on_the_dnieper }
+        mutually_exclusive = { focus = GER_negotiate_with_vasyl }
 
         completion_reward = {
+            set_country_flag = GER_ukrainian_conscription_enforced
+            add_manpower = 25000
         }
 }
 
 focus = {
         id = GER_tear_the_treaty_of_minsk
-        icon = GFX_
-        relative_position_id = GER_negotiate_with_vasyl
+        icon = GFX_focus_generic_diplomatic_treaty
+        relative_position_id = GER_forceful_conscription_in_ukraine
         x = -1
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_negotiate_with_vasyl focus = GER_forceful_conscription_in_ukraine }
+        prerequisite = { focus = GER_forceful_conscription_in_ukraine }
 
         completion_reward = {
+            set_country_flag = GER_treaty_of_minsk_repudiated
+            add_war_support = 0.03
+            add_stability = -0.03
         }
 }
 
 focus = {
         id = GER_raise_the_vilnius_militia
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_war_plan_east
         x = 4
         y = 1.5
@@ -509,12 +640,14 @@ focus = {
         prerequisite = { focus = GER_war_plan_east }
 
         completion_reward = {
+            add_manpower = 10000
+            add_army_experience = 5
         }
 }
 
 focus = {
         id = GER_project_ostwall
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_raise_the_vilnius_militia
         x = 0
         y = 1.5
@@ -523,12 +656,14 @@ focus = {
         prerequisite = { focus = GER_fortifications_on_the_dnieper focus = GER_deal_with_the_railway_companies }
 
         completion_reward = {
+            add_army_experience = 10
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_bulwark_of_the_east
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_project_ostwall
         x = 0
         y = 1.5
@@ -536,12 +671,14 @@ focus = {
         prerequisite = { focus = GER_project_ostwall }
 
         completion_reward = {
+            add_war_support = 0.04
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_deal_with_the_railway_companies
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_war_plan_east
         x = 8
         y = 1.5
@@ -549,12 +686,16 @@ focus = {
         prerequisite = { focus = GER_war_plan_east }
 
         completion_reward = {
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+            }
         }
 }
 
 focus = {
         id = GER_cooperation_with_the_deutsche_reichsbahn
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_deal_with_the_railway_companies
         x = 0
         y = 1.5
@@ -562,12 +703,14 @@ focus = {
         prerequisite = { focus = GER_deal_with_the_railway_companies }
 
         completion_reward = {
+            add_political_power = 25
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_supply_nodes_in_warsaw
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_deal_with_the_railway_companies
         x = -2
         y = 1.5
@@ -575,12 +718,14 @@ focus = {
         prerequisite = { focus = GER_deal_with_the_railway_companies }
 
         completion_reward = {
+            add_command_power = 10
+            add_army_experience = 5
         }
 }
 
 focus = {
         id = GER_the_logistics_war
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_supply_nodes_in_warsaw
         x = 1
         y = 1.5
@@ -588,26 +733,36 @@ focus = {
         prerequisite = { focus = GER_supply_nodes_in_warsaw focus = GER_cooperation_with_the_deutsche_reichsbahn }
 
         completion_reward = {
+            add_army_experience = 10
+            add_command_power = 10
         }
 }
 
 focus = {
         id = GER_completion_of_war_plan_east
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_bulwark_of_the_east
         x = 0
         y = 1.5
         cost = 10
-        prerequisite = { focus = GER_bulwark_of_the_east focus = GER_tear_the_treaty_of_minsk focus = GER_the_logistics_war }
+        prerequisite = { focus = GER_bulwark_of_the_east focus = GER_the_logistics_war }
+        available = {
+            OR = {
+                has_completed_focus = GER_negotiate_with_vasyl
+                has_completed_focus = GER_tear_the_treaty_of_minsk
+            }
+        }
 
         completion_reward = {
+            add_manpower = 25000
+            add_war_support = 0.05
         }
 }
 
 
 focus = {
         id = GER_the_stahlpakt
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_coming_storm
         x = -22
         y = 2
@@ -615,12 +770,15 @@ focus = {
         prerequisite = { focus = GER_the_coming_storm }
 
         completion_reward = {
+            set_country_flag = GER_stahlpakt_programme_launched
+            add_ideas = GER_stahlpakt
+            add_political_power = 50
         }
 }
 
 focus = {
         id = GER_looking_inwards
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_stahlpakt
         x = -2
         y = 1.5
@@ -628,12 +786,14 @@ focus = {
         prerequisite = { focus = GER_the_stahlpakt }
 
         completion_reward = {
+            add_stability = 0.04
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_expansion_of_the_civil_rights_act
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_looking_inwards
         x = -2
         y = 1.5
@@ -641,12 +801,13 @@ focus = {
         prerequisite = { focus = GER_looking_inwards }
 
         completion_reward = {
+            add_stability = 0.04
         }
 }
 
 focus = {
         id = GER_the_matter_of_brotfrieden
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_looking_inwards
         x = 0
         y = 1.5
@@ -654,12 +815,14 @@ focus = {
         prerequisite = { focus = GER_looking_inwards }
 
         completion_reward = {
+            add_stability = 0.03
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_equality_above_all
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_matter_of_brotfrieden
         x = -1
         y = 1.5
@@ -668,12 +831,13 @@ focus = {
         prerequisite = { focus = GER_expansion_of_the_civil_rights_act }
 
         completion_reward = {
+            add_stability = 0.05
         }
 }
 
 focus = {
         id = GER_the_amsterdam_berlin_railway
-        icon = GFX_
+        icon = GFX_goal_generic_construct_infrastructure
         relative_position_id = GER_equality_above_all
         x = 2
         y = 1.5
@@ -681,12 +845,16 @@ focus = {
         prerequisite = { focus = GER_equality_above_all }
 
         completion_reward = {
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+            }
         }
 }
 
 focus = {
         id = GER_the_call_for_action
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_equality_above_all
         x = -2
         y = 1.5
@@ -694,13 +862,15 @@ focus = {
         prerequisite = { focus = GER_equality_above_all }
 
         completion_reward = {
+            add_war_support = 0.03
+            add_political_power = 25
         }
 }
 
 
 focus = {
         id = GER_looking_outwards
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_stahlpakt
         x = 2
         y = 1.5
@@ -708,12 +878,14 @@ focus = {
         prerequisite = { focus = GER_the_stahlpakt }
 
         completion_reward = {
+            set_country_flag = GER_foreign_policy_programme_opened
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_intervention_in_america
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_looking_outwards
         x = 0
         y = 1.5
@@ -721,12 +893,14 @@ focus = {
         prerequisite = { focus = GER_looking_outwards }
 
         completion_reward = {
+            set_country_flag = GER_american_intervention_authorised
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_recontinuation_of_the_naval_arms_race
-        icon = GFX_
+        icon = GFX_goal_generic_build_navy
         relative_position_id = GER_looking_outwards
         x = 2
         y = 1.5
@@ -734,12 +908,17 @@ focus = {
         prerequisite = { focus = GER_looking_outwards }
 
         completion_reward = {
+            add_navy_experience = 10
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER is_coastal = yes }
+                add_building_construction = { type = dockyard level = 1 instant_build = yes }
+            }
         }
 }
 
 focus = {
         id = GER_intervention_in_spain
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_looking_outwards
         x = 4
         y = 1.5
@@ -747,12 +926,14 @@ focus = {
         prerequisite = { focus = GER_looking_outwards }
 
         completion_reward = {
+            set_country_flag = GER_spanish_intervention_authorised
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_the_spanish_cause
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_intervention_in_spain
         x = -1
         y = 1.5
@@ -761,12 +942,14 @@ focus = {
         prerequisite = { focus = GER_intervention_in_america focus = GER_recontinuation_of_the_naval_arms_race }
 
         completion_reward = {
+            set_country_flag = GER_spanish_policy_committed
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_the_american_cause
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_intervention_in_america
         x = 1
         y = 1.5
@@ -775,13 +958,15 @@ focus = {
         prerequisite = { focus = GER_intervention_in_spain focus = GER_recontinuation_of_the_naval_arms_race }
 
         completion_reward = {
+            set_country_flag = GER_american_policy_committed
+            add_war_support = 0.02
         }
 }
 
 
 focus = {
         id = GER_the_stahlpakt_protected
-        icon = GFX_
+        icon = GFX_focus_generic_diplomatic_treaty
         relative_position_id = GER_the_american_cause
         x = 1
         y = 1.5
@@ -790,12 +975,14 @@ focus = {
         prerequisite = { focus = GER_the_spanish_cause }
 
         completion_reward = {
+            set_country_flag = GER_stahlpakt_security_guaranteed
+            add_war_support = 0.03
         }
 }
 
 focus = {
         id = GER_unity_amongst_death
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_amsterdam_berlin_railway
         x = 2
         y = 1.5
@@ -804,6 +991,8 @@ focus = {
         prerequisite = { focus = GER_the_amsterdam_berlin_railway focus = GER_the_call_for_action }
 
         completion_reward = {
+            set_country_flag = GER_stahlpakt_unity_affirmed
+            add_stability = 0.03
         }
 }
 
@@ -811,7 +1000,7 @@ focus = {
 
 focus = {
         id = GER_assemble_the_16th_reichstag_session
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_coming_storm
         x = 0
         y = 2
@@ -825,7 +1014,7 @@ focus = {
 
 focus = {
         id = GER_purge_of_the_communists
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_assemble_the_16th_reichstag_session
         x = -8
         y = 1.5
@@ -844,7 +1033,7 @@ focus = {
 
 focus = {
         id = GER_sweep_the_civilian_sector
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_purge_of_the_communists
         x = 2
         y = 1.5
@@ -852,14 +1041,15 @@ focus = {
         prerequisite = { focus = GER_purge_of_the_communists }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            set_country_flag = GER_civilian_sector_swept
+            add_popularity = { ideology = communism popularity = -0.03 }
+            add_stability = 0.04
         }
 }
 
 focus = {
         id = GER_ensure_military_loyalty
-        icon = GFX_
+        icon = GFX_goal_generic_army_doctrines
         relative_position_id = GER_purge_of_the_communists
         x = -2
         y = 1.5
@@ -867,14 +1057,14 @@ focus = {
         prerequisite = { focus = GER_purge_of_the_communists }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_army_experience = 10
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_rehabiliate_the_moderates
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_ensure_military_loyalty
         x = -2
         y = 1.5
@@ -882,14 +1072,14 @@ focus = {
         prerequisite = { focus = GER_ensure_military_loyalty }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_behead_the_snake
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_ensure_military_loyalty
         x = 2
         y = 1.5
@@ -898,14 +1088,15 @@ focus = {
         prerequisite = { focus = GER_sweep_the_civilian_sector }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = communism popularity = -0.05 }
+            add_popularity = { ideology = radical_socialist popularity = -0.03 }
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_the_kaiser_speaks
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_assemble_the_16th_reichstag_session
         x = 0
         y = 1.5
@@ -913,14 +1104,14 @@ focus = {
         prerequisite = { focus = GER_assemble_the_16th_reichstag_session }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.03
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_court_the_spd
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_the_kaiser_speaks
         x = -2
         y = 1.5
@@ -928,14 +1119,14 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = socialism popularity = 0.03 }
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_form_a_coalition
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_kaiser_speaks
         x = 2
         y = 1.5
@@ -943,14 +1134,14 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_rally_the_landowners
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_kaiser_speaks
         x = 4
         y = 1.5
@@ -958,14 +1149,14 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = authoritarian_democracy popularity = 0.03 }
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_our_old_friends
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_form_a_coalition
         x = 0
         y = 1.5
@@ -974,14 +1165,14 @@ focus = {
         prerequisite = { focus = GER_rally_the_landowners }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_political_power = 40
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_for_the_people_with_the_people
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_court_the_spd
         x = 0
         y = 1.5
@@ -990,14 +1181,14 @@ focus = {
         prerequisite = { focus = GER_urge_cooperation }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_form_a_united_front
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_our_old_friends
         x = -2
         y = 1.5
@@ -1006,14 +1197,14 @@ focus = {
         prerequisite = { focus = GER_for_the_people_with_the_people }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_urge_cooperation
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_the_kaiser_speaks
         x = -4
         y = 1.5
@@ -1021,14 +1212,14 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.03
+            add_political_power = 30
         }
 }
 
 focus = {
         id = GER_deal_with_the_state_unions
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_urge_cooperation
         x = -1
         y = 1.5
@@ -1036,14 +1227,14 @@ focus = {
         prerequisite = { focus = GER_urge_cooperation focus = GER_sweep_the_civilian_sector }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = socialism popularity = 0.02 }
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_solve_the_impending_crisis
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_assemble_the_16th_reichstag_session
         x = 8
         y = 1.5
@@ -1051,14 +1242,14 @@ focus = {
         prerequisite = { focus = GER_assemble_the_16th_reichstag_session }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_political_power = 50
         }
 }
 
 focus = {
         id = GER_a_meeting_in_nuremberg
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_solve_the_impending_crisis
         x = -2
         y = 1.5
@@ -1066,14 +1257,15 @@ focus = {
         prerequisite = { focus = GER_solve_the_impending_crisis }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            set_country_flag = GER_nuremberg_meeting_prepared
+            add_stability = 0.03
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_plant_the_seeds_of_unity
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_solve_the_impending_crisis
         x = 0
         y = 1.5
@@ -1081,14 +1273,14 @@ focus = {
         prerequisite = { focus = GER_solve_the_impending_crisis }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_political_power = 20
         }
 }
 
 focus = {
         id = GER_join_the_coalition
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_plant_the_seeds_of_unity
         x = 0
         y = 1.5
@@ -1096,14 +1288,14 @@ focus = {
         prerequisite = { focus = GER_plant_the_seeds_of_unity }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_war_support = 0.02
         }
 }
 
 focus = {
         id = GER_a_rally_in_berlin
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_plant_the_seeds_of_unity
         x = 2
         y = 1.5
@@ -1111,14 +1303,14 @@ focus = {
         prerequisite = { focus = GER_plant_the_seeds_of_unity }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_war_support = 0.03
+            add_stability = 0.02
         }
 }
 
 focus = {
         id = GER_pass_the_reichstag_law
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_join_the_coalition
         x = -2
         y = 1.5
@@ -1126,14 +1318,14 @@ focus = {
         prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_political_power = 30
         }
 }
 
 focus = {
         id = GER_mend_relations_with_the_spd
-        icon = GFX_
+        icon = GFX_goal_generic_support_communism
         relative_position_id = GER_join_the_coalition
         x = 0
         y = 1.5
@@ -1141,14 +1333,14 @@ focus = {
         prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = socialism popularity = 0.02 }
+            add_stability = 0.03
         }
 }
 
 focus = {
         id = GER_sparks_of_unity
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_join_the_coalition
         x = 2
         y = 1.5
@@ -1156,14 +1348,14 @@ focus = {
         prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.06
+            add_political_power = 25
         }
 }
 
 focus = {
         id = GER_national_unity_achieved
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_mend_relations_with_the_spd
         x = 0
         y = 1.5
@@ -1173,14 +1365,14 @@ focus = {
         prerequisite = { focus = GER_pass_the_reichstag_law }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.08
+            add_war_support = 0.03
         }
 }
 
 focus = {
         id = GER_vanishment_of_the_vanishing_chief
-        icon = GFX_
+        icon = GFX_goal_generic_national_unity
         relative_position_id = GER_rehabiliate_the_moderates
         x = 2
         y = 1.5
@@ -1194,8 +1386,8 @@ focus = {
         }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = communism popularity = -0.03 }
+            add_political_power = 30
         }
 }
 
