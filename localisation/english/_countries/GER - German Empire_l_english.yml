@@ -488,3 +488,6 @@ GER_integrate_sedan: "Integrate Sedan"
 GER_integrate_sedan_desc: "With compliance above 80% and resistance below 20%, the administration of Sedan is sufficiently established for the state to be incorporated into the Reich."
 GER_civil_militia:0 "Civil Militia"
 GER_civil_militia_desc:0 "The Reich has organised a civilian reserve for local defence. Though no substitute for the regular army, these formations can support the defence of the homeland."
+
+# German national focus descriptions restored during the German focus-tree completion pass.
+GER_form_a_united_front_desc:0 "The negotiations have created an opportunity to bring the principal supporters of a parliamentary settlement together. A united front would give the government a broader basis from which to address the crisis."
