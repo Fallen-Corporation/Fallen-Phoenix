@@ -23,6 +23,8 @@ focus = {
         cost = 10
 
         completion_reward = {
+            set_country_flag = GER_weltpolitik_confirmed
+            add_political_power = 50
         }
 }
 
@@ -36,6 +38,8 @@ focus = {
         prerequisite = { focus = GER_weltpolitik }
 
         completion_reward = {
+            add_stability = 0.05
+            add_political_power = 50
         }
 }
 
@@ -96,6 +100,8 @@ focus = {
         prerequisite = { focus = GER_restart_the_prussian_academy_of_sciences focus = GER_propose_the_free_road_bill }
 
         completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
         }
 }
 
@@ -109,6 +115,7 @@ focus = {
         prerequisite = { focus = GER_restart_the_prussian_academy_of_sciences }
 
         completion_reward = {
+            add_stability = 0.04
         }
 }
 
@@ -122,6 +129,8 @@ focus = {
         prerequisite = { focus = GER_propose_the_free_road_bill }
 
         completion_reward = {
+            add_stability = 0.04
+            add_political_power = 25
         }
 }
 
@@ -137,6 +146,8 @@ focus = {
         prerequisite = { focus = GER_expand_the_social_security_act }
 
         completion_reward = {
+            add_political_power = 50
+            set_country_flag = GER_gesetzestext_introduced
         }
 }
 
@@ -150,6 +161,8 @@ focus = {
         prerequisite = { focus = GER_weltpolitik }
 
         completion_reward = {
+            set_country_flag = GER_austrian_issue_opened
+            add_political_power = 25
         }
 }
 
@@ -209,6 +222,8 @@ focus = {
         prerequisite = { focus = GER_negotiate_with_the_twin_governments }
 
         completion_reward = {
+            add_stability = 0.02
+            add_war_support = 0.02
         }
 }
 
@@ -223,6 +238,8 @@ focus = {
         prerequisite = { focus = GER_introduce_the_gesetzestext }
 
         completion_reward = {
+            add_war_support = 0.03
+            add_political_power = 25
         }
 }
 
@@ -260,6 +277,8 @@ focus = {
         }
 
         completion_reward = {
+            set_country_flag = GER_war_plan_west_preparations
+            add_army_experience = 10
         }
 }
 
@@ -277,6 +296,8 @@ focus = {
 	}
 
         completion_reward = {
+            add_ideas = GER_german_army
+            add_political_power = 25
         }
 }
 
@@ -318,6 +339,10 @@ focus = {
 	}
 
         completion_reward = {
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+            }
         }
 }
 
@@ -335,6 +360,7 @@ focus = {
 	}
 
         completion_reward = {
+            add_tech_bonus = { bonus = 0.5 uses = 1 category = industry }
         }
 }
 
@@ -536,6 +562,8 @@ focus = {
         }
 
         completion_reward = {
+            set_country_flag = GER_war_plan_east_preparations
+            add_army_experience = 10
         }
 }
 
@@ -549,6 +577,8 @@ focus = {
         prerequisite = { focus = GER_war_plan_east }
 
         completion_reward = {
+            add_army_experience = 5
+            add_war_support = 0.02
         }
 }
 
@@ -563,6 +593,8 @@ focus = {
         mutually_exclusive = { focus = GER_forceful_conscription_in_ukraine }
 
         completion_reward = {
+            set_country_flag = GER_vasyl_negotiations_opened
+            add_stability = 0.03
         }
 }
 
@@ -577,6 +609,8 @@ focus = {
         mutually_exclusive = { focus = GER_negotiate_with_vasyl }
 
         completion_reward = {
+            set_country_flag = GER_ukrainian_conscription_enforced
+            add_manpower = 25000
         }
 }
 
@@ -590,6 +624,9 @@ focus = {
         prerequisite = { focus = GER_forceful_conscription_in_ukraine }
 
         completion_reward = {
+            set_country_flag = GER_treaty_of_minsk_repudiated
+            add_war_support = 0.03
+            add_stability = -0.03
         }
 }
 
@@ -603,6 +640,8 @@ focus = {
         prerequisite = { focus = GER_war_plan_east }
 
         completion_reward = {
+            add_manpower = 10000
+            add_army_experience = 5
         }
 }
 
@@ -617,6 +656,8 @@ focus = {
         prerequisite = { focus = GER_fortifications_on_the_dnieper focus = GER_deal_with_the_railway_companies }
 
         completion_reward = {
+            add_army_experience = 10
+            add_war_support = 0.02
         }
 }
 
@@ -630,6 +671,8 @@ focus = {
         prerequisite = { focus = GER_project_ostwall }
 
         completion_reward = {
+            add_war_support = 0.04
+            add_stability = 0.02
         }
 }
 
@@ -643,6 +686,10 @@ focus = {
         prerequisite = { focus = GER_war_plan_east }
 
         completion_reward = {
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+            }
         }
 }
 
@@ -656,6 +703,8 @@ focus = {
         prerequisite = { focus = GER_deal_with_the_railway_companies }
 
         completion_reward = {
+            add_political_power = 25
+            add_stability = 0.02
         }
 }
 
@@ -669,6 +718,8 @@ focus = {
         prerequisite = { focus = GER_deal_with_the_railway_companies }
 
         completion_reward = {
+            add_command_power = 10
+            add_army_experience = 5
         }
 }
 
@@ -682,6 +733,8 @@ focus = {
         prerequisite = { focus = GER_supply_nodes_in_warsaw focus = GER_cooperation_with_the_deutsche_reichsbahn }
 
         completion_reward = {
+            add_army_experience = 10
+            add_command_power = 10
         }
 }
 
@@ -701,6 +754,8 @@ focus = {
         }
 
         completion_reward = {
+            add_manpower = 25000
+            add_war_support = 0.05
         }
 }
 
@@ -715,6 +770,8 @@ focus = {
         prerequisite = { focus = GER_the_coming_storm }
 
         completion_reward = {
+            set_country_flag = GER_stahlpakt_programme_launched
+            add_political_power = 50
         }
 }
 
@@ -728,6 +785,8 @@ focus = {
         prerequisite = { focus = GER_the_stahlpakt }
 
         completion_reward = {
+            add_stability = 0.04
+            add_political_power = 25
         }
 }
 
@@ -741,6 +800,7 @@ focus = {
         prerequisite = { focus = GER_looking_inwards }
 
         completion_reward = {
+            add_stability = 0.04
         }
 }
 
@@ -754,6 +814,8 @@ focus = {
         prerequisite = { focus = GER_looking_inwards }
 
         completion_reward = {
+            add_stability = 0.03
+            add_political_power = 25
         }
 }
 
@@ -768,6 +830,7 @@ focus = {
         prerequisite = { focus = GER_expansion_of_the_civil_rights_act }
 
         completion_reward = {
+            add_stability = 0.05
         }
 }
 
@@ -781,6 +844,10 @@ focus = {
         prerequisite = { focus = GER_equality_above_all }
 
         completion_reward = {
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER }
+                add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+            }
         }
 }
 
@@ -794,6 +861,8 @@ focus = {
         prerequisite = { focus = GER_equality_above_all }
 
         completion_reward = {
+            add_war_support = 0.03
+            add_political_power = 25
         }
 }
 
@@ -808,6 +877,8 @@ focus = {
         prerequisite = { focus = GER_the_stahlpakt }
 
         completion_reward = {
+            set_country_flag = GER_foreign_policy_programme_opened
+            add_political_power = 25
         }
 }
 
@@ -821,6 +892,8 @@ focus = {
         prerequisite = { focus = GER_looking_outwards }
 
         completion_reward = {
+            set_country_flag = GER_american_intervention_authorised
+            add_political_power = 25
         }
 }
 
@@ -834,6 +907,11 @@ focus = {
         prerequisite = { focus = GER_looking_outwards }
 
         completion_reward = {
+            add_navy_experience = 10
+            random_owned_controlled_state = {
+                limit = { is_core_of = GER is_coastal = yes }
+                add_building_construction = { type = dockyard level = 1 instant_build = yes }
+            }
         }
 }
 
@@ -847,6 +925,8 @@ focus = {
         prerequisite = { focus = GER_looking_outwards }
 
         completion_reward = {
+            set_country_flag = GER_spanish_intervention_authorised
+            add_political_power = 25
         }
 }
 
@@ -861,6 +941,8 @@ focus = {
         prerequisite = { focus = GER_intervention_in_america focus = GER_recontinuation_of_the_naval_arms_race }
 
         completion_reward = {
+            set_country_flag = GER_spanish_policy_committed
+            add_war_support = 0.02
         }
 }
 
@@ -875,6 +957,8 @@ focus = {
         prerequisite = { focus = GER_intervention_in_spain focus = GER_recontinuation_of_the_naval_arms_race }
 
         completion_reward = {
+            set_country_flag = GER_american_policy_committed
+            add_war_support = 0.02
         }
 }
 
@@ -890,6 +974,8 @@ focus = {
         prerequisite = { focus = GER_the_spanish_cause }
 
         completion_reward = {
+            set_country_flag = GER_stahlpakt_security_guaranteed
+            add_war_support = 0.03
         }
 }
 
@@ -904,6 +990,8 @@ focus = {
         prerequisite = { focus = GER_the_amsterdam_berlin_railway focus = GER_the_call_for_action }
 
         completion_reward = {
+            set_country_flag = GER_stahlpakt_unity_affirmed
+            add_stability = 0.03
         }
 }
 
