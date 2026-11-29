@@ -952,8 +952,9 @@ focus = {
         prerequisite = { focus = GER_purge_of_the_communists }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            set_country_flag = GER_civilian_sector_swept
+            add_popularity = { ideology = communism popularity = -0.03 }
+            add_stability = 0.04
         }
 }
 
@@ -967,8 +968,8 @@ focus = {
         prerequisite = { focus = GER_purge_of_the_communists }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_army_experience = 10
+            add_war_support = 0.02
         }
 }
 
@@ -982,8 +983,8 @@ focus = {
         prerequisite = { focus = GER_ensure_military_loyalty }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_political_power = 25
         }
 }
 
@@ -998,8 +999,9 @@ focus = {
         prerequisite = { focus = GER_sweep_the_civilian_sector }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = communism popularity = -0.05 }
+            add_popularity = { ideology = radical_socialist popularity = -0.03 }
+            add_political_power = 25
         }
 }
 
@@ -1013,8 +1015,8 @@ focus = {
         prerequisite = { focus = GER_assemble_the_16th_reichstag_session }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.03
+            add_war_support = 0.02
         }
 }
 
@@ -1028,8 +1030,8 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = socialism popularity = 0.03 }
+            add_stability = 0.02
         }
 }
 
@@ -1043,8 +1045,8 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_political_power = 25
         }
 }
 
@@ -1058,8 +1060,8 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = authoritarian_democracy popularity = 0.03 }
+            add_stability = 0.02
         }
 }
 
@@ -1074,8 +1076,8 @@ focus = {
         prerequisite = { focus = GER_rally_the_landowners }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_political_power = 40
+            add_stability = 0.02
         }
 }
 
@@ -1090,8 +1092,8 @@ focus = {
         prerequisite = { focus = GER_urge_cooperation }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_war_support = 0.02
         }
 }
 
@@ -1106,8 +1108,8 @@ focus = {
         prerequisite = { focus = GER_for_the_people_with_the_people }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_political_power = 25
         }
 }
 
@@ -1121,8 +1123,8 @@ focus = {
         prerequisite = { focus = GER_the_kaiser_speaks }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.03
+            add_political_power = 30
         }
 }
 
@@ -1136,8 +1138,8 @@ focus = {
         prerequisite = { focus = GER_urge_cooperation focus = GER_sweep_the_civilian_sector }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = socialism popularity = 0.02 }
+            add_stability = 0.02
         }
 }
 
@@ -1151,8 +1153,8 @@ focus = {
         prerequisite = { focus = GER_assemble_the_16th_reichstag_session }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_political_power = 50
         }
 }
 
@@ -1166,8 +1168,9 @@ focus = {
         prerequisite = { focus = GER_solve_the_impending_crisis }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            set_country_flag = GER_nuremberg_meeting_prepared
+            add_stability = 0.03
+            add_political_power = 25
         }
 }
 
@@ -1181,8 +1184,8 @@ focus = {
         prerequisite = { focus = GER_solve_the_impending_crisis }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.05
+            add_political_power = 20
         }
 }
 
@@ -1196,8 +1199,8 @@ focus = {
         prerequisite = { focus = GER_plant_the_seeds_of_unity }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_war_support = 0.02
         }
 }
 
@@ -1211,8 +1214,8 @@ focus = {
         prerequisite = { focus = GER_plant_the_seeds_of_unity }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_war_support = 0.03
+            add_stability = 0.02
         }
 }
 
@@ -1226,8 +1229,8 @@ focus = {
         prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.04
+            add_political_power = 30
         }
 }
 
@@ -1241,8 +1244,8 @@ focus = {
         prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = socialism popularity = 0.02 }
+            add_stability = 0.03
         }
 }
 
@@ -1256,8 +1259,8 @@ focus = {
         prerequisite = { focus = GER_join_the_coalition }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.06
+            add_political_power = 25
         }
 }
 
@@ -1273,8 +1276,8 @@ focus = {
         prerequisite = { focus = GER_pass_the_reichstag_law }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_stability = 0.08
+            add_war_support = 0.03
         }
 }
 
@@ -1294,8 +1297,8 @@ focus = {
         }
 
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.12
+            add_popularity = { ideology = communism popularity = -0.03 }
+            add_political_power = 30
         }
 }
 
